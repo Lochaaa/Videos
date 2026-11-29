@@ -1,0 +1,4 @@
+library/characters/yudhishthira/explorations/yudhishthira-explore-v3.prompt.md library/characters/yudhishthira/explorations/yudhishthira-explore-v3-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png
+library/characters/dharma-deva/explorations/dharma-deva-explore-v3.prompt.md library/characters/dharma-deva/explorations/dharma-deva-explore-v3-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png
+library/characters/bhima/explorations/bhima-explore-v3.prompt.md library/characters/bhima/explorations/bhima-explore-v3-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png
+films/yaksha-prashna/characters/_lineups/pandavas-lineup-explore-v4.prompt.md films/yaksha-prashna/characters/_lineups/pandavas-lineup-explore-v4-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png

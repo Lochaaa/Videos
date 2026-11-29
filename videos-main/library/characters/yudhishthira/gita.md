@@ -1,11 +1,11 @@
 # Yudhishthira: Character Gita
 
-Status: **exploration v2** (new shared character, 2026-11-29; not approved). v2: the sandal-paste dot removed (director 2026-11-29). Lock states: exploration -> sheet_ok -> locked (director only).
+Status: **exploration v3** (2026-11-29; not approved). v3 (director note 2026-11-29 07:39, review app): complexion bright like pure gold (golden-brown, coppery glow); body stout and impressive like a full-grown lion, strong shoulders, balanced physique; prominent aquiline nose; large, expansive copper-brown eyes; broad, mature face; dark hair with a little grey; composed, serious expression; majestic, strong and kingly. This follows the Mahabharata's own description of him (Virata Parva: golden complexion, stout like a lion, high nose, large coppery eyes) **[FLAG: verify the citation]**. v2: the sandal-paste dot removed. Lock states: exploration -> sheet_ok -> locked (director only).
 First film: `films/yaksha-prashna/`. Cast rules: `library/characters/_rules/pandava-cast-rules.md`.
 
 ## Canonical description block (paste verbatim)
 
-> Yudhishthira: the eldest of the five Pandava brothers, son of Dharma, a tall, slender, upright man in his early forties with a still, composed posture and slow, deliberate movement. Long oval face with a high forehead, calm half-lidded almond eyes under level brows, a straight nose and a gentle, steady mouth; a neat short black beard and moustache, trimmed close, with a few silver threads. Warm wheat-brown skin. Long black hair gathered in a neat high topknot wrapped with a thin saffron cord. Bare forehead, no mark. Coarse cream-beige handloom dhoti to mid-calf with a deep saffron (kavi) border and a saffron waist sash; a deep saffron angavastram draped over the left shoulder and across the chest. Small plain brass ear studs and one dark wooden-bead strand at the throat. Barefoot. A plain short bow of dark wood slung across his back in the forest. Signature colour: deep saffron.
+> Yudhishthira: the eldest of the five Pandava brothers, son of Dharma, a majestic, strong and kingly man in his early forties: tall, stout and impressive like a full-grown lion, with strong broad shoulders, a deep chest and a solid, balanced physique, softly modelled with no defined muscles, standing perfectly upright with a still, composed posture and slow, deliberate movement. A mature, broad face with a strong brow and firm jaw, a prominent aquiline nose, and large, wide-open, expansive copper-brown eyes under level dark brows; a composed, serious expression with a steady closed mouth; a neat short dark beard and moustache. Bright golden-brown skin with a warm coppery glow, as if lit by pure gold. Dark hair with a few silver strands at the temples, gathered in a neat high topknot wrapped with a thin saffron cord. Bare forehead, no mark. Coarse cream-beige handloom dhoti to mid-calf with a deep saffron (kavi) border and a saffron waist sash; a deep saffron angavastram draped over the left shoulder and across the chest. Small plain brass ear studs and one dark wooden-bead strand at the throat. Barefoot. A plain short bow of dark wood slung across his back in the forest. Signature colour: deep saffron.
 
 ## Story role
 
@@ -14,7 +14,7 @@ looks, then listens, and never drinks before answering. His power is stillness; 
 
 ## Expressions (for the model sheet)
 
-serene listening · gentle command · grief (eyes closed, brow drawn) · searching (narrowed eyes, head tilted) ·
+serious, composed listening · quiet command · grief (eyes closed, brow drawn) · searching (narrowed eyes, head tilted) ·
 humble bow with folded hands · certainty (level gaze, the choice of Nakula)
 
 ## Never
