@@ -42,14 +42,21 @@ applies: Srivaishnava women wear Kumudavalli's mark; other folk women a small re
 
 - Parakala Nayaki is designed as a young woman of her own, not the Alvar shown in nayaki bhava (director, terminal,
   answering open question 1: "1 yes"). The saint (thirumangai-alvar look B) stays the singer who frames the film.
+- Kannan wears the Srivatsa mark only on His chest; no Thayar figure (director, terminal, "2 only srivatsa mark").
+- Yashoda and the Ayarpadi women wear Kumudavalli Nachiyar's forehead mark (director, terminal, "3 kumudavalli mark").
+  The madal townsfolk keep the folk kumkum dot (not part of the question).
+- Both madal looks are explored: MADAL (erukkam garland, no ash or bones) and MADAL2 (with soft ash on the arms and a
+  sparse bone-bead string); the director chooses (director, terminal, "4 lets try both looks").
+- She **resolves** to ride the madal; she is never shown riding it (director, terminal, "5 she resolves to"). The madal
+  horse prop appears only as the thing she has made ready, standing, or in her imagined resolve.
 
 ## Respect rules
 
 - Devotional subject. Parakala Nayaki's longing is bridal mysticism (nayaki bhava): shown with dignity, tenderness and
   resolve. Never sensual, coy, flirtatious, comic or "film-heroine"; fully and modestly dressed in every look.
 - Kannan's childhood play (butter, rope) is warm and loving, never slapstick. Yashoda's anger is love; no harm is shown.
-- The madal is an act of devotion and defiance, never madness or humiliation played for effect. No ash, no bone
-  garlands unless the director asks.
+- The madal is an act of devotion and defiance, never madness or humiliation played for effect. Ash and bones appear
+  only in look MADAL2 (director 2026-11-29), soft and austere: never on the face, never in stripes, never skulls.
 - The townsfolk disapprove; they are never caricatured or comic villains.
 - Only Thenkalai Vaishnava markers; no Shaiva markers.
 
@@ -57,10 +64,12 @@ applies: Srivaishnava women wear Kumudavalli's mark; other folk women a small re
 
 1. **RESOLVED 2026-11-29 (director, terminal: "1 yes"): Parakala Nayaki is a young woman of her own**, never the Alvar
    in a woman's dress. ~~A young woman of her own, or the Alvar himself shown in nayaki bhava?~~
-2. **Kannan's chest:** the Srivatsa mark only (recommended, keeps the cowherd form simple), or also Thayar on His chest as
+2. **RESOLVED 2026-11-29: Srivatsa only.** ~~Kannan's chest:~~ the Srivatsa mark only (recommended, keeps the cowherd form simple), or also Thayar on His chest as
    on the locked Perumal?
-3. **Yashoda and the Ayarpadi folk:** a small red kumkum dot (recommended: they are folk, not Srivaishnava devotees), or
+3. **RESOLVED 2026-11-29: Kumudavalli's mark.** ~~Yashoda and the Ayarpadi folk:~~ a small red kumkum dot (recommended: they are folk, not Srivaishnava devotees), or
    Kumudavalli's mark?
-4. **The madal look:** erukkam garland, loosened hair and the painted picture of Kannan (recommended), or also the old
+4. **RESOLVED 2026-11-29: explore both (MADAL and MADAL2).** ~~The madal look:~~ erukkam garland, loosened hair and the painted picture of Kannan (recommended), or also the old
    convention's ash and bone garland?
-5. Does she **ride** the madal on screen, or only resolve to (the text needs checking)?
+5. **RESOLVED 2026-11-29: she resolves to; never shown riding.** ~~Does she ride~~ the madal on screen, or only resolve to (the text needs checking)?
+6. **Ayarpadi men** (cowherd elder, boy): bare forehead as drafted, or the Thenkalai tiruman, now that the Ayarpadi women
+   wear the Srivaishnava women's mark?

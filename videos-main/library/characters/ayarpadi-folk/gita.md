@@ -1,15 +1,15 @@
 # Ayarpadi folk (cowherd crowd types): Character Gita
 
-Status: **exploration v1** (drafted 2026-11-29 by the character department for Siriya Thirumadal; not yet seen by the
+Status: **exploration v2** (v2 2026-11-29: the cowherd woman wears Kumudavalli's mark, director decision). Was **exploration v1** (drafted 2026-11-29 by the character department for Siriya Thirumadal; not yet seen by the
 director). Types A, B, C; crowds are built from them (vary age, build, cloth tone). Lock states: exploration -> sheet_ok -> locked.
 
 Brief (showrunner 2026-11-29): the cowherd village of Kannan's childhood, seen around Yashoda's house and watching the pot
-dance. Folk, not Srivaishnava devotees: women wear the small red kumkum dot (director 2026-11-22), men no forehead mark
-(film gita, open question 3).
+dance. Director 2026-11-29 (terminal, "3 kumudavalli mark"): the Ayarpadi women wear Kumudavalli Nachiyar's forehead mark.
+The men (B, C) keep a bare forehead for now: whether they wear the tiruman is open (film gita, open question 6).
 
 ## Canonical description block A: the cowherd woman (paste verbatim)
 
-> The cowherd woman: a Tamil cowherd woman of about twenty-five, slim and strong, upright from carrying pots, brisk and cheerful. An oval face, bright almond-shaped eyes, a small nose and a ready smile. Deep warm-brown skin. Black hair in a low bun with a few white jasmine flowers. On her forehead a small round red kumkum dot; no other marks. Plain silver ear rings, a black-bead chain, several plain silver bangles on each wrist and heavy silver anklets. An indigo-and-white checked cotton saree with a plain dark border, in the OLD TAMIL DRAPE (pleated at the front of the waist, the pallu over her left shoulder and wrapped tight around her waist and tucked at the side, the hem at mid-calf for work), with a plain elbow-length dark-indigo blouse. Barefoot. A round earthen curd pot on her left hip. Signature colours: indigo-and-white check.
+> The cowherd woman: a Tamil cowherd woman of about twenty-five, slim and strong, upright from carrying pots, brisk and cheerful. An oval face, bright almond-shaped eyes, a small nose and a ready smile. Deep warm-brown skin. Black hair in a low bun with a few white jasmine flowers. On her forehead a single thin, vertical red-orange srichurnam line between her brows and, just below it, a very small, short horizontal line of white thiruman (white clay); no other marks. Plain silver ear rings, a black-bead chain, several plain silver bangles on each wrist and heavy silver anklets. An indigo-and-white checked cotton saree with a plain dark border, in the OLD TAMIL DRAPE (pleated at the front of the waist, the pallu over her left shoulder and wrapped tight around her waist and tucked at the side, the hem at mid-calf for work), with a plain elbow-length dark-indigo blouse. Barefoot. A round earthen curd pot on her left hip. Signature colours: indigo-and-white check.
 
 ## Canonical description block B: the cowherd elder (paste verbatim)
 
@@ -26,4 +26,4 @@ dance. Folk, not Srivaishnava devotees: women wear the small red kumkum dot (dir
 
 ## Never
 
-- Comic rustics or caricatures; Srivaishnava tiruman on these folk types; modern clothes, steel vessels, footwear
+- Comic rustics or caricatures; the kumkum dot on the women; tiruman on the men until question 6 is answered; modern clothes, steel vessels, footwear

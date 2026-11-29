@@ -21,7 +21,7 @@ Perumal (same skin, eyes, namam), in His two-armed cowherd form.
 
 - Kinship with the locked Perumal: the same blue, the same namam, the same Srivatsa, so the audience knows Him; the cowherd
   form is told by two arms, the peacock feather, the short dhoti, the flute and the pots. No crown, conch or discus.
-- Thayar on His chest is **not** drawn (film gita, open question 2).
+- Thayar on His chest is **not** drawn: the Srivatsa only (director 2026-11-29, "2 only srivatsa mark").
 - Silhouette (solid black): the tilted knot with the feather, two round pots held out from the body, short dhoti, bent
   dancing knee. The pots are the shape that tells the story; keep them simple, round, unpatterned.
 - Motion: the garland and pots carry the rhythm; the bells are small so they never flicker.
