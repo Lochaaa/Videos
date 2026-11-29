@@ -1,0 +1,38 @@
+# Reference images: kanchi-varadaraja
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-moolavar-varadaraja.jpg
+  shows: Published picture of the moolavar: standing, four arms, chakra (His upper right), conch (upper left), lower right raised in abhaya, lower left resting on a tall gada (as this picture shows); Lakshmi pendant on the chest.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=633
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L1_633.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Varadarajar"
+
+file: dinamalar-moolavar-perundevi-thayar.jpg
+  shows: Perundevi Thayar (seated) in full alankaram.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=633
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L6_633.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Thayar"
+
+file: dinamalar-utsavar-devaraja-with-consorts.jpg
+  shows: Devaraja (utsavar) with Sridevi and Bhudevi.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=633
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L8_633.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar Perumal with Thayars"
+
+file: commons-garuda-sevai.jpg
+  shows: Varadaraja utsavar on Garuda, Vaikasi Brahmotsavam (close view of crown, face, Garuda).
+  source page: https://commons.wikimedia.org/wiki/File:Garuda_Sevai.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Garuda_Sevai.jpg/1280px-Garuda_Sevai.jpg
+  licence: CC BY-SA 4.0
+  author / credit: BalakrishnanVaradarajan (Wikimedia Commons)
+
+file: commons-anantha-saras-tank-Varadharajar4.jpg
+  shows: The temple tank (Anantha Saras) with its mandapams; the wooden Athi Varadar is kept submerged here (context only).
+  source page: https://commons.wikimedia.org/wiki/File:Varadharajar4.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Varadharajar4.jpg/1280px-Varadharajar4.jpg
+  licence: CC BY-SA 3.0
+  author / credit: Ssriram mt (Wikimedia Commons)

@@ -1,0 +1,49 @@
+{
+ "character": "neermel-nadappan",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v2a",
+ "approved_by": "director, review app event 20261122-143030-8eca: accept, no variant named; a taken as the gita's recommendation (card q-20261121-215816-037)",
+ "identity_refs": {
+  "c": [
+   "explorations/neermel-nadappan-explore-v2a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/neermel-nadappan-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/neermel-nadappan-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-742e (\"Looks good\" on card q-20261122-151214-109, covering the three companions)",
+ "looks": {
+  "S": {
+   "name": "Neermel Nadappan as the Alvar's sishya",
+   "block": "gita.md::S",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-153651-c353 (accept on card q-20261122-153058-118: lineup films/thirumangai-alvar/characters/_lineups/companions-sishyas-explore-v1.png); decisions: event 20261122-150008-8f21 (\"yes his companions become his sishyas\") and event 20261122-143030-b0c8 (\"yes\": the Thenkalai tiruman after the Vedupari)",
+   "identity_refs": {
+    "c": [
+     "../../../films/thirumangai-alvar/characters/_lineups/companions-sishyas-neermel-nadappan-crop.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/neermel-nadappan-S-turnaround-c1b-codex.png"
+    }
+   },
+   "cast_rules": null,
+   "tiruman_diagram_last": true,
+   "sheets_not_used": {
+    "c": [
+     "sheet/style-c/neermel-nadappan-S-turnaround-c1-codex.png"
+    ]
+   },
+   "note_2026_11_22": "c1 not used: its front view repeated the lineup's three hands (staff hand plus joined hands), U-shaped neck marks and the namam over the headband; c1b fixes the hands; still open: the namam runs onto the headband in the front and three-quarter views and the neck marks read slightly U-like",
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-160327-34f8 (\"Looks good\" on card q-20261122-155628-136)"
+  }
+ }
+}

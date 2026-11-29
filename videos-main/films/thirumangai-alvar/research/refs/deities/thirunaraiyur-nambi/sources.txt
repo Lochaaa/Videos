@@ -1,0 +1,45 @@
+# Reference images: thirunaraiyur-nambi
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-moolavar-nambi-with-vanjulavalli.jpg
+  shows: Moolavar: Nambi standing, chakra and conch raised high and forward near face level; Vanjulavalli standing on His right (viewer's left), a step forward, smaller.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=375
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L5_375.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference; do not publish or feed to generators.
+  author / credit: Dinamalar temple portal, caption "Moolavar Nambi with Thayar"
+
+file: dinamalar-moolavar-sanctum.jpg
+  shows: Wider sanctum view: Thayar, Nambi and the other standing figures in the garbhagriha (vyuha forms / Brahma per sources).
+  source page: https://temple.dinamalar.com/en/new_en.php?id=375
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L6_375.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Nambi sanctum"
+
+file: dinamalar-kal-garudan.jpg
+  shows: Kal Garudan in his shrine: kneeling stone Garuda, wings spread, in silver kavacham and cloth.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=375
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L7_375.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Large stone Garuda"
+
+file: dinamalar-utsavar-nambi-and-thayar.jpg
+  shows: Festival images of Perumal and Nachiyar in alankaram.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=375
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L8_375.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar"
+
+file: commons-kal-garudar-procession-Nachiyarkovil-4.jpg
+  shows: Kal Garuda Sevai at night: Perumal mounted on the stone Garuda, carried out among devotees.
+  source page: https://commons.wikimedia.org/wiki/File:Nachiyarkovil-4.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Nachiyarkovil-4.jpg/1280px-Nachiyarkovil-4.jpg
+  licence: CC BY-SA 3.0
+  author / credit: Ssriram mt (Wikimedia Commons)
+
+file: acharya-utsavar-small.jpg
+  shows: Small photo of the utsavars: Nachiyar (left) and Nambi (right) side by side.
+  source page: http://acharya.org/dd/n/thiru-naRaiyUr.html
+  image URL: http://acharya.org/iweb/dd108/thirunaraiyur_s.jpg
+  licence: No licence stated (acharya.org). Internal look-only reference.
+  author / credit: acharya.org divya desam page

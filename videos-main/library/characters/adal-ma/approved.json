@@ -1,0 +1,23 @@
+{
+ "character": "adal-ma",
+ "status": "locked",
+ "approved": "2026-11-21",
+ "design_version": "v4a",
+ "approved_by": "director, review app event 20261121-134622-7675: \"the first one looks good.\"",
+ "identity_refs": {
+  "c": [
+   "explorations/adal-ma-explore-v4a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/adal-ma-turnaround-c2-codex.png",
+   "gaits": "sheet/style-c/adal-ma-gaits-c2-codex.png"
+  }
+ },
+ "history": [
+  "2026-11-20 design v1 approved then withdrawn (event 20261120-152724-b792: back to the drawing board)"
+ ],
+ "locked": "2026-11-22",
+ "locked_by": "director, review app event 20261122-150008-35b1 (approve, on the Style C model sheets card q-20261121-134830-019)"
+}

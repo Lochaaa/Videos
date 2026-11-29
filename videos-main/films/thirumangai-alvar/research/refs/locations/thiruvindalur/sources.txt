@@ -1,0 +1,65 @@
+Parimala_Ranganathar_temple_Thiruindalur_19_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Parimala_Ranganathar_temple,_Thiruindalur_(19).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/50/Parimala_Ranganathar_temple%2C_Thiruindalur_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Parimala Ranganatha temple, Thiruvindalur: a dark stone-pillared passage leading to the bright sanctum doorway; mood for the Alvar shut outside at dusk, lamp-glow beyond. The carved pillars are later (Nayak-era); IGNORE the cart and electric lights
+  note: Parimala Ranganatha Perumal Temple
+
+Parimala_Ranganathar_temple_Thiruindalur_1_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Parimala_Ranganathar_temple,_Thiruindalur_(1).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/b/ba/Parimala_Ranganathar_temple%2C_Thiruindalur_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: AVOID-EXAMPLE the present Thiruvindalur entrance pavilion and painted stucco gopuram (later): must not appear in the 8th-c. dusk scene
+  note: Parimala Ranganatha Perumal Temple
+
+Kaveri_Bridge_Mayiladuthurai.jpg
+  page: https://commons.wikimedia.org/wiki/File:Kaveri_Bridge_Mayiladuthurai.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/56/Kaveri_Bridge_Mayiladuthurai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  author: The EnforcerOffice of the secret service
+  use: LANDSCAPE the Kaveri at Mayiladuthurai (Thiruvindalur's own river): still water between tree-lined banks in soft grey light. IGNORE the bridge, steps and buildings
+  note: Bridge across the w:Cauvery River, w:Mayiladuthurai
+
+Kollidam_river.jpg
+  page: https://commons.wikimedia.org/wiki/File:Kollidam_river.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/4c/Kollidam_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Santoshsellathurai
+  use: LIGHT dusk over a wide delta river with sand bars (the Kollidam near Chidambaram, the Kaveri's northern arm): sky colour and water for 'dusk over the Kaveri'. IGNORE the distant bridge line on the horizon
+  note: kollidam river near chidambaram (kollidam)
+
+Varadaraja_perumal_temple_Wooden_Door.jpg
+  page: https://commons.wikimedia.org/wiki/File:Varadaraja_perumal_temple_Wooden_Door.jpeg
+  file: https://upload.wikimedia.org/wikipedia/commons/c/c5/Varadaraja_perumal_temple_Wooden_Door.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Ravindraboopathi
+  use: PROP heavy panelled temple door with conical metal bosses (Varadaraja temple, Kanchi): the studded wooden doors that stay shut before the Alvar. The blue and yellow paint is modern: use dark oiled wood and dull bronze studs
+  note: Wooden Door entrance to Varadaraja perumal temple Gopuram temple.
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+thiruvindalur-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_rajagopuram.jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Exterior_view_of_the_rajagopuram.jpg/1920px-Exterior_view_of_the_rajagopuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: E.Saravanan
+  use: NOW: the present 5-storey east rajagopuram, brightly painted (later): use for the base storey, doorway and guardian niches; draw ours at 3 storeys, unpainted
+  note: Exterior view of the rajagopuram
+
+thiruvindalur-gopuram-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:TK26-61-MAT-Mayiladuthurai_Parimala_Ranganathar_temple_gopuram.jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/TK26-61-MAT-Mayiladuthurai_Parimala_Ranganathar_temple_gopuram.jpg/1920px-TK26-61-MAT-Mayiladuthurai_Parimala_Ranganathar_temple_gopuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY 4.0
+  author: VasuVR
+  use: NOW: second view of the Thiruvindalur gopuram (2026 photo); the doorway and base storey for the shut-doors dusk scene
+  note: Parimala Ranganatha Perumal Temple East gopuram, in Mayiladuthurai, Tamil Nadu, India
+
+thiruvindalur-vimana-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Parimala_Ranganathar_temple,_Thiruindalur_(10).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Parimala_Ranganathar_temple%2C_Thiruindalur_%2810%29.jpg/1920px-Parimala_Ranganathar_temple%2C_Thiruindalur_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: a painted vimana with a round cupola and single finial over a shrine inside the temple (main sanctum or a sub-shrine: UNSURE); cupola-on-neck form reference
+  note: Parimala Ranganatha Perumal Temple

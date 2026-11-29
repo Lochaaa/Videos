@@ -1,0 +1,34 @@
+# Sources for refs/characters/thirugnanasambandar/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-child-saint-sambandar-chola-bronze-met.jpg
+  source:  https://commons.wikimedia.org/wiki/File:MET_DP234672.jpg
+  licence: CC0
+  author:  (see source page)
+  shows:   Child saint Sambandar, Chola bronze (Metropolitan Museum of Art, CC0): standing child, right index finger raised (the milk legend), bead/bell girdle, simple ornaments.
+
+02-sambandar-dancing-chola-bronze-linden.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Sambandar,_India,_Tamil_Nadu,_Chola_period,_bronze_-_Linden-Museum_-_Stuttgart,_Germany_-_DSC03787.jpg
+  licence: Public domain
+  author:  Daderot
+  shows:   Sambandar dancing, Chola bronze (Linden-Museum, Stuttgart): the joyous dancing child with finger raised.
+
+03-sambandar-face-chola-bronze-guimet.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Sambandar_Mus%C3%A9e_Guimet_2697.jpg
+  licence: Public domain
+  author:  Vassil
+  shows:   Sambandar, Chola bronze, 12th-13th c. (Musee Guimet): face, short curls and crown band, necklaces.
+
+04-sirkazhi-temple-stucco-milk-legend.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Sirkazhi_Temple_3.JPG
+  licence: CC BY-SA 3.0
+  author:  Krishna Kumar
+  shows:   Sirkazhi temple stucco (modern painted): a goddess offering milk to the child, apparently the Sambandar milk legend at his birthplace. Shows how the living tradition at Sirkazhi colours him.
+
+05-thirumangai-alvar-painted-image-with-vel-context.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Thirumangai_Alavr.jpg
+  licence: CC BY-SA 4.0
+  author:  Ssriram mt
+  shows:   Modern painted image labelled Thirumangai Alvar, holding a spear (vel). Context for the tradition that Sambandar gave the Alvar his vel; the studio's Alvar keeps sword and shield. Very small original.

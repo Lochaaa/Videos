@@ -1,0 +1,79 @@
+{
+  "character": "poigai-alvar",
+  "note": "Higgsfield reference elements per style (current = use these). Embed as <<<element_id>>> in generate_image/generate_video prompts.",
+  "styles": {
+    "a": {
+      "element_id": "6ed2a2da-d98c-4149-b4ff-4973099cf52e",
+      "name": "poigai-alvar-a-v2",
+      "media_ids": [
+        "4fc0671f-574f-4351-b0c2-9a0d4c8b14e1",
+        "7cc4398b-e2b4-44b4-91dc-8bf0dd2c691b"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "source_images": [
+        "sheet/style-a/poigai-alvar-turnaround-marks12-codex.png (front crop)",
+        "sheet/style-a/poigai-alvar-expressions-marks12-codex.png (face crop)"
+      ]
+    },
+    "b": {
+      "element_id": "ce067f95-0cef-4be9-8376-83c756c9e7d8",
+      "name": "poigai-alvar-b-v2",
+      "media_ids": [
+        "4806dd0f-e3ee-4207-8045-ebaa59a45b34",
+        "09a27c04-b467-4397-a479-ead33fc238f0"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "source_images": [
+        "sheet/style-b/poigai-alvar-turnaround-marks12c-codex.png (front crop)",
+        "sheet/style-b/poigai-alvar-expressions-marks12c-codex.png (face crop)"
+      ]
+    },
+    "c": {
+      "element_id": "304170e1-b092-44dd-8939-f853bc642257",
+      "name": "poigai-alvar-c-v1",
+      "media_ids": [
+        "b66debdf-54ee-4985-b81f-5af4637ca797",
+        "67502cad-2209-417a-b408-7517083e1358"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "film_style": true,
+      "source_images": [
+        "sheet/style-c/poigai-alvar-element-front-c1.png (front crop of poigai-alvar-turnaround-c1-codex.png)",
+        "sheet/style-c/poigai-alvar-element-face-c1.png (face crop of poigai-alvar-expressions-c1-codex.png)"
+      ]
+    }
+  },
+  "history": [
+    {
+      "element_id": "60f2d6e9-35d0-46e4-b33d-8bbbd0a36f33",
+      "name": "poigai-alvar-style-a",
+      "media_ids": [
+        "515a1808-46eb-4443-bd95-39da719c77b2",
+        "04f7357f-5f94-49f4-9629-01e77bae964d"
+      ],
+      "source_images": [
+        "sheet/style-a/poigai-alvar-element-front-v1.png",
+        "sheet/style-a/poigai-alvar-element-face-v1.png"
+      ],
+      "created": "2026-11-17",
+      "superseded": "2026-11-17"
+    },
+    {
+      "element_id": "4d1f03a8-e4e2-4f4f-9c28-f78e6b93ae9c",
+      "name": "poigai-alvar-style-b",
+      "media_ids": [
+        "6c738ffb-d994-46fd-8aaf-2e8481b9a948",
+        "e3770f6f-05dd-450d-830c-f08e98ab6b22"
+      ],
+      "source_images": [
+        "sheet/style-b/poigai-alvar-element-front-v1.png",
+        "sheet/style-b/poigai-alvar-element-face-v1.png"
+      ],
+      "created": "2026-11-17",
+      "superseded": "2026-11-17"
+    }
+  ]
+}

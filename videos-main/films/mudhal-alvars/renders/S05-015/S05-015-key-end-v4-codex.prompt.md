@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-20): S05-015-key-end-v3-codex resized to 1280x720 and tone-matched to the start frame S05-015-key-v1-from-S05-010.png (per-channel mean/std). Painting prompt: prompts/S05-015-key-end-v3.md (director note 20261120-093231-40db: shoulders brush, light sway, no hands). v3b changed the framing, not used.

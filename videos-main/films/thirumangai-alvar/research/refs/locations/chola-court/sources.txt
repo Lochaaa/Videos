@@ -1,0 +1,41 @@
+Chola_fresco.jpg
+  page: https://commons.wikimedia.org/wiki/File:Chola_fresco.png
+  file: https://upload.wikimedia.org/wikipedia/commons/b/be/Chola_fresco.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain 
+  author: 
+  use: ANCHOR Chola fresco, Brihadisvara Thanjavur (c. 1010 CE, PD): court dancers with layered jewellery, ochre/yellow/green palette; the earliest Chola court painting, about 250 years after the Alvar, use for ornament and colour spirit, not literal costume
+  note: 
+
+Panels_on_the_prahara.jpg
+  page: https://commons.wikimedia.org/wiki/File:Panels_on_the_prahara.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/4/48/Panels_on_the_prahara.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Rmuthuprakash
+  use: ANCHOR Vaikunta Perumal cloister relief panels (mid-8th c.): narrative scenes of Pallava kings in council, coronation and audience, the nearest surviving pictures of an 8th c. Tamil royal court
+  note: This is a photo of ASI monument number
+
+Dharmaraja_Rock_Cut_Throne.jpg
+  page: https://commons.wikimedia.org/wiki/File:Dharmaraja_Rock_Cut_Throne.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/1a/Dharmaraja_Rock_Cut_Throne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Xcibaangel
+  use: ANCHOR 7th c. Pallava rock-cut throne (simhasana) at Mamallapuram: a plain stone royal seat with a lion at one end; the period form of a king's throne (low, broad, no high carved back)
+  note: This is a photo of ASI monument number
+
+Maaligaimedu1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Maaligaimedu1.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/7/77/Maaligaimedu1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: பா.ஜம்புலிங்கம்
+  use: ANCHOR (small image) Maaligaimedu, excavated brick foundations of the Chola royal palace at Gangaikonda Cholapuram (11th c.): Chola palaces were brick and timber, not stone, which is why none survive standing
+  note: Maaligaimedu
+மாளிகைமேடு
+
+Nandivarma_panels_on_outer_mandapas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nandivarma_panels_on_outer_mandapas.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/4/45/Nandivarma_panels_on_outer_mandapas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Rmuthuprakash
+  use: ANCHOR Vaikunta Perumal cloister panels (mid-8th c.) narrating Pallava kingship and Nandivarman II's accession: the closest surviving pictures of an 8th c. Tamil royal court (Chola court of the film is a lesser kingdom of the same age)
+  note: This is a photo of ASI monument number
+

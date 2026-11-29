@@ -1,0 +1,62 @@
+{
+ "character": "kumudavalli-nachiyar",
+ "status": "locked",
+ "approved": "2026-11-20",
+ "design_version": "v2b",
+ "approved_by": "director, review app event 20261120-145318-e4b4: \"2b approved\"",
+ "identity_refs": {
+  "c": [
+   "sheet/style-c/kumudavalli-nachiyar-turnaround-c1-codex.png",
+   "sheet/style-c/kumudavalli-nachiyar-expressions-c1-codex.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/kumudavalli-nachiyar-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/kumudavalli-nachiyar-expressions-c1-codex.png"
+  }
+ },
+ "locked": "2026-11-20",
+ "locked_by": "director, review app event 20261120-152627-8c9a (approve, on the Style C model sheets card q-20261120-151623-012)",
+ "looks": {
+  "APSARA": {
+   "name": "Kumudavalli Nachiyar in her apsara (divine) form",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-143030-d60a (\"accept\" on card q-20261121-215741-030): both proposed looks approved",
+   "identity_refs": {
+    "c": [
+     "explorations/kumudavalli-nachiyar-apsara-explore-v1.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/kumudavalli-nachiyar-apsara-turnaround-c1-codex.png",
+     "expressions": "sheet/style-c/kumudavalli-nachiyar-apsara-expressions-c1-codex.png"
+    }
+   },
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-152917-e4e5 (\"Looks good\" on card q-20261122-150503-096)"
+  },
+  "GIRL": {
+   "name": "Kumudavalli Nachiyar as a girl of about ten",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-143030-d60a (\"accept\" on card q-20261121-215741-030): both proposed looks approved",
+   "identity_refs": {
+    "c": [
+     "explorations/kumudavalli-nachiyar-girl-explore-v1.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/kumudavalli-nachiyar-girl-turnaround-c1-codex.png",
+     "expressions": "sheet/style-c/kumudavalli-nachiyar-girl-expressions-c1-codex.png"
+    }
+   },
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-152917-e4e5 (\"Looks good\" on card q-20261122-150503-096)"
+  }
+ },
+ "looks_note": "Top-level fields are block A (LOCKED, unchanged). The new looks lock separately (gita labels ::APSARA, ::GIRL)."
+}

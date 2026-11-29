@@ -1,0 +1,39 @@
+Upputanni_Island_-_August_2016.jpg
+  page: https://commons.wikimedia.org/wiki/File:Upputanni_Island_-_August_2016.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/f8/Upputanni_Island_-_August_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Rehman Abubakr
+  use: LANDSCAPE aerial view of Upputanni, a small uninhabited island off the Tamil coast (Gulf of Mannar): a low sandy island with scrub, a reef and surf; the scale of a sculptor's island off the coast
+  note: Upputanni Island of Ramanathapuram District, India.
+
+Pichavaram_Mangrove_Forest.jpg
+  page: https://commons.wikimedia.org/wiki/File:Pichavaram_Mangrove_Forest.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/fb/Pichavaram_Mangrove_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Satdeep Gill
+  use: LANDSCAPE Pichavaram mangroves near the Kollidam mouth: channels between low mangrove islands; the coastal-backwater option for the island and the boat crossing
+  note: Pichavaram Mangrove Forest
+
+The_bird_islands.jpg
+  page: https://commons.wikimedia.org/wiki/File:The_bird_islands.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/7/71/The_bird_islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Legkha subramanian
+  use: LANDSCAPE sand islands (thittu) in a wide river: the river-island option (Kaveri/Kollidam) for the sculptor's retreat
+  note: The natural bird islands at the River Cauvery, Tamil Nadu,India
+
+Maquette_de_kattumaram_de_la_cte_de_Coromandel.jpg
+  page: https://commons.wikimedia.org/wiki/File:Maquette_de_kattumaram_de_la_c%C3%B4te_de_Coromandel.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/12/Maquette_de_kattumaram_de_la_c%C3%B4te_de_Coromandel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+  author: François-Edmond Pâris
+  use: PROP model of a Coromandel kattumaram (log raft with sail and paddle), measured in 1830 (Paris collection): the period-plausible craft for the crossing to the island
+  note: Maquette de kattumaram de la côte de Coromandel mesuré en 1830 à bord de la Favorite, en bois, voile et pagaie.
+
+Panchaloha-Lost-wax_casting-Swamimalai-WUS-03159.jpg
+  page: https://commons.wikimedia.org/wiki/File:Panchaloha-Lost-wax_casting-Swamimalai-WUS-03159.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/b/b0/Panchaloha-Lost-wax_casting-Swamimalai-WUS-03159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Rainer Halama
+  use: CRAFT Swamimalai lost-wax casting (2025): a clay-invested mould drying on bricks in a caster's yard; the sculptor-goldsmith's workshop process. IGNORE the tarpaulin, sheet-metal shed, plastic and buckets
+  note: Lost-wax casting with Panchaloha in Swamimalai - Swamimalai Bronze Icons

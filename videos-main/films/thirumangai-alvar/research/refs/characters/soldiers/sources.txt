@@ -1,0 +1,34 @@
+# Sources for refs/characters/soldiers/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-mahishasuramardini-battle-relief-mamallapuram-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Carvings_on_rock_showing_Mahishasura_vadh_at_Mahabalipuram.jpg
+  licence: CC BY-SA 3.0
+  author:  Praseetha
+  shows:   Mahishasuramardini cave, Mamallapuram (7th c. Pallava): the battle of Durga's army against Mahisha's. The best Pallava battle scene: round and long shields, straight swords, bows, parasol. Divine figures; use only for soldiers' gear and movement.
+
+02-mahishasuramardini-battle-relief-1913-photo.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Durga_Slaying_Mahishasur_sculpture_at_Mamallapur_1913.jpg
+  licence: No restrictions
+  author:  Internet Archive Book Images
+  shows:   Same Mahishasuramardini battle relief, clean 1913 book photograph (public domain).
+
+03-hero-stone-archer-kilmuthugur.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Stele_eroica_con_iscrizione,_da_kilmuthugur,_north_arcot_district_01.jpg
+  licence: CC BY 3.0
+  author:  Sailko
+  shows:   Hero stone, Kilmuthugur, North Arcot (Government Museum, Chennai): archer drawing a long bow, hair knotted, short lower garment. Early Tamil hero stones are the closest images of ordinary fighters of the period (exact date not checked).
+
+04-hero-stone-warrior-viracholapuram.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Stele_eroica_con_iscrizione,_da_viracholapuram,_south_arcot_district.jpg
+  licence: CC BY 3.0
+  author:  Sailko
+  shows:   Hero stone, Viracholapuram, South Arcot (Government Museum, Chennai): a warrior with a bow in action below a long inscription; carving worn. Date not checked.
+
+05-vaikunta-perumal-kanchi-war-elephant-panel-8c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Vaikuntha_Perumal_Temple,_Kanchipuram,_dedicated_to_Vishnu,_Pallava_period,_8th_century_(22).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Vaikunta Perumal temple cloister panel (8th c.): war elephant with rider amid a crowd of figures.

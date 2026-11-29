@@ -1,0 +1,22 @@
+# Sources for refs/characters/vihara-monks/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-theravada-monks-procession-sri-lanka-modern.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Buddhist_monks_in_Sri_Lanka.jpg
+  licence: CC BY-SA 3.0
+  author:  AntanO
+  shows:   Theravada monks in Sri Lanka today: saffron robes, shaven heads, alms bowls, one shoulder bare. The living tradition closest to early Tamil-country Buddhism.
+
+02-monk-statues-anuradhapura.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Statues_Of_Ancient_Monks_Of_Anuradhapura.jpg
+  licence: CC BY-SA 4.0
+  author:  Savith Rajakaruna
+  shows:   Statues of monks lining a path at Anuradhapura, Sri Lanka (modern statues): robe drape, shaven head, bowl held at the waist.
+
+03-nagapattinam-buddha-bronze-11c-norton-simon.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Buddha_Shakyamuni,_India,_Tamil_Nadu,_Nagapattinam,_late_1000s_AD,_bronze_-_Norton_Simon_Museum_-_Pasadena,_CA_-_DSC03750.jpg
+  licence: Public domain
+  author:  Daderot
+  shows:   Buddha Shakyamuni, Nagapattinam bronze, late 11th c. (Norton Simon Museum). The Nagapattinam Buddhist image style (robe over one shoulder, flame finial). Reference for the vihara's world; how its golden image appears on screen is a director decision.

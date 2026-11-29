@@ -1,0 +1,394 @@
+# Thirumangai Alvar: natural sound plan v1 (showrunner as sound editor, 2026-11-23)
+# Director 2026-11-23: "use this credits to add natural sounds (bell sound to videos (through mcp), wherever applicable."
+# Director update 2026-11-23: sung pasurams will be recorded for the pasuram slots of §6-§8 and the mangala slokam for
+# §9 (S09-120): those shots are `verse: true` = a very low bed only, no bells, no spot effects.
+#
+# Rendered by tools/sfx_layer.py onto a section cut (new version; picture and narration untouched).
+#   bed:     {sound: dB}  mean (RMS) level in dBFS where nobody speaks; ducked 4 dB under the narration and kept
+#            >= 12 dB under the voice by the sidechain limiter (so ~-34..-35 dBFS under speech for a -30 bed)
+#   bed_end: {sound: dB}  the layer ramps to this level by the shot's last frame
+#   cues:    spot effects: at = s from the shot's first frame, gain_db = PEAK dBFS before ducking, in/dur = part of
+#            the file, fade = fade-out s
+# Devotional film: subtle, natural, never comic, never busy. Bells sparingly: ten in the film, each at a darshan /
+# sanctum / temple moment and placed in a pause of the narration where one exists. Robberies and the battle stay
+# grave (no glamour). Deities never get comic or "magic" sounds; at the mantra (S05-220) the world goes silent.
+library: audio/sfx/library
+# master_db: director 2026-11-24 "tone down (volume) of background sounds natural sounds" -> whole layer -6 dB
+defaults: {master_db: -6, bed_hp: 100, bed_crest_db: 12, xfade: 1.0, duck_bed_db: 4, duck_spot_db: 6, clear_db: 12, verse_bed_max_db: -40,
+           fade_in: 0.3, fade_out: 1.0, width: 0.6}
+
+sounds:   # settings per sound (QA 2026-11-23); aliases point at a library file with a filter/range
+  amb-temple-dusk: {range: [0, 9.8]}          # level drops 7 dB at 10 s, transient at 13.5 s
+  amb-lily-tank-night: {range: [7.0, 15.0]}   # one splash at 6.0-6.8 s kept out of the loop
+  amb-hall-day: {range: [5.0, 15.0]}          # first 5 s louder, decaying
+  amb-himalaya: {range: [0, 9.6]}             # quiet stillness part
+  himalaya-wind: {file: amb-himalaya.mp3, range: [9.9, 15.0]}   # the strong-wind part (Kapila's curse)
+  fire-crackle: {range: [0, 6.2]}             # steady torch/fire part (a flare at 6.5-8 s left out)
+  night-fields-muffled: {file: amb-night-fields.mp3, filter: "lowpass=f=1200"}          # night outside, heard indoors
+  village-morning-muffled: {file: amb-village-morning.mp3, filter: "lowpass=f=2500"}    # day outside, heard indoors
+  bell-temple-distant: {file: bell-temple-single.mp3, filter: "lowpass=f=1800,aecho=0.8:0.55:150|290:0.32|0.2"}
+  horse-gallop-distant: {file: horse-gallop.mp3, filter: "lowpass=f=2500"}
+  chisel-distant: {file: chisel-stone.mp3, filter: "lowpass=f=3000,aecho=0.8:0.6:120:0.3"}
+  rain-borrowed: {file: ../../../../mudhal-alvars/audio/sfx/sfx-rain-ext-v1.mp3}       # Mudhal Alvars library, reused (free)
+# Not used (rejected in QA, see their .prompt.md): sword-draw, conch, conch-v2, cymbals-small, rice-serve.
+# No conch in the film for now: both generations failed (no pitched note).
+
+shots:
+  # ---------------------------------------------------------------- §1 the chieftain (S01-v005)
+  S01-010: {bed: {amb-sanctum: -33}, note: "prologue, bronze images by lamp light",
+            cues: [{sound: bell-temple-single, at: 2.9, gain_db: -15, fade: 1.0}]}      # bell 1: the title, in the pause
+  S01-020: {bed: {amb-sanctum: -33},
+            cues: [{sound: lamp-kindle, at: 3.95, in: 0.15, dur: 1.3, gain_db: -24, fade: 0.4}]}  # the twelfth lamp kindles
+  S01-030: {bed: {amb-sanctum: -33}}
+  S01-034: {bed: {amb-sanctum: -33}}
+  S01-037: {bed: {amb-sanctum: -33}}
+  S01-040: {bed: {amb-village-night-rain: -30}, note: "Karthigai lamp, rain just stopped",
+            cues: [{sound: water-drop, at: 0.3, in: 2.55, dur: 0.45, gain_db: -26, fade: 0.2}]}  # raindrop on the rim
+  S01-050: {bed: {amb-village-night-rain: -30}}
+  S01-060: {bed: {amb-village-night-rain: -30}}
+  S01-070: {bed: {amb-village-night-rain: -30},
+            cues: [{sound: baby-cry, at: 0.9, dur: 2.6, gain_db: -26, fade: 0.8}]}     # "a newborn's cry sounds from inside"
+  S01-080: {bed: {amb-village-night-rain: -31}}
+  S01-090: {bed: {amb-village-night-rain: -31}}
+  S01-100: {bed: {amb-village-night-rain: -31}}
+  S01-110: {bed: {amb-dawn-countryside: -30}, note: "training ground, early morning"}
+  S01-120: {bed: {amb-dawn-countryside: -30}}
+  S01-130: {bed: {amb-dawn-countryside: -30}}
+  S01-140: {bed: {amb-dawn-countryside: -30}}
+  S01-150: {bed: {amb-hall-day: -31}, note: "Chola throne hall"}
+  S01-160: {bed: {amb-village-morning: -31},
+            cues: [{sound: horse-walk-bells, at: 0.0, gain_db: -18, fade: 0.6}]}       # Adal Ma's dancing walk, bells chiming
+  S01-170: {bed: {amb-hall-day: -31}}
+  S01-180: {bed: {amb-village-morning: -31}}
+  S01-190: {bed: {amb-sanctum: -34, night-fields-muffled: -40}, note: "his hall at night, the blade",
+            cues: [{sound: sword-draw-v2, at: 1.95, in: 0.4, dur: 2.2, gain_db: -26, fade: 1.0}]}  # soft ring of the turning blade
+  S01-200: {bed: {amb-temple-dusk: -30}, note: "Thirunagari temple at dusk",
+            cues: [{sound: bell-temple-distant, at: 5.85, gain_db: -19, fade: 1.2}]}  # bell 2 (distant), in the pause
+  S01-210: {bed: {amb-lily-tank-night: -31}}
+  S01-220: {bed: {amb-lily-tank-night: -30}}
+
+  # ---------------------------------------------------------------- §2 Kumudavalli (S02-v005)
+  S02-010: {bed: {amb-lily-tank-night: -30}}
+  S02-020: {bed: {amb-lily-tank-night: -30}}
+  S02-030: {bed: {amb-lily-tank-night: -30}}
+  S02-040: {bed: {amb-lily-tank-night: -30},
+            cues: [{sound: water-hands, at: 4.4, dur: 1.8, gain_db: -26, fade: 0.6}]}  # she picks the kumuda at the water
+  S02-050: {bed: {amb-lily-tank-night: -31}}
+  S02-060: {bed: {amb-lily-tank-night: -31},
+            cues: [{sound: water-drop, at: 2.75, in: 2.55, dur: 0.45, gain_db: -24, fade: 0.2}]}  # the tear into the water
+  S02-070: {bed: {amb-lily-tank-night: -31}}
+  S02-080: {bed: {amb-lily-tank-night: -31}}
+  S02-090: {bed: {amb-lily-tank-night: -31}}
+  S02-100: {bed: {amb-himalaya: -30}, note: "Kapila's ashram, high morning"}
+  S02-110: {bed: {amb-himalaya: -30}}
+  S02-120: {bed: {amb-himalaya: -30}}
+  S02-130: {bed: {amb-himalaya: -32, himalaya-wind: -33}, note: "the curse: cloud shadow, wind",
+            cues: [{sound: wind-gust, at: 0.3, gain_db: -20, fade: 0.8}]}
+  S02-140: {bed: {amb-himalaya: -32, himalaya-wind: -36}}
+  S02-150: {bed: {amb-himalaya: -30}}
+  S02-160: {bed: {amb-himalaya: -31}}   # the gold bow in the sky: no sound for the divine light
+  S02-170: {bed: {amb-himalaya: -31}}
+  S02-180: {bed: {amb-dawn-countryside: -31}, note: "first light at the physician's threshold"}
+  S02-190: {bed: {amb-village-morning: -31}}
+  S02-200: {bed: {amb-village-morning: -31}}
+  S02-210: {bed: {amb-temple-dusk: -32}, note: "same verandah at evening"}
+  S02-220: {bed: {amb-village-morning: -31}}
+  S02-230: {bed: {amb-hall-day: -32}}
+  S02-240: {bed: {amb-village-morning: -31},
+            cues: [{sound: horse-walk-bells, at: 0.0, dur: 4.5, gain_db: -19, fade: 0.8}]}
+  S02-250: {bed: {amb-village-morning: -31}}
+  S02-260: {bed: {village-morning-muffled: -32}, note: "inside the dim front room"}
+  S02-270: {bed: {village-morning-muffled: -32}}
+  S02-280: {bed: {amb-village-morning: -31},
+            cues: [{sound: water-pour, at: 0.3, dur: 3.6, gain_db: -24, fade: 1.4}]}    # she pours water at the tulasi
+  S02-290: {bed: {amb-village-morning: -37}, note: "held close-up, no narration: the world goes quiet"}
+  S02-300: {bed: {village-morning-muffled: -34}}
+  S02-310: {bed: {village-morning-muffled: -32}}
+  S02-320: {bed: {village-morning-muffled: -32}}
+  S02-330: {bed: {village-morning-muffled: -32}}
+  S02-340: {bed: {village-morning-muffled: -32}}
+  S02-350: {bed: {village-morning-muffled: -31}}
+
+  # ---------------------------------------------------------------- §3 the conditions, samashrayanam, wedding (S03-v003)
+  S03-010: {bed: {village-morning-muffled: -32}}
+  S03-020: {bed: {village-morning-muffled: -32}}
+  S03-030: {bed: {village-morning-muffled: -32}}
+  S03-040: {bed: {amb-village-morning: -31}}
+  S03-050: {bed: {village-morning-muffled: -32}}
+  S03-060: {bed: {amb-river-kaveri: -31},
+            cues: [{sound: horse-gallop-distant, at: 0.2, gain_db: -24, fade: 1.0}]}   # tiny horseman on the Kaveri bank
+  S03-070: {bed: {amb-village-morning: -33}, note: "the 21 steps of Nachiyar Koil"}
+  S03-080: {bed: {amb-sanctum: -33}, note: "the Mother's door, lit first",
+            cues: [{sound: bell-hand-arati, at: 1.95, in: 1.1, gain_db: -20, fade: 0.8}]}  # bell 3 (hand bell)
+  S03-090: {bed: {amb-sanctum: -33, fire-crackle: -38}, note: "samashrayanam: the seals from the fire"}
+  S03-110: {bed: {amb-village-morning: -31}}
+  S03-120: {bed: {amb-village-morning: -31}}
+  S03-130: {bed: {amb-dawn-countryside: -30, fire-crackle: -38}, note: "wedding mandapam at dawn, the fire altar"}
+  S03-140: {bed: {amb-dawn-countryside: -29, fire-crackle: -38}, note: "kanyadanam, no narration",
+            cues: [{sound: water-pour, at: 0.5, gain_db: -20, fade: 1.2}]}
+  S03-150: {bed: {amb-village-morning: -31, amb-kitchen-fires: -40}}
+  S03-160: {bed: {amb-kitchen-fires: -33, amb-village-morning: -36}}
+
+  # ---------------------------------------------------------------- §4 the trial and the fall (S04-v003)
+  S04-010: {bed: {amb-kitchen-fires: -29}}
+  S04-020: {bed: {amb-sanctum: -35, night-fields-muffled: -40}, note: "his hall at night, the last coins",
+            cues: [{sound: coins-pour, at: 3.2, in: 0.6, dur: 1.4, gain_db: -22, fade: 0.5}]}
+  S04-030: {bed: {amb-sanctum: -35, night-fields-muffled: -40},
+            cues: [{sound: chest-seal-open, at: 4.3, dur: 1.4, gain_db: -18, fade: 0.6}]}   # he breaks the king's seal
+  S04-040: {bed: {amb-village-morning: -31, amb-kitchen-fires: -40}}
+  S04-050: {bed: {amb-dry-wind: -31}}
+  S04-060: {bed: {amb-hall-day: -32}}
+  S04-070: {bed: {amb-hall-day: -32}}
+  S04-080: {bed: {amb-dry-wind: -32, army-march: -31}, note: "the commander's column"}
+  S04-090: {bed: {amb-dry-wind: -31},
+            cues: [{sound: horse-gallop, at: 0.0, gain_db: -15, fade: 1.0}]}
+  S04-100: {bed: {amb-dry-wind: -31, army-march: -33}}
+  S04-110: {bed: {amb-dry-wind: -30, army-march: -30}, note: "battle fragments, no blows",
+            cues: [{sound: horse-gallop, at: 0.2, dur: 3.0, gain_db: -18, fade: 1.0}]}
+  S04-120: {bed: {amb-dry-wind: -30, army-march: -36}}
+  S04-130: {bed: {amb-dry-wind: -33, amb-night-fields: -40}, note: "truce at dusk"}
+  S04-140: {bed: {amb-dry-wind: -34, amb-night-fields: -40, fire-crackle: -42}}
+  S04-150: {bed: {amb-dry-wind: -34, amb-night-fields: -40, fire-crackle: -42}}
+  S04-160: {bed: {amb-night-fields: -33, amb-dry-wind: -40}}
+  S04-170: {bed: {amb-night-fields: -31, fire-crackle: -38}, note: "the lonely temple on the rock, torches"}
+  S04-180: {bed: {amb-sanctum: -34, night-fields-muffled: -40}}
+  S04-190: {bed: {amb-sanctum: -34, night-fields-muffled: -40}}
+  S04-200: {bed: {amb-sanctum: -34, night-fields-muffled: -40}}
+  S04-210: {bed: {amb-sanctum: -34, night-fields-muffled: -40}, bed_end: {amb-sanctum: -38, night-fields-muffled: -46}}
+  S04-220: {bed: {amb-sanctum: -38}, note: "Varadaraja in the dream: near stillness"}
+  S04-230: {bed: {amb-dawn-countryside: -31}, note: "Kanchipuram temple tank, morning"}
+  S04-240: {bed: {amb-sanctum: -37}}
+  S04-250: {bed: {amb-river-kaveri: -33, amb-dawn-countryside: -34}, note: "Vegavati bank at dawn",
+            cues: [{sound: sand-pour, at: 3.4, gain_db: -24, fade: 0.6}]}
+  S04-260: {bed: {amb-river-kaveri: -33, amb-dawn-countryside: -34},
+            cues: [{sound: coins-pour, at: 1.6, in: 0.6, gain_db: -16, fade: 0.6}]}     # the gold pours into the chest
+  S04-270: {bed: {amb-river-kaveri: -33, amb-dawn-countryside: -34},
+            cues: [{sound: sand-pour, at: 5.1, dur: 1.5, gain_db: -24, fade: 0.5}]}
+  S04-280: {bed: {amb-river-kaveri: -33, amb-dawn-countryside: -34},
+            cues: [{sound: sand-pour, at: 3.1, gain_db: -21, fade: 0.8}]}               # sand becomes paddy in the measure
+  S04-290: {bed: {amb-hall-day: -32}}
+  S04-300: {bed: {amb-hall-day: -32}}
+  S04-310: {bed: {amb-kitchen-fires: -29},
+            cues: [{sound: cauldron-steam, at: 0.0, in: 0.5, gain_db: -15, fade: 0.8}]}
+  S04-320: {bed: {amb-sanctum: -35, night-fields-muffled: -40}}
+  S04-330: {bed: {amb-sanctum: -35, night-fields-muffled: -40}}
+  S04-340: {bed: {amb-sanctum: -33, night-fields-muffled: -39}, note: "he takes down the sword, no narration",
+            cues: [{sound: sword-draw-v2, at: 1.2, gain_db: -16, fade: 0.8}]}
+  S04-350: {bed: {amb-dry-wind: -30}, note: "the forest road, late afternoon"}
+  S04-360: {bed: {amb-dry-wind: -31}}   # the robbery: no effect, grave
+  S04-370: {bed: {amb-kitchen-fires: -33, amb-village-morning: -38}}
+  S04-380: {bed: {amb-dry-wind: -33, amb-night-fields: -40}}
+  S04-390: {bed: {amb-dry-wind: -33, amb-night-fields: -40}}
+  S04-400: {bed: {amb-dry-wind: -33, amb-night-fields: -40},
+            cues: [{sound: water-run, at: 1.0, gain_db: -18, fade: 0.6}]}
+  S04-410: {bed: {amb-dry-wind: -33, amb-night-fields: -40}}
+  S04-420: {bed: {amb-dry-wind: -33, amb-night-fields: -40, fire-crackle: -40},
+            cues: [{sound: lock-pick, at: 4.6, dur: 1.2, gain_db: -20, fade: 0.3}]}
+  S04-430: {bed: {amb-dry-wind: -33, amb-night-fields: -40}}
+  S04-440: {bed: {amb-night-fields: -35, amb-kitchen-fires: -40}, note: "the feast hall at dusk"}
+  S04-450: {bed: {amb-sanctum: -34, amb-night-fields: -40}}
+  S04-460: {bed: {amb-night-fields: -35, amb-kitchen-fires: -40}}
+  S04-470: {bed: {amb-sanctum: -35, amb-night-fields: -42}, note: "pause shot: one lamp"}
+  S04-480: {bed: {amb-lily-tank-night: -33}, note: "pause shot: the still tank"}
+
+  # ---------------------------------------------------------------- §5 the night of grace (S05-v002)
+  S05-010: {bed: {amb-night-fields: -30}}
+  S05-020: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-030: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-040: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-050: {bed: {amb-night-fields: -31}}
+  S05-060: {bed: {amb-night-fields: -31},
+            cues: [{sound: horse-gallop, at: 0.0, gain_db: -15, fade: 1.0}]}
+  S05-070: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-080: {bed: {amb-night-fields: -31, fire-crackle: -38},
+            cues: [{sound: coins-pour, at: 3.6, in: 0.6, dur: 1.2, gain_db: -24, fade: 0.5}]}   # bangles on the cloth
+  S05-090: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-100: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-110: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-120: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-130: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-140: {bed: {amb-night-fields: -30, fire-crackle: -44}}
+  S05-150: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-160: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-170: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-180: {bed: {amb-night-fields: -31, fire-crackle: -38},
+            cues: [{sound: sword-draw-v2, at: 0.2, gain_db: -18, fade: 0.8}]}
+  S05-190: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-200: {bed: {amb-night-fields: -31, fire-crackle: -38}}
+  S05-210: {bed: {amb-night-fields: -32, fire-crackle: -39}}
+  S05-220: {bed: {amb-night-fields: -33, fire-crackle: -40}, bed_end: {amb-night-fields: -50, fire-crackle: -60},
+            note: "the Thirumantra: the world goes silent"}
+  S05-230: {bed: {amb-night-fields: -52}, note: "the sword falls, no narration",
+            cues: [{sound: sword-drop, at: 2.5, gain_db: -14, fade: 0.8}]}
+  S05-240: {bed: {amb-night-fields: -54}}
+  S05-250: {bed: {amb-night-fields: -54}, note: "the Lord and Lakshmi on Garuda: silence"}
+  S05-260: {bed: {amb-night-fields: -54}}
+  S05-270: {bed: {amb-night-fields: -54}}
+  S05-280: {bed: {amb-night-fields: -52}, note: "the teal cloth falls loose",
+            cues: [{sound: wind-gust, at: 0.3, gain_db: -30, fade: 1.2}]}
+  S05-290: {bed: {amb-night-fields: -52}}
+  S05-300: {bed: {amb-night-fields: -50}, bed_end: {amb-night-fields: -34}, note: "the divine gold fades: the night returns"}
+
+  # ---------------------------------------------------------------- §6 the first song, the pilgrimage (S06-v002)
+  S06-010: {bed: {amb-dawn-countryside: -33}, note: "breathing beat (music may come later): bed only"}
+  S06-020: {bed: {amb-dawn-countryside: -32}}
+  S06-030: {bed: {amb-dawn-countryside: -42}, verse: true}   # Vaadinen vaadi
+  S06-040: {bed: {amb-dawn-countryside: -42}, verse: true}
+  S06-050: {bed: {amb-dawn-countryside: -42}, verse: true}
+  S06-060: {bed: {amb-dawn-countryside: -42}, verse: true}
+  S06-070: {bed: {amb-dawn-countryside: -42}, verse: true}
+  S06-080: {bed: {amb-dawn-countryside: -31}}
+  S06-090: {bed: {amb-dawn-countryside: -31}}
+  S06-100: {bed: {amb-dawn-countryside: -31}}
+  S06-110: {bed: {amb-dawn-countryside: -31},
+            cues: [{sound: water-hands, at: 0.2, gain_db: -20, fade: 0.8}]}
+  S06-120: {bed: {amb-village-morning: -32, amb-sanctum: -40}, note: "the archa: the open temple door",
+            cues: [{sound: bell-temple-distant, at: 6.75, gain_db: -19, fade: 1.0}]}    # bell 4 (distant), in the pause
+  S06-130: {bed: {amb-dawn-countryside: -31}}
+  # montage: one travelling wind under all eleven places, a place accent on each; short crossfades
+  S06-140: {bed: {amb-dry-wind: -38, amb-himalaya: -32}, xfade: 0.5}
+  S06-150: {bed: {amb-dry-wind: -38, amb-himalaya: -32}, xfade: 0.5}
+  S06-160: {bed: {amb-dry-wind: -38, amb-river-kaveri: -34}, xfade: 0.5}
+  S06-170: {bed: {amb-dry-wind: -40, amb-dawn-countryside: -33}, xfade: 0.5}
+  S06-180: {bed: {amb-dry-wind: -34}, xfade: 0.5}
+  S06-190: {bed: {amb-dry-wind: -40, amb-dawn-countryside: -35}, xfade: 0.5}
+  S06-200: {bed: {amb-dry-wind: -40, amb-temple-dusk: -34}, xfade: 0.5}
+  S06-210: {bed: {amb-dry-wind: -34}, xfade: 0.5}
+  S06-220: {bed: {amb-dry-wind: -38, amb-river-kaveri: -34}, xfade: 0.5}
+  S06-230: {bed: {amb-dry-wind: -34}, xfade: 0.5}
+  S06-240: {bed: {amb-dry-wind: -42, rain-borrowed: -33}, xfade: 0.5}
+  S06-250: {bed: {amb-village-morning: -32}}
+  S06-260: {bed: {amb-sanctum: -38, amb-night-fields: -37}, note: "the songs written down at dusk",
+            cues: [{sound: stylus-leaf, at: 2.4, gain_db: -22, fade: 0.5}]}
+  S06-270: {bed: {amb-sanctum: -38, amb-night-fields: -37}}
+  S06-280: {bed: {amb-sanctum: -38, amb-night-fields: -37}}
+  S06-290: {bed: {amb-temple-dusk: -31}, note: "a thousand lamps along the wall"}
+  S06-300: {bed: {amb-sanctum: -33}}
+  S06-310: {bed: {amb-sanctum: -33}}
+  S06-320: {bed: {amb-sanctum: -33},
+            cues: [{sound: bell-hand-arati, at: 6.3, in: 1.1, gain_db: -20, fade: 1.0}]}  # bell 5 (hand bell), in the pause
+  S06-330: {bed: {amb-sanctum: -33}}
+
+  # ---------------------------------------------------------------- §7 the songs (S07-v002)
+  S07-010: {bed: {amb-dawn-countryside: -31}}
+  S07-020: {bed: {amb-village-morning: -31}}
+  S07-030: {bed: {amb-village-morning: -31}}
+  S07-040: {bed: {amb-village-morning: -31}}
+  S07-050: {bed: {amb-hall-day: -32, amb-village-morning: -38}, note: "Sambandar ends his song",
+            cues: [{sound: cymbals-small-v2, at: 0.0, gain_db: -20, fade: 1.0}]}
+  S07-060: {bed: {amb-hall-day: -32, amb-village-morning: -38}}
+  S07-070: {bed: {amb-village-morning: -31, amb-dry-wind: -38}}
+  S07-080: {bed: {amb-village-morning: -31}}
+  S07-090: {bed: {amb-hall-day: -32, amb-village-morning: -38}}
+  S07-100: {bed: {amb-hall-day: -32, amb-village-morning: -38}}
+  S07-110: {bed: {amb-hall-day: -42}, verse: true}   # Oru kural (Thadalan)
+  S07-120: {bed: {amb-hall-day: -42}, verse: true}
+  S07-130: {bed: {amb-hall-day: -42}, verse: true}
+  S07-140: {bed: {amb-hall-day: -42}, verse: true}
+  S07-150: {bed: {amb-hall-day: -42}, verse: true}
+  S07-160: {bed: {amb-hall-day: -32, amb-village-morning: -38}}
+  S07-170: {bed: {amb-hall-day: -32, amb-village-morning: -38}}
+  S07-180: {bed: {amb-hall-day: -32, amb-village-morning: -38}}
+  S07-190: {bed: {amb-hall-day: -32, amb-village-morning: -38}}
+  S07-200: {bed: {amb-temple-dusk: -30}, note: "Thiruninravur, closed"}
+  S07-210: {bed: {amb-temple-dusk: -31}}
+  S07-220: {bed: {amb-temple-dusk: -31}}
+  S07-230: {bed: {amb-temple-dusk: -32, amb-night-fields: -40}}
+  S07-240: {bed: {amb-sanctum: -33}, note: "Ennai Petra Thayar in her shrine",
+            cues: [{sound: bell-hand-arati, at: 2.0, in: 1.1, gain_db: -21, fade: 1.0}]}  # bell 6 (hand bell), in the pause
+  S07-250: {bed: {amb-sanctum: -33}}
+  S07-260: {bed: {amb-sanctum: -33}}
+  S07-270: {bed: {amb-sanctum: -33}}
+  S07-280: {bed: {amb-sea-dawn: -30}, note: "Thirukkadalmallai at dawn"}
+  S07-290: {bed: {amb-sea-dawn: -42}, verse: true}
+  S07-300: {bed: {amb-sea-dawn: -42}, verse: true}
+  S07-310: {bed: {amb-sea-dawn: -42}, verse: true}
+  S07-320: {bed: {amb-sea-dawn: -42}, verse: true}
+  S07-330: {bed: {amb-sanctum: -33}}
+  S07-340: {bed: {amb-dawn-countryside: -32}, note: "Thirukkannamangai in the morning mist"}
+  S07-350: {bed: {amb-river-kaveri: -31, amb-temple-dusk: -36}}
+  S07-360: {bed: {amb-temple-dusk: -32},
+            cues: [{sound: doors-close, at: 0.6, dur: 3.6, gain_db: -14, fade: 0.8}]}   # the doors swing shut
+  S07-370: {bed: {amb-temple-dusk: -32, amb-night-fields: -40}}
+  S07-380: {bed: {amb-temple-dusk: -32, amb-night-fields: -40}}
+  S07-390: {bed: {amb-temple-dusk: -32, amb-night-fields: -40}}
+  S07-400: {bed: {amb-temple-dusk: -32, amb-night-fields: -40}}
+  S07-410: {bed: {amb-temple-dusk: -42}, verse: true}
+  S07-420: {bed: {amb-temple-dusk: -42}, verse: true}   # the bell stirs on screen; left silent for the singer (verse rule)
+  S07-430: {bed: {amb-temple-dusk: -43, amb-night-fields: -46}, verse: true}
+  S07-440: {bed: {amb-night-fields: -42}, verse: true}
+  S07-450: {bed: {amb-dawn-countryside: -32}}
+  S07-460: {bed: {amb-dawn-countryside: -32}}
+  S07-470: {bed: {amb-dawn-countryside: -42}, verse: true}   # the bees listen: no bee sound under the verse
+  S07-480: {bed: {amb-dawn-countryside: -42}, verse: true}
+  S07-490: {bed: {amb-dawn-countryside: -42}, verse: true}
+  S07-500: {bed: {amb-dawn-countryside: -42}, verse: true}
+  S07-510: {bed: {amb-temple-dusk: -31}}
+  S07-520: {bed: {amb-temple-dusk: -33},
+            cues: [{sound: lamp-kindle, at: 2.75, in: 0.15, dur: 1.3, gain_db: -24, fade: 0.4}]}  # one flame lights another
+  S07-530: {bed: {amb-temple-dusk: -33, amb-sanctum: -40}}
+  S07-540: {bed: {amb-sanctum: -34, night-fields-muffled: -42}}
+
+  # ---------------------------------------------------------------- §8 the kainkaryam (S08-v001)
+  S08-010: {bed: {amb-river-kaveri: -30, amb-dawn-countryside: -36}, note: "Srirangam across the Kaveri at dawn"}
+  S08-020: {bed: {amb-sanctum: -33}, note: "Ranganatha: a glimpse",
+            cues: [{sound: bell-hand-arati, at: 1.55, in: 1.1, gain_db: -20, fade: 1.0}]}  # bell 7 (hand bell)
+  S08-030: {bed: {amb-river-kaveri: -31, amb-dawn-countryside: -36}}
+  S08-040: {bed: {amb-dry-wind: -33, amb-dawn-countryside: -36}}
+  S08-050: {bed: {amb-river-kaveri: -31, amb-dawn-countryside: -36}}
+  S08-060: {bed: {amb-night-fields: -31}, note: "the vihara by moonlight"}
+  S08-070: {bed: {amb-river-kaveri: -34, fire-crackle: -40}, note: "the sculptor's island workshop",
+            cues: [{sound: chisel-stone, at: 1.0, in: 2.9, gain_db: -20, fade: 0.5}]}
+  S08-080: {bed: {amb-river-kaveri: -31},
+            cues: [{sound: boat-pole, at: 2.8, dur: 3.2, gain_db: -20, fade: 0.8}]}
+  S08-090: {bed: {amb-river-kaveri: -33, fire-crackle: -42},
+            cues: [{sound: chisel-stone, at: 3.4, in: 2.9, gain_db: -24, fade: 0.5}]}
+  S08-100: {bed: {amb-river-kaveri: -33, fire-crackle: -42}}
+  S08-110: {bed: {amb-night-fields: -32}}
+  S08-120: {bed: {amb-night-fields: -32},
+            cues: [{sound: chain-door, at: 1.0, gain_db: -16, fade: 0.6}]}   # the chain pulled, the door cracks open
+  S08-130: {bed: {amb-night-fields: -30}}
+  S08-140: {bed: {amb-night-fields: -31}, note: "the farmer's field at night"}
+  S08-150: {bed: {amb-night-fields: -31}}
+  S08-160: {bed: {amb-night-fields: -30}}
+  S08-170: {bed: {amb-dry-wind: -31}, note: "Uthamar Koil, afternoon dust"}
+  S08-180: {bed: {amb-dry-wind: -33},
+            cues: [{sound: stylus-leaf, at: 0.3, gain_db: -22, fade: 0.5}]}
+  S08-190: {bed: {amb-dry-wind: -32}}
+  S08-200: {bed: {amb-sanctum: -36}, note: "dark store room: the gold (never its face)"}
+  S08-210: {bed: {amb-dry-wind: -31}}
+  S08-220: {bed: {amb-dry-wind: -31},
+            cues: [{sound: chisel-distant, at: 0.3, in: 2.9, gain_db: -26, fade: 0.5}]}
+  S08-230: {bed: {amb-dry-wind: -32}, note: "breathing beat (music may come later)",
+            cues: [{sound: elephant-haul, at: 0.0, dur: 5.0, gain_db: -16, fade: 1.0}]}
+  S08-240: {bed: {amb-dry-wind: -31},
+            cues: [{sound: chisel-distant, at: 0.8, in: 2.9, gain_db: -28, fade: 0.5}]}
+  S08-250: {bed: {amb-temple-dusk: -31}}
+  S08-260: {bed: {amb-temple-dusk: -31}}
+  S08-270: {bed: {amb-temple-dusk: -31}}
+  S08-280: {bed: {amb-hall-day: -32}, note: "the court of justice"}
+  S08-290: {bed: {amb-hall-day: -32}}
+  S08-300: {bed: {amb-temple-dusk: -31}}
+  S08-310: {bed: {amb-temple-dusk: -31}, note: "the Alvar in the new gateway, the vimana beyond",
+            cues: [{sound: bell-temple-distant, at: 5.95, gain_db: -19, fade: 1.2}]}    # bell 8 (distant), in the pause
+  S08-320: {bed: {amb-river-kaveri: -33, amb-temple-dusk: -38}, note: "pause 1"}
+  S08-330: {bed: {amb-temple-dusk: -34}, note: "pause 2"}
+  S08-340: {bed: {amb-river-kaveri: -33, amb-temple-dusk: -38}, note: "pause 3"}
+
+  # ---------------------------------------------------------------- §9 coda (S09-v002)
+  S09-010: {bed: {amb-night-fields: -35, amb-kitchen-fires: -38}}
+  S09-020: {bed: {amb-dawn-countryside: -31}, note: "Thirukkurungudi at first light"}
+  S09-030: {bed: {amb-dawn-countryside: -31}, bed_end: {amb-dawn-countryside: -40}, note: "he walks into the light"}
+  S09-040: {bed: {amb-temple-dusk: -31}}
+  S09-050: {bed: {amb-sanctum: -33}, note: "the two images to this day",
+            cues: [{sound: bell-hand-arati, at: 5.0, in: 1.1, gain_db: -20, fade: 1.0}]}  # bell 9 (hand bell), in the pause
+  S09-060: {bed: {amb-sanctum: -33}}
+  S09-070: {bed: {amb-sanctum: -33}}
+  S09-080: {bed: {amb-dry-wind: -32},
+            cues: [{sound: wind-gust, at: 0.0, gain_db: -20, fade: 1.0}]}   # a gust lifts the teal cloth
+  S09-090: {bed: {amb-temple-dusk: -32}}
+  S09-100: {bed: {amb-lily-tank-night: -31}}
+  S09-110: {bed: {amb-night-fields: -31}}
+  S09-120: {bed: {amb-sanctum: -42}, verse: true, note: "mangala slokam (to be recorded)"}
+  S09-130: {bed: {amb-sanctum: -33}, note: "last shot: from the anjali to the feet",
+            cues: [{sound: bell-temple-single, at: 3.2, gain_db: -16, fade: 1.5}]}      # bell 10: the last sound of the film

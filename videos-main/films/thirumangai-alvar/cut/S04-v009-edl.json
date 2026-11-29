@@ -1,0 +1,3322 @@
+{
+ "mode": "timed",
+ "fit": true,
+ "pause_cap": 1.0,
+ "fill": {
+  "max_stretch": 1.25,
+  "hold_push": 0.0,
+  "look": [
+   "--twos",
+   "--boil",
+   "1",
+   "--texture",
+   "0.22",
+   "--offset",
+   "1"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S04-010",
+   "src": "renders/S04-010/S04-010-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 7.0,
+   "planned_len": 6.208333333333333,
+   "len": 6.208333333333333,
+   "ext": 0.0,
+   "audio_in": 356.623,
+   "narration_ids": [
+    "N04-001",
+    "N04-002"
+   ],
+   "start": 0.0
+  },
+  {
+   "id": "S04-020",
+   "src": "renders/S04-020/S04-020-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.9583333333333335,
+   "len": 4.25,
+   "ext": 0.291667,
+   "audio_in": 362.813,
+   "narration_ids": [
+    "N04-003"
+   ],
+   "start": 6.2083,
+   "fill": {
+    "how": "retime",
+    "base": "raw",
+    "raw": "renders/S04-020/S04-020-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.062,
+    "hold": 0.0,
+    "frames": 102,
+    "motion_frames": 102,
+    "push": 0.0
+   },
+   "src_len_before_fill": 4.0
+  },
+  {
+   "id": "S04-030",
+   "src": "renders/S04-030/S04-030-take-01-markfix-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.208333333333333,
+   "len": 5.208333333333333,
+   "ext": 0.0,
+   "audio_in": 366.783,
+   "narration_ids": [
+    "N04-004"
+   ],
+   "start": 10.4583
+  },
+  {
+   "id": "S04-040",
+   "src": "renders/S04-040/S04-040-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 5.166667,
+   "planned_len": 4.666666666666667,
+   "len": 4.666666666666667,
+   "ext": 0.0,
+   "audio_in": 372.713,
+   "narration_ids": [
+    "N04-005"
+   ],
+   "start": 15.6667
+  },
+  {
+   "id": "S04-050",
+   "src": "renders/S04-050/S04-050-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.125,
+   "len": 4.125,
+   "ext": 0.0,
+   "audio_in": 377.843,
+   "narration_ids": [
+    "N04-006"
+   ],
+   "start": 20.3333
+  },
+  {
+   "id": "S04-060",
+   "src": "renders/S04-060/S04-060-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.708333333333333,
+   "len": 5.708333333333333,
+   "ext": 0.0,
+   "audio_in": 382.153,
+   "narration_ids": [
+    "N04-007"
+   ],
+   "start": 24.4583
+  },
+  {
+   "id": "S04-070",
+   "src": "renders/S04-070/S04-070-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 3.0,
+   "planned_len": 2.3333333333333335,
+   "len": 2.3333333333333335,
+   "ext": 0.0,
+   "audio_in": 387.843,
+   "narration_ids": [
+    "N04-008"
+   ],
+   "start": 30.1667
+  },
+  {
+   "id": "S04-080",
+   "src": "renders/S04-080/S04-080-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.041666666666667,
+   "len": 4.041666666666667,
+   "ext": 0.0,
+   "audio_in": 390.443,
+   "narration_ids": [
+    "N04-009"
+   ],
+   "start": 32.5
+  },
+  {
+   "id": "S04-090",
+   "src": "renders/S04-090/S04-090-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.5,
+   "len": 5.5,
+   "ext": 0.0,
+   "audio_in": 394.793,
+   "narration_ids": [
+    "N04-010"
+   ],
+   "start": 36.5417
+  },
+  {
+   "id": "S04-100",
+   "src": "renders/S04-100/S04-100-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 4.916667,
+   "planned_len": 4.708333333333333,
+   "len": 4.708333333333333,
+   "ext": 0.0,
+   "audio_in": 400.623,
+   "narration_ids": [
+    "N04-011"
+   ],
+   "start": 42.0417
+  },
+  {
+   "id": "S04-110",
+   "src": "renders/S04-110/S04-110-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 3.0,
+   "planned_len": 2.2916666666666665,
+   "len": 2.333333,
+   "ext": 0.041667,
+   "audio_in": 405.443,
+   "narration_ids": [
+    "N04-012"
+   ],
+   "start": 46.75
+  },
+  {
+   "id": "S04-120",
+   "src": "renders/S04-120/S04-120-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.25,
+   "len": 4.25,
+   "ext": 0.0,
+   "audio_in": 407.753,
+   "narration_ids": [
+    "N04-013"
+   ],
+   "start": 49.0833
+  },
+  {
+   "id": "S04-130",
+   "src": "renders/S04-130/S04-130-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.4583333333333335,
+   "len": 3.5,
+   "ext": 0.041667,
+   "audio_in": 412.273,
+   "narration_ids": [
+    "N04-014"
+   ],
+   "start": 53.3333
+  },
+  {
+   "id": "S04-140",
+   "src": "renders/S04-140/S04-140-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.625,
+   "len": 5.625,
+   "ext": 0.0,
+   "audio_in": 415.743,
+   "narration_ids": [
+    "N04-015",
+    "N04-016"
+   ],
+   "start": 56.8333
+  },
+  {
+   "id": "S04-150",
+   "src": "renders/S04-150/S04-150-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 2.0,
+   "planned_len": 2.0,
+   "len": 2.0,
+   "ext": 0.0,
+   "audio_in": 421.603,
+   "narration_ids": [
+    "N04-017"
+   ],
+   "start": 62.4583
+  },
+  {
+   "id": "S04-160",
+   "src": "renders/S04-160/S04-160-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 3.0,
+   "planned_len": 3.0,
+   "len": 3.0,
+   "ext": 0.0,
+   "audio_in": 423.593,
+   "narration_ids": [
+    "N04-018"
+   ],
+   "start": 64.4583
+  },
+  {
+   "id": "S04-170",
+   "src": "renders/S04-170/S04-170-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 3.875,
+   "len": 3.875,
+   "ext": 0.0,
+   "audio_in": 426.593,
+   "narration_ids": [
+    "N04-018"
+   ],
+   "start": 67.4583
+  },
+  {
+   "id": "S04-180",
+   "src": "renders/S04-180/S04-180-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.625,
+   "len": 3.625,
+   "ext": 0.0,
+   "audio_in": 430.853,
+   "narration_ids": [
+    "N04-019",
+    "N04-020"
+   ],
+   "start": 71.3333
+  },
+  {
+   "id": "S04-190",
+   "src": "renders/S04-190/S04-190-take-01-markfix-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.125,
+   "len": 3.166667,
+   "ext": 0.041667,
+   "audio_in": 434.463,
+   "narration_ids": [
+    "N04-021"
+   ],
+   "start": 74.9583
+  },
+  {
+   "id": "S04-200",
+   "src": "renders/S04-200/S04-200-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 7.0,
+   "planned_len": 6.5,
+   "len": 6.5,
+   "ext": 0.0,
+   "audio_in": 437.593,
+   "narration_ids": [
+    "N04-022"
+   ],
+   "start": 78.125
+  },
+  {
+   "id": "S04-210",
+   "src": "renders/S04-210/S04-210-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.458333333333333,
+   "len": 5.458333333333333,
+   "ext": 0.0,
+   "audio_in": 444.353,
+   "narration_ids": [
+    "N04-023"
+   ],
+   "start": 84.625
+  },
+  {
+   "id": "S04-220",
+   "src": "renders/S04-220/S04-220-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 5.416667,
+   "planned_len": 5.125,
+   "len": 5.125,
+   "ext": 0.0,
+   "audio_in": 450.183,
+   "narration_ids": [
+    "N04-024",
+    "N04-025"
+   ],
+   "start": 90.0833
+  },
+  {
+   "id": "S04-230",
+   "src": "renders/S04-230/S04-230-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.375,
+   "len": 4.375,
+   "ext": 0.0,
+   "audio_in": 455.563,
+   "narration_ids": [
+    "N04-026"
+   ],
+   "start": 95.2083
+  },
+  {
+   "id": "S04-240",
+   "src": "renders/S04-240/S04-240-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.041666666666667,
+   "len": 4.083333,
+   "ext": 0.041667,
+   "audio_in": 460.083,
+   "narration_ids": [
+    "N04-027"
+   ],
+   "start": 99.5833
+  },
+  {
+   "id": "S04-250",
+   "src": "renders/S04-250/S04-250-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.458333333333333,
+   "len": 4.458333333333333,
+   "ext": 0.0,
+   "audio_in": 464.133,
+   "narration_ids": [
+    "N04-028"
+   ],
+   "start": 103.6667
+  },
+  {
+   "id": "S04-260",
+   "src": "renders/S04-260/S04-260-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 3.0,
+   "planned_len": 2.75,
+   "len": 2.75,
+   "ext": 0.0,
+   "audio_in": 468.603,
+   "narration_ids": [
+    "N04-029"
+   ],
+   "start": 108.125
+  },
+  {
+   "id": "S04-270",
+   "src": "renders/S04-270/S04-270-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.625,
+   "len": 5.666667,
+   "ext": 0.041667,
+   "audio_in": 471.533,
+   "narration_ids": [
+    "N04-030"
+   ],
+   "start": 110.875
+  },
+  {
+   "id": "S04-280",
+   "src": "renders/S04-280/S04-280-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.083333333333333,
+   "len": 4.083333333333333,
+   "ext": 0.0,
+   "audio_in": 477.173,
+   "narration_ids": [
+    "N04-031"
+   ],
+   "start": 116.5417
+  },
+  {
+   "id": "S04-290",
+   "src": "renders/S04-290/S04-290-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 8.0,
+   "planned_len": 7.333333333333333,
+   "len": 7.333333333333333,
+   "ext": 0.0,
+   "audio_in": 481.633,
+   "narration_ids": [
+    "N04-032"
+   ],
+   "start": 120.625
+  },
+  {
+   "id": "S04-300",
+   "src": "renders/S04-300/S04-300-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.083333333333333,
+   "len": 5.083333333333333,
+   "ext": 0.0,
+   "audio_in": 488.953,
+   "narration_ids": [
+    "N04-033"
+   ],
+   "start": 127.9583
+  },
+  {
+   "id": "S04-310",
+   "src": "renders/S04-310/S04-310-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.541666666666667,
+   "len": 4.583333,
+   "ext": 0.041667,
+   "audio_in": 494.443,
+   "narration_ids": [
+    "N04-034"
+   ],
+   "start": 133.0417
+  },
+  {
+   "id": "S04-320",
+   "src": "renders/S04-320/S04-320-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 3.0,
+   "planned_len": 2.7083333333333335,
+   "len": 2.7083333333333335,
+   "ext": 0.0,
+   "audio_in": 498.993,
+   "narration_ids": [
+    "N04-035"
+   ],
+   "start": 137.625
+  },
+  {
+   "id": "S04-330",
+   "src": "renders/S04-330/S04-330-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.125,
+   "len": 5.125,
+   "ext": 0.0,
+   "audio_in": 501.843,
+   "narration_ids": [
+    "N04-036",
+    "N04-037"
+   ],
+   "start": 140.3333
+  },
+  {
+   "id": "S04-340",
+   "src": "renders/S04-340/S04-340-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 2.0,
+   "planned_len": 3.0,
+   "len": 3.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 145.4583,
+   "fill": {
+    "how": "retime + living hold",
+    "base": "raw",
+    "raw": "renders/S04-340/S04-340-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.25,
+    "hold": 0.5,
+    "frames": 72,
+    "motion_frames": 60,
+    "push": 0.0
+   },
+   "src_len_before_fill": 2.0
+  },
+  {
+   "id": "S04-350",
+   "src": "renders/S04-350/S04-350-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 2.666667,
+   "planned_len": 2.625,
+   "len": 2.625,
+   "ext": 0.0,
+   "audio_in": 507.173,
+   "narration_ids": [
+    "N04-038"
+   ],
+   "start": 148.4583
+  },
+  {
+   "id": "S04-360",
+   "src": "renders/S04-360/S04-360-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 3.0,
+   "planned_len": 3.0,
+   "len": 3.0,
+   "ext": 0.0,
+   "audio_in": 509.783,
+   "narration_ids": [
+    "N04-039"
+   ],
+   "start": 151.0833
+  },
+  {
+   "id": "S04-370",
+   "src": "renders/S04-370/S04-370-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.0,
+   "len": 3.0,
+   "ext": 0.0,
+   "audio_in": 512.783,
+   "narration_ids": [
+    "N04-039"
+   ],
+   "start": 154.0833
+  },
+  {
+   "id": "S04-380",
+   "src": "renders/S04-380/S04-380-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.333333333333333,
+   "len": 4.333333333333333,
+   "ext": 0.0,
+   "audio_in": 516.003,
+   "narration_ids": [
+    "N04-040"
+   ],
+   "start": 157.0833
+  },
+  {
+   "id": "S04-390",
+   "src": "renders/S04-390/S04-390-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 2.0,
+   "planned_len": 2.0,
+   "len": 2.0,
+   "ext": 0.0,
+   "audio_in": 520.503,
+   "narration_ids": [
+    "N04-041"
+   ],
+   "start": 161.4167
+  },
+  {
+   "id": "S04-400",
+   "src": "renders/S04-400/S04-400-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.083333333333333,
+   "len": 5.125,
+   "ext": 0.041667,
+   "audio_in": 522.493,
+   "narration_ids": [
+    "N04-042",
+    "N04-043"
+   ],
+   "start": 163.4167
+  },
+  {
+   "id": "S04-410",
+   "src": "renders/S04-410/S04-410-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.791666666666667,
+   "len": 5.791666666666667,
+   "ext": 0.0,
+   "audio_in": 527.583,
+   "narration_ids": [
+    "N04-044",
+    "N04-045"
+   ],
+   "start": 168.5417
+  },
+  {
+   "id": "S04-420",
+   "src": "renders/S04-420/S04-420-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.583333333333333,
+   "len": 5.583333333333333,
+   "ext": 0.0,
+   "audio_in": 533.583,
+   "narration_ids": [
+    "N04-046",
+    "N04-047"
+   ],
+   "start": 174.3333
+  },
+  {
+   "id": "S04-430",
+   "src": "renders/S04-430/S04-430-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 4.791666666666667,
+   "len": 4.791666666666667,
+   "ext": 0.0,
+   "audio_in": 539.353,
+   "narration_ids": [
+    "N04-048",
+    "N04-049"
+   ],
+   "start": 179.9167
+  },
+  {
+   "id": "S04-440",
+   "src": "renders/S04-440/S04-440-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 3.9166666666666665,
+   "len": 3.9166666666666665,
+   "ext": 0.0,
+   "audio_in": 544.463,
+   "narration_ids": [
+    "N04-050"
+   ],
+   "start": 184.7083
+  },
+  {
+   "id": "S04-450",
+   "src": "renders/S04-450/S04-450-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.083333333333333,
+   "len": 4.125,
+   "ext": 0.041667,
+   "audio_in": 548.553,
+   "narration_ids": [
+    "N04-051"
+   ],
+   "start": 188.625
+  },
+  {
+   "id": "S04-460",
+   "src": "renders/S04-460/S04-460-seq-v1-post.mp4",
+   "kind": "take",
+   "src_len": 2.916667,
+   "planned_len": 2.5,
+   "len": 2.5,
+   "ext": 0.0,
+   "audio_in": 552.653,
+   "narration_ids": [
+    "N04-052"
+   ],
+   "start": 192.75
+  },
+  {
+   "id": "S04-470",
+   "src": "renders/S04-470/S04-470-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 5.791666666666667,
+   "len": 6.166667,
+   "ext": 0.375,
+   "audio_in": 555.253,
+   "narration_ids": [
+    "N04-053",
+    "N04-054"
+   ],
+   "start": 195.25,
+   "fill": {
+    "how": "retime",
+    "base": "raw",
+    "raw": "renders/S04-470/S04-470-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.028,
+    "hold": 0.0,
+    "frames": 148,
+    "motion_frames": 148,
+    "push": 0.0
+   },
+   "src_len_before_fill": 6.0
+  },
+  {
+   "id": "S04-480",
+   "src": "renders/S04-480/S04-480-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.291667,
+   "planned_len": 4.416666666666667,
+   "len": 4.416666666666667,
+   "ext": 0.0,
+   "audio_in": 561.063,
+   "narration_ids": [
+    "N04-055"
+   ],
+   "start": 201.4167
+  }
+ ],
+ "narration": [
+  {
+   "a0": 356.623,
+   "end": 362.013,
+   "shot": "S04-010",
+   "shots": [
+    "S04-010"
+   ],
+   "ids": [
+    "N04-001",
+    "N04-002"
+   ],
+   "pause": 0.8000000000000114,
+   "need": 6.189999999999998,
+   "a1": 362.813,
+   "pre": 0.0,
+   "onset_rec": 356.62,
+   "pic": 0.0,
+   "at": 0.0,
+   "onset_out": 0.0,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 362.813,
+   "end": 366.023,
+   "shot": "S04-020",
+   "shots": [
+    "S04-020"
+   ],
+   "ids": [
+    "N04-003"
+   ],
+   "pause": 1.0,
+   "need": 4.210000000000036,
+   "a1": 367.023,
+   "pre": 0.05,
+   "onset_rec": 362.81,
+   "pic": 6.2083,
+   "at": 6.2083,
+   "onset_out": 6.205,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 367.413,
+   "end": 371.593,
+   "shot": "S04-030",
+   "shots": [
+    "S04-030"
+   ],
+   "ids": [
+    "N04-004"
+   ],
+   "pause": 1.0,
+   "need": 5.180000000000007,
+   "a1": 372.593,
+   "pre": 0.05,
+   "onset_rec": 367.415,
+   "pic": 10.4583,
+   "at": 10.4583,
+   "onset_out": 10.46,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 372.713,
+   "end": 376.373,
+   "shot": "S04-040",
+   "shots": [
+    "S04-040"
+   ],
+   "ids": [
+    "N04-005"
+   ],
+   "pause": 1.0,
+   "need": 4.659999999999968,
+   "a1": 377.373,
+   "pre": 0.05,
+   "onset_rec": 372.71,
+   "pic": 15.6667,
+   "at": 15.6667,
+   "onset_out": 15.665,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 377.843,
+   "end": 380.963,
+   "shot": "S04-050",
+   "shots": [
+    "S04-050"
+   ],
+   "ids": [
+    "N04-006"
+   ],
+   "pause": 1.0,
+   "need": 4.1200000000000045,
+   "a1": 381.963,
+   "pre": 0.05,
+   "onset_rec": 377.835,
+   "pic": 20.3333,
+   "at": 20.3333,
+   "onset_out": 20.325,
+   "sync_err": -0.008,
+   "gaps_out": []
+  },
+  {
+   "a0": 382.153,
+   "end": 386.993,
+   "shot": "S04-060",
+   "shots": [
+    "S04-060"
+   ],
+   "ids": [
+    "N04-007"
+   ],
+   "pause": 0.8500000000000227,
+   "need": 5.689999999999998,
+   "a1": 387.843,
+   "pre": 0.05,
+   "onset_rec": 382.155,
+   "pic": 24.4583,
+   "at": 24.4583,
+   "onset_out": 24.46,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 387.843,
+   "end": 389.173,
+   "shot": "S04-070",
+   "shots": [
+    "S04-070"
+   ],
+   "ids": [
+    "N04-008"
+   ],
+   "pause": 1.0,
+   "need": 2.329999999999984,
+   "a1": 390.173,
+   "pre": 0.05,
+   "onset_rec": 387.84,
+   "pic": 30.1667,
+   "at": 30.1667,
+   "onset_out": 30.145,
+   "sync_err": -0.022,
+   "gaps_out": []
+  },
+  {
+   "a0": 390.443,
+   "end": 393.473,
+   "shot": "S04-080",
+   "shots": [
+    "S04-080"
+   ],
+   "ids": [
+    "N04-009"
+   ],
+   "pause": 1.0,
+   "need": 4.03000000000003,
+   "a1": 394.473,
+   "pre": 0.05,
+   "onset_rec": 390.445,
+   "pic": 32.5,
+   "at": 32.5,
+   "onset_out": 32.5,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 394.793,
+   "end": 399.273,
+   "shot": "S04-090",
+   "shots": [
+    "S04-090"
+   ],
+   "ids": [
+    "N04-010"
+   ],
+   "pause": 1.0,
+   "need": 5.480000000000018,
+   "a1": 400.273,
+   "pre": 0.05,
+   "onset_rec": 394.79,
+   "pic": 36.5417,
+   "at": 36.5417,
+   "onset_out": 36.54,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 400.623,
+   "end": 404.293,
+   "shot": "S04-100",
+   "shots": [
+    "S04-100"
+   ],
+   "ids": [
+    "N04-011"
+   ],
+   "pause": 1.0,
+   "need": 4.670000000000016,
+   "a1": 405.293,
+   "pre": 0.05,
+   "onset_rec": 400.615,
+   "pic": 42.0417,
+   "at": 42.0417,
+   "onset_out": 42.035,
+   "sync_err": -0.007,
+   "gaps_out": []
+  },
+  {
+   "a0": 405.443,
+   "end": 407.213,
+   "shot": "S04-110",
+   "shots": [
+    "S04-110"
+   ],
+   "ids": [
+    "N04-012"
+   ],
+   "pause": 0.5399999999999636,
+   "need": 2.3100000000000023,
+   "a1": 407.753,
+   "pre": 0.05,
+   "onset_rec": 405.445,
+   "pic": 46.75,
+   "at": 46.75,
+   "onset_out": 46.75,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 407.753,
+   "end": 410.963,
+   "shot": "S04-120",
+   "shots": [
+    "S04-120"
+   ],
+   "ids": [
+    "N04-013"
+   ],
+   "pause": 1.0,
+   "need": 4.210000000000036,
+   "a1": 411.963,
+   "pre": 0.05,
+   "onset_rec": 407.755,
+   "pic": 49.0833,
+   "at": 49.0833,
+   "onset_out": 49.085,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 412.273,
+   "end": 414.863,
+   "shot": "S04-130",
+   "shots": [
+    "S04-130"
+   ],
+   "ids": [
+    "N04-014"
+   ],
+   "pause": 0.8799999999999955,
+   "need": 3.4699999999999704,
+   "a1": 415.743,
+   "pre": 0.05,
+   "onset_rec": 412.275,
+   "pic": 53.3333,
+   "at": 53.3333,
+   "onset_out": 53.335,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 415.743,
+   "end": 420.343,
+   "shot": "S04-140",
+   "shots": [
+    "S04-140"
+   ],
+   "ids": [
+    "N04-015",
+    "N04-016"
+   ],
+   "pause": 1.0,
+   "need": 5.600000000000023,
+   "a1": 421.343,
+   "pre": 0.05,
+   "onset_rec": 415.735,
+   "pic": 56.8333,
+   "at": 56.8333,
+   "onset_out": 56.825,
+   "sync_err": -0.008,
+   "gaps_out": []
+  },
+  {
+   "a0": 421.603,
+   "end": 423.063,
+   "shot": "S04-150",
+   "shots": [
+    "S04-150"
+   ],
+   "ids": [
+    "N04-017"
+   ],
+   "pause": 0.5300000000000296,
+   "need": 1.990000000000009,
+   "a1": 423.593,
+   "pre": 0.05,
+   "onset_rec": 421.6,
+   "pic": 62.4583,
+   "at": 62.4583,
+   "onset_out": 62.455,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 423.593,
+   "end": 429.433,
+   "shot": "S04-160",
+   "shots": [
+    "S04-160",
+    "S04-170"
+   ],
+   "ids": [
+    "N04-018"
+   ],
+   "pause": 1.0,
+   "need": 6.839999999999975,
+   "a1": 430.433,
+   "pre": 0.05,
+   "onset_rec": 423.59,
+   "pic": 64.4583,
+   "at": 64.4583,
+   "onset_out": 64.445,
+   "sync_err": -0.013,
+   "gaps_out": []
+  },
+  {
+   "a0": 430.853,
+   "end": 433.823,
+   "shot": "S04-180",
+   "shots": [
+    "S04-180"
+   ],
+   "ids": [
+    "N04-019",
+    "N04-020"
+   ],
+   "pause": 0.6400000000000432,
+   "need": 3.6100000000000136,
+   "a1": 434.463,
+   "pre": 0.05,
+   "onset_rec": 430.855,
+   "pic": 71.3333,
+   "at": 71.3333,
+   "onset_out": 71.335,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 434.463,
+   "end": 436.703,
+   "shot": "S04-190",
+   "shots": [
+    "S04-190"
+   ],
+   "ids": [
+    "N04-021"
+   ],
+   "pause": 0.8900000000000432,
+   "need": 3.1299999999999955,
+   "a1": 437.593,
+   "pre": 0.05,
+   "onset_rec": 434.465,
+   "pic": 74.9583,
+   "at": 74.9583,
+   "onset_out": 74.96,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 437.593,
+   "end": 443.093,
+   "shot": "S04-200",
+   "shots": [
+    "S04-200"
+   ],
+   "ids": [
+    "N04-022"
+   ],
+   "pause": 1.0,
+   "need": 6.5,
+   "a1": 444.093,
+   "pre": 0.05,
+   "onset_rec": 437.59,
+   "pic": 78.125,
+   "at": 78.125,
+   "onset_out": 78.12,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 444.353,
+   "end": 448.783,
+   "shot": "S04-210",
+   "shots": [
+    "S04-210"
+   ],
+   "ids": [
+    "N04-023"
+   ],
+   "pause": 1.0,
+   "need": 5.430000000000007,
+   "a1": 449.783,
+   "pre": 0.05,
+   "onset_rec": 444.355,
+   "pic": 84.625,
+   "at": 84.625,
+   "onset_out": 84.625,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 450.183,
+   "end": 454.303,
+   "shot": "S04-220",
+   "shots": [
+    "S04-220"
+   ],
+   "ids": [
+    "N04-024",
+    "N04-025"
+   ],
+   "pause": 1.0,
+   "need": 5.1200000000000045,
+   "a1": 455.303,
+   "pre": 0.05,
+   "onset_rec": 450.18,
+   "pic": 90.0833,
+   "at": 90.0833,
+   "onset_out": 90.08,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 455.563,
+   "end": 458.903,
+   "shot": "S04-230",
+   "shots": [
+    "S04-230"
+   ],
+   "ids": [
+    "N04-026"
+   ],
+   "pause": 1.0,
+   "need": 4.340000000000032,
+   "a1": 459.903,
+   "pre": 0.05,
+   "onset_rec": 455.565,
+   "pic": 95.2083,
+   "at": 95.2083,
+   "onset_out": 95.21,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 460.083,
+   "end": 463.353,
+   "shot": "S04-240",
+   "shots": [
+    "S04-240"
+   ],
+   "ids": [
+    "N04-027"
+   ],
+   "pause": 0.7799999999999727,
+   "need": 4.0499999999999545,
+   "a1": 464.133,
+   "pre": 0.05,
+   "onset_rec": 460.085,
+   "pic": 99.5833,
+   "at": 99.5833,
+   "onset_out": 99.585,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 464.133,
+   "end": 467.493,
+   "shot": "S04-250",
+   "shots": [
+    "S04-250"
+   ],
+   "ids": [
+    "N04-028"
+   ],
+   "pause": 1.0,
+   "need": 4.360000000000014,
+   "a1": 468.493,
+   "pre": 0.05,
+   "onset_rec": 464.13,
+   "pic": 103.6667,
+   "at": 103.6667,
+   "onset_out": 103.665,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 468.603,
+   "end": 470.333,
+   "shot": "S04-260",
+   "shots": [
+    "S04-260"
+   ],
+   "ids": [
+    "N04-029"
+   ],
+   "pause": 1.0,
+   "need": 2.730000000000018,
+   "a1": 471.333,
+   "pre": 0.05,
+   "onset_rec": 468.6,
+   "pic": 108.125,
+   "at": 108.125,
+   "onset_out": 108.12,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 471.533,
+   "end": 476.583,
+   "shot": "S04-270",
+   "shots": [
+    "S04-270"
+   ],
+   "ids": [
+    "N04-030"
+   ],
+   "pause": 0.589999999999975,
+   "need": 5.639999999999986,
+   "a1": 477.173,
+   "pre": 0.05,
+   "onset_rec": 471.535,
+   "pic": 110.875,
+   "at": 110.875,
+   "onset_out": 110.875,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 477.173,
+   "end": 480.253,
+   "shot": "S04-280",
+   "shots": [
+    "S04-280"
+   ],
+   "ids": [
+    "N04-031"
+   ],
+   "pause": 1.0,
+   "need": 4.079999999999984,
+   "a1": 481.253,
+   "pre": 0.05,
+   "onset_rec": 477.17,
+   "pic": 116.5417,
+   "at": 116.5417,
+   "onset_out": 116.54,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 481.633,
+   "end": 488.163,
+   "shot": "S04-290",
+   "shots": [
+    "S04-290"
+   ],
+   "ids": [
+    "N04-032"
+   ],
+   "pause": 0.7899999999999636,
+   "need": 7.319999999999993,
+   "a1": 488.953,
+   "pre": 0.05,
+   "onset_rec": 481.63,
+   "pic": 120.625,
+   "at": 120.625,
+   "onset_out": 120.625,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 488.953,
+   "end": 493.003,
+   "shot": "S04-300",
+   "shots": [
+    "S04-300"
+   ],
+   "ids": [
+    "N04-033"
+   ],
+   "pause": 1.0,
+   "need": 5.050000000000011,
+   "a1": 494.003,
+   "pre": 0.05,
+   "onset_rec": 488.95,
+   "pic": 127.9583,
+   "at": 127.9583,
+   "onset_out": 127.94,
+   "sync_err": -0.018,
+   "gaps_out": []
+  },
+  {
+   "a0": 494.443,
+   "end": 498.213,
+   "shot": "S04-310",
+   "shots": [
+    "S04-310"
+   ],
+   "ids": [
+    "N04-034"
+   ],
+   "pause": 0.7799999999999727,
+   "need": 4.550000000000011,
+   "a1": 498.993,
+   "pre": 0.05,
+   "onset_rec": 494.435,
+   "pic": 133.0417,
+   "at": 133.0417,
+   "onset_out": 133.035,
+   "sync_err": -0.007,
+   "gaps_out": []
+  },
+  {
+   "a0": 498.993,
+   "end": 500.663,
+   "shot": "S04-320",
+   "shots": [
+    "S04-320"
+   ],
+   "ids": [
+    "N04-035"
+   ],
+   "pause": 1.0,
+   "need": 2.670000000000016,
+   "a1": 501.663,
+   "pre": 0.05,
+   "onset_rec": 498.99,
+   "pic": 137.625,
+   "at": 137.625,
+   "onset_out": 137.625,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 501.843,
+   "end": 505.953,
+   "shot": "S04-330",
+   "shots": [
+    "S04-330"
+   ],
+   "ids": [
+    "N04-036",
+    "N04-037"
+   ],
+   "pause": 1.0,
+   "need": 5.109999999999957,
+   "a1": 506.953,
+   "pre": 0.05,
+   "onset_rec": 501.845,
+   "pic": 140.3333,
+   "at": 140.3333,
+   "onset_out": 140.335,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 507.173,
+   "end": 509.053,
+   "shot": "S04-350",
+   "shots": [
+    "S04-350"
+   ],
+   "ids": [
+    "N04-038"
+   ],
+   "pause": 0.7300000000000182,
+   "need": 2.6100000000000136,
+   "a1": 509.783,
+   "pre": 0.05,
+   "onset_rec": 507.165,
+   "pic": 148.4583,
+   "at": 148.4583,
+   "onset_out": 148.45,
+   "sync_err": -0.008,
+   "gaps_out": []
+  },
+  {
+   "a0": 509.783,
+   "end": 514.763,
+   "shot": "S04-360",
+   "shots": [
+    "S04-360",
+    "S04-370"
+   ],
+   "ids": [
+    "N04-039"
+   ],
+   "pause": 1.0,
+   "need": 5.980000000000018,
+   "a1": 515.763,
+   "pre": 0.05,
+   "onset_rec": 509.775,
+   "pic": 151.0833,
+   "at": 151.0833,
+   "onset_out": 151.06,
+   "sync_err": -0.023,
+   "gaps_out": []
+  },
+  {
+   "a0": 516.003,
+   "end": 519.303,
+   "shot": "S04-380",
+   "shots": [
+    "S04-380"
+   ],
+   "ids": [
+    "N04-040"
+   ],
+   "pause": 1.0,
+   "need": 4.2999999999999545,
+   "a1": 520.303,
+   "pre": 0.05,
+   "onset_rec": 516.0,
+   "pic": 157.0833,
+   "at": 157.0833,
+   "onset_out": 157.08,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 520.503,
+   "end": 521.793,
+   "shot": "S04-390",
+   "shots": [
+    "S04-390"
+   ],
+   "ids": [
+    "N04-041"
+   ],
+   "pause": 0.7000000000000455,
+   "need": 1.990000000000009,
+   "a1": 522.493,
+   "pre": 0.05,
+   "onset_rec": 520.505,
+   "pic": 161.4167,
+   "at": 161.4167,
+   "onset_out": 161.42,
+   "sync_err": 0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 522.493,
+   "end": 526.983,
+   "shot": "S04-400",
+   "shots": [
+    "S04-400"
+   ],
+   "ids": [
+    "N04-042",
+    "N04-043"
+   ],
+   "pause": 0.6000000000000227,
+   "need": 5.089999999999918,
+   "a1": 527.583,
+   "pre": 0.05,
+   "onset_rec": 522.49,
+   "pic": 163.4167,
+   "at": 163.4167,
+   "onset_out": 163.4,
+   "sync_err": -0.017,
+   "gaps_out": []
+  },
+  {
+   "a0": 527.583,
+   "end": 532.353,
+   "shot": "S04-410",
+   "shots": [
+    "S04-410"
+   ],
+   "ids": [
+    "N04-044",
+    "N04-045"
+   ],
+   "pause": 1.0,
+   "need": 5.769999999999982,
+   "a1": 533.353,
+   "pre": 0.05,
+   "onset_rec": 527.585,
+   "pic": 168.5417,
+   "at": 168.5417,
+   "onset_out": 168.545,
+   "sync_err": 0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 533.583,
+   "end": 538.163,
+   "shot": "S04-420",
+   "shots": [
+    "S04-420"
+   ],
+   "ids": [
+    "N04-046",
+    "N04-047"
+   ],
+   "pause": 1.0,
+   "need": 5.580000000000041,
+   "a1": 539.163,
+   "pre": 0.05,
+   "onset_rec": 533.58,
+   "pic": 174.3333,
+   "at": 174.3333,
+   "onset_out": 174.33,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 539.353,
+   "end": 543.123,
+   "shot": "S04-430",
+   "shots": [
+    "S04-430"
+   ],
+   "ids": [
+    "N04-048",
+    "N04-049"
+   ],
+   "pause": 1.0,
+   "need": 4.7700000000000955,
+   "a1": 544.123,
+   "pre": 0.05,
+   "onset_rec": 539.345,
+   "pic": 179.9167,
+   "at": 179.9167,
+   "onset_out": 179.91,
+   "sync_err": -0.007,
+   "gaps_out": []
+  },
+  {
+   "a0": 544.463,
+   "end": 547.353,
+   "shot": "S04-440",
+   "shots": [
+    "S04-440"
+   ],
+   "ids": [
+    "N04-050"
+   ],
+   "pause": 1.0,
+   "need": 3.8899999999999864,
+   "a1": 548.353,
+   "pre": 0.05,
+   "onset_rec": 544.455,
+   "pic": 184.7083,
+   "at": 184.7083,
+   "onset_out": 184.7,
+   "sync_err": -0.008,
+   "gaps_out": []
+  },
+  {
+   "a0": 548.553,
+   "end": 551.983,
+   "shot": "S04-450",
+   "shots": [
+    "S04-450"
+   ],
+   "ids": [
+    "N04-051"
+   ],
+   "pause": 0.6700000000000728,
+   "need": 4.100000000000023,
+   "a1": 552.653,
+   "pre": 0.05,
+   "onset_rec": 548.545,
+   "pic": 188.625,
+   "at": 188.625,
+   "onset_out": 188.62,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 552.653,
+   "end": 554.013,
+   "shot": "S04-460",
+   "shots": [
+    "S04-460"
+   ],
+   "ids": [
+    "N04-052"
+   ],
+   "pause": 1.0,
+   "need": 2.3600000000000136,
+   "a1": 555.013,
+   "pre": 0.05,
+   "onset_rec": 552.65,
+   "pic": 192.75,
+   "at": 192.75,
+   "onset_out": 192.75,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 555.253,
+   "end": 560.383,
+   "shot": "S04-470",
+   "shots": [
+    "S04-470"
+   ],
+   "ids": [
+    "N04-053",
+    "N04-054"
+   ],
+   "pause": 1.0,
+   "need": 6.1299999999999955,
+   "a1": 561.383,
+   "pre": 0.05,
+   "onset_rec": 555.245,
+   "pic": 195.25,
+   "at": 195.25,
+   "onset_out": 195.245,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 561.693,
+   "end": 565.103,
+   "shot": "S04-480",
+   "shots": [
+    "S04-480"
+   ],
+   "ids": [
+    "N04-055"
+   ],
+   "pause": 1.0,
+   "need": 4.409999999999968,
+   "a1": 566.103,
+   "pre": 0.05,
+   "onset_rec": 561.69,
+   "pic": 201.4167,
+   "at": 201.4167,
+   "onset_out": 201.415,
+   "sync_err": -0.002,
+   "gaps_out": []
+  }
+ ],
+ "sync": [
+  {
+   "shot": "S04-010",
+   "slot_start": 0.0,
+   "len": 6.2083,
+   "ids": [
+    "N04-001",
+    "N04-002"
+   ],
+   "line_start": 0.0,
+   "offset": 0.0,
+   "a0": 356.623,
+   "piece": false
+  },
+  {
+   "shot": "S04-020",
+   "slot_start": 6.2083,
+   "len": 4.25,
+   "ids": [
+    "N04-003"
+   ],
+   "line_start": 6.2083,
+   "offset": 0.0,
+   "a0": 362.813,
+   "piece": false
+  },
+  {
+   "shot": "S04-030",
+   "slot_start": 10.4583,
+   "len": 5.2083,
+   "ids": [
+    "N04-004"
+   ],
+   "line_start": 10.4583,
+   "offset": 0.0,
+   "a0": 367.413,
+   "piece": false
+  },
+  {
+   "shot": "S04-040",
+   "slot_start": 15.6667,
+   "len": 4.6667,
+   "ids": [
+    "N04-005"
+   ],
+   "line_start": 15.6667,
+   "offset": 0.0,
+   "a0": 372.713,
+   "piece": false
+  },
+  {
+   "shot": "S04-050",
+   "slot_start": 20.3333,
+   "len": 4.125,
+   "ids": [
+    "N04-006"
+   ],
+   "line_start": 20.3333,
+   "offset": 0.0,
+   "a0": 377.843,
+   "piece": false
+  },
+  {
+   "shot": "S04-060",
+   "slot_start": 24.4583,
+   "len": 5.7083,
+   "ids": [
+    "N04-007"
+   ],
+   "line_start": 24.4583,
+   "offset": 0.0,
+   "a0": 382.153,
+   "piece": false
+  },
+  {
+   "shot": "S04-070",
+   "slot_start": 30.1667,
+   "len": 2.3333,
+   "ids": [
+    "N04-008"
+   ],
+   "line_start": 30.1667,
+   "offset": 0.0,
+   "a0": 387.843,
+   "piece": false
+  },
+  {
+   "shot": "S04-080",
+   "slot_start": 32.5,
+   "len": 4.0417,
+   "ids": [
+    "N04-009"
+   ],
+   "line_start": 32.5,
+   "offset": 0.0,
+   "a0": 390.443,
+   "piece": false
+  },
+  {
+   "shot": "S04-090",
+   "slot_start": 36.5417,
+   "len": 5.5,
+   "ids": [
+    "N04-010"
+   ],
+   "line_start": 36.5417,
+   "offset": 0.0,
+   "a0": 394.793,
+   "piece": false
+  },
+  {
+   "shot": "S04-100",
+   "slot_start": 42.0417,
+   "len": 4.7083,
+   "ids": [
+    "N04-011"
+   ],
+   "line_start": 42.0417,
+   "offset": 0.0,
+   "a0": 400.623,
+   "piece": false
+  },
+  {
+   "shot": "S04-110",
+   "slot_start": 46.75,
+   "len": 2.3333,
+   "ids": [
+    "N04-012"
+   ],
+   "line_start": 46.75,
+   "offset": 0.0,
+   "a0": 405.443,
+   "piece": false
+  },
+  {
+   "shot": "S04-120",
+   "slot_start": 49.0833,
+   "len": 4.25,
+   "ids": [
+    "N04-013"
+   ],
+   "line_start": 49.0833,
+   "offset": 0.0,
+   "a0": 407.753,
+   "piece": false
+  },
+  {
+   "shot": "S04-130",
+   "slot_start": 53.3333,
+   "len": 3.5,
+   "ids": [
+    "N04-014"
+   ],
+   "line_start": 53.3333,
+   "offset": 0.0,
+   "a0": 412.273,
+   "piece": false
+  },
+  {
+   "shot": "S04-140",
+   "slot_start": 56.8333,
+   "len": 5.625,
+   "ids": [
+    "N04-015",
+    "N04-016"
+   ],
+   "line_start": 56.8333,
+   "offset": 0.0,
+   "a0": 415.743,
+   "piece": false
+  },
+  {
+   "shot": "S04-150",
+   "slot_start": 62.4583,
+   "len": 2.0,
+   "ids": [
+    "N04-017"
+   ],
+   "line_start": 62.4583,
+   "offset": 0.0,
+   "a0": 421.603,
+   "piece": false
+  },
+  {
+   "shot": "S04-160",
+   "slot_start": 64.4583,
+   "len": 3.0,
+   "ids": [
+    "N04-018"
+   ],
+   "line_start": 64.4583,
+   "offset": 0.0,
+   "a0": 423.593,
+   "piece": false
+  },
+  {
+   "shot": "S04-170",
+   "slot_start": 67.4583,
+   "len": 3.875,
+   "ids": [
+    "N04-018"
+   ],
+   "line_start": null,
+   "offset": null,
+   "continues": "S04-160"
+  },
+  {
+   "shot": "S04-180",
+   "slot_start": 71.3333,
+   "len": 3.625,
+   "ids": [
+    "N04-019",
+    "N04-020"
+   ],
+   "line_start": 71.3333,
+   "offset": 0.0,
+   "a0": 430.853,
+   "piece": false
+  },
+  {
+   "shot": "S04-190",
+   "slot_start": 74.9583,
+   "len": 3.1667,
+   "ids": [
+    "N04-021"
+   ],
+   "line_start": 74.9583,
+   "offset": 0.0,
+   "a0": 434.463,
+   "piece": false
+  },
+  {
+   "shot": "S04-200",
+   "slot_start": 78.125,
+   "len": 6.5,
+   "ids": [
+    "N04-022"
+   ],
+   "line_start": 78.125,
+   "offset": 0.0,
+   "a0": 437.593,
+   "piece": false
+  },
+  {
+   "shot": "S04-210",
+   "slot_start": 84.625,
+   "len": 5.4583,
+   "ids": [
+    "N04-023"
+   ],
+   "line_start": 84.625,
+   "offset": 0.0,
+   "a0": 444.353,
+   "piece": false
+  },
+  {
+   "shot": "S04-220",
+   "slot_start": 90.0833,
+   "len": 5.125,
+   "ids": [
+    "N04-024",
+    "N04-025"
+   ],
+   "line_start": 90.0833,
+   "offset": 0.0,
+   "a0": 450.183,
+   "piece": false
+  },
+  {
+   "shot": "S04-230",
+   "slot_start": 95.2083,
+   "len": 4.375,
+   "ids": [
+    "N04-026"
+   ],
+   "line_start": 95.2083,
+   "offset": 0.0,
+   "a0": 455.563,
+   "piece": false
+  },
+  {
+   "shot": "S04-240",
+   "slot_start": 99.5833,
+   "len": 4.0833,
+   "ids": [
+    "N04-027"
+   ],
+   "line_start": 99.5833,
+   "offset": 0.0,
+   "a0": 460.083,
+   "piece": false
+  },
+  {
+   "shot": "S04-250",
+   "slot_start": 103.6667,
+   "len": 4.4583,
+   "ids": [
+    "N04-028"
+   ],
+   "line_start": 103.6667,
+   "offset": 0.0,
+   "a0": 464.133,
+   "piece": false
+  },
+  {
+   "shot": "S04-260",
+   "slot_start": 108.125,
+   "len": 2.75,
+   "ids": [
+    "N04-029"
+   ],
+   "line_start": 108.125,
+   "offset": 0.0,
+   "a0": 468.603,
+   "piece": false
+  },
+  {
+   "shot": "S04-270",
+   "slot_start": 110.875,
+   "len": 5.6667,
+   "ids": [
+    "N04-030"
+   ],
+   "line_start": 110.875,
+   "offset": 0.0,
+   "a0": 471.533,
+   "piece": false
+  },
+  {
+   "shot": "S04-280",
+   "slot_start": 116.5417,
+   "len": 4.0833,
+   "ids": [
+    "N04-031"
+   ],
+   "line_start": 116.5417,
+   "offset": 0.0,
+   "a0": 477.173,
+   "piece": false
+  },
+  {
+   "shot": "S04-290",
+   "slot_start": 120.625,
+   "len": 7.3333,
+   "ids": [
+    "N04-032"
+   ],
+   "line_start": 120.625,
+   "offset": 0.0,
+   "a0": 481.633,
+   "piece": false
+  },
+  {
+   "shot": "S04-300",
+   "slot_start": 127.9583,
+   "len": 5.0833,
+   "ids": [
+    "N04-033"
+   ],
+   "line_start": 127.9583,
+   "offset": 0.0,
+   "a0": 488.953,
+   "piece": false
+  },
+  {
+   "shot": "S04-310",
+   "slot_start": 133.0417,
+   "len": 4.5833,
+   "ids": [
+    "N04-034"
+   ],
+   "line_start": 133.0417,
+   "offset": 0.0,
+   "a0": 494.443,
+   "piece": false
+  },
+  {
+   "shot": "S04-320",
+   "slot_start": 137.625,
+   "len": 2.7083,
+   "ids": [
+    "N04-035"
+   ],
+   "line_start": 137.625,
+   "offset": 0.0,
+   "a0": 498.993,
+   "piece": false
+  },
+  {
+   "shot": "S04-330",
+   "slot_start": 140.3333,
+   "len": 5.125,
+   "ids": [
+    "N04-036",
+    "N04-037"
+   ],
+   "line_start": 140.3333,
+   "offset": 0.0,
+   "a0": 501.843,
+   "piece": false
+  },
+  {
+   "shot": "S04-340",
+   "slot_start": 145.4583,
+   "len": 3.0,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S04-350",
+   "slot_start": 148.4583,
+   "len": 2.625,
+   "ids": [
+    "N04-038"
+   ],
+   "line_start": 148.4583,
+   "offset": 0.0,
+   "a0": 507.173,
+   "piece": false
+  },
+  {
+   "shot": "S04-360",
+   "slot_start": 151.0833,
+   "len": 3.0,
+   "ids": [
+    "N04-039"
+   ],
+   "line_start": 151.0833,
+   "offset": 0.0,
+   "a0": 509.783,
+   "piece": false
+  },
+  {
+   "shot": "S04-370",
+   "slot_start": 154.0833,
+   "len": 3.0,
+   "ids": [
+    "N04-039"
+   ],
+   "line_start": null,
+   "offset": null,
+   "continues": "S04-360"
+  },
+  {
+   "shot": "S04-380",
+   "slot_start": 157.0833,
+   "len": 4.3333,
+   "ids": [
+    "N04-040"
+   ],
+   "line_start": 157.0833,
+   "offset": 0.0,
+   "a0": 516.003,
+   "piece": false
+  },
+  {
+   "shot": "S04-390",
+   "slot_start": 161.4167,
+   "len": 2.0,
+   "ids": [
+    "N04-041"
+   ],
+   "line_start": 161.4167,
+   "offset": 0.0,
+   "a0": 520.503,
+   "piece": false
+  },
+  {
+   "shot": "S04-400",
+   "slot_start": 163.4167,
+   "len": 5.125,
+   "ids": [
+    "N04-042",
+    "N04-043"
+   ],
+   "line_start": 163.4167,
+   "offset": 0.0,
+   "a0": 522.493,
+   "piece": false
+  },
+  {
+   "shot": "S04-410",
+   "slot_start": 168.5417,
+   "len": 5.7917,
+   "ids": [
+    "N04-044",
+    "N04-045"
+   ],
+   "line_start": 168.5417,
+   "offset": 0.0,
+   "a0": 527.583,
+   "piece": false
+  },
+  {
+   "shot": "S04-420",
+   "slot_start": 174.3333,
+   "len": 5.5833,
+   "ids": [
+    "N04-046",
+    "N04-047"
+   ],
+   "line_start": 174.3333,
+   "offset": 0.0,
+   "a0": 533.583,
+   "piece": false
+  },
+  {
+   "shot": "S04-430",
+   "slot_start": 179.9167,
+   "len": 4.7917,
+   "ids": [
+    "N04-048",
+    "N04-049"
+   ],
+   "line_start": 179.9167,
+   "offset": 0.0,
+   "a0": 539.353,
+   "piece": false
+  },
+  {
+   "shot": "S04-440",
+   "slot_start": 184.7083,
+   "len": 3.9167,
+   "ids": [
+    "N04-050"
+   ],
+   "line_start": 184.7083,
+   "offset": 0.0,
+   "a0": 544.463,
+   "piece": false
+  },
+  {
+   "shot": "S04-450",
+   "slot_start": 188.625,
+   "len": 4.125,
+   "ids": [
+    "N04-051"
+   ],
+   "line_start": 188.625,
+   "offset": 0.0,
+   "a0": 548.553,
+   "piece": false
+  },
+  {
+   "shot": "S04-460",
+   "slot_start": 192.75,
+   "len": 2.5,
+   "ids": [
+    "N04-052"
+   ],
+   "line_start": 192.75,
+   "offset": 0.0,
+   "a0": 552.653,
+   "piece": false
+  },
+  {
+   "shot": "S04-470",
+   "slot_start": 195.25,
+   "len": 6.1667,
+   "ids": [
+    "N04-053",
+    "N04-054"
+   ],
+   "line_start": 195.25,
+   "offset": 0.0,
+   "a0": 555.253,
+   "piece": false
+  },
+  {
+   "shot": "S04-480",
+   "slot_start": 201.4167,
+   "len": 4.4167,
+   "ids": [
+    "N04-055"
+   ],
+   "line_start": 201.4167,
+   "offset": 0.0,
+   "a0": 561.693,
+   "piece": false
+  }
+ ],
+ "total": 205.83333333333331,
+ "notes": [
+  "S04-030: audio_in 366.783 is not where its line N04-004 starts in the recording (367.41, +0.63s); using the timing file",
+  "S04-480: audio_in 561.063 is not where its line N04-055 starts in the recording (561.69, +0.63s); using the timing file",
+  "S04-020: slot 3.96 -> 4.25s (+0.29s so its line fits; 0.04s more of its own frames; take retimed x1.06 on twos from its raw)",
+  "S04-110: slot 2.29 -> 2.33s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S04-130: slot 3.46 -> 3.50s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S04-190: slot 3.12 -> 3.17s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S04-240: slot 4.04 -> 4.08s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S04-270: slot 5.62 -> 5.67s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S04-310: slot 4.54 -> 4.58s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S04-340: source 2.00s shorter than slot 3.00s; take retimed x1.25 on twos from its raw, then its last drawing held 0.50s alive (boil + grain)",
+  "S04-340: wants a longer take: 2.4s (retimed x1.25) or 3.0s at natural speed would remove the 0.50s living hold (take now 2.00s)",
+  "S04-400: slot 5.08 -> 5.12s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S04-450: slot 4.08 -> 4.12s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S04-470: slot 5.79 -> 6.17s (+0.38s so its line fits; 0.21s more of its own frames; take retimed x1.03 on twos from its raw)"
+ ],
+ "sfx": {
+  "source_cut": "S04-v008",
+  "plan": "films/thirumangai-alvar/audio/sfx/sfx-plan.yaml",
+  "plan_sha1": "47660c6a67f5",
+  "seed": 7,
+  "defaults": {
+   "bed_hp": 100,
+   "xfade": 1.0,
+   "duck_bed_db": 4,
+   "duck_spot_db": 6,
+   "clear_db": 12,
+   "verse_bed_max_db": -40,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "width": 0.6,
+   "speech_db": -42.0,
+   "bed_crest_db": 12,
+   "master_db": -6
+  },
+  "stem": "audio/sfx/stems/S04-v009-sfx.flac",
+  "beds": {
+   "amb-dawn-countryside": {
+    "file": "audio/sfx/library/amb-dawn-countryside.mp3",
+    "source_rms_db": -29.6
+   },
+   "amb-dry-wind": {
+    "file": "audio/sfx/library/amb-dry-wind.mp3",
+    "source_rms_db": -20.8
+   },
+   "amb-hall-day": {
+    "file": "audio/sfx/library/amb-hall-day.mp3",
+    "source_rms_db": -32.3
+   },
+   "amb-kitchen-fires": {
+    "file": "audio/sfx/library/amb-kitchen-fires.mp3",
+    "source_rms_db": -25.1
+   },
+   "amb-lily-tank-night": {
+    "file": "audio/sfx/library/amb-lily-tank-night.mp3",
+    "source_rms_db": -25.5
+   },
+   "amb-night-fields": {
+    "file": "audio/sfx/library/amb-night-fields.mp3",
+    "source_rms_db": -17.3
+   },
+   "amb-river-kaveri": {
+    "file": "audio/sfx/library/amb-river-kaveri.mp3",
+    "source_rms_db": -24.4
+   },
+   "amb-sanctum": {
+    "file": "audio/sfx/library/amb-sanctum.mp3",
+    "source_rms_db": -29.3
+   },
+   "amb-village-morning": {
+    "file": "audio/sfx/library/amb-village-morning.mp3",
+    "source_rms_db": -33.0
+   },
+   "army-march": {
+    "file": "audio/sfx/library/army-march.mp3",
+    "source_rms_db": -28.2
+   },
+   "fire-crackle": {
+    "file": "audio/sfx/library/fire-crackle.mp3",
+    "source_rms_db": -38.4
+   },
+   "night-fields-muffled": {
+    "file": "audio/sfx/library/amb-night-fields.mp3",
+    "source_rms_db": -35.3
+   }
+  },
+  "shots": [
+   {
+    "id": "S04-010",
+    "bed": {
+     "amb-kitchen-fires": -29.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-020",
+    "bed": {
+     "amb-sanctum": -35.0,
+     "night-fields-muffled": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-030",
+    "bed": {
+     "amb-sanctum": -35.0,
+     "night-fields-muffled": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-040",
+    "bed": {
+     "amb-village-morning": -31.0,
+     "amb-kitchen-fires": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-050",
+    "bed": {
+     "amb-dry-wind": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-060",
+    "bed": {
+     "amb-hall-day": -32.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-070",
+    "bed": {
+     "amb-hall-day": -32.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-080",
+    "bed": {
+     "amb-dry-wind": -32.0,
+     "army-march": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-090",
+    "bed": {
+     "amb-dry-wind": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-100",
+    "bed": {
+     "amb-dry-wind": -31.0,
+     "army-march": -33.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-110",
+    "bed": {
+     "amb-dry-wind": -30.0,
+     "army-march": -30.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-120",
+    "bed": {
+     "amb-dry-wind": -30.0,
+     "army-march": -36.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-130",
+    "bed": {
+     "amb-dry-wind": -33.0,
+     "amb-night-fields": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-140",
+    "bed": {
+     "amb-dry-wind": -34.0,
+     "amb-night-fields": -40.0,
+     "fire-crackle": -42.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-150",
+    "bed": {
+     "amb-dry-wind": -34.0,
+     "amb-night-fields": -40.0,
+     "fire-crackle": -42.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-160",
+    "bed": {
+     "amb-night-fields": -33.0,
+     "amb-dry-wind": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-170",
+    "bed": {
+     "amb-night-fields": -31.0,
+     "fire-crackle": -38.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-180",
+    "bed": {
+     "amb-sanctum": -34.0,
+     "night-fields-muffled": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-190",
+    "bed": {
+     "amb-sanctum": -34.0,
+     "night-fields-muffled": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-200",
+    "bed": {
+     "amb-sanctum": -34.0,
+     "night-fields-muffled": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-210",
+    "bed": {
+     "amb-sanctum": -34.0,
+     "night-fields-muffled": -40.0
+    },
+    "bed_end": {
+     "amb-sanctum": -38.0,
+     "night-fields-muffled": -46.0
+    },
+    "verse": false
+   },
+   {
+    "id": "S04-220",
+    "bed": {
+     "amb-sanctum": -38.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-230",
+    "bed": {
+     "amb-dawn-countryside": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-240",
+    "bed": {
+     "amb-sanctum": -37.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-250",
+    "bed": {
+     "amb-river-kaveri": -33.0,
+     "amb-dawn-countryside": -34.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-260",
+    "bed": {
+     "amb-river-kaveri": -33.0,
+     "amb-dawn-countryside": -34.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-270",
+    "bed": {
+     "amb-river-kaveri": -33.0,
+     "amb-dawn-countryside": -34.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-280",
+    "bed": {
+     "amb-river-kaveri": -33.0,
+     "amb-dawn-countryside": -34.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-290",
+    "bed": {
+     "amb-hall-day": -32.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-300",
+    "bed": {
+     "amb-hall-day": -32.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-310",
+    "bed": {
+     "amb-kitchen-fires": -29.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-320",
+    "bed": {
+     "amb-sanctum": -35.0,
+     "night-fields-muffled": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-330",
+    "bed": {
+     "amb-sanctum": -35.0,
+     "night-fields-muffled": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-340",
+    "bed": {
+     "amb-sanctum": -33.0,
+     "night-fields-muffled": -39.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-350",
+    "bed": {
+     "amb-dry-wind": -30.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-360",
+    "bed": {
+     "amb-dry-wind": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-370",
+    "bed": {
+     "amb-kitchen-fires": -33.0,
+     "amb-village-morning": -38.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-380",
+    "bed": {
+     "amb-dry-wind": -33.0,
+     "amb-night-fields": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-390",
+    "bed": {
+     "amb-dry-wind": -33.0,
+     "amb-night-fields": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-400",
+    "bed": {
+     "amb-dry-wind": -33.0,
+     "amb-night-fields": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-410",
+    "bed": {
+     "amb-dry-wind": -33.0,
+     "amb-night-fields": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-420",
+    "bed": {
+     "amb-dry-wind": -33.0,
+     "amb-night-fields": -40.0,
+     "fire-crackle": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-430",
+    "bed": {
+     "amb-dry-wind": -33.0,
+     "amb-night-fields": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-440",
+    "bed": {
+     "amb-night-fields": -35.0,
+     "amb-kitchen-fires": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-450",
+    "bed": {
+     "amb-sanctum": -34.0,
+     "amb-night-fields": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-460",
+    "bed": {
+     "amb-night-fields": -35.0,
+     "amb-kitchen-fires": -40.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-470",
+    "bed": {
+     "amb-sanctum": -35.0,
+     "amb-night-fields": -42.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S04-480",
+    "bed": {
+     "amb-lily-tank-night": -33.0
+    },
+    "bed_end": {},
+    "verse": false
+   }
+  ],
+  "cues": [
+   {
+    "shot": "S04-020",
+    "sound": "coins-pour",
+    "t": 9.408,
+    "at": 3.2,
+    "gain_db": -22.0,
+    "speech_first_s": 0.01,
+    "source": "audio/sfx/library/coins-pour.mp3"
+   },
+   {
+    "shot": "S04-030",
+    "sound": "chest-seal-open",
+    "t": 14.758,
+    "at": 4.3,
+    "gain_db": -18.0,
+    "speech_first_s": 0.07,
+    "source": "audio/sfx/library/chest-seal-open.mp3"
+   },
+   {
+    "shot": "S04-090",
+    "sound": "horse-gallop",
+    "t": 36.542,
+    "at": 0.0,
+    "gain_db": -15.0,
+    "speech_first_s": 0.98,
+    "source": "audio/sfx/library/horse-gallop.mp3"
+   },
+   {
+    "shot": "S04-110",
+    "sound": "horse-gallop",
+    "t": 46.95,
+    "at": 0.2,
+    "gain_db": -18.0,
+    "speech_first_s": 0.98,
+    "source": "audio/sfx/library/horse-gallop.mp3"
+   },
+   {
+    "shot": "S04-250",
+    "sound": "sand-pour",
+    "t": 107.067,
+    "at": 3.4,
+    "gain_db": -24.0,
+    "speech_first_s": 0.0,
+    "source": "audio/sfx/library/sand-pour.mp3"
+   },
+   {
+    "shot": "S04-260",
+    "sound": "coins-pour",
+    "t": 109.725,
+    "at": 1.6,
+    "gain_db": -16.0,
+    "speech_first_s": 0.08,
+    "source": "audio/sfx/library/coins-pour.mp3"
+   },
+   {
+    "shot": "S04-270",
+    "sound": "sand-pour",
+    "t": 115.975,
+    "at": 5.1,
+    "gain_db": -24.0,
+    "speech_first_s": 0.42,
+    "source": "audio/sfx/library/sand-pour.mp3"
+   },
+   {
+    "shot": "S04-280",
+    "sound": "sand-pour",
+    "t": 119.642,
+    "at": 3.1,
+    "gain_db": -21.0,
+    "speech_first_s": 0.01,
+    "source": "audio/sfx/library/sand-pour.mp3"
+   },
+   {
+    "shot": "S04-310",
+    "sound": "cauldron-steam",
+    "t": 133.042,
+    "at": 0.0,
+    "gain_db": -15.0,
+    "speech_first_s": 0.99,
+    "source": "audio/sfx/library/cauldron-steam.mp3"
+   },
+   {
+    "shot": "S04-340",
+    "sound": "sword-draw-v2",
+    "t": 146.658,
+    "at": 1.2,
+    "gain_db": -16.0,
+    "speech_first_s": 0.0,
+    "source": "audio/sfx/library/sword-draw-v2.mp3"
+   },
+   {
+    "shot": "S04-400",
+    "sound": "water-run",
+    "t": 164.417,
+    "at": 1.0,
+    "gain_db": -18.0,
+    "speech_first_s": 0.69,
+    "source": "audio/sfx/library/water-run.mp3"
+   },
+   {
+    "shot": "S04-420",
+    "sound": "lock-pick",
+    "t": 178.933,
+    "at": 4.6,
+    "gain_db": -20.0,
+    "speech_first_s": 0.02,
+    "source": "audio/sfx/library/lock-pick.mp3"
+   }
+  ],
+  "notes": [],
+  "qa": {
+   "lines": [
+    {
+     "shot": "S04-010",
+     "t": 0.0,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 0.0,
+     "onset_new": 0.0,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-020",
+     "t": 6.21,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 6.205,
+     "onset_new": 6.205,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-030",
+     "t": 10.46,
+     "level_diff_db": -0.01,
+     "lag_samples": 0,
+     "onset_src": 10.46,
+     "onset_new": 10.46,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-040",
+     "t": 15.67,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 15.665,
+     "onset_new": 15.68,
+     "onset_diff": 0.015
+    },
+    {
+     "shot": "S04-050",
+     "t": 20.33,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 20.325,
+     "onset_new": 20.325,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-060",
+     "t": 24.46,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 24.46,
+     "onset_new": 24.46,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-070",
+     "t": 30.17,
+     "level_diff_db": -0.0,
+     "lag_samples": 0,
+     "onset_src": 30.145,
+     "onset_new": 30.165,
+     "onset_diff": 0.02
+    },
+    {
+     "shot": "S04-080",
+     "t": 32.5,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 32.5,
+     "onset_new": 32.5,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-090",
+     "t": 36.54,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 36.54,
+     "onset_new": 36.55,
+     "onset_diff": 0.01
+    },
+    {
+     "shot": "S04-100",
+     "t": 42.04,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 42.035,
+     "onset_new": 42.035,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-110",
+     "t": 46.75,
+     "level_diff_db": 0.03,
+     "lag_samples": 0,
+     "onset_src": 46.75,
+     "onset_new": 46.75,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-120",
+     "t": 49.08,
+     "level_diff_db": 0.03,
+     "lag_samples": 0,
+     "onset_src": 49.085,
+     "onset_new": 49.085,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-130",
+     "t": 53.33,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 53.335,
+     "onset_new": 53.335,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-140",
+     "t": 56.83,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 56.825,
+     "onset_new": 56.83,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-150",
+     "t": 62.46,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 62.455,
+     "onset_new": 62.46,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-160",
+     "t": 64.46,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 64.445,
+     "onset_new": 64.46,
+     "onset_diff": 0.015
+    },
+    {
+     "shot": "S04-180",
+     "t": 71.33,
+     "level_diff_db": -0.0,
+     "lag_samples": 0,
+     "onset_src": 71.335,
+     "onset_new": 71.335,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-190",
+     "t": 74.96,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 74.96,
+     "onset_new": 74.96,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-200",
+     "t": 78.12,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 78.12,
+     "onset_new": 78.125,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-210",
+     "t": 84.62,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 84.625,
+     "onset_new": 84.625,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-220",
+     "t": 90.08,
+     "level_diff_db": -0.0,
+     "lag_samples": 0,
+     "onset_src": 90.08,
+     "onset_new": 90.085,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-230",
+     "t": 95.21,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 95.21,
+     "onset_new": 95.21,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-240",
+     "t": 99.58,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 99.585,
+     "onset_new": 99.585,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-250",
+     "t": 103.67,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 103.665,
+     "onset_new": 103.665,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-260",
+     "t": 108.12,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 108.12,
+     "onset_new": 108.125,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-270",
+     "t": 110.88,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 110.875,
+     "onset_new": 110.875,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-280",
+     "t": 116.54,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 116.54,
+     "onset_new": 116.555,
+     "onset_diff": 0.015
+    },
+    {
+     "shot": "S04-290",
+     "t": 120.62,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 120.625,
+     "onset_new": 120.625,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-300",
+     "t": 127.96,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 127.94,
+     "onset_new": 127.96,
+     "onset_diff": 0.02
+    },
+    {
+     "shot": "S04-310",
+     "t": 133.04,
+     "level_diff_db": 0.03,
+     "lag_samples": 0,
+     "onset_src": 133.035,
+     "onset_new": 133.035,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-320",
+     "t": 137.62,
+     "level_diff_db": -0.0,
+     "lag_samples": 0,
+     "onset_src": 137.625,
+     "onset_new": 137.625,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-330",
+     "t": 140.33,
+     "level_diff_db": -0.0,
+     "lag_samples": 0,
+     "onset_src": 140.335,
+     "onset_new": 140.34,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-350",
+     "t": 148.46,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 148.45,
+     "onset_new": 148.455,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-360",
+     "t": 151.08,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 151.06,
+     "onset_new": 151.065,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-380",
+     "t": 157.08,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 157.08,
+     "onset_new": 157.1,
+     "onset_diff": 0.02
+    },
+    {
+     "shot": "S04-390",
+     "t": 161.42,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 161.42,
+     "onset_new": 161.42,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-400",
+     "t": 163.42,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 163.4,
+     "onset_new": 163.415,
+     "onset_diff": 0.015
+    },
+    {
+     "shot": "S04-410",
+     "t": 168.54,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 168.545,
+     "onset_new": 168.545,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-420",
+     "t": 174.33,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 174.33,
+     "onset_new": 174.33,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-430",
+     "t": 179.92,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 179.91,
+     "onset_new": 179.91,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-440",
+     "t": 184.71,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 184.7,
+     "onset_new": 184.705,
+     "onset_diff": 0.005
+    },
+    {
+     "shot": "S04-450",
+     "t": 188.62,
+     "level_diff_db": -0.0,
+     "lag_samples": 0,
+     "onset_src": 188.62,
+     "onset_new": 188.62,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-460",
+     "t": 192.75,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 192.75,
+     "onset_new": 192.75,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-470",
+     "t": 195.25,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 195.245,
+     "onset_new": 195.245,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S04-480",
+     "t": 201.42,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 201.415,
+     "onset_new": 201.415,
+     "onset_diff": 0.0
+    }
+   ],
+   "sfx_mean_db_speech": -41.6,
+   "sfx_mean_db_no_speech": -39.1,
+   "sfx_p95_db_no_speech": -35.7,
+   "no_speech_s": 2.6,
+   "margin_db_p5": 19.4,
+   "margin_db_min": 11.9,
+   "peak_dbfs": -4.48,
+   "clipped": 0,
+   "lufs_src": -16.2,
+   "lufs_new": -16.2
+  }
+ }
+}

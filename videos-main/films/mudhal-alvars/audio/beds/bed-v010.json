@@ -1,0 +1,145 @@
+{
+ "film": "mudhal-alvars",
+ "sheet": "films/mudhal-alvars/audio/sound-design-v5.yaml",
+ "total_frames": 6422,
+ "samples": 12844000,
+ "layers": [
+  {
+   "name": "rain-ext",
+   "from_s": 0.0,
+   "to_s": 107.875
+  },
+  {
+   "name": "rain-int",
+   "from_s": 15.9,
+   "to_s": 134.817
+  },
+  {
+   "name": "wind",
+   "from_s": 0.0,
+   "to_s": 103.875
+  },
+  {
+   "name": "drone-v1",
+   "from_s": 118.475,
+   "to_s": 155.792
+  },
+  {
+   "name": "drone-v23",
+   "from_s": 151.542,
+   "to_s": 238.492
+  }
+ ],
+ "events": [
+  {
+   "name": "thunder S01-010 strike",
+   "at_s": 0.12,
+   "dur_s": 8.0
+  },
+  {
+   "name": "thunder S01-020 far",
+   "at_s": 8.45,
+   "dur_s": 8.0
+  },
+  {
+   "name": "thunder S02-020 strike",
+   "at_s": 24.75,
+   "dur_s": 7.819
+  },
+  {
+   "name": "thunder S02-070 muffled",
+   "at_s": 42.35,
+   "dur_s": 7.0
+  },
+  {
+   "name": "thunder S03-010 near",
+   "at_s": 46.65,
+   "dur_s": 6.7
+  },
+  {
+   "name": "thunder S03-040 muffled",
+   "at_s": 57.25,
+   "dur_s": 6.0
+  },
+  {
+   "name": "thunder S04-010 strike",
+   "at_s": 73.1,
+   "dur_s": 7.577
+  },
+  {
+   "name": "thunder S04-060 last",
+   "at_s": 92.9,
+   "dur_s": 6.0
+  },
+  {
+   "name": "thunder S05-024 flash (hush, far)",
+   "at_s": 101.842,
+   "dur_s": 6.0
+  },
+  {
+   "name": "thunder S05-040 window flash (far)",
+   "at_s": 110.175,
+   "dur_s": 6.0
+  },
+  {
+   "name": "steps S02-010",
+   "at_s": 20.1,
+   "dur_s": 3.8
+  },
+  {
+   "name": "steps S02-040",
+   "at_s": 30.1,
+   "dur_s": 3.8
+  },
+  {
+   "name": "knock S03-010",
+   "at_s": 45.2,
+   "dur_s": 1.95
+  },
+  {
+   "name": "door creak S03-030",
+   "at_s": 52.85,
+   "dur_s": 1.2
+  },
+  {
+   "name": "door shut S03-040",
+   "at_s": 55.95,
+   "dur_s": 1.2
+  },
+  {
+   "name": "door creak S04-050",
+   "at_s": 87.85,
+   "dur_s": 1.0
+  },
+  {
+   "name": "door shut S04-050",
+   "at_s": 88.85,
+   "dur_s": 1.6
+  },
+  {
+   "name": "lamp catches S06-040",
+   "at_s": 133.267,
+   "dur_s": 1.4
+  },
+  {
+   "name": "music presence",
+   "at_s": 100.6,
+   "dur_s": 21.5
+  },
+  {
+   "name": "music darshan",
+   "at_s": 234.492,
+   "dur_s": 33.092
+  },
+  {
+   "name": "dawn birds and drips",
+   "at_s": 254.583,
+   "dur_s": 10.1
+  }
+ ],
+ "voice_duck_s": 81.2,
+ "bed_peak_dbfs": -2.04,
+ "limited_s": 1.53,
+ "max_reduction_db": -0.66,
+ "verse_activity_s": 73.5
+}

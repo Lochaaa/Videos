@@ -1,0 +1,1 @@
+NO GENERATION (2026-11-20): the LOCKED Perumal Style C front view (library/characters/perumal/sheet/style-c/perumal-element-front-c1.png) placed on a wider 2:3 paper canvas (median edge colour plus soft mottling), as the edit base for the padma-gada variant, so his face, crown, skin, namam and ornaments stay the locked ones.

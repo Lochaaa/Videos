@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. Camera: static with a slight follow pan right only, slow and steady; no other camera movement, no shake, no zoom pulsing.
+
+Poigai crosses the swept yard screen left to right with steady, unhurried steps, past the tulasi madam, toward the low front door under the dripping eaves at frame right. It ends: he stoops under the eaves at the door.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. Storm: rain falls and lightning flickers; every lamp in the hut stays dark. No morphing, no smooth floaty motion, no new people, no text or lettering.

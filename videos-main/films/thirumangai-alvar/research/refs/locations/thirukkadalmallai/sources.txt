@@ -1,0 +1,50 @@
+N-TN-C47_Anantha_sayee_Panel_at_Mahisa_Rock_cut_cave.jpg
+  page: https://commons.wikimedia.org/wiki/File:N-TN-C47_Anantha_sayee_Panel_at_Mahisa_Rock_cut_cave.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/8/85/N-TN-C47_Anantha_sayee_Panel_at_Mahisa_Rock_cut_cave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: R.K.Lakshmi
+  use: ANCHOR 7th c Pallava relief of Vishnu reclining on Adisesha (Mahishasuramardini cave, ASI monument): period-true Sthalasayana pose and attendants
+  note: This is a photo of ASI monument number
+
+Shore_Temple_night.jpg
+  page: https://commons.wikimedia.org/wiki/File:Shore_Temple_night.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/0/02/Shore_Temple_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Tushraa
+  use: NOW evening view of the Shore Temple: twin granite vimanas, colour of the stone at dusk. Avoid: floodlights, fences, lawns
+  note: The Shore Temple is the icon of the ancient monuments of Mahabalipuram. The temple gets its name from its location on the Coromandel shore overseeing the Bay of Bengal. The sculptural excellence symbo
+
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+thirukkadalmallai-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Mahabalipuram,_Tamil_Nadu,_India.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/e/ed/Mahabalipuram%2C_Tamil_Nadu%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0
+  author: Benjamín Preciado Centro de Estudios de Asia y África de El Colegio de México
+  use: NOW: the Sthalasayana Perumal temple's tall gopuram (15th-16th c, in the town; NOT in the Alvar's time), seen unpainted and weathered grey: good surface and form reference (storey parapets, central openings, wagon crown); never place it in the 8th-c. shore scene
+  note: Mahabalipuram, Gopuram, Tamil Nadu, India
+
+thirukkadalmallai-gopuram-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Sthalasayanaperumal_kovil.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/5c/Sthalasayanaperumal_kovil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0
+  author: Ssriram mt
+  use: NOW: Sthalasayana Perumal temple, gopuram (left, with its row of finials) and vimana (right, cupola with one finial) above the plastered enclosure wall: the two-tower pair that makes a temple read Dravidian; later buildings
+  note: Thiurkadalmallai, Mahabalipuram
+
+thirukkadalmallai-vimana-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirukadalmallai_(4).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Thirukadalmallai_%284%29.jpg/1920px-Thirukadalmallai_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: Sthalasayana Perumal temple, unpainted: left a vimana with a round ribbed cupola on its neck, right a gopuram seen end-on showing the horseshoe gable end of its wagon-roof crown; form reference
+  note: Thirukadalmallai
+
+thirukkadalmallai-vimana-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Le_temple_du_rivage_(Mahabalipuram,_Inde)_(13950016044).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/fe/Le_temple_du_rivage_%28Mahabalipuram%2C_Inde%29_%2813950016044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0
+  author: Jean-Pierre Dalbéra from Paris, France
+  use: ANCHOR (8th c., the Alvar's own time): the Shore Temple's main vimana close up: receding storeys each edged with a parapet of miniature pavilions and horseshoe kudu windows, a recessed neck, an octagonal cupola and ONE finial. The exact vimana vocabulary of research/temple-architecture-v1.md section 1.3
+  note: La tour pyramidale du temple du rivage (ou temple de la grève) vue du coté maritime Ce temple a été construit en pierre à Mahabalipuram sur la grève à proximité

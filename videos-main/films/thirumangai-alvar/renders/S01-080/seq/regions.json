@@ -1,0 +1,11 @@
+{
+  "_doc": "seq_clean.py regions for S01-080 (pixels of key-v1.png, 1672x941).",
+  "whisper": {"ellipse": [855, 492, 60, 42], "person": true},
+  "lamps": [{"ellipse": [185, 375, 40, 50]}, {"ellipse": [290, 322, 35, 45]}],
+  "reflections": [{"rect": [1245, 360, 1470, 545]}],
+  "palms": [{"rect": [1000, 0, 1330, 235]}, {"rect": [1235, 235, 1300, 300]}],
+  "baby_eyes": {"ellipse": [1090, 430, 115, 55], "person": true},
+  "protect": [{"ellipse": [1068, 425, 170, 175]}],
+  "father": {"poly": [[300, 0], [960, 0], [960, 230], [940, 330], [940, 470], [905, 560], [865, 625], [760, 665], [560, 655], [470, 565], [380, 475], [300, 425]], "feather": 20, "person": true},
+  "baby_mouth": {"ellipse": [1122, 508, 42, 26], "person": true}
+}

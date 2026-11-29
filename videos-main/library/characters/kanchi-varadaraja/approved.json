@@ -1,0 +1,20 @@
+{
+ "character": "kanchi-varadaraja",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1 (abhaya; lower left on the gada, pointed tip)",
+ "approved_by": "director, review app event 20261122-150008-ec75 (\"accept\" on card q-20261121-220222-049)",
+ "identity_refs": {
+  "c": [
+   "explorations/kanchi-varadaraja-explore-v1.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/kanchi-varadaraja-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/kanchi-varadaraja-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-988e (\"Looks good\" on card q-20261122-151051-102, covering padma-gada and Kanchi Varadaraja)"
+}

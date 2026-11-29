@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+It begins exactly as the first frame: the white-haired elder stands left of centre, seen from the waist up, facing frame right toward the forest track, a madder-red mantle draped over his shoulder and arm; he already smiles broadly, one open hand spread palm up toward frame right, his other hand at the knot of his teal sash where a bundle of palm-leaf notes is tucked. He holds the open-hand gesture, gives a small satisfied nod, and his broad smile deepens as he lowers the hand slightly, content. It ends: smiling, the case won.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. No morphing, no smooth floaty motion, no new people, no text or lettering.

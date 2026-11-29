@@ -1,0 +1,20 @@
+{
+ "character": "srivaishnava-devotees",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1",
+ "approved_by": "director, review app event 20261122-143030-bec6: accept (card q-20261121-215741-033)",
+ "identity_refs": {
+  "c": [
+   "explorations/srivaishnava-devotees-explore-v1.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "lineup_turnaround": "sheet/style-c/srivaishnava-devotees-lineup-turnaround-c1b-codex.png"
+  }
+ },
+ "sheets_note": "c1 superseded: round red dot on the woman and U-shaped back marks; c1b fixes the back marks, the woman's mark is still tiny at lineup scale",
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-b3c6 (\"Looks good\" on card q-20261122-151214-110, covering parents, apsaras and devotees)"
+}

@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S08-010-key-v5 (director's face notes applied to Scenes 6-9) tone-matched to the approved S08-010-key-v4 so the light-ramp level is kept. Painting prompt: see S08-010-key-v5-codex.prompt.md.

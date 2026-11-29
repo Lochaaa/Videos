@@ -1,0 +1,24 @@
+Elephant_hill_with_lotus_pond_Yanai_Malai_Madurai.jpg
+  page: https://commons.wikimedia.org/wiki/File:Elephant_hill_with_lotus_pond_Yanai_Malai_Madurai.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/42/Elephant_hill_with_lotus_pond_Yanai_Malai_Madurai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ms Sarah Welch
+  use: LANDSCAPE: the sheer granite face of Yanaimalai above a lotus/lily pond; the striped wall is modern, paint it out
+  note: Yanai Mala (Elephant Hill) is a sitting elephant-shaped granite hill with boulders near northeastern Madurai. It contains several historic Hindu and Jain temples and rock reliefs from the 6th to 12th-
+
+KITLV_92082_-_Unknown_-_Palmyra_palms_at_Madurai_in_India_-_Around_1870.jpg
+  page: https://commons.wikimedia.org/wiki/File:KITLV_92082_-_Unknown_-_Palmyra_palms_at_Madurai_in_India_-_Around_1870.tif
+  file: https://upload.wikimedia.org/wikipedia/commons/b/b2/KITLV_92082_-_Unknown_-_Palmyra_palms_at_Madurai_in_India_-_Around_1870.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain 
+  author: Unknown authorUnknown author
+  use: ANCHOR: palmyra palms at Madurai around 1870, the dry Pandya plain before modern growth
+  note: Palmyra palms at Madurai in India
+
+The_Elephant_Rock_MET_DP132579.jpg
+  page: https://commons.wikimedia.org/wiki/File:The_Elephant_Rock_MET_DP132579.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Elephant_Rock_MET_DP132579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  author: Linnaeus Tripe
+  use: ANCHOR: Yanaimalai, the elephant-shaped granite hill near Madurai, photographed 1858 before modern growth: Pandya nadu's iconic skyline
+  note: Photograph; Photographs
+

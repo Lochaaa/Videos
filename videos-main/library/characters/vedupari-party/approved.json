@@ -1,0 +1,20 @@
+{
+ "character": "vedupari-party",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1 (lineup A-D)",
+ "approved_by": "director, review app event 20261122-143030-d7bb (\"accept\" on card q-20261121-220222-054)",
+ "identity_refs": {
+  "c": [
+   "explorations/vedupari-party-explore-v1.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "lineup-turnaround": "sheet/style-c/vedupari-party-lineup-turnaround-c1b-codex.png"
+  }
+ },
+ "sheets_note": "c1 lineup superseded (pectoral and abdominal lines on the two younger men); c1b is the sheet.",
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-a70f (\"Looks good\" on card q-20261122-151051-104, covering groom and wedding party)"
+}

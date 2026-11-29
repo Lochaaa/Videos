@@ -1,0 +1,19 @@
+{
+ "character": "neelan-parents",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1b",
+ "approved_by": "director, review app event 20261122-143030-e8d3: accept (card q-20261121-215741-031)",
+ "identity_refs": {
+  "c": [
+   "explorations/neelan-parents-explore-v1b.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "lineup_turnaround": "sheet/style-c/neelan-parents-lineup-turnaround-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-b3c6 (\"Looks good\" on card q-20261122-151214-110, covering parents, apsaras and devotees)"
+}

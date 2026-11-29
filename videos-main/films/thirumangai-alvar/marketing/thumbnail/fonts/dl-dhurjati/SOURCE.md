@@ -1,0 +1,1 @@
+Dhurjati-Regular.ttf downloaded 2026-11-23 from https://github.com/google/fonts/raw/main/ofl/dhurjati/ (Google Fonts), SIL Open Font License 1.1 (OFL.txt here), on the director's choice ('use Dhurjati font', event 20261123-233945-82e7).

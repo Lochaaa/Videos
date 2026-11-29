@@ -1,0 +1,56 @@
+{
+  "source": "films/mudhal-alvars/audio/recordings/v2-take2.m4a",
+  "stem": "films/mudhal-alvars/audio/stems/v2-clean-t2.wav",
+  "samples": 1204224,
+  "source_samples": 1204224,
+  "duration_s": 25.088,
+  "lag_samples": -7,
+  "nr_latency_compensated_samples": 0,
+  "filter_chain": "highpass=f=60.0:p=2,afade=t=in:st=0.0:d=0.02,afade=t=out:st=25.058000:d=0.03,volume=1.500dB",
+  "params": {
+    "highpass_hz": 60.0,
+    "nr_db": 0.0,
+    "noise_profile_s": null,
+    "mute_head_s": 0.0,
+    "fade_in_s": 0.02,
+    "fade_out_s": 0.03,
+    "target_lufs": -16.0
+  },
+  "gain_db": 1.5,
+  "loudness_source": {
+    "I_lufs": -17.5,
+    "LRA_lu": 4.3,
+    "true_peak_dbtp": -7.1
+  },
+  "loudness_stem": {
+    "I_lufs": -16.0,
+    "LRA_lu": 4.3,
+    "true_peak_dbtp": -5.2
+  },
+  "sung_phrases_s": [
+    [
+      0.344,
+      2.902
+    ],
+    [
+      3.352,
+      6.698
+    ],
+    [
+      7.502,
+      11.034
+    ],
+    [
+      11.954,
+      17.045
+    ],
+    [
+      17.701,
+      20.039
+    ],
+    [
+      20.412,
+      23.78
+    ]
+  ]
+}

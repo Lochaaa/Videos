@@ -1,0 +1,56 @@
+[
+ {
+  "index": 40,
+  "params": {
+   "model": "seedance_2_0",
+   "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. Camera: static with a slight follow pan right only, slow and steady; no other camera movement, no shake, no zoom pulsing.\n\nPoigai crosses the swept yard screen left to right with steady, unhurried steps, past the tulasi madam, toward the low front door under the dripping eaves at frame right. It ends: he stoops under the eaves at the door.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. Storm: rain falls and lightning flickers; every lamp in the hut stays dark: there is NO lantern, lamp, fire, glowing window or warm light anywhere on the hut or in the yard; the walls are lit only by cold lightning. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+   "duration": 4,
+   "resolution": "720p",
+   "mode": "std",
+   "generate_audio": false,
+   "aspect_ratio": "16:9",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "555a0a43-d619-4cf9-adf1-e906466b6a97"
+    }
+   ]
+  }
+ },
+ {
+  "index": 41,
+  "params": {
+   "model": "seedance_2_0",
+   "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nPast Poigai's soft pink shoulder (frame right foreground), Peyalvar across the ring faces screen right, his face lit gold from the centre below; his wide eyes drop to the centre, then lift to Poigai as he whispers. Bhoothathalvar kept out of frame.\n\nHe speaks his line softly: the lips move gently and simply, a few small mouth shapes, no exaggerated jaw motion.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The gold light falls softly ON him from the centre like reflected light: no skin, chest, mark, hand or cloth ever glows or gives off light, and the white clay chest mark stays plain matte white. The room stays DARK: near-black indigo and umber walls; only a soft, low gold glow from the centre of the ring on the faces nearest it, and the light does not grow brighter during the shot. The small clay lamp in the niche stays unlit. Any divine presence is formless light in empty air only: no figure, face, hands or silhouette ever appears in it, and the light never starts on, inside or behind a body. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+   "duration": 4,
+   "resolution": "720p",
+   "mode": "std",
+   "generate_audio": false,
+   "aspect_ratio": "16:9",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "7e1d09f3-b621-480b-a73c-3810a6574648"
+    }
+   ]
+  }
+ },
+ {
+  "index": 42,
+  "params": {
+   "model": "seedance_2_0",
+   "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. Camera: very slow push-in only, slow and steady; no other camera movement, no shake, no zoom pulsing.\n\nAround the formless glow in the centre, the three join their hands in anjali one after another (Poigai, then Bhoothathalvar, then Peyalvar), hands just below the chest marks, eyes shining with recognition. The centre stays light only: no figure.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The gold light falls softly ON them from the centre like reflected light: no skin, chest, mark, hand or cloth ever glows or gives off light; the joined hands and chest marks stay plainly painted, never luminous. The room stays DARK: near-black indigo and umber walls; only a soft, low gold glow from the centre of the ring on the faces nearest it, and the light does not grow brighter during the shot. The small clay lamp in the niche stays unlit. Any divine presence is formless light in empty air only: no figure, face, hands or silhouette ever appears in it, and the light never starts on, inside or behind a body. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+   "duration": 5,
+   "resolution": "720p",
+   "mode": "std",
+   "generate_audio": false,
+   "aspect_ratio": "16:9",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "9d6f5e2b-9969-468e-a5f1-4771aa395b05"
+    }
+   ]
+  }
+ }
+]

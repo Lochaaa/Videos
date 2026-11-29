@@ -1,0 +1,44 @@
+Thiruvali1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thiruvali1.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/2/26/Thiruvali1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Thiruvali (Lakshmi Narasimha) temple in monsoon rain: dark stone sanctum walls rising from a flooded courtyard, grey delta sky. Take the wet stone, water and rain light; IGNORE the painted stucco tower on top (later) and the red-white striped wall paint
+  note: Thiruvali
+
+Thirunagari4.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirunagari4.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/51/Thirunagari4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Thirunagari temple inner court: old dark-stone sanctum walls with pilasters and niches, the stone courses weathered by rain. Take the stone and its proportions; IGNORE the painted stucco vimana on top (later) and the blue metal stair
+  note: Thirunagari
+
+Thirunagari3.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirunagari3.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/d/d2/Thirunagari3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Thirunagari temple: long, plain dark-granite enclosure wall with a moulded base under a monsoon sky, coconut palms behind. Take the stone courses and weathering; IGNORE the small painted tower top and the modern annexe at left
+  note: Thirunagari
+
+Thirunagari2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirunagari2.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/a/a4/Thirunagari2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Thirunagari temple: lime-washed outer building with a Vaishnava namam painted on the wall beside the old stone shrine. Take the scale and the plaster-beside-stone contrast; IGNORE the painted stucco vimana, red-white wall stripes and window grille
+  note: Thirunagari
+
+Thirunagari1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirunagari1.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/c/c2/Thirunagari1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: AVOID-EXAMPLE Thirunagari's two tall painted gopurams (16th c. and later) above an old timber-post verandah. The gopurams must NOT appear in the Alvar's-time scenes; the plain timber verandah posts at left are usable
+  note: Thirunagari
+
+# --- 2026-11-22, location art department, batch temples-d: one file from this folder is now attached to a generator as an
+# --- ARCHITECTURE REFERENCE (location brief v3 permits one CC/PD photo per prompt; licence as recorded above):
+#   Thirunagari1.jpg -> locations/thiruvali-thirunagari/explorations/thiruvali-thirunagari-evening-lamps-v4 (Thirunagari, rules v4)
+#   Thiruvali1.jpg -> locations/thiruvali-thirunagari/explorations/thiruvali-thirunagari-thiruvali-morning-v4 (Thiruvali, rules v4)

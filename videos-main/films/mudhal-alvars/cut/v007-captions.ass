@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: None
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Temp,Menlo,23,&H0078E4F0,&H000000FF,&H66000000,&H66000000,0,0,0,0,100,100,0,0,3,5,0,2,150,150,20,1
+Style: TempTitle,Menlo,30,&H0078E4F0,&H000000FF,&H66000000,&H66000000,0,0,0,0,100,100,0,0,3,8,0,5,150,150,20,1
+Style: Verse,Helvetica Neue,30,&H00F2F2F2,&H000000FF,&H00101010,&H90000000,0,0,0,0,100,100,0,0,1,2.4,1,2,190,190,44,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:06.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[narration]{\r} It was a dark and stormy night in Thirukovalur.
+Dialogue: 0,0:00:11.00,0:00:20.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[narration]{\r} In the ashrama of Mrugandu Maharishi, every lamp had gone out.
+Dialogue: 0,0:00:20.00,0:00:24.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[narration]{\r} First came Poigai Alvar, looking for shelter from the storm.
+Dialogue: 0,0:00:34.00,0:00:38.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[narration]{\r} In the dark hut he found the idaikazhi and lay down to sleep.
+Dialogue: 0,0:00:42.00,0:00:45.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[narration]{\r} There was room enough for one to lie.
+Dialogue: 0,0:00:45.00,0:00:49.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[Bhoothathalvar]{\r} Is there room for one more?
+Dialogue: 0,0:00:53.00,0:00:56.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[Poigai Alvar, off-screen]{\r} Come, come in.
+Dialogue: 0,0:00:56.00,0:01:03.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[Poigai Alvar]{\r} This place is only enough for one to sleep, two to sit, and three to stand. Let us sit.
+Dialogue: 0,0:01:11.00,0:01:15.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[Peyalvar]{\r} Shelter, for one more?
+Dialogue: 0,0:01:15.00,0:01:20.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[Bhoothathalvar]{\r} Come in. Two may sit... and three may stand.
+Dialogue: 0,0:01:20.00,0:01:23.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[Poigai Alvar]{\r} Then let us stand.
+Dialogue: 0,0:01:32.00,0:01:36.00,Temp,,0,0,0,,{\c&H00A8A8A8&}[narration]{\r} And so the three stood, in a space made for one.
+Dialogue: 0,0:01:47.88,0:01:51.88,Temp,,0,0,0,,{\c&H00A8A8A8&}[Peyalvar]{\r} (whispering) There is a fourth among us...
+Dialogue: 0,0:01:51.88,0:01:55.88,Temp,,0,0,0,,{\c&H00A8A8A8&}[Poigai Alvar]{\r} (softly) Who else could fill a space with such nearness?
+Dialogue: 0,0:01:55.88,0:02:00.88,Temp,,0,0,0,,{\c&H00A8A8A8&}[narration]{\r} In the darkness, they felt a fourth presence among them, and a warmth that radiated from their midst. And they knew who it was.
+Dialogue: 0,0:02:01.36,0:02:03.84,Verse,,0,0,0,,With the world as the bowl,
+Dialogue: 0,0:02:03.96,0:02:07.50,Verse,,0,0,0,,the vast ocean as the ghee,
+Dialogue: 0,0:02:07.78,0:02:12.30,Verse,,0,0,0,,the blazing sun as the flame,
+Dialogue: 0,0:02:12.52,0:02:19.82,Verse,,0,0,0,,I have laid this garland of words at the feet of the One who holds the radiant discus,
+Dialogue: 0,0:02:20.10,0:02:24.12,Verse,,0,0,0,,that the ocean of sorrow may pass.
+Dialogue: 0,0:02:35.76,0:02:38.54,Verse,,0,0,0,,With love as the bowl,
+Dialogue: 0,0:02:38.78,0:02:42.33,Verse,,0,0,0,,longing as the ghee,
+Dialogue: 0,0:02:42.92,0:02:46.67,Verse,,0,0,0,,and a mind melting in joy as the wick,
+Dialogue: 0,0:02:47.37,0:02:52.68,Verse,,0,0,0,,I, who sing the Tamil of wisdom,
+Dialogue: 0,0:02:53.13,0:02:59.41,Verse,,0,0,0,,have lit the bright lamp of knowledge for Narayana.
+Dialogue: 0,0:03:26.72,0:03:29.82,Verse,,0,0,0,,I have seen Lakshmi;
+Dialogue: 0,0:03:29.88,0:03:33.26,Verse,,0,0,0,,I have seen the golden form;
+Dialogue: 0,0:03:33.66,0:03:39.92,Verse,,0,0,0,,I have seen the beauty that shines like the sun;
+Dialogue: 0,0:03:40.46,0:03:45.24,Verse,,0,0,0,,I have seen the golden discus, fierce in battle;
+Dialogue: 0,0:03:45.56,0:03:49.36,Verse,,0,0,0,,I have seen the spiral conch in His hand,
+Dialogue: 0,0:03:49.70,0:03:54.14,Verse,,0,0,0,,today, in my ocean-hued Lord.
+Dialogue: 0,0:04:06.58,0:04:14.58,Temp,,0,0,0,,{\c&H00A8A8A8&}[narration]{\r} In that narrow passage, all three Alvars saw the Lord, and sang the first pasurams of the Nalayira Divya Prabandham.
+Dialogue: 0,0:04:21.58,0:04:24.58,TempTitle,,0,0,0,,{\fad(400,0)}{\c&H00A8A8A8&\fs20}[title card - placeholder]{\r}\NThe Lamp at Thirukovalur

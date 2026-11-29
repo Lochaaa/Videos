@@ -1,0 +1,21 @@
+{
+ "character": "vaidya-wife",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1a",
+ "approved_by": "director, review app event 20261122-143030-4d6a: \"a\" (card q-20261121-215740-028)",
+ "identity_refs": {
+  "c": [
+   "explorations/vaidya-wife-explore-v1a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/vaidya-wife-turnaround-c1b-codex.png",
+   "expressions": "sheet/style-c/vaidya-wife-expressions-c1b-codex.png"
+  }
+ },
+ "sheets_note": "c1 superseded: the srichurnam line came out as a long stripe to the hairline",
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-94f1 (\"Looks good\" on card q-20261122-151214-108, covering the physician and his wife)"
+}

@@ -1,0 +1,15 @@
+[
+ {"id": "N09-005", "start": 1178.56, "end": 1187.89,
+  "note": "v2 ended it at the 0.39 s breath after 'ani' (1185.83); its last words 'manavala mamunulu keertinchaaru' run to 1187.89 (2026-11-23)"},
+ {"id": "N09-006", "start": 1189.11, "end": 1190.42,
+  "note": "'okappudu' matches N02-011 at 1189.11 (0.85 vs next 0.70), 'neeludu' matches N01-011/N04-017/N04-021 at 1189.8 (0.87-0.88); v2 had the tail of N09-005 here (2026-11-23)"},
+ {"id": "N09-007", "start": 1190.95, "end": 1194.21,
+  "note": "'chivaraku' matches N09-002's at 1190.93 (0.78 vs next 0.70); v2 gave it 1.31 s for 17 syllables (13 syll/s) (2026-11-23)"},
+ {"id": "N09-008", "start": 1195.30, "end": 1198.71,
+  "note": "'aa pa(rivartana)' matches N01-015/N02-025 at 1195.30 (0.92-0.93), 'kumudavalli' matches N03-016/N09-004 at 1197.04 (0.89-0.90) (2026-11-23)"},
+ {"id": "N09-009", "start": 1199.36, "end": 1201.06,
+  "note": "'bhagavantuni' matches N02-016 at 1199.36 (0.88 vs next 0.79) (2026-11-23)"},
+ {"id": "N09-010", "start": 1201.30, "end": 1208.30,
+  "placeholder": "mangala slokam NOT spoken in the recording: 1201.06-1208.30 is 7.24 s of digital silence left for it (like the pasuram placeholders); the line is silent until the slokam is recorded/sung",
+  "note": "v2 assumed it was spoken and gave it the speech of N09-008's second half + N09-009 (2026-11-23)"}
+]

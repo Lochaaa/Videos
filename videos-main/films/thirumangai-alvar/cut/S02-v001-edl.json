@@ -1,0 +1,554 @@
+{
+ "shots": [
+  {
+   "id": "S02-010",
+   "src": "renders/S02-010/S02-010-still-move-v1.mp4",
+   "kind": "take",
+   "start": 0.0,
+   "len": 4.583333333333333,
+   "audio_in": 109.8
+  },
+  {
+   "id": "S02-020",
+   "src": "renders/S02-020/S02-020-still-move-v1.mp4",
+   "kind": "take",
+   "start": 4.583,
+   "len": 3.2916666666666665,
+   "audio_in": 114.43
+  },
+  {
+   "id": "S02-030",
+   "src": "renders/S02-030/S02-030-take-01-post.mp4",
+   "kind": "take",
+   "start": 7.875,
+   "len": 5.0,
+   "audio_in": 117.68
+  },
+  {
+   "id": "S02-040",
+   "src": "renders/S02-040/S02-040-take-01-post.mp4",
+   "kind": "take",
+   "start": 12.875,
+   "len": 6.0,
+   "audio_in": 122.68
+  },
+  {
+   "id": "S02-050",
+   "src": "renders/S02-050/S02-050-take-01-post.mp4",
+   "kind": "take",
+   "start": 18.875,
+   "len": 5.708333333333333,
+   "audio_in": 128.7
+  },
+  {
+   "id": "S02-060",
+   "src": "renders/S02-060/S02-060-take-01-post.mp4",
+   "kind": "take",
+   "start": 24.583,
+   "len": 5.208333333333333,
+   "audio_in": 134.42
+  },
+  {
+   "id": "S02-070",
+   "src": "renders/S02-070/S02-070-take-01-post.mp4",
+   "kind": "take",
+   "start": 29.792,
+   "len": 3.5,
+   "audio_in": 139.64
+  },
+  {
+   "id": "S02-080",
+   "src": "renders/S02-080/S02-080-take-01-post.mp4",
+   "kind": "take",
+   "start": 33.292,
+   "len": 5.416666666666667,
+   "audio_in": 143.15
+  },
+  {
+   "id": "S02-090",
+   "src": "renders/S02-090/key-v1.png",
+   "kind": "keyframe-hold",
+   "start": 38.708,
+   "len": 5.583333333333333,
+   "audio_in": 148.51
+  },
+  {
+   "id": "S02-100",
+   "src": "renders/S02-100/S02-100-take-01-post.mp4",
+   "kind": "take",
+   "start": 44.292,
+   "len": 2.9166666666666665,
+   "audio_in": 154.13
+  },
+  {
+   "id": "S02-110",
+   "src": "renders/S02-110/S02-110-take-01-post.mp4",
+   "kind": "take",
+   "start": 47.208,
+   "len": 3.5833333333333335,
+   "audio_in": 157.06
+  },
+  {
+   "id": "S02-120",
+   "src": "renders/S02-120/S02-120-take-01-post.mp4",
+   "kind": "take",
+   "start": 50.792,
+   "len": 3.5833333333333335,
+   "audio_in": 160.64
+  },
+  {
+   "id": "S02-130",
+   "src": "renders/S02-130/S02-130-take-01-post.mp4",
+   "kind": "take",
+   "start": 54.375,
+   "len": 5.083333333333333,
+   "audio_in": 164.23
+  },
+  {
+   "id": "S02-140",
+   "src": "renders/S02-140/S02-140-take-01-post.mp4",
+   "kind": "take",
+   "start": 59.458,
+   "len": 5.791666666666667,
+   "audio_in": 169.3
+  },
+  {
+   "id": "S02-150",
+   "src": "renders/S02-150/S02-150-take-01-post.mp4",
+   "kind": "take",
+   "start": 65.25,
+   "len": 4.791666666666667,
+   "audio_in": 175.1
+  },
+  {
+   "id": "S02-160",
+   "src": "renders/S02-160/S02-160-take-01-post.mp4",
+   "kind": "take",
+   "start": 70.042,
+   "len": 3.2916666666666665,
+   "audio_in": 179.88
+  },
+  {
+   "id": "S02-170",
+   "src": "renders/S02-170/S02-170-take-02-post.mp4",
+   "kind": "take",
+   "start": 73.333,
+   "len": 6.208333333333333,
+   "audio_in": 183.18
+  },
+  {
+   "id": "S02-180",
+   "src": "renders/S02-180/S02-180-take-01-markfix-post.mp4",
+   "kind": "take",
+   "start": 79.542,
+   "len": 4.208333333333333,
+   "audio_in": 189.38
+  },
+  {
+   "id": "S02-190",
+   "src": "renders/S02-190/S02-190-take-01-post.mp4",
+   "kind": "take",
+   "start": 83.75,
+   "len": 5.916666666666667,
+   "audio_in": 193.53
+  },
+  {
+   "id": "S02-200",
+   "src": "renders/S02-200/S02-200-take-01-post.mp4",
+   "kind": "take",
+   "start": 89.667,
+   "len": 6.291666666666667,
+   "audio_in": 199.45
+  },
+  {
+   "id": "S02-210",
+   "src": "renders/S02-210/S02-210-take-01-markfix-post.mp4",
+   "kind": "take",
+   "start": 95.958,
+   "len": 4.083333333333333,
+   "audio_in": 205.74
+  },
+  {
+   "id": "S02-220",
+   "src": "renders/S02-220/S02-220-take-01-markfix-post.mp4",
+   "kind": "take",
+   "start": 100.042,
+   "len": 2.2916666666666665,
+   "audio_in": 209.85
+  },
+  {
+   "id": "S02-230",
+   "src": "renders/S02-230/S02-230-take-01-post.mp4",
+   "kind": "take",
+   "start": 102.333,
+   "len": 4.208333333333333,
+   "audio_in": 212.13
+  },
+  {
+   "id": "S02-240",
+   "src": "renders/S02-240/S02-240-take-01-post.mp4",
+   "kind": "take",
+   "start": 106.542,
+   "len": 3.7916666666666665,
+   "audio_in": 216.29
+  },
+  {
+   "id": "S02-250",
+   "src": "renders/S02-250/S02-250-take-01-post.mp4",
+   "kind": "take",
+   "start": 110.333,
+   "len": 4.916666666666667,
+   "audio_in": 220.09
+  },
+  {
+   "id": "S02-260",
+   "src": "renders/S02-260/S02-260-take-01-post.mp4",
+   "kind": "take",
+   "start": 115.25,
+   "len": 7.0,
+   "audio_in": 224.94
+  },
+  {
+   "id": "S02-270",
+   "src": "renders/S02-270/S02-270-take-01-post.mp4",
+   "kind": "take",
+   "start": 122.25,
+   "len": 7.208333333333333,
+   "audio_in": 231.94
+  },
+  {
+   "id": "S02-280",
+   "src": "renders/S02-280/S02-280-take-02-post.mp4",
+   "kind": "take",
+   "start": 129.458,
+   "len": 2.2083333333333335,
+   "audio_in": 239.18
+  },
+  {
+   "id": "S02-290",
+   "src": "renders/S02-290/S02-290-take-01-post.mp4",
+   "kind": "take",
+   "start": 131.667,
+   "len": 6.0,
+   "audio_in": null
+  },
+  {
+   "id": "S02-300",
+   "src": "renders/S02-300/S02-300-take-01-post.mp4",
+   "kind": "take",
+   "start": 137.667,
+   "len": 3.0,
+   "audio_in": 241.39
+  },
+  {
+   "id": "S02-310",
+   "src": "renders/S02-310/S02-310-take-01-post.mp4",
+   "kind": "take",
+   "start": 140.667,
+   "len": 4.791666666666667,
+   "audio_in": 244.37
+  },
+  {
+   "id": "S02-320",
+   "src": "renders/S02-320/S02-320-take-01-post.mp4",
+   "kind": "take",
+   "start": 145.458,
+   "len": 6.0,
+   "audio_in": 249.19
+  },
+  {
+   "id": "S02-330",
+   "src": "renders/S02-330/S02-330-take-02-post.mp4",
+   "kind": "take",
+   "start": 151.458,
+   "len": 4.5,
+   "audio_in": 255.14
+  },
+  {
+   "id": "S02-340",
+   "src": "renders/S02-340/S02-340-take-01-post.mp4",
+   "kind": "take",
+   "start": 155.958,
+   "len": 7.291666666666667,
+   "audio_in": 259.65
+  },
+  {
+   "id": "S02-350",
+   "src": "renders/S02-350/S02-350-take-01-post.mp4",
+   "kind": "take",
+   "start": 163.25,
+   "len": 8.0,
+   "audio_in": 266.92
+  }
+ ],
+ "narration": [
+  {
+   "a0": 109.8,
+   "shot": "S02-010",
+   "pic": 0.0,
+   "a1": 114.43,
+   "at": 0.0
+  },
+  {
+   "a0": 114.43,
+   "shot": "S02-020",
+   "pic": 4.583,
+   "a1": 117.68,
+   "at": 4.63000000000001
+  },
+  {
+   "a0": 117.68,
+   "shot": "S02-030",
+   "pic": 7.875,
+   "a1": 122.68,
+   "at": 7.88000000000001
+  },
+  {
+   "a0": 122.68,
+   "shot": "S02-040",
+   "pic": 12.875,
+   "a1": 128.7,
+   "at": 12.88000000000001
+  },
+  {
+   "a0": 128.7,
+   "shot": "S02-050",
+   "pic": 18.875,
+   "a1": 134.42,
+   "at": 18.89999999999999
+  },
+  {
+   "a0": 134.42,
+   "shot": "S02-060",
+   "pic": 24.583,
+   "a1": 139.64,
+   "at": 24.61999999999999
+  },
+  {
+   "a0": 139.64,
+   "shot": "S02-070",
+   "pic": 29.792,
+   "a1": 143.15,
+   "at": 29.83999999999999
+  },
+  {
+   "a0": 143.15,
+   "shot": "S02-080",
+   "pic": 33.292,
+   "a1": 148.51,
+   "at": 33.35000000000001
+  },
+  {
+   "a0": 148.51,
+   "shot": "S02-090",
+   "pic": 38.708,
+   "a1": 154.13,
+   "at": 38.709999999999994
+  },
+  {
+   "a0": 154.13,
+   "shot": "S02-100",
+   "pic": 44.292,
+   "a1": 157.06,
+   "at": 44.33
+  },
+  {
+   "a0": 157.06,
+   "shot": "S02-110",
+   "pic": 47.208,
+   "a1": 160.64,
+   "at": 47.260000000000005
+  },
+  {
+   "a0": 160.64,
+   "shot": "S02-120",
+   "pic": 50.792,
+   "a1": 164.23,
+   "at": 50.83999999999999
+  },
+  {
+   "a0": 164.23,
+   "shot": "S02-130",
+   "pic": 54.375,
+   "a1": 169.3,
+   "at": 54.42999999999999
+  },
+  {
+   "a0": 169.3,
+   "shot": "S02-140",
+   "pic": 59.458,
+   "a1": 175.1,
+   "at": 59.500000000000014
+  },
+  {
+   "a0": 175.1,
+   "shot": "S02-150",
+   "pic": 65.25,
+   "a1": 179.88,
+   "at": 65.3
+  },
+  {
+   "a0": 179.88,
+   "shot": "S02-160",
+   "pic": 70.042,
+   "a1": 183.18,
+   "at": 70.08
+  },
+  {
+   "a0": 183.18,
+   "shot": "S02-170",
+   "pic": 73.333,
+   "a1": 189.38,
+   "at": 73.38000000000001
+  },
+  {
+   "a0": 189.38,
+   "shot": "S02-180",
+   "pic": 79.542,
+   "a1": 193.53,
+   "at": 79.58
+  },
+  {
+   "a0": 193.53,
+   "shot": "S02-190",
+   "pic": 83.75,
+   "a1": 199.45,
+   "at": 83.75
+  },
+  {
+   "a0": 199.45,
+   "shot": "S02-200",
+   "pic": 89.667,
+   "a1": 205.74,
+   "at": 89.66999999999999
+  },
+  {
+   "a0": 205.74,
+   "shot": "S02-210",
+   "pic": 95.958,
+   "a1": 209.85,
+   "at": 95.96000000000001
+  },
+  {
+   "a0": 209.85,
+   "shot": "S02-220",
+   "pic": 100.042,
+   "a1": 212.13,
+   "at": 100.07
+  },
+  {
+   "a0": 212.13,
+   "shot": "S02-230",
+   "pic": 102.333,
+   "a1": 216.29,
+   "at": 102.35
+  },
+  {
+   "a0": 216.29,
+   "shot": "S02-240",
+   "pic": 106.542,
+   "a1": 220.09,
+   "at": 106.542
+  },
+  {
+   "a0": 220.09,
+   "shot": "S02-250",
+   "pic": 110.333,
+   "a1": 224.94,
+   "at": 110.34200000000001
+  },
+  {
+   "a0": 224.94,
+   "shot": "S02-260",
+   "pic": 115.25,
+   "a1": 231.94,
+   "at": 115.25
+  },
+  {
+   "a0": 231.94,
+   "shot": "S02-270",
+   "pic": 122.25,
+   "a1": 239.18,
+   "at": 122.25
+  },
+  {
+   "a0": 239.18,
+   "shot": "S02-280",
+   "pic": 129.458,
+   "a1": 241.39,
+   "at": 129.49
+  },
+  {
+   "a0": 241.39,
+   "shot": "S02-300",
+   "pic": 137.667,
+   "a1": 244.37,
+   "at": 137.667
+  },
+  {
+   "a0": 244.37,
+   "shot": "S02-310",
+   "pic": 140.667,
+   "a1": 249.19,
+   "at": 140.667
+  },
+  {
+   "a0": 249.19,
+   "shot": "S02-320",
+   "pic": 145.458,
+   "a1": 255.14,
+   "at": 145.487
+  },
+  {
+   "a0": 255.14,
+   "shot": "S02-330",
+   "pic": 151.458,
+   "a1": 259.65,
+   "at": 151.458
+  },
+  {
+   "a0": 259.65,
+   "shot": "S02-340",
+   "pic": 155.958,
+   "a1": 266.92,
+   "at": 155.968
+  },
+  {
+   "a0": 266.92,
+   "shot": "S02-350",
+   "pic": 163.25,
+   "a1": 274.92,
+   "at": 163.25
+  }
+ ],
+ "total": 171.25,
+ "notes": [
+  "S02-090: no take or still move yet; keyframe held",
+  "S02-290: source 4.00s shorter than slot 6.00s; last frame held 2.00s",
+  "narration for S02-020 staggered +0.05s (never sped up)",
+  "narration for S02-030 staggered +0.01s (never sped up)",
+  "narration for S02-040 staggered +0.01s (never sped up)",
+  "narration for S02-050 staggered +0.02s (never sped up)",
+  "narration for S02-060 staggered +0.04s (never sped up)",
+  "narration for S02-070 staggered +0.05s (never sped up)",
+  "narration for S02-080 staggered +0.06s (never sped up)",
+  "narration for S02-090 staggered +0.00s (never sped up)",
+  "narration for S02-100 staggered +0.04s (never sped up)",
+  "narration for S02-110 staggered +0.05s (never sped up)",
+  "narration for S02-120 staggered +0.05s (never sped up)",
+  "narration for S02-130 staggered +0.05s (never sped up)",
+  "narration for S02-140 staggered +0.04s (never sped up)",
+  "narration for S02-150 staggered +0.05s (never sped up)",
+  "narration for S02-160 staggered +0.04s (never sped up)",
+  "narration for S02-170 staggered +0.05s (never sped up)",
+  "narration for S02-180 staggered +0.04s (never sped up)",
+  "narration for S02-200 staggered +0.00s (never sped up)",
+  "narration for S02-210 staggered +0.00s (never sped up)",
+  "narration for S02-220 staggered +0.03s (never sped up)",
+  "narration for S02-230 staggered +0.02s (never sped up)",
+  "narration for S02-250 staggered +0.01s (never sped up)",
+  "narration for S02-280 staggered +0.03s (never sped up)",
+  "narration for S02-320 staggered +0.03s (never sped up)",
+  "narration for S02-340 staggered +0.01s (never sped up)"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "character": "thaladhuvan",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1a (variant a)",
+ "approved_by": "director, review app event 20261122-142117-27c4 (\"Looks good\", note \"a\", card q-20261121-215816-039)",
+ "identity_refs": {
+  "c": [
+   "explorations/thaladhuvan-explore-v1a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/thaladhuvan-A-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/thaladhuvan-A-expressions-c1-codex.png",
+   "hands-props": "sheet/style-c/thaladhuvan-A-hands-props-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-150008-13d7 (\"Looks good\" on card q-20261122-143929-088, which covered the commander and Thaladhuvan sheets together)",
+ "looks": {
+  "S": {
+   "name": "Thaladhuvan as the Alvar's sishya",
+   "block": "gita.md::S",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-153651-c353 (accept on card q-20261122-153058-118: lineup films/thirumangai-alvar/characters/_lineups/companions-sishyas-explore-v1.png); decisions: event 20261122-150008-8f21 (\"yes his companions become his sishyas\") and event 20261122-143030-b0c8 (\"yes\": the Thenkalai tiruman after the Vedupari)",
+   "identity_refs": {
+    "c": [
+     "../../../films/thirumangai-alvar/characters/_lineups/companions-sishyas-thaladhuvan-crop.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/thaladhuvan-S-turnaround-c1-codex.png"
+    }
+   },
+   "cast_rules": null,
+   "tiruman_diagram_last": true,
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-160327-34f8 (\"Looks good\" on card q-20261122-155628-136)"
+  }
+ }
+}

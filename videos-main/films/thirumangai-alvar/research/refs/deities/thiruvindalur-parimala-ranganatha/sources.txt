@@ -1,0 +1,38 @@
+# Reference images: thiruvindalur-parimala-ranganatha
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-moolavar-parimala-ranganatha.jpg
+  shows: Moolavar reclining on dark Adisesha, utsavars in front; consort figures at head and feet.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=316
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L5_316.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Parimala Ranganathar"
+
+file: dinamalar-painting-with-kaveri-ganga.jpg
+  shows: Painted rendering: reclining Lord on Adisesha, seated goddesses (Kaveri at head side, Ganga at feet side) and the utsavars.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=316
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L1_316.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Parimala Ranganathar" (painting)
+
+file: dinamalar-utsavar-and-thayar.jpg
+  shows: Utsava Perumal standing with seated Thayar.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=316
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L6_316.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Thayar Ranga Nayaki"
+
+file: dinamalar-thayar-sugandhavalli.jpg
+  shows: Thayar (moolavar) seated in her shrine with utsavar in front.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=316
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L8_316.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Parimala Ranganathar with Sugandhavalli"
+
+file: commons-temple-Parimala-Ranganathar-1.jpg
+  shows: Temple exterior (location context for the closed-doors scene).
+  source page: https://commons.wikimedia.org/wiki/File:Parimala_Ranganathar_temple,_Thiruindalur_(1).jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Parimala_Ranganathar_temple%2C_Thiruindalur_%281%29.jpg/1280px-Parimala_Ranganathar_temple%2C_Thiruindalur_%281%29.jpg
+  licence: CC BY-SA 4.0
+  author / credit: Ssriram mt (Wikimedia Commons)

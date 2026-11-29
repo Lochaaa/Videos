@@ -1,0 +1,40 @@
+Arjuna_Tapas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Arjuna_Tapas.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/4d/Arjuna_Tapas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+  author: RonRubs
+  use: ANCHOR detail: the emaciated ascetic in penance pose, for Kapila's disciples' bearing
+  note: World’s largest sculpture in one single rock
+
+Close-up_of_Descent_of_Ganges_monument.jpg
+  page: https://commons.wikimedia.org/wiki/File:Close-up_of_Descent_of_Ganges_monument.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/43/Close-up_of_Descent_of_Ganges_monument.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  author: $nowPearl
+  use: ANCHOR detail of the relief: ascetic figures, shrine, trees as Pallava sculptors drew them
+  note: Descent of the Ganges, also known as Arjuna's Penance Monument is a rock canvas on which the legends of Descent of River Ganges and the Penance of Arjuna are depicted. Intricate carvings of various an
+
+Descent_of_the_Ganges_01.jpg
+  page: https://commons.wikimedia.org/wiki/File:Descent_of_the_Ganges_01.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/6/69/Descent_of_the_Ganges_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Bernard Gagnon
+  use: ANCHOR 7th c Pallava relief: forest hermitage world of ascetics, animals, small shrine, river cleft; period depiction of an ashram
+  note: Bas-relief representing the Descent of the Ganges or the Arjuna's Penance, Mahabalipuram, India
+
+Harshil_Valley.jpg
+  page: https://commons.wikimedia.org/wiki/File:Harshil_Valley.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/17/Harshil_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Sachinbauriyan
+  use: LANDSCAPE Himalayan valley: deodar forest, glacial river, snow peak; setting for Kapila's ashram
+  note: The landscape features include a beautiful deodar forest, a glacial hill, and a glacial river.
+
+Winter_colours_in_Gangotri_valley_IMG_1161.jpg
+  page: https://commons.wikimedia.org/wiki/File:Winter_colours_in_Gangotri_valley_IMG_1161.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/0/04/Winter_colours_in_Gangotri_valley_IMG_1161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: A. J. T. Johnsingh, WWF-India and NCF
+  use: LANDSCAPE Gangotri valley, Bhagirathi headwaters, empty of buildings; colour palette for Himalayan scenes
+  note: Eye-catching winter colours in Gangotri valley which is free of livestock grazing
+

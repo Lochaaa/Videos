@@ -1,0 +1,19 @@
+{
+ "character": "chola-messengers",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1",
+ "approved_by": "director, review app event 20261122-143030-f19e: \"accept\" (no note) on card q-20261121-214840-022 \"Chola ministers (2) and tax messengers (2)\", which shows both groups",
+ "identity_refs": {
+  "c": [
+   "explorations/chola-messengers-explore-v1.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "lineup_turnaround": "sheet/style-c/chola-messengers-lineup-turnaround-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152917-9d78 (\"Looks good\" on card q-20261122-150644-097, covering ministers, messengers and both armies)"
+}

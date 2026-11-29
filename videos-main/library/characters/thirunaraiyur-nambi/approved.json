@@ -1,0 +1,17 @@
+{
+ "character": "thirunaraiyur-nambi",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "= perumal-padma-gada v5",
+ "approved_by": "director, terminal 2026-11-22 (answer to event 20261122-152116-b12d): upper hands extended at his sides as in padma-gada v5",
+ "identity_refs": {
+  "c": [
+   "../perumal-padma-gada/explorations/perumal-padma-gada-explore-v5.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "uses": "../perumal-padma-gada/sheet/style-c/ (sheet_ok 2026-11-22)"
+  }
+ }
+}

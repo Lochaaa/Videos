@@ -1,0 +1,375 @@
+{
+ "shots": [
+  {
+   "id": "S01-010",
+   "src": "renders/S01-010/S01-010-still-move-v1.mp4",
+   "kind": "take",
+   "start": 0.0,
+   "len": 7.708333333333333,
+   "audio_in": 0.0
+  },
+  {
+   "id": "S01-020",
+   "src": "renders/S01-020/S01-020-take-01-post.mp4",
+   "kind": "take",
+   "start": 7.708,
+   "len": 4.791666666666667,
+   "audio_in": 3.71
+  },
+  {
+   "id": "S01-030",
+   "src": "renders/S01-030/S01-030-still-move-v1.mp4",
+   "kind": "take",
+   "start": 12.5,
+   "len": 2.125,
+   "audio_in": 8.5
+  },
+  {
+   "id": "S01-034",
+   "src": "renders/S01-034/S01-034-still-move-v1.mp4",
+   "kind": "take",
+   "start": 14.625,
+   "len": 2.125,
+   "audio_in": 8.5
+  },
+  {
+   "id": "S01-037",
+   "src": "renders/S01-037/S01-037-still-move-v1.mp4",
+   "kind": "take",
+   "start": 16.75,
+   "len": 2.125,
+   "audio_in": 8.5
+  },
+  {
+   "id": "S01-040",
+   "src": "renders/S01-040/S01-040-take-01-post.mp4",
+   "kind": "take",
+   "start": 18.875,
+   "len": 4.583333333333333,
+   "audio_in": 14.86
+  },
+  {
+   "id": "S01-050",
+   "src": "renders/S01-050/S01-050-still-move-v1.mp4",
+   "kind": "take",
+   "start": 23.458,
+   "len": 4.791666666666667,
+   "audio_in": 19.5
+  },
+  {
+   "id": "S01-060",
+   "src": "renders/S01-060/S01-060-still-move-v1.mp4",
+   "kind": "take",
+   "start": 28.25,
+   "len": 8.0,
+   "audio_in": 24.3
+  },
+  {
+   "id": "S01-070",
+   "src": "renders/S01-070/S01-070-take-02-post.mp4",
+   "kind": "take",
+   "start": 36.25,
+   "len": 5.5,
+   "audio_in": 32.28
+  },
+  {
+   "id": "S01-080",
+   "src": "renders/S01-080/key-v1.png",
+   "kind": "keyframe-hold",
+   "start": 41.75,
+   "len": 5.083333333333333,
+   "audio_in": 37.82
+  },
+  {
+   "id": "S01-090",
+   "src": "renders/S01-090/S01-090-take-01-post.mp4",
+   "kind": "take",
+   "start": 46.833,
+   "len": 3.2916666666666665,
+   "audio_in": 42.88
+  },
+  {
+   "id": "S01-100",
+   "src": "renders/S01-100/S01-100-take-01-post.mp4",
+   "kind": "take",
+   "start": 50.125,
+   "len": 4.5,
+   "audio_in": 46.22
+  },
+  {
+   "id": "S01-110",
+   "src": "renders/S01-110/S01-110-take-01-post.mp4",
+   "kind": "take",
+   "start": 54.625,
+   "len": 5.5,
+   "audio_in": 50.72
+  },
+  {
+   "id": "S01-120",
+   "src": "renders/S01-120/S01-120-take-01-post.mp4",
+   "kind": "take",
+   "start": 60.125,
+   "len": 2.4166666666666665,
+   "audio_in": 56.18
+  },
+  {
+   "id": "S01-130",
+   "src": "renders/S01-130/S01-130-take-01-post.mp4",
+   "kind": "take",
+   "start": 62.542,
+   "len": 4.291666666666667,
+   "audio_in": 58.54
+  },
+  {
+   "id": "S01-140",
+   "src": "renders/S01-140/S01-140-take-01-post.mp4",
+   "kind": "take",
+   "start": 66.833,
+   "len": 4.291666666666667,
+   "audio_in": 62.88
+  },
+  {
+   "id": "S01-150",
+   "src": "renders/S01-150/S01-150-take-01-post.mp4",
+   "kind": "take",
+   "start": 71.125,
+   "len": 5.083333333333333,
+   "audio_in": 67.16
+  },
+  {
+   "id": "S01-160",
+   "src": "renders/S01-160/S01-160-take-01-post.mp4",
+   "kind": "take",
+   "start": 76.208,
+   "len": 5.083333333333333,
+   "audio_in": 72.27
+  },
+  {
+   "id": "S01-170",
+   "src": "renders/S01-170/S01-170-take-01-post.mp4",
+   "kind": "take",
+   "start": 81.292,
+   "len": 7.0,
+   "audio_in": 77.32
+  },
+  {
+   "id": "S01-180",
+   "src": "renders/S01-180/S01-180-take-02-slow80-post.mp4",
+   "kind": "take",
+   "start": 88.292,
+   "len": 4.791666666666667,
+   "audio_in": 84.3
+  },
+  {
+   "id": "S01-190",
+   "src": "renders/S01-190/S01-190-take-01-post.mp4",
+   "kind": "take",
+   "start": 93.083,
+   "len": 3.4166666666666665,
+   "audio_in": 89.12
+  },
+  {
+   "id": "S01-200",
+   "src": "renders/S01-200/S01-200-still-move-v1.mp4",
+   "kind": "take",
+   "start": 96.5,
+   "len": 6.583333333333333,
+   "audio_in": 92.53
+  },
+  {
+   "id": "S01-210",
+   "src": "renders/S01-210/S01-210-still-move-v1.mp4",
+   "kind": "take",
+   "start": 103.083,
+   "len": 6.208333333333333,
+   "audio_in": 99.1
+  },
+  {
+   "id": "S01-220",
+   "src": "renders/S01-220/S01-220-take-01-post.mp4",
+   "kind": "take",
+   "start": 109.292,
+   "len": 4.541666666666667,
+   "audio_in": 105.3
+  }
+ ],
+ "narration": [
+  {
+   "a0": 0.0,
+   "shot": "S01-010",
+   "pic": 0.0,
+   "a1": 3.71,
+   "at": 0.0
+  },
+  {
+   "a0": 3.71,
+   "shot": "S01-020",
+   "pic": 7.708,
+   "a1": 8.5,
+   "at": 7.708
+  },
+  {
+   "a0": 8.5,
+   "shot": "S01-030",
+   "pic": 12.5,
+   "a1": 14.86,
+   "at": 12.5
+  },
+  {
+   "a0": 14.86,
+   "shot": "S01-040",
+   "pic": 18.875,
+   "a1": 19.5,
+   "at": 18.875
+  },
+  {
+   "a0": 19.5,
+   "shot": "S01-050",
+   "pic": 23.458,
+   "a1": 24.3,
+   "at": 23.515
+  },
+  {
+   "a0": 24.3,
+   "shot": "S01-060",
+   "pic": 28.25,
+   "a1": 32.28,
+   "at": 28.315
+  },
+  {
+   "a0": 32.28,
+   "shot": "S01-070",
+   "pic": 36.25,
+   "a1": 37.82,
+   "at": 36.295
+  },
+  {
+   "a0": 37.82,
+   "shot": "S01-080",
+   "pic": 41.75,
+   "a1": 42.88,
+   "at": 41.835
+  },
+  {
+   "a0": 42.88,
+   "shot": "S01-090",
+   "pic": 46.833,
+   "a1": 46.22,
+   "at": 46.895
+  },
+  {
+   "a0": 46.22,
+   "shot": "S01-100",
+   "pic": 50.125,
+   "a1": 50.72,
+   "at": 50.235
+  },
+  {
+   "a0": 50.72,
+   "shot": "S01-110",
+   "pic": 54.625,
+   "a1": 56.18,
+   "at": 54.735
+  },
+  {
+   "a0": 56.18,
+   "shot": "S01-120",
+   "pic": 60.125,
+   "a1": 58.54,
+   "at": 60.195
+  },
+  {
+   "a0": 58.54,
+   "shot": "S01-130",
+   "pic": 62.542,
+   "a1": 62.88,
+   "at": 62.555
+  },
+  {
+   "a0": 62.88,
+   "shot": "S01-140",
+   "pic": 66.833,
+   "a1": 67.16,
+   "at": 66.89500000000001
+  },
+  {
+   "a0": 67.16,
+   "shot": "S01-150",
+   "pic": 71.125,
+   "a1": 72.27,
+   "at": 71.17500000000001
+  },
+  {
+   "a0": 72.27,
+   "shot": "S01-160",
+   "pic": 76.208,
+   "a1": 77.32,
+   "at": 76.28500000000001
+  },
+  {
+   "a0": 77.32,
+   "shot": "S01-170",
+   "pic": 81.292,
+   "a1": 84.3,
+   "at": 81.33500000000001
+  },
+  {
+   "a0": 84.3,
+   "shot": "S01-180",
+   "pic": 88.292,
+   "a1": 89.12,
+   "at": 88.31500000000001
+  },
+  {
+   "a0": 89.12,
+   "shot": "S01-190",
+   "pic": 93.083,
+   "a1": 92.53,
+   "at": 93.13500000000002
+  },
+  {
+   "a0": 92.53,
+   "shot": "S01-200",
+   "pic": 96.5,
+   "a1": 99.1,
+   "at": 96.54500000000002
+  },
+  {
+   "a0": 99.1,
+   "shot": "S01-210",
+   "pic": 103.083,
+   "a1": 105.3,
+   "at": 103.11500000000001
+  },
+  {
+   "a0": 105.3,
+   "shot": "S01-220",
+   "pic": 109.292,
+   "a1": 109.8,
+   "at": 109.31500000000001
+  }
+ ],
+ "total": 113.81500000000001,
+ "notes": [
+  "S01-080: no take or still move yet; keyframe held",
+  "narration for S01-050 staggered +0.06s (never sped up)",
+  "narration for S01-060 staggered +0.07s (never sped up)",
+  "narration for S01-070 staggered +0.05s (never sped up)",
+  "narration for S01-080 staggered +0.09s (never sped up)",
+  "narration for S01-090 staggered +0.06s (never sped up)",
+  "narration for S01-100 staggered +0.11s (never sped up)",
+  "narration for S01-110 staggered +0.11s (never sped up)",
+  "narration for S01-120 staggered +0.07s (never sped up)",
+  "narration for S01-130 staggered +0.01s (never sped up)",
+  "narration for S01-140 staggered +0.06s (never sped up)",
+  "narration for S01-150 staggered +0.05s (never sped up)",
+  "narration for S01-160 staggered +0.08s (never sped up)",
+  "narration for S01-170 staggered +0.04s (never sped up)",
+  "narration for S01-180 staggered +0.02s (never sped up)",
+  "narration for S01-190 staggered +0.05s (never sped up)",
+  "narration for S01-200 staggered +0.05s (never sped up)",
+  "narration for S01-210 staggered +0.03s (never sped up)",
+  "narration for S01-220 staggered +0.02s (never sped up)",
+  "narration runs 0.02s past the picture; picture end held"
+ ]
+}

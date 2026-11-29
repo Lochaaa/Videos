@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S02-060-key-end-v1 tone-matched to the start S02-060-key-v2 (per-channel mean/std) so the end is as dark as the start. Painting prompt: see S02-060-key-end-v1-codex.prompt.md.

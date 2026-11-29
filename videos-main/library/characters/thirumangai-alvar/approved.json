@@ -1,0 +1,119 @@
+{
+ "character": "thirumangai-alvar",
+ "status": "sheet_in_progress",
+ "approved": "2026-11-22",
+ "design_version": "v5",
+ "note": "Five looks of one man; each look locks separately. Per-look identity refs and sheets are under looks.<label> (build_prompt label gita.md::<label>). There is deliberately no top-level identity_refs: pick a look.",
+ "looks": {
+  "A": {
+   "name": "Kaliyan, the chieftain-warrior",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-143030-d317 (\"accept\" on card q-20261121-220100-047): \"the three looks are approved as shown\"",
+   "identity_refs": {
+    "c": [
+     "explorations/thirumangai-alvar-A-explore-v5a.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/thirumangai-alvar-A-turnaround-c1-codex.png",
+     "expressions": "sheet/style-c/thirumangai-alvar-A-expressions-c1-codex.png",
+     "hands-props": "sheet/style-c/thirumangai-alvar-A-hands-props-c1-codex.png"
+    }
+   },
+   "cast_rules": null,
+   "tiruman_diagram_last": false,
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-152116-e6d7 (\"Looks good\" on card q-20261122-150503-094)"
+  },
+  "A2": {
+   "name": "Kaliyan, the Vaishnava chieftain",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-143030-d317 (\"accept\" on card q-20261121-220100-047): \"the three looks are approved as shown\"",
+   "identity_refs": {
+    "c": [
+     "explorations/thirumangai-alvar-A2-explore-v5a.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/thirumangai-alvar-A2-turnaround-c1-codex.png",
+     "expressions": "sheet/style-c/thirumangai-alvar-A2-expressions-c1c-codex.png"
+    }
+   },
+   "cast_rules": "library/characters/_rules/thirumangai-cast-rules.md",
+   "tiruman_diagram_last": true,
+   "note_2026_11_22": "turnaround accepted (event 20261122-152116-e6d7); expressions redo c1b for the red srichurnam line (event 20261122-152116-8fec: \"the red line ... in the last shot is yellow in colour. It should be red\")",
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-160327-bf9f (\"Looks good\" on card q-20261122-154149-119)"
+  },
+  "B": {
+   "name": "Thirumangai Alvar, the saint",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-143030-d317 (\"accept\" on card q-20261121-220100-047): \"the three looks are approved as shown\"",
+   "identity_refs": {
+    "c": [
+     "explorations/thirumangai-alvar-B-explore-v6.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/thirumangai-alvar-B-turnaround-c1-codex.png",
+     "expressions": "sheet/style-c/thirumangai-alvar-B-expressions-c1-codex.png",
+     "hands-props": "sheet/style-c/thirumangai-alvar-B-hands-props-c1-codex.png"
+    }
+   },
+   "cast_rules": "library/characters/_rules/thirumangai-cast-rules.md",
+   "tiruman_diagram_last": true,
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-152917-2d9c (\"Looks good\" on card q-20261122-150503-095)"
+  },
+  "C": {
+   "name": "Neelan, the newborn",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-143030-ec81 (\"accept\" on card q-20261121-215740-029): proposed looks C and D approved",
+   "identity_refs": {
+    "c": [
+     "explorations/thirumangai-alvar-C-infant-explore-v1.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "infant": "sheet/style-c/thirumangai-alvar-C-infant-sheet-c1-codex.png"
+    }
+   },
+   "cast_rules": null,
+   "tiruman_diagram_last": false,
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-152116-f7cb (\"Looks good\" on card q-20261122-150706-100)"
+  },
+  "D": {
+   "name": "Neelan, the youth in weapons training",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-143030-ec81 (\"accept\" on card q-20261121-215740-029): proposed looks C and D approved",
+   "identity_refs": {
+    "c": [
+     "explorations/thirumangai-alvar-D-youth-explore-v1.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/thirumangai-alvar-D-turnaround-c1b-codex.png",
+     "expressions": "sheet/style-c/thirumangai-alvar-D-expressions-c1b-codex.png"
+    }
+   },
+   "cast_rules": null,
+   "tiruman_diagram_last": false,
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-152116-f7cb (\"Looks good\" on card q-20261122-150706-100)"
+  }
+ },
+ "notes": [
+  "2026-11-22 showrunner: look D sheets redone as c1b with the skin matched to look A (c1 had lighter skin than the grown man); c1 files kept."
+ ]
+}

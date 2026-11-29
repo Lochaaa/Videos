@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S05-060-key-v7 darkened for the director ('too much brightness'; glow step 1): radial falloff from the empty centre of the ring just below frame + luminance gamma 1.00, mean luma 36 (S05-040 level). Painting prompt: see S05-060-key-v6-codex.prompt.md.

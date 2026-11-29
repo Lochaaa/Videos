@@ -1,0 +1,45 @@
+# Reference images: sirkazhi-thadalan
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-moolavar-trivikrama.jpg
+  shows: Moolavar Trivikrama in silver kavacham, several arms, leg raised; utsavars in front.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=268
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L2_268.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Trivikrama"
+
+file: dinamalar-utsavar-vamanan.jpg
+  shows: Bronze utsavar captioned Vamanan: standing, four arms, chakra and conch, saligrama garland.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=268
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L6_268.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar Vamanan"
+
+file: dinamalar-utsavar-thadalan.jpg
+  shows: Utsavar group captioned Thadalan (the image the old woman is said to have hidden in a bran pot).
+  source page: https://temple.dinamalar.com/en/new_en.php?id=268
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L7_268.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar Thadalan"
+
+file: dinamalar-vamana-perumal-stone.jpg
+  shows: Black-stone Vamana image (front mandapam) with umbrella beside him.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=268
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L8_268.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Vamana Perumal"
+
+file: commons-trivikrama-panel-mamallapuram-fergusson.jpg
+  shows: Pallava Trivikrama relief (Varaha cave, Mamallapuram): the classical Tamil-country Trivikrama pose, leg raised, many arms. Style reference for the form, not the Sirkazhi murti.
+  source page: https://commons.wikimedia.org/wiki/File:Carved_panel_depicting_Trivikrama,_Varaha_Cave_Temple,_Mamallapuram,_India_-_DPLA_-_8d31af53a82ae8d502c647ba49be28ed.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/e/e1/Carved_panel_depicting_Trivikrama%2C_Varaha_Cave_Temple%2C_Mamallapuram%2C_India_-_DPLA_-_8d31af53a82ae8d502c647ba49be28ed.jpg
+  licence: Public domain
+  author / credit: James Fergusson (photo, 1850-1886), Boston Public Library via DPLA
+
+file: acharya-utsavar-small.jpg
+  shows: Small photo of the Trivikrama utsavar group.
+  source page: http://acharya.org/dd/k/thiru-kAzhich-sIrAma-viNNagaram.html
+  image URL: http://acharya.org/iweb/dd108/thirukazhichcheeramavinnagaram_s.jpg
+  licence: No licence stated (acharya.org). Internal look-only reference.
+  author / credit: acharya.org divya desam page

@@ -1,0 +1,1 @@
+POST GRADE (2026-11-17): S05-060-key-v10 (palms fully together, director note) tone-matched to v9 (the darker glow-step relight). Used as the END frame: the three have joined their hands. Painting prompts: S05-060-key-v9 (relight) and -v10 (hands).

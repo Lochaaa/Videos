@@ -1,0 +1,20 @@
+{
+ "character": "thirugnanasambandar",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v2b",
+ "approved_by": "director, review app event 20261122-152116-7d83 on card q-20261122-150834-101",
+ "identity_refs": {
+  "c": [
+   "explorations/thirugnanasambandar-explore-v2b.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/thirugnanasambandar-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/thirugnanasambandar-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-153651-a16e (\"Looks good\" on card q-20261122-153051-115)"
+}

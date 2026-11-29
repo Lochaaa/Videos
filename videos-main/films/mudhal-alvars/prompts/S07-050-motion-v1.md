@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+The lit lamp in the niche: a ribbon of rose-gold light flows in from frame left (from Bhoothathalvar's heart) and joins the flame. Through the last words and the silence after them, the flame grows taller, golden and steady. The saints are kept out of frame.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Apart from the flame itself growing taller and steadier, the light stays as in the first frame. Any divine presence is formless light in empty air only: no figure, face, hands or silhouette ever appears in it, and the light never starts on, inside or behind a body. No morphing, no smooth floaty motion, no new people, no text or lettering.

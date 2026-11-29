@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: None
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Temp,Menlo,23,&H0078E4F0,&H000000FF,&H66000000,&H66000000,0,0,0,0,100,100,0,0,3,5,0,2,150,150,20,1
+Style: TempTitle,Menlo,30,&H0078E4F0,&H000000FF,&H66000000,&H66000000,0,0,0,0,100,100,0,0,3,8,0,5,150,150,20,1
+Style: Verse,Helvetica Neue,30,&H00F2F2F2,&H000000FF,&H00101010,&H90000000,0,0,0,0,100,100,0,0,1,2.4,1,2,190,190,44,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

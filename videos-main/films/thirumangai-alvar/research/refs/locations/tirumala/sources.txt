@@ -1,0 +1,32 @@
+Long_view_of_Seshachalam_hills.jpg
+  page: https://commons.wikimedia.org/wiki/File:Long_view_of_Seshachalam_hills.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/53/Long_view_of_Seshachalam_hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Munna Aawara
+  use: LANDSCAPE: long view of the Seshachalam (Tirumala) hill range on the horizon; a modern fence and field in front, paint them out
+  note: Long view of Seshachalam hills
+
+Silathoranam_Tirumala_hills.jpg
+  page: https://commons.wikimedia.org/wiki/File:Silathoranam,_Tirumala_hills.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/f9/Silathoranam%2C_Tirumala_hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ananth
+  use: LANDSCAPE / ICON: Silathoranam natural rock arch on Tirumala, a timeless natural landmark
+  note: "silathoranam"  can be translated into english as garland of rocks. its one of the natural arches in the world. its famous for its natural mystery and spell-bounding beauty. a must visit place for nat
+
+Talakona_waterfall.jpg
+  page: https://commons.wikimedia.org/wiki/File:Talakona_waterfall.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/8/8c/Talakona_waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Fruiticos
+  use: LANDSCAPE: waterfall in the same Seshachalam range (Talakona, not Tirumala itself) as a stand-in for the Tirumala falls (Papavinasam / Akasaganga)
+  note: The Talakona waterfall is in Sri Venkateswara National Park, Chittoor District of Andhra pradesh in India. With a 270 feet (82 m)-fall, Talakona is the highest waterfall in the Andhra pradesh state.Ta
+
+Seshachalam_Hills.jpg
+  page: https://commons.wikimedia.org/wiki/File:Seshachalam_Hills.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/4b/Seshachalam_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  author: Hari dhandapani
+  use: LANDSCAPE: the Seshachalam hills wrapped in rain clouds: mood for a painted plate
+  note: Seshachalam mountain are surrounded by clouds for rain
+

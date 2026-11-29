@@ -1,0 +1,19 @@
+{
+ "character": "sambandar-disciples",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1",
+ "approved_by": "director, card q-20261121-215816-041 \"Thirugnanasambandar and his disciples\": the note on it (event 20261122-143030-a55b, \"include the vel, make him a bit older.\") changed only Thirugnanasambandar, so the showrunner took the disciples as approved as shown (2026-11-22)",
+ "identity_refs": {
+  "c": [
+   "explorations/sambandar-disciples-lineup-explore-v1.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "lineup_turnaround": "sheet/style-c/sambandar-disciples-lineup-turnaround-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152917-375f (\"Looks good\" on card q-20261122-150644-098, covering the six one-scene sheets)"
+}

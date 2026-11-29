@@ -1,0 +1,33 @@
+Bibekraj_Joshimath_Uttarakhand.jpg
+  page: https://commons.wikimedia.org/wiki/File:Bibekraj_Joshimath_Uttarakhand.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/f1/Bibekraj_Joshimath_Uttarakhand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Bibek Raj Pandeya
+  use: LANDSCAPE: snow peaks of the Nanda Devi range seen from Joshimath, skyline for the montage
+  note: Nanda Devi Mountain Range: this picture was taken at Joshimath in District Chamoli , a beautiful place all surrounded by Nanda Devi mountain range, Uttarakhand near Badrinath( a holy and ancient shrin
+
+Misty_Garhwal_Himalayan_peaks_seen_from_Joshimath.jpg
+  page: https://commons.wikimedia.org/wiki/File:Misty_Garhwal_Himalayan_peaks_seen_from_Joshimath.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/6/67/Misty_Garhwal_Himalayan_peaks_seen_from_Joshimath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Rohanshah657
+  use: LANDSCAPE: monsoon mist on the ridges above Joshimath; mood for a painted Himalayan plate (paint out modern houses)
+  note: Dramatic monsoon clouds and low mist rolling over the mountain ridges in jyotirmath Chamoli district, Uttarakhand
+
+The_Ganga_River_in_Uttranchal_Northern_India.jpg
+  page: https://commons.wikimedia.org/wiki/File:The_Ganga_River_in_Uttranchal,_Northern_India.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/fe/The_Ganga_River_in_Uttranchal%2C_Northern_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Gyaneshwar2000
+  use: LANDSCAPE: the Alaknanda gorge at Joshimath, river colour and valley walls
+  note: The majestic ganga river flowing through Joshimath, Uttranchal, India
+
+Town_of_Joshimath_in_1890_s.jpg
+  page: https://commons.wikimedia.org/wiki/File:Town_of_Joshimath_in_1890%27s.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/17/Town_of_Joshimath_in_1890%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain 
+  author: Kurt Boeck
+  use: ANCHOR: Joshimath before the motor road, 1890s photo: terraced slopes, small stone-and-slate houses, valley scale; strip anything later
+  note: Picture is taken by Kurt Boeck, a German traveller and Photographer. Joshimath is a town in the Garhwal region of Himalayas on the way to Badrinath temple.
+The picture might contain some weird artefac
+

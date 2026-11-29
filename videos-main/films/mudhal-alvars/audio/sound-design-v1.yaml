@@ -1,0 +1,131 @@
+# Sound design v1 — temporary sound bed for cut v004 (fork for the showrunner, 2026-11-18).
+# Director (2026-11-18): "can we also add atmospheric sounds, rain, thunder, wind, door and some ambient soothing music";
+# approved ~55 credits ("yep go ahead for sound"). Sources: audio/sound-prompts-v1.md, audio/sound-jobs-v1.json.
+# Rendered by tools/mix_sound.py into a bed WAV; tools/assemble_cut.py --bed mixes the verses on top.
+# Gain points: [shot, offset_s, dB, ramp_s?] = the level holds, then ramps (default 0.2 s) to reach dB at shot+offset.
+#
+# Tuning: the singer's reciting tone measured at C# +42 cents (Sa = 142.0 Hz) from audio/stems/v*-clean.wav; the two
+# music cues come out at equal-tempered C# (A440), so both are pitch-shifted +46 cents (rubberband, tempo kept) and the
+# drone is synthesized on Sa = 142.0 Hz (tools/make_tanpura.py, Pa-Sa-Sa-Sa).
+# Takes chosen: music-presence-v1b (C# bass, C# pentatonic, slow swell at 13-18 s; v1a centres on G#/F#),
+#               music-darshan-v1a (C# tonic, quiet, natural ending at 36-45 s; v1b centres on G against C# = a tritone).
+fps: 24
+bed_gain_db: 4.0
+bed_peak_max_db: -2.7
+
+sources:
+  rain_ext:     {file: audio/sfx/sfx-rain-ext-v1.mp3}
+  rain_int:     {file: audio/sfx/sfx-rain-int-v1.mp3}
+  wind:         {file: audio/sfx/sfx-wind-v1.mp3}
+  thunder_near: {file: audio/sfx/sfx-thunder-near-v1.mp3}
+  thunder_far:  {file: audio/sfx/sfx-thunder-far-v1.mp3}
+  knock:        {file: audio/sfx/sfx-knock-v1.mp3}
+  door_open:    {file: audio/sfx/sfx-door-open-v1.mp3}
+  door_shut:    {file: audio/sfx/sfx-door-shut-v1.mp3}
+  steps:        {file: audio/sfx/sfx-steps-v1.mp3}
+  flame:        {file: audio/sfx/sfx-flame-v1.mp3}
+  dawn:         {file: audio/sfx/sfx-dawn-v1.mp3}
+  presence:     {file: audio/music/music-presence-v1b.mp3, filter: "rubberband=pitch=1.0269"}
+  darshan:      {file: audio/music/music-darshan-v1a.mp3, filter: "rubberband=pitch=1.0269"}
+  drone:        {file: audio/music/drone-tanpura-sa142-v1.wav}
+
+layers:
+  # ---------------------------------------------------------------- storm (Scenes 1-5). E = exterior shot, I = interior
+  - name: rain-ext        # loud outside; a faint wash through the walls inside; swells when a door is open
+    src: rain_ext
+    loop_xfade: 3.0
+    gain:
+      - [S01-010, 0.0, -60, 0]
+      - [S01-010, 0.5, -8, 0.5]       # E
+      - [S01-040, 0.1, -26]           # I (the dark niche)
+      - [S02-010, 0.1, -8]            # E
+      - [S02-050, 0.1, -26]           # I
+      - [S03-010, 0.1, -8]            # E knock
+      - [S03-020, 0.1, -26]           # I
+      - [S03-030, 0.15, -14, 0.4]     # door open behind Bhoothathalvar
+      - [S03-040, 0.3, -26, 0.4]      # door shut
+      - [S04-010, 0.1, -8]            # E Peyalvar at the door
+      - [S04-020, 0.1, -26]           # I
+      - [S04-050, 0.1, -13]           # door open, Peyalvar ducks in
+      - [S04-050, 1.95, -26, 0.25]    # door thuds shut ~1.85 s
+      - [S05-010, 0.5, -26]
+      - [S05-022, 0.0, -40, 3.5]      # the storm sinks
+      - [S05-030, 0.0, -50, 2.0]
+      - [S05-040, 0.0, -75, 3.0]
+  - name: rain-int        # muffled drumming on the thatch, inside the idaikazhi
+    src: rain_int
+    loop_xfade: 3.0
+    gain:
+      - [S01-040, -0.1, -45, 0]
+      - [S01-040, 0.1, -9]
+      - [S02-010, 0.1, -45]
+      - [S02-050, 0.1, -9]
+      - [S03-010, 0.1, -45]
+      - [S03-020, 0.1, -9]
+      - [S04-010, 0.1, -45]
+      - [S04-020, 0.1, -9]
+      - [S05-010, 0.5, -9]
+      - [S05-022, 0.0, -20, 3.5]      # hush before the presence
+      - [S05-026, 1.2, -26, 2.5]      # near-silence on the eye close-ups
+      - [S05-040, 0.0, -40, 3.0]
+      - [S05-050, 0.0, -75, 3.0]
+  - name: wind
+    src: wind
+    loop_xfade: 3.0
+    gain:
+      - [S01-010, 0.0, -60, 0]
+      - [S01-010, 0.8, -4, 0.8]
+      - [S01-040, 0.1, -16]
+      - [S02-010, 0.1, -4]
+      - [S02-050, 0.1, -16]
+      - [S03-010, 0.1, -5]
+      - [S03-020, 0.1, -16]
+      - [S03-030, 0.15, -11, 0.4]
+      - [S03-040, 0.3, -16, 0.4]
+      - [S04-010, 0.1, -4]
+      - [S04-020, 0.1, -16]
+      - [S04-050, 0.1, -10]
+      - [S04-050, 1.95, -16, 0.25]
+      - [S05-010, 0.5, -16]
+      - [S05-022, 0.0, -34, 3.5]
+      - [S05-030, 0.0, -75, 2.0]
+  # ---------------------------------------------------------------- tanpura drone under the verses and in their gaps
+  - name: drone
+    src: drone
+    loop_xfade: 4.0
+    duck_db: -4                        # a further dip under each sung phrase
+    gain:
+      - [S05-060, 2.6, -60, 0]         # 118.5 s: the presence cue hands over to the drone
+      - [S06-010, 0.0, -13, 2.4]       # under V1 (~-31 LUFS)
+      - [S06-070, 2.0, -8, 2.0]        # gap V1 -> V2: drone alone, a little fuller
+      - [S07-010, 0.3, -13, 1.2]       # under V2
+      - [S07-060, 2.0, -8, 2.0]        # gap V2 -> V3 (the light swells, the Lord appears)
+      - [S08-030, 2.0, -5, 2.0]        # swell at the reveal
+      - [S08-040, 3.0, -8, 1.5]
+      - [S08-050, 0.6, -13, 1.2]       # under V3
+      - [S08-110, 0.0, -13]
+      - [S08-110, 3.7, -60, 3.7]       # hands over to the darshan cue
+
+events:
+  # ---------------------------------------------------------------- thunder on the lightning flashes (luma spikes)
+  - {name: thunder S01-010 strike, src: thunder_near, at: [S01-010, 0.12], gain: -5, in: 0, out: 8, fade_out: 1.5}
+  - {name: thunder S01-020 far, src: thunder_far, at: [S01-020, 2.45], gain: -7, in: 0, out: 8, fade_out: 2.0}
+  - {name: thunder S02-020 strike, src: thunder_near, at: [S02-020, 0.75], gain: -6, in: 0, out: 8, fade_out: 2.0, filter: "asetrate=45120,aresample=48000"}
+  - {name: thunder S02-070 muffled, src: thunder_far, at: [S02-070, 0.35], gain: -10, in: 0, out: 7, fade_out: 2.0, filter: "asetrate=44160,aresample=48000,lowpass=f=700"}
+  - {name: thunder S03-010 near, src: thunder_near, at: [S03-010, 1.65], gain: -8, in: 0.3, out: 7, fade_in: 0.05, fade_out: 2.0, filter: "asetrate=50400,aresample=48000"}
+  - {name: thunder S03-040 muffled, src: thunder_far, at: [S03-040, 1.25], gain: -12, in: 0, out: 6, fade_out: 2.0, filter: "lowpass=f=700"}
+  - {name: thunder S04-010 strike, src: thunder_near, at: [S04-010, 2.1], gain: -6, in: 0, out: 8, fade_out: 2.5, filter: "asetrate=46560,aresample=48000"}
+  - {name: thunder S04-060 last, src: thunder_far, at: [S04-060, 0.9], gain: -13, in: 0, out: 6, fade_out: 2.5, filter: "asetrate=43200,aresample=48000,lowpass=f=600"}
+  # ---------------------------------------------------------------- Foley
+  - {name: steps S02-010, src: steps, at: [S02-010, 0.1], gain: -3, in: 0, out: 3.8, fade_in: 0.2, fade_out: 0.4}
+  - {name: steps S02-040, src: steps, at: [S02-040, 0.1], gain: -3, in: 2.0, out: 5.8, fade_in: 0.2, fade_out: 0.4}
+  - {name: knock S03-010, src: knock, at: [S03-010, 0.2], gain: -2, in: 0.25, out: 2.2, fade_in: 0.01, fade_out: 0.3}
+  - {name: door creak S03-030, src: door_open, at: [S03-030, -0.15], gain: 12, in: 0, out: 1.2, fade_in: 0.02, fade_out: 0.4}
+  - {name: door shut S03-040, src: door_shut, at: [S03-040, -0.05], gain: -12, in: 0, out: 1.2, fade_out: 0.6}
+  - {name: door creak S04-050, src: door_open, at: [S04-050, 0.85], gain: 12, in: 2.6, out: 3.6, fade_in: 0.1, fade_out: 0.15}
+  - {name: door shut S04-050, src: door_shut, at: [S04-050, 1.85], gain: -3, in: 0, out: 1.6, fade_out: 0.6}
+  - {name: lamp catches S06-040, src: flame, at: [S06-040, 0.85], gain: -2, in: 0, out: 1.4, fade_out: 0.4}
+  # ---------------------------------------------------------------- music
+  - {name: music presence, src: presence, at: [S05-022, 0.6], gain: -5, in: 0, out: 21.5, fade_in: 2.0, fade_out: 3.5}
+  - {name: music darshan, src: darshan, at: [S08-110, -0.3], gain: 0, in: 14.0, out: 45.0, fade_in: 3.0, fade_out: 0.5}
+  - {name: dawn birds and drips, src: dawn, at: [S09-030, 0.0], gain: -6, in: 0, out: 10.1, fade_in: 2.5, fade_out: 2.0}

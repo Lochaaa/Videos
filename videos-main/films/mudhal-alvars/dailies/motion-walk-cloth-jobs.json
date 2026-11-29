@@ -1,0 +1,8 @@
+{
+ "approved": "director 2026-11-18: 'yes go ahead. share the cut' (frames S02-020 end-v3, S03-020 v4/end-v3; quote 36 credits)",
+ "credits": 36,
+ "jobs": {
+  "S02-020": {"model": "seedance_2_0", "dur": 4, "start_media": "705ddca6-d5f5-4a09-8d22-4ee84a9315f8", "end_media": "5270d6cc-9edf-4d9b-8bdf-b402694e44c9", "job": "86a55d39-8fe0-4052-85ab-2f950d291660", "prompt": "prompts/S02-020-motion-v3.md", "out": "renders/S02-020/S02-020-take-04-seedance-raw.mp4"},
+  "S03-020": {"model": "seedance_2_0", "dur": 4, "start_media": "0c8c56da-4eba-407f-beb9-8eb09e22c308", "end_media": "05e3e9de-aecf-4041-b87d-cff46c20ba9b", "job": "c8959613-46c3-4f2d-910d-52b3d7297997", "prompt": "prompts/S03-020-motion-v3.md", "out": "renders/S03-020/S03-020-take-02-seedance-raw.mp4"}
+ }
+}

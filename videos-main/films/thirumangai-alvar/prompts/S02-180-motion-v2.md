@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+It begins exactly as the first frame: at the threshold with its white kolam, the physician's wife kneels with open arms; the girl, holding the physician's hand (his side at frame right), steps toward her. The girl lets go of his hand and steps into the wife's arms, and the wife holds her close. It ends: the girl held close.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. Every woman keeps exactly the same face, hair, jewellery, saree and forehead mark as in the first frame; no new marks appear. The physician's white tiruman marks and red lines stay fixed on his skin and never slide, fade or change shape. No morphing, no smooth floaty motion, no new people, no text or lettering.

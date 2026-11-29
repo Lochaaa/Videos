@@ -1,0 +1,31 @@
+# Reference images: annan-koil-srinivasa
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-moolavar-annan-perumal.jpg
+  shows: Painted stucco of the standing four-armed Lord with attendant figures (wall art, not the moolavar itself).
+  source page: https://temple.dinamalar.com/en/new_en.php?id=307
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L7_307.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Annanperumal-Srinivasan" (painted stucco)
+
+file: dinamalar-utsavar-annan-perumal.jpg
+  shows: Utsavar with consorts in alankaram.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=307
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L8_307.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar Annan Perumal"
+
+file: commons-temple-tank-Annan_Perumal_Kovil1.jpg
+  shows: The temple tank opposite the temple (Wikipedia caption), i.e. the Swetha Pushkarini where Kumudavalli is found in the script.
+  source page: https://commons.wikimedia.org/wiki/File:Annan_Perumal_Kovil1.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/d/df/Annan_Perumal_Kovil1.jpg
+  licence: CC BY-SA 4.0
+  author / credit: Ssriram mt (Wikimedia Commons)
+
+file: acharya-utsavar-small.jpg
+  shows: Small photo of the utsavar.
+  source page: http://acharya.org/dd/v/thiru-veLLakkuLam.html
+  image URL: http://acharya.org/iweb/dd108/thiruvellakkulam_s.jpg
+  licence: No licence stated (acharya.org). Internal look-only reference.
+  author / credit: acharya.org divya desam page

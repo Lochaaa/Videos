@@ -1,0 +1,9 @@
+TASK: CORRECTION EDIT of image 1, an ink-and-watercolour turnaround sheet of one saint (front, three-quarter, side and back views).
+
+CHANGE ONLY HIS BUILD, in all four views. His character description says: "a sturdy, broad-shouldered Tamil Vaishnava poet-saint with a strong, stocky but fit build: solid chest, strong arms, firm flat stomach, not fat." In image 1 he has become soft and slightly fat, with a rounded belly. Repaint his body so it matches that description: broad shoulders, a solid chest, strong arms, a FIRM, FLAT stomach and a trim waist, a fit, sturdy working ascetic. Draw it simply in the ink-and-watercolour style with one shadow shape per form, WITHOUT bodybuilder definition (no separated deltoids, bulging biceps, sculpted pectorals, six-pack, ridged back muscles or veins). Image 2 shows the same man painted earlier: match its broad, solid proportions but keep the muscle drawing simpler and softer than image 2.
+
+KEEP EXACTLY EVERYTHING ELSE from image 1: the layout and spacing of the four views, his height and stance, his level head, open eyes and warm faint smile, his face, beard, hair and hair knot, the yellow upper cloth with its maroon border, the white dhoti with its red border, both malas, the ink-and-watercolour technique and paper, and every white clay tiruman mark in its place and shape (squared-U forehead namam with stem and red line; three SOLID short neck rectangles, the side ones tilted inward; broad chest patch; arm patches on the OUTER side of each upper arm from the top of the arm; three long narrow flat-bottomed U marks below the navel; back-of-neck and lower-back patches; each body mark with a thin red line starting a little above its bottom edge and running just past its top).
+
+Image 3 is a TIRUMAN DIAGRAM: copy only the marks.
+
+AVOID: a rounded or soft belly, fat, a bodybuilder physique, sculpted muscles, changing his face, head angle or costume, any text or labels.

@@ -1,0 +1,5 @@
+{"approved": "director 2026-11-18: 'Keyframes are reviewed. Good. The model, I leave it to you.' (quote 76.5 on 2.0 / 96.5 with the reactions on 2.5)", "credits": 96.5,
+ "jobs": {"S08-060": {"model": "seedance_2_0", "dur": 5, "media": "49b04f3d-daba-4618-982a-f87e229346b2", "job": "15987082-d993-4986-9943-9b4bb1a51804", "prompt": "prompts/S08-060-motion-v2.md"},
+          "S08-090": {"model": "seedance_2_0", "dur": 4, "media": "de41f910-fe77-44ca-ad59-afb0070386c6", "job": "8720484f-ab68-4551-8ac9-afbef1fc0fb7", "prompt": "prompts/S08-090-motion-v3.md"},
+          "S08-075": {"model": "seedance_2_5 omni_reference", "dur": 4, "media": "b997b302-2da8-4dfd-8414-eff9ec16a0eb", "job": "4a78461c-2466-4f23-861a-b6e96867ff2e", "prompt": "prompts/S08-075-motion-v1.md"},
+          "S08-115": {"model": "seedance_2_5 omni_reference", "dur": 4, "media": "715e5453-93eb-4180-9ce1-07f833fb4576", "job": "f3bf8db1-d330-4a3f-8ccd-e891d07cbac1", "prompt": "prompts/S08-115-motion-v1.md"}}}

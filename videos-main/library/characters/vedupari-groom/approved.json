@@ -1,0 +1,20 @@
+{
+ "character": "vedupari-groom",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1a (variant a, fully human)",
+ "approved_by": "director, review app events 20261122-143030-6fa3 and 20261122-143030-8923 (\"a\" on card q-20261121-220222-052)",
+ "identity_refs": {
+  "c": [
+   "explorations/vedupari-groom-explore-v1a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/vedupari-groom-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/vedupari-groom-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-a70f (\"Looks good\" on card q-20261122-151051-104, covering groom and wedding party)"
+}

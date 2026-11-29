@@ -1,0 +1,93 @@
+{
+ "key": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/key-v1.png",
+ "box_file": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/_footfix/box.txt",
+ "edit": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/_footfix/crop-edit-v2.png",
+ "out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/key-v1c.png",
+ "mask_out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/_footfix/paste-mask-v2.png",
+ "polys": [
+  [
+   [
+    30,
+    142
+   ],
+   [
+    60,
+    132
+   ],
+   [
+    120,
+    113
+   ],
+   [
+    180,
+    93
+   ],
+   [
+    228,
+    79
+   ],
+   [
+    252,
+    78
+   ],
+   [
+    300,
+    118
+   ],
+   [
+    340,
+    146
+   ],
+   [
+    390,
+    170
+   ],
+   [
+    440,
+    200
+   ],
+   [
+    470,
+    230
+   ],
+   [
+    478,
+    272
+   ],
+   [
+    462,
+    302
+   ],
+   [
+    420,
+    310
+   ],
+   [
+    300,
+    310
+   ],
+   [
+    200,
+    304
+   ],
+   [
+    120,
+    296
+   ],
+   [
+    40,
+    286
+   ],
+   [
+    28,
+    250
+   ],
+   [
+    28,
+    190
+   ]
+  ]
+ ],
+ "feather": 5,
+ "border": 12
+}

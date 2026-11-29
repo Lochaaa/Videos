@@ -1,0 +1,2389 @@
+[
+ {
+  "id": "N01-001",
+  "sec": 1,
+  "text": "తిరుమంగై ఆళ్వార్ దివ్య చరిత్ర.",
+  "start": 0.0,
+  "end": 2.5,
+  "pasuram_before": [],
+  "gap_before": 0.0
+ },
+ {
+  "id": "N01-002",
+  "sec": 1,
+  "text": "పన్నెండు మంది ఆళ్వార్లలో చిట్టచివరివారు, తిరుమంగై ఆళ్వార్.",
+  "start": 3.71,
+  "end": 7.72,
+  "pasuram_before": [],
+  "gap_before": 1.21
+ },
+ {
+  "id": "N01-003",
+  "sec": 1,
+  "text": "వీరిని పరకాలుడు అని, కలియన్ అని, కలిధ్వంసి అని కూడా పిలుస్తారు.",
+  "start": 8.5,
+  "end": 13.66,
+  "pasuram_before": [],
+  "gap_before": 0.78
+ },
+ {
+  "id": "N01-004",
+  "sec": 1,
+  "text": "అంతటి మహాపురుషుని చరిత్రను, మొదటి నుంచి తెలుసుకుందాం.",
+  "start": 14.86,
+  "end": 18.28,
+  "pasuram_before": [],
+  "gap_before": 1.2
+ },
+ {
+  "id": "N01-005",
+  "sec": 1,
+  "text": "కార్తీక మాసంలో, కృత్తికా నక్షత్రాన, వీరు అవతరించారు.",
+  "start": 19.49,
+  "end": 23.498,
+  "pasuram_before": [],
+  "gap_before": 1.21,
+  "fix": "2026-11-24 pronunciation: కార్తీక (whole word; the director's second recording) replaced by the director's recording pronunciation/incoming/Karthika Part 02 SnipSound.mp3 (v1 19.462-19.984, 0.522 s -> 0.495 s; narration-v3 19.487-19.982); 2026-11-24 gap restored (before): +25 ms of v1's own pause/closure audio so the gap is as long as in v1; start 19.50 -> 19.490 (speech onset of the new recording in narration v3); 2026-11-24: narration-v2 used kartika.mp3 (కార్తి- only); v3 uses the director's second recording 'Karthika Part 02 SnipSound.mp3' for the whole word"
+ },
+ {
+  "id": "N01-006",
+  "sec": 1,
+  "text": "తిరువాలి తిరునగరి దివ్యదేశానికి దగ్గరలో ఉన్న, తిరుక్కురైయలూరు అనే ఊరు, వీరి అవతార స్థలం.",
+  "start": 24.298,
+  "end": 31.088,
+  "pasuram_before": [],
+  "gap_before": 0.8
+ },
+ {
+  "id": "N01-007",
+  "sec": 1,
+  "text": "ఒక సాధారణ కుటుంబంలో, నల్లని మేని ఛాయతో, ఒక బిడ్డ పుట్టాడు.",
+  "start": 32.278,
+  "end": 36.978,
+  "pasuram_before": [],
+  "gap_before": 1.19
+ },
+ {
+  "id": "N01-008",
+  "sec": 1,
+  "text": "నల్లగా ఉన్నాడని, ఆ బిడ్డకు నీలుడు అని పేరు పెట్టారు.",
+  "start": 37.818,
+  "end": 41.768,
+  "pasuram_before": [],
+  "gap_before": 0.84
+ },
+ {
+  "id": "N01-009",
+  "sec": 1,
+  "text": "నీల అంటే నల్లని అని అర్థం.",
+  "start": 42.878,
+  "end": 45.428,
+  "pasuram_before": [],
+  "gap_before": 1.11
+ },
+ {
+  "id": "N01-010",
+  "sec": 1,
+  "text": "అలా వీరికి నీలవర్ణుడు అనే పేరు కూడా వచ్చింది.",
+  "start": 46.218,
+  "end": 49.678,
+  "pasuram_before": [],
+  "gap_before": 0.79
+ },
+ {
+  "id": "N01-011",
+  "sec": 1,
+  "text": "నీలుడు పెరిగి పెద్దవాడయ్యాడు.",
+  "start": 50.718,
+  "end": 52.508,
+  "pasuram_before": [],
+  "gap_before": 1.04
+ },
+ {
+  "id": "N01-012",
+  "sec": 1,
+  "text": "చాలా అందంగా, బలంగా ఉండేవాడు.",
+  "start": 53.078,
+  "end": 55.358,
+  "pasuram_before": [],
+  "gap_before": 0.57
+ },
+ {
+  "id": "N01-013",
+  "sec": 1,
+  "text": "యుద్ధ విద్యల్లో ఆరితేరాడు.",
+  "start": 56.178,
+  "end": 57.998,
+  "pasuram_before": [],
+  "gap_before": 0.82
+ },
+ {
+  "id": "N01-014",
+  "sec": 1,
+  "text": "అతని పరాక్రమానికి ఎదురు నిలిచేవారు ఎవరూ లేరు.",
+  "start": 58.538,
+  "end": 61.668,
+  "pasuram_before": [],
+  "gap_before": 0.54
+ },
+ {
+  "id": "N01-015",
+  "sec": 1,
+  "text": "ఆ పరాక్రమాన్ని చూసి, చోళ రాజు ఎంతో మెచ్చుకున్నాడు.",
+  "start": 62.878,
+  "end": 66.338,
+  "pasuram_before": [],
+  "gap_before": 1.21
+ },
+ {
+  "id": "N01-016",
+  "sec": 1,
+  "text": "తిరుమంగై అనే ప్రాంతాన్ని అతనికి అప్పగించి, దానికి అధిపతిని చేశాడు.",
+  "start": 67.158,
+  "end": 72.268,
+  "pasuram_before": [],
+  "gap_before": 0.82
+ },
+ {
+  "id": "N01-017",
+  "sec": 1,
+  "text": "అందుకే వీరికి, తిరుమంగై మన్నన్ అనే పేరు వచ్చింది.",
+  "start": 73.008,
+  "end": 76.898,
+  "pasuram_before": [],
+  "gap_before": 0.74
+ },
+ {
+  "id": "N01-018",
+  "sec": 1,
+  "text": "అంటే, తిరుమంగై రాజు.",
+  "start": 77.318,
+  "end": 79.118,
+  "pasuram_before": [],
+  "gap_before": 0.42
+ },
+ {
+  "id": "N01-019",
+  "sec": 1,
+  "text": "పదవి ఉంది.",
+  "start": 80.408,
+  "end": 81.178,
+  "pasuram_before": [],
+  "gap_before": 1.29
+ },
+ {
+  "id": "N01-020",
+  "sec": 1,
+  "text": "సంపద ఉంది.",
+  "start": 81.468,
+  "end": 82.318,
+  "pasuram_before": [],
+  "gap_before": 0.29
+ },
+ {
+  "id": "N01-021",
+  "sec": 1,
+  "text": "వైభవం ఉంది.",
+  "start": 82.658,
+  "end": 83.528,
+  "pasuram_before": [],
+  "gap_before": 0.34
+ },
+ {
+  "id": "N01-022",
+  "sec": 1,
+  "text": "కానీ భగవంతుని పట్ల భక్తి మాత్రం, కొంచెం కూడా లేదు.",
+  "start": 84.298,
+  "end": 88.228,
+  "pasuram_before": [],
+  "gap_before": 0.77
+ },
+ {
+  "id": "N01-023",
+  "sec": 1,
+  "text": "లోక విషయాలలోనే మునిగి ఉండేవాడు.",
+  "start": 89.118,
+  "end": 91.078,
+  "pasuram_before": [],
+  "gap_before": 0.89
+ },
+ {
+  "id": "N01-024",
+  "sec": 1,
+  "text": "అయితే, ఈ నీలుడిని సరైన మార్గంలోకి తీసుకురావాలని, భగవంతుడు ముందే సంకల్పించాడు.",
+  "start": 92.528,
+  "end": 98.298,
+  "pasuram_before": [],
+  "gap_before": 1.45
+ },
+ {
+  "id": "N01-025",
+  "sec": 1,
+  "text": "ఆ సంకల్పం నెరవేరడానికి, ఒక దివ్య కన్య అతని జీవితంలోకి రాబోతోంది.",
+  "start": 99.098,
+  "end": 104.078,
+  "pasuram_before": [],
+  "gap_before": 0.8
+ },
+ {
+  "id": "N01-026",
+  "sec": 1,
+  "text": "ఆమే, కుముదవల్లి నాచియార్.",
+  "start": 105.298,
+  "end": 107.695,
+  "pasuram_before": [],
+  "gap_before": 1.22,
+  "fix": "2026-11-24 pronunciation: కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్) replaced by the director's recording pronunciation/incoming/nacchiar.mp3 (v1 106.232-107.621, 1.389 s -> 1.530 s; narration-v3 106.230-107.760); end 107.58 -> 107.695 (voice end of the new recording in v3 107.695; v1 107.580)"
+ },
+ {
+  "id": "N02-001",
+  "sec": 2,
+  "text": "తిరునాంగూరు దివ్యదేశాలలో, తిరువెళ్ళక్కుళం అనే దివ్యదేశం ఉంది.",
+  "start": 109.938,
+  "end": 114.008,
+  "pasuram_before": [],
+  "gap_before": 2.243
+ },
+ {
+  "id": "N02-002",
+  "sec": 2,
+  "text": "దీనినే అణ్ణన్ కోయిల్ అని కూడా అంటారు.",
+  "start": 114.568,
+  "end": 117.028,
+  "pasuram_before": [],
+  "gap_before": 0.56
+ },
+ {
+  "id": "N02-003",
+  "sec": 2,
+  "text": "అక్కడ శ్వేత పుష్కరిణి అనే అందమైన కోనేరు ఉంది.",
+  "start": 117.818,
+  "end": 121.578,
+  "pasuram_before": [],
+  "gap_before": 0.79
+ },
+ {
+  "id": "N02-004",
+  "sec": 2,
+  "text": "ఒకనాడు కొందరు అప్సరసలు, ఆ కోనేటిలో జలక్రీడలు ఆడడానికి వచ్చారు.",
+  "start": 122.818,
+  "end": 127.968,
+  "pasuram_before": [],
+  "gap_before": 1.24
+ },
+ {
+  "id": "N02-005",
+  "sec": 2,
+  "text": "వారిలో ఒక అప్సరస, పువ్వులు కోయడానికి కొంచెం దూరం వెళ్ళింది.",
+  "start": 128.838,
+  "end": 133.295,
+  "pasuram_before": [],
+  "gap_before": 0.87,
+  "fix": "2026-11-24 pronunciation: అప్సరస replaced by the director's recording pronunciation/incoming/Apsarasa-2-10.mp3 (v1 129.464-130.245, 0.781 s -> 0.878 s; narration-v3 129.603-130.481)"
+ },
+ {
+  "id": "N02-006",
+  "sec": 2,
+  "text": "ఆమె తిరిగి వచ్చేసరికి, సఖులందరూ ఆమెను వదిలి వెళ్ళిపోయారు.",
+  "start": 134.655,
+  "end": 138.605,
+  "pasuram_before": [],
+  "gap_before": 1.36
+ },
+ {
+  "id": "N02-007",
+  "sec": 2,
+  "text": "ఆమె దివ్య రూపం పోయి, మనుష్య రూపం వచ్చింది.",
+  "start": 139.875,
+  "end": 142.615,
+  "pasuram_before": [],
+  "gap_before": 1.27
+ },
+ {
+  "id": "N02-008",
+  "sec": 2,
+  "text": "చేతిలో ఒక కుముద పుష్పంతో, అక్కడే నిలబడి ఏడుస్తోంది.",
+  "start": 143.385,
+  "end": 147.397,
+  "pasuram_before": [],
+  "gap_before": 0.77,
+  "fix": "2026-11-24 pronunciation: కుముద పుష్పం (v1's own -తో kept) replaced by the director's recording pronunciation/incoming/kumuda pushpam.mp3 (v1 144.041-144.789, 0.748 s -> 0.849 s; narration-v3 144.297-145.146); 2026-11-24 gap restored (before): +20 ms of v1's own pause/closure audio so the gap is as long as in v1"
+ },
+ {
+  "id": "N02-009",
+  "sec": 2,
+  "text": "అటుగా వచ్చిన ఒక వైద్యుడు, ఆమెను చూసి, ఏమైందమ్మా అని అడిగాడు.",
+  "start": 148.867,
+  "end": 153.437,
+  "pasuram_before": [],
+  "gap_before": 1.47
+ },
+ {
+  "id": "N02-010",
+  "sec": 2,
+  "text": "ఆమె తన కథ చెప్పింది.",
+  "start": 154.487,
+  "end": 155.967,
+  "pasuram_before": [],
+  "gap_before": 1.05
+ },
+ {
+  "id": "N02-011",
+  "sec": 2,
+  "text": "ఒకప్పుడు హిమాలయాలలో, భగవంతుని అవతారమైన కపిల మహర్షి, శిష్యులకు ఉపదేశం చేస్తున్నారు.",
+  "start": 157.417,
+  "end": 163.867,
+  "pasuram_before": [],
+  "gap_before": 1.45
+ },
+ {
+  "id": "N02-012",
+  "sec": 2,
+  "text": "ఆ శిష్యులలో ఒకరి రూపాన్ని చూసి, నేను నవ్వాను.",
+  "start": 165.207,
+  "end": 168.577,
+  "pasuram_before": [],
+  "gap_before": 1.34,
+  "fix": "start 164.23 -> 164.85 (measured speech onset, +0.62s) [times in this note are v1/v3 recording times; v5 = +0.357 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N02-013",
+  "sec": 2,
+  "text": "కపిల మహర్షి కోపించి, నువ్వు మనుష్య జన్మ ఎత్తుతావు, అని శపించారు.",
+  "start": 169.657,
+  "end": 174.197,
+  "pasuram_before": [],
+  "gap_before": 1.08
+ },
+ {
+  "id": "N02-014",
+  "sec": 2,
+  "text": "నేను వారి పాదాలపై పడి, దయ చూపమని వేడుకున్నాను.",
+  "start": 175.457,
+  "end": 178.977,
+  "pasuram_before": [],
+  "gap_before": 1.26
+ },
+ {
+  "id": "N02-015",
+  "sec": 2,
+  "text": "అప్పుడు వారు శాపాన్ని ఇలా మార్చారు.",
+  "start": 180.237,
+  "end": 182.707,
+  "pasuram_before": [],
+  "gap_before": 1.26
+ },
+ {
+  "id": "N02-016",
+  "sec": 2,
+  "text": "భగవంతుని శార్ఙ్గ ధనుస్సు అంశతో, ఒక మహాపురుషుడు భూమిపై అవతరిస్తాడు.",
+  "start": 183.537,
+  "end": 188.567,
+  "pasuram_before": [],
+  "gap_before": 0.83
+ },
+ {
+  "id": "N02-017",
+  "sec": 2,
+  "text": "అతనిని సరైన మార్గంలోకి తీసుకువచ్చేది, నువ్వే.",
+  "start": 189.737,
+  "end": 193.097,
+  "pasuram_before": [],
+  "gap_before": 1.17
+ },
+ {
+  "id": "N02-018",
+  "sec": 2,
+  "text": "పిల్లలు లేని ఆ వైద్యుడు, ఆమెను ఇంటికి తీసుకువెళ్ళి, భార్యకు అప్పగించాడు.",
+  "start": 193.887,
+  "end": 198.457,
+  "pasuram_before": [],
+  "gap_before": 0.79
+ },
+ {
+  "id": "N02-019",
+  "sec": 2,
+  "text": "కుముద పుష్పంతో దొరికింది కాబట్టి, ఆమెకు కుముదవల్లి అని పేరు పెట్టారు.",
+  "start": 199.82,
+  "end": 205.43,
+  "pasuram_before": [],
+  "gap_before": 1.363,
+  "fix": "2026-11-24 pronunciation: కుముద పుష్పం (v1's own -తో kept) replaced by the director's recording pronunciation/incoming/kumuda pushpam.mp3 (v1 199.429-200.400, 0.971 s -> 0.948 s; narration-v3 199.802-200.750); 2026-11-24 gap restored (inside కుముద|పుష్పం): +90 ms of v1's own pause/closure audio so the gap is as long as in v1; 2026-11-24 gap restored (before): +17 ms of v1's own pause/closure audio so the gap is as long as in v1; start 199.45 -> 199.820 (speech onset of the new recording in narration v3)"
+ },
+ {
+  "id": "N02-020",
+  "sec": 2,
+  "text": "ఆ దంపతులు, ఆమెను కన్న బిడ్డలా పెంచారు.",
+  "start": 206.09,
+  "end": 208.93,
+  "pasuram_before": [],
+  "gap_before": 0.66
+ },
+ {
+  "id": "N02-021",
+  "sec": 2,
+  "text": "ఆమె పెరిగి పెద్దదయింది.",
+  "start": 210.2,
+  "end": 211.81,
+  "pasuram_before": [],
+  "gap_before": 1.27
+ },
+ {
+  "id": "N02-022",
+  "sec": 2,
+  "text": "ఆమె అందం గురించి, ఊరంతా చెప్పుకోసాగారు.",
+  "start": 212.48,
+  "end": 215.27,
+  "pasuram_before": [],
+  "gap_before": 0.67
+ },
+ {
+  "id": "N02-023",
+  "sec": 2,
+  "text": "ఆ మాట, నీలుని చెవిన కూడా పడింది.",
+  "start": 216.64,
+  "end": 219.21,
+  "pasuram_before": [],
+  "gap_before": 1.37
+ },
+ {
+  "id": "N02-024",
+  "sec": 2,
+  "text": "ఆమెను చూడాలని, నీలుడు ఆ వైద్యుని ఇంటికి వెళ్ళాడు.",
+  "start": 220.44,
+  "end": 223.91,
+  "pasuram_before": [],
+  "gap_before": 1.23
+ },
+ {
+  "id": "N02-025",
+  "sec": 2,
+  "text": "ఆ ప్రాంతానికే అధిపతి వచ్చాడని, వైద్యుడు ఎంతో మర్యాదగా లోపలికి ఆహ్వానించాడు.",
+  "start": 225.29,
+  "end": 230.98,
+  "pasuram_before": [],
+  "gap_before": 1.38
+ },
+ {
+  "id": "N02-026",
+  "sec": 2,
+  "text": "వైద్యుడు మాట్లాడుతూనే ఉన్నాడు.",
+  "start": 232.29,
+  "end": 234.01,
+  "pasuram_before": [],
+  "gap_before": 1.31
+ },
+ {
+  "id": "N02-027",
+  "sec": 2,
+  "text": "కానీ నీలుని కళ్ళు మాత్రం, ఆమె కోసమే వెతుకుతున్నాయి.",
+  "start": 234.5,
+  "end": 238.22,
+  "pasuram_before": [],
+  "gap_before": 0.49
+ },
+ {
+  "id": "N02-028",
+  "sec": 2,
+  "text": "ఒక్కసారి ఆమెను చూశాడు.",
+  "start": 239.53,
+  "end": 241.08,
+  "pasuram_before": [],
+  "gap_before": 1.31
+ },
+ {
+  "id": "N02-029",
+  "sec": 2,
+  "text": "వెంటనే మనసు పారేసుకున్నాడు.",
+  "start": 241.74,
+  "end": 243.34,
+  "pasuram_before": [],
+  "gap_before": 0.66
+ },
+ {
+  "id": "N02-030",
+  "sec": 2,
+  "text": "పెళ్ళంటూ చేసుకుంటే, ఈమెనే చేసుకుంటాను, అని నిశ్చయించుకున్నాడు.",
+  "start": 244.72,
+  "end": 248.73,
+  "pasuram_before": [],
+  "gap_before": 1.38
+ },
+ {
+  "id": "N02-031",
+  "sec": 2,
+  "text": "మాటల మధ్యలో వైద్యుడు అన్నాడు.",
+  "start": 249.54,
+  "end": 251.38,
+  "pasuram_before": [],
+  "gap_before": 0.81
+ },
+ {
+  "id": "N02-032",
+  "sec": 2,
+  "text": "నాకు దొరికిన ఈ అమ్మాయికి, పెళ్ళి చేయాలి.",
+  "start": 252.08,
+  "end": 254.43,
+  "pasuram_before": [],
+  "gap_before": 0.7
+ },
+ {
+  "id": "N02-033",
+  "sec": 2,
+  "text": "వెంటనే నీలుడు అన్నాడు.",
+  "start": 255.49,
+  "end": 256.92,
+  "pasuram_before": [],
+  "gap_before": 1.06
+ },
+ {
+  "id": "N02-034",
+  "sec": 2,
+  "text": "నేను పెళ్ళి చేసుకుంటాను.",
+  "start": 257.58,
+  "end": 258.7,
+  "pasuram_before": [],
+  "gap_before": 0.66
+ },
+ {
+  "id": "N02-035",
+  "sec": 2,
+  "text": "వైద్యుడు అన్నాడు.",
+  "start": 260.0,
+  "end": 260.92,
+  "pasuram_before": [],
+  "gap_before": 1.3
+ },
+ {
+  "id": "N02-036",
+  "sec": 2,
+  "text": "మీకు ఇవ్వడానికి నాకు సంతోషమే.",
+  "start": 261.64,
+  "end": 263.42,
+  "pasuram_before": [],
+  "gap_before": 0.72
+ },
+ {
+  "id": "N02-037",
+  "sec": 2,
+  "text": "కానీ, అమ్మాయిని కూడా అడగాలి కదా.",
+  "start": 263.88,
+  "end": 265.89,
+  "pasuram_before": [],
+  "gap_before": 0.46
+ },
+ {
+  "id": "N02-038",
+  "sec": 2,
+  "text": "కుముదవల్లి నాచియార్ అన్నారు.",
+  "start": 267.27,
+  "end": 269.054,
+  "pasuram_before": [],
+  "gap_before": 1.38,
+  "fix": "2026-11-24 pronunciation: కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్) replaced by the director's recording pronunciation/incoming/nacchiar.mp3 (v1 266.892-268.179, 1.287 s -> 1.348 s; narration-v3 267.255-268.603); 2026-11-24 gap restored (before): +13 ms of v1's own pause/closure audio so the gap is as long as in v1; start 266.92 -> 267.270 (speech onset of the new recording in narration v3)"
+ },
+ {
+  "id": "N02-039",
+  "sec": 2,
+  "text": "నేను పెళ్ళి చేసుకుంటాను.",
+  "start": 269.594,
+  "end": 270.644,
+  "pasuram_before": [],
+  "gap_before": 0.54
+ },
+ {
+  "id": "N02-040",
+  "sec": 2,
+  "text": "కానీ, నాకు రెండు షరతులు ఉన్నాయి.",
+  "start": 271.184,
+  "end": 273.204,
+  "pasuram_before": [],
+  "gap_before": 0.54,
+  "fix": "start 270.67 -> 270.76 (measured speech onset, +0.09s) [times in this note are v1/v3 recording times; v5 = +0.424 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N03-001",
+  "sec": 3,
+  "text": "మొదటి షరతు.",
+  "start": 275.314,
+  "end": 276.164,
+  "pasuram_before": [],
+  "gap_before": 2.11
+ },
+ {
+  "id": "N03-002",
+  "sec": 3,
+  "text": "మీరు పంచ సంస్కారాలు పొంది, శ్రీవైష్ణవులు కావాలి.",
+  "start": 276.854,
+  "end": 280.114,
+  "pasuram_before": [],
+  "gap_before": 0.69,
+  "fix": "2026-11-24: the narration-v2 pronunciation splice (పంచ సంస్కారాలు పొంది, pancha sam.mp3) reverted by the director; v1's own audio"
+ },
+ {
+  "id": "N03-003",
+  "sec": 3,
+  "text": "రెండవ షరతు.",
+  "start": 280.874,
+  "end": 281.724,
+  "pasuram_before": [],
+  "gap_before": 0.76
+ },
+ {
+  "id": "N03-004",
+  "sec": 3,
+  "text": "ఒక సంవత్సరం పాటు, ప్రతిరోజూ వెయ్యి మంది శ్రీవైష్ణవులకు, తదీయారాధన చేయాలి.",
+  "start": 282.574,
+  "end": 288.364,
+  "pasuram_before": [],
+  "gap_before": 0.85
+ },
+ {
+  "id": "N03-005",
+  "sec": 3,
+  "text": "తదీయులు అంటే, భగవంతునికి చెందినవారు.",
+  "start": 289.574,
+  "end": 292.514,
+  "pasuram_before": [],
+  "gap_before": 1.21
+ },
+ {
+  "id": "N03-006",
+  "sec": 3,
+  "text": "అంటే భక్తులు.",
+  "start": 293.034,
+  "end": 294.004,
+  "pasuram_before": [],
+  "gap_before": 0.52
+ },
+ {
+  "id": "N03-007",
+  "sec": 3,
+  "text": "వారికి భగవత్ ప్రసాదాన్ని భోజనంగా పెట్టి సేవించడమే, తదీయారాధన.",
+  "start": 295.204,
+  "end": 300.114,
+  "pasuram_before": [],
+  "gap_before": 1.2
+ },
+ {
+  "id": "N03-008",
+  "sec": 3,
+  "text": "నీలుడు దేనికీ వెనుకాడలేదు.",
+  "start": 301.324,
+  "end": 303.104,
+  "pasuram_before": [],
+  "gap_before": 1.21
+ },
+ {
+  "id": "N03-009",
+  "sec": 3,
+  "text": "ఆమె కోసం, ఏ షరతుకైనా సిద్ధమే.",
+  "start": 303.774,
+  "end": 306.074,
+  "pasuram_before": [],
+  "gap_before": 0.67
+ },
+ {
+  "id": "N03-010",
+  "sec": 3,
+  "text": "వెంటనే, తిరునరైయూర్ దివ్యదేశానికి వెళ్ళాడు.",
+  "start": 307.434,
+  "end": 310.254,
+  "pasuram_before": [],
+  "gap_before": 1.36
+ },
+ {
+  "id": "N03-011",
+  "sec": 3,
+  "text": "దీనినే నాచియార్ కోయిల్ అంటారు.",
+  "start": 310.894,
+  "end": 313.504,
+  "pasuram_before": [],
+  "gap_before": 0.64
+ },
+ {
+  "id": "N03-012",
+  "sec": 3,
+  "text": "అక్కడ అమ్మవారికే ప్రాధాన్యం.",
+  "start": 314.304,
+  "end": 316.234,
+  "pasuram_before": [],
+  "gap_before": 0.8
+ },
+ {
+  "id": "N03-013",
+  "sec": 3,
+  "text": "అక్కడి భగవంతుడైన తిరునరైయూర్ నంబియే, స్వయంగా నీలునికి సమాశ్రయణం చేశాడని, పెద్దలు చెబుతారు.",
+  "start": 317.464,
+  "end": 324.374,
+  "pasuram_before": [],
+  "gap_before": 1.23
+ },
+ {
+  "id": "N03-014",
+  "sec": 3,
+  "text": "అందుకే ఈనాటికీ, అక్కడ స్వామి శంఖ చక్రాలను, సమాశ్రయణం చేసే విధంగా ధరించి దర్శనమిస్తాడు.",
+  "start": 325.164,
+  "end": 332.284,
+  "pasuram_before": [],
+  "gap_before": 0.79
+ },
+ {
+  "id": "N03-015",
+  "sec": 3,
+  "text": "తిరిగి వచ్చి, తదీయారాధన చేస్తానని, నీలుడు ప్రతిజ్ఞ చేశాడు.",
+  "start": 333.684,
+  "end": 338.124,
+  "pasuram_before": [],
+  "gap_before": 1.4
+ },
+ {
+  "id": "N03-016",
+  "sec": 3,
+  "text": "కుముదవల్లి నాచియార్ అంగీకరించారు.",
+  "start": 339.33,
+  "end": 341.67,
+  "pasuram_before": [],
+  "gap_before": 1.206,
+  "fix": "2026-11-24 pronunciation: కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్) replaced by the director's recording pronunciation/incoming/nacchiar.mp3 (v1 338.889-340.148, 1.259 s -> 1.525 s; narration-v3 339.313-340.838); start 338.91 -> 339.330 (speech onset of the new recording in narration v3)"
+ },
+ {
+  "id": "N03-017",
+  "sec": 3,
+  "text": "వైద్యుడు ఎంతో వైభవంగా, వారి కళ్యాణం జరిపించాడు.",
+  "start": 342.47,
+  "end": 346.05,
+  "pasuram_before": [],
+  "gap_before": 0.8
+ },
+ {
+  "id": "N03-018",
+  "sec": 3,
+  "text": "మంగై మడం అనే చోట, సత్రం ఏర్పాటు చేసి, ప్రతిరోజూ వెయ్యి మంది భక్తులకు తదీయారాధన ప్రారంభించారు.",
+  "start": 347.54,
+  "end": 355.13,
+  "pasuram_before": [],
+  "gap_before": 1.49
+ },
+ {
+  "id": "N04-001",
+  "sec": 4,
+  "text": "ప్రతిరోజూ వెయ్యి మందికి భోజనం.",
+  "start": 357.17,
+  "end": 359.28,
+  "pasuram_before": [],
+  "gap_before": 2.04
+ },
+ {
+  "id": "N04-002",
+  "sec": 4,
+  "text": "ఎంత పెద్ద సంపదైనా, ఎన్నాళ్ళు నిలుస్తుంది.",
+  "start": 359.83,
+  "end": 362.56,
+  "pasuram_before": [],
+  "gap_before": 0.55,
+  "fix": "start 359.01 -> 359.14 (measured speech onset, +0.13s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N04-003",
+  "sec": 4,
+  "text": "కొద్ది కాలంలోనే, నీలుని సంపదంతా కరిగిపోయింది.",
+  "start": 363.36,
+  "end": 366.57,
+  "pasuram_before": [],
+  "gap_before": 0.8
+ },
+ {
+  "id": "N04-004",
+  "sec": 4,
+  "text": "చోళ రాజుకు కట్టవలసిన పన్ను డబ్బును కూడా, తదీయారాధనకే వాడారు.",
+  "start": 367.96,
+  "end": 372.14,
+  "pasuram_before": [],
+  "gap_before": 1.39,
+  "fix": "start 366.64 -> 367.27 (measured speech onset, +0.63s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N04-005",
+  "sec": 4,
+  "text": "కానీ తదీయారాధన మాత్రం, ఒక్క రోజు కూడా ఆపలేదు.",
+  "start": 373.26,
+  "end": 376.92,
+  "pasuram_before": [],
+  "gap_before": 1.12
+ },
+ {
+  "id": "N04-006",
+  "sec": 4,
+  "text": "పన్ను రాలేదని, చోళ రాజు తన మనుషులను పంపాడు.",
+  "start": 378.39,
+  "end": 381.51,
+  "pasuram_before": [],
+  "gap_before": 1.47
+ },
+ {
+  "id": "N04-007",
+  "sec": 4,
+  "text": "రేపు రండి, సాయంత్రం రండి, అంటూ నీలుడు వారిని తిప్పి పంపాడు.",
+  "start": 382.7,
+  "end": 387.54,
+  "pasuram_before": [],
+  "gap_before": 1.19
+ },
+ {
+  "id": "N04-008",
+  "sec": 4,
+  "text": "మాటా మాటా పెరిగింది.",
+  "start": 388.39,
+  "end": 389.72,
+  "pasuram_before": [],
+  "gap_before": 0.85
+ },
+ {
+  "id": "N04-009",
+  "sec": 4,
+  "text": "రాజు తన సేనాధిపతిని, సైన్యంతో పంపాడు.",
+  "start": 390.99,
+  "end": 394.02,
+  "pasuram_before": [],
+  "gap_before": 1.27
+ },
+ {
+  "id": "N04-010",
+  "sec": 4,
+  "text": "తన చిన్న సైన్యంతోనే, నీలుడు ఆ పెద్ద సైన్యాన్ని తరిమికొట్టాడు.",
+  "start": 395.34,
+  "end": 399.82,
+  "pasuram_before": [],
+  "gap_before": 1.32
+ },
+ {
+  "id": "N04-011",
+  "sec": 4,
+  "text": "అప్పుడు చోళ రాజే, తన సైన్యమంతటితో స్వయంగా వచ్చాడు.",
+  "start": 401.17,
+  "end": 404.84,
+  "pasuram_before": [],
+  "gap_before": 1.35
+ },
+ {
+  "id": "N04-012",
+  "sec": 4,
+  "text": "యుద్ధం భీకరంగా సాగింది.",
+  "start": 405.99,
+  "end": 407.76,
+  "pasuram_before": [],
+  "gap_before": 1.15
+ },
+ {
+  "id": "N04-013",
+  "sec": 4,
+  "text": "నీలుని పరాక్రమానికి, ఎవరూ ఎదురు నిలవలేకపోయారు.",
+  "start": 408.3,
+  "end": 411.51,
+  "pasuram_before": [],
+  "gap_before": 0.54
+ },
+ {
+  "id": "N04-014",
+  "sec": 4,
+  "text": "రాజు యుద్ధం ఆపి, సంధికి పిలిచాడు.",
+  "start": 412.82,
+  "end": 415.41,
+  "pasuram_before": [],
+  "gap_before": 1.31
+ },
+ {
+  "id": "N04-015",
+  "sec": 4,
+  "text": "ఇంతవరకు జరిగినదంతా క్షమిస్తాను.",
+  "start": 416.29,
+  "end": 418.28,
+  "pasuram_before": [],
+  "gap_before": 0.88
+ },
+ {
+  "id": "N04-016",
+  "sec": 4,
+  "text": "నా పన్ను మాత్రం కట్టండి, అన్నాడు.",
+  "start": 418.83,
+  "end": 420.89,
+  "pasuram_before": [],
+  "gap_before": 0.55
+ },
+ {
+  "id": "N04-017",
+  "sec": 4,
+  "text": "నీలుడు అంగీకరించాడు.",
+  "start": 422.15,
+  "end": 423.61,
+  "pasuram_before": [],
+  "gap_before": 1.26
+ },
+ {
+  "id": "N04-018",
+  "sec": 4,
+  "text": "కానీ రాజు మంత్రులు, ఉపాయంతో అతనిని బంధించి, ఒక ఆలయంలో ఉంచారు.",
+  "start": 424.14,
+  "end": 429.98,
+  "pasuram_before": [],
+  "gap_before": 0.53
+ },
+ {
+  "id": "N04-019",
+  "sec": 4,
+  "text": "చేతిలో చిల్లిగవ్వ లేదు.",
+  "start": 431.4,
+  "end": 432.92,
+  "pasuram_before": [],
+  "gap_before": 1.42
+ },
+ {
+  "id": "N04-020",
+  "sec": 4,
+  "text": "పన్ను ఎలా కట్టాలి.",
+  "start": 433.37,
+  "end": 434.37,
+  "pasuram_before": [],
+  "gap_before": 0.45
+ },
+ {
+  "id": "N04-021",
+  "sec": 4,
+  "text": "నీలుడు ఆహారం కూడా ముట్టలేదు.",
+  "start": 435.01,
+  "end": 437.25,
+  "pasuram_before": [],
+  "gap_before": 0.64
+ },
+ {
+  "id": "N04-022",
+  "sec": 4,
+  "text": "రంగనాథా, దేవరాజా, మీరే దిక్కు, అని భగవంతుని శరణు వేడుకున్నాడు.",
+  "start": 438.14,
+  "end": 443.64,
+  "pasuram_before": [],
+  "gap_before": 0.89
+ },
+ {
+  "id": "N04-023",
+  "sec": 4,
+  "text": "ఆ రాత్రి, కాంచీపురం వరదరాజ స్వామి, అతని కలలో కనిపించాడు.",
+  "start": 444.9,
+  "end": 449.33,
+  "pasuram_before": [],
+  "gap_before": 1.26
+ },
+ {
+  "id": "N04-024",
+  "sec": 4,
+  "text": "కాంచీపురానికి రా.",
+  "start": 450.73,
+  "end": 451.78,
+  "pasuram_before": [],
+  "gap_before": 1.4
+ },
+ {
+  "id": "N04-025",
+  "sec": 4,
+  "text": "అక్కడ నీకు కావలసిన ధనం ఇస్తాను, అన్నాడు.",
+  "start": 452.32,
+  "end": 454.85,
+  "pasuram_before": [],
+  "gap_before": 0.54
+ },
+ {
+  "id": "N04-026",
+  "sec": 4,
+  "text": "మంత్రులతో కలిసి, నీలుడు కాంచీపురానికి వెళ్ళాడు.",
+  "start": 456.11,
+  "end": 459.45,
+  "pasuram_before": [],
+  "gap_before": 1.26
+ },
+ {
+  "id": "N04-027",
+  "sec": 4,
+  "text": "మళ్ళీ కలలో స్వామి, ధనం ఉన్న చోటును చెప్పాడు.",
+  "start": 460.63,
+  "end": 463.9,
+  "pasuram_before": [],
+  "gap_before": 1.18
+ },
+ {
+  "id": "N04-028",
+  "sec": 4,
+  "text": "వేగవతి నదీ తీరంలో, ఒక పెద్ద నిధి దొరికింది.",
+  "start": 464.68,
+  "end": 468.04,
+  "pasuram_before": [],
+  "gap_before": 0.78
+ },
+ {
+  "id": "N04-029",
+  "sec": 4,
+  "text": "ఆ ధనంతో పన్ను కట్టేశాడు.",
+  "start": 469.15,
+  "end": 470.88,
+  "pasuram_before": [],
+  "gap_before": 1.11
+ },
+ {
+  "id": "N04-030",
+  "sec": 4,
+  "text": "ఇంకా వడ్లు బాకీ ఉన్నాయని అడిగితే, నదీ తీరంలోని ఇసుకను చేతితో ఇచ్చాడు.",
+  "start": 472.08,
+  "end": 477.13,
+  "pasuram_before": [],
+  "gap_before": 1.2
+ },
+ {
+  "id": "N04-031",
+  "sec": 4,
+  "text": "ఆ ఇసుకే వడ్లుగా మారింది, అని పెద్దలు చెబుతారు.",
+  "start": 477.72,
+  "end": 480.8,
+  "pasuram_before": [],
+  "gap_before": 0.59
+ },
+ {
+  "id": "N04-032",
+  "sec": 4,
+  "text": "ఈ అద్భుతాలన్నీ విన్న రాజు, ఇతను సామాన్యుడు కాదు, మహా భక్తుడు, అని గ్రహించాడు.",
+  "start": 482.18,
+  "end": 488.71,
+  "pasuram_before": [],
+  "gap_before": 1.38
+ },
+ {
+  "id": "N04-033",
+  "sec": 4,
+  "text": "ఆ ధనాన్ని తాను తీసుకోకుండా, సద్బ్రాహ్మణులకు దానం చేసేశాడు.",
+  "start": 489.5,
+  "end": 493.55,
+  "pasuram_before": [],
+  "gap_before": 0.79
+ },
+ {
+  "id": "N04-034",
+  "sec": 4,
+  "text": "మిగిలిన ధనంతో, నీలుడు మళ్ళీ తదీయారాధన కొనసాగించాడు.",
+  "start": 494.99,
+  "end": 498.76,
+  "pasuram_before": [],
+  "gap_before": 1.44
+ },
+ {
+  "id": "N04-035",
+  "sec": 4,
+  "text": "కొన్నాళ్ళకు అదీ అయిపోయింది.",
+  "start": 499.54,
+  "end": 501.21,
+  "pasuram_before": [],
+  "gap_before": 0.78
+ },
+ {
+  "id": "N04-036",
+  "sec": 4,
+  "text": "అయినా, తదీయారాధన ఆగకూడదు.",
+  "start": 502.39,
+  "end": 504.83,
+  "pasuram_before": [],
+  "gap_before": 1.18
+ },
+ {
+  "id": "N04-037",
+  "sec": 4,
+  "text": "ఇదే అతని పట్టుదల.",
+  "start": 505.36,
+  "end": 506.5,
+  "pasuram_before": [],
+  "gap_before": 0.53,
+  "fix": "start 504.55 -> 504.67 (measured speech onset, +0.12s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N04-038",
+  "sec": 4,
+  "text": "అప్పుడు, ఒక దారి తీసుకున్నాడు.",
+  "start": 507.72,
+  "end": 509.6,
+  "pasuram_before": [],
+  "gap_before": 1.22
+ },
+ {
+  "id": "N04-039",
+  "sec": 4,
+  "text": "అడవి దారుల్లో వెళ్ళే ధనవంతులను దోచుకుని, ఆ ధనంతో భక్తులకు అన్నం పెట్టాడు.",
+  "start": 510.33,
+  "end": 515.31,
+  "pasuram_before": [],
+  "gap_before": 0.73
+ },
+ {
+  "id": "N04-040",
+  "sec": 4,
+  "text": "ఈ పనిలో, నలుగురు నమ్మకమైన సహచరులు ఉండేవారు.",
+  "start": 516.55,
+  "end": 519.85,
+  "pasuram_before": [],
+  "gap_before": 1.24
+ },
+ {
+  "id": "N04-041",
+  "sec": 4,
+  "text": "నీర్మేల్ నడప్పాన్.",
+  "start": 521.05,
+  "end": 522.34,
+  "pasuram_before": [],
+  "gap_before": 1.2
+ },
+ {
+  "id": "N04-042",
+  "sec": 4,
+  "text": "నీటి మీద కూడా నడవగలవాడు.",
+  "start": 523.04,
+  "end": 524.83,
+  "pasuram_before": [],
+  "gap_before": 0.7
+ },
+ {
+  "id": "N04-043",
+  "sec": 4,
+  "text": "ఎక్కడికైనా వెళ్ళగలవాడు.",
+  "start": 525.4,
+  "end": 527.53,
+  "pasuram_before": [],
+  "gap_before": 0.57
+ },
+ {
+  "id": "N04-044",
+  "sec": 4,
+  "text": "నిళలిల్ ఒదుంగువాన్.",
+  "start": 528.13,
+  "end": 529.62,
+  "pasuram_before": [],
+  "gap_before": 0.6
+ },
+ {
+  "id": "N04-045",
+  "sec": 4,
+  "text": "నీడలో కలిసిపోయి, ఎవరి కంటా పడనివాడు.",
+  "start": 530.13,
+  "end": 532.9,
+  "pasuram_before": [],
+  "gap_before": 0.51
+ },
+ {
+  "id": "N04-046",
+  "sec": 4,
+  "text": "తాళూదువాన్.",
+  "start": 534.13,
+  "end": 535.07,
+  "pasuram_before": [],
+  "gap_before": 1.23
+ },
+ {
+  "id": "N04-047",
+  "sec": 4,
+  "text": "ఎంత పెద్ద తాళమైనా, క్షణంలో తెరవగలవాడు.",
+  "start": 535.67,
+  "end": 538.71,
+  "pasuram_before": [],
+  "gap_before": 0.6
+ },
+ {
+  "id": "N04-048",
+  "sec": 4,
+  "text": "తోలావళక్కన్.",
+  "start": 539.9,
+  "end": 540.83,
+  "pasuram_before": [],
+  "gap_before": 1.19
+ },
+ {
+  "id": "N04-049",
+  "sec": 4,
+  "text": "వాదనలో ఎన్నడూ ఓడిపోనివాడు.",
+  "start": 541.59,
+  "end": 543.67,
+  "pasuram_before": [],
+  "gap_before": 0.76
+ },
+ {
+  "id": "N04-050",
+  "sec": 4,
+  "text": "ఇక్కడ మనం ఒక విషయం జాగ్రత్తగా గుర్తుంచుకోవాలి.",
+  "start": 545.01,
+  "end": 547.9,
+  "pasuram_before": [],
+  "gap_before": 1.34
+ },
+ {
+  "id": "N04-051",
+  "sec": 4,
+  "text": "ఆళ్వార్ తనకోసం, ఒక్క పైసా కూడా ఉంచుకోలేదు.",
+  "start": 549.1,
+  "end": 552.53,
+  "pasuram_before": [],
+  "gap_before": 1.2
+ },
+ {
+  "id": "N04-052",
+  "sec": 4,
+  "text": "అంతా భక్తుల కోసమే.",
+  "start": 553.2,
+  "end": 554.56,
+  "pasuram_before": [],
+  "gap_before": 0.67
+ },
+ {
+  "id": "N04-053",
+  "sec": 4,
+  "text": "ఆ నిస్వార్థతను, భక్తిని మనం నేర్చుకోవాలి.",
+  "start": 555.8,
+  "end": 559.2,
+  "pasuram_before": [],
+  "gap_before": 1.24
+ },
+ {
+  "id": "N04-054",
+  "sec": 4,
+  "text": "వారి చర్యలను కాదు.",
+  "start": 559.81,
+  "end": 560.93,
+  "pasuram_before": [],
+  "gap_before": 0.61,
+  "fix": "start 558.80 -> 559.12 (measured speech onset, +0.32s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N04-055",
+  "sec": 4,
+  "text": "మనం మాత్రం, శాస్త్రం చూపిన మార్గంలోనే నడవాలి.",
+  "start": 562.24,
+  "end": 565.65,
+  "pasuram_before": [],
+  "gap_before": 1.31,
+  "fix": "start 560.92 -> 561.55 (measured speech onset, +0.63s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N05-001",
+  "sec": 5,
+  "text": "ఇప్పుడు, భగవంతుడు స్వయంగా వచ్చే సమయం వచ్చింది.",
+  "start": 567.84,
+  "end": 571.14,
+  "pasuram_before": [],
+  "gap_before": 2.19
+ },
+ {
+  "id": "N05-002",
+  "sec": 5,
+  "text": "తిరువాలి దగ్గర, వయలాలి అనే చోట, భగవంతుడు ఒక కొత్త పెళ్ళికొడుకు వేషం ధరించాడు.",
+  "start": 571.95,
+  "end": 577.97,
+  "pasuram_before": [],
+  "gap_before": 0.81
+ },
+ {
+  "id": "N05-003",
+  "sec": 5,
+  "text": "లక్ష్మీదేవి, కొత్త పెళ్ళికూతురుగా వచ్చింది.",
+  "start": 579.17,
+  "end": 581.86,
+  "pasuram_before": [],
+  "gap_before": 1.2
+ },
+ {
+  "id": "N05-004",
+  "sec": 5,
+  "text": "పరివారమంతా బంధువుల వేషాలలో, ఆభరణాల పెట్టెలతో, ఒక పెళ్ళి బృందంగా బయలుదేరారు.",
+  "start": 583.14,
+  "end": 589.07,
+  "pasuram_before": [],
+  "gap_before": 1.28
+ },
+ {
+  "id": "N05-005",
+  "sec": 5,
+  "text": "ఒక పెద్ద ధనవంతుల బృందం వస్తోంది, అని నీలునికి కబురు అందింది.",
+  "start": 590.25,
+  "end": 594.49,
+  "pasuram_before": [],
+  "gap_before": 1.18
+ },
+ {
+  "id": "N05-006",
+  "sec": 5,
+  "text": "తన గుర్రం ఆడల్మా పై ఎక్కి, సహచరులతో వేగంగా వచ్చి, ఆ బృందాన్ని చుట్టుముట్టాడు.",
+  "start": 595.71,
+  "end": 601.41,
+  "pasuram_before": [],
+  "gap_before": 1.22
+ },
+ {
+  "id": "N05-007",
+  "sec": 5,
+  "text": "భయపడిన వారందరూ, తమ ఆభరణాలన్నీ తీసి ఇచ్చేశారు.",
+  "start": 602.63,
+  "end": 606.22,
+  "pasuram_before": [],
+  "gap_before": 1.22
+ },
+ {
+  "id": "N05-008",
+  "sec": 5,
+  "text": "పెళ్ళికొడుకు కాలి వేలికి, ఒక మెట్టె మిగిలి ఉంది.",
+  "start": 607.42,
+  "end": 610.29,
+  "pasuram_before": [],
+  "gap_before": 1.2
+ },
+ {
+  "id": "N05-009",
+  "sec": 5,
+  "text": "చేతితో తీస్తే, అది రాలేదు.",
+  "start": 610.86,
+  "end": 612.69,
+  "pasuram_before": [],
+  "gap_before": 0.57
+ },
+ {
+  "id": "N05-010",
+  "sec": 5,
+  "text": "నీలుడు వంగి, తన పళ్ళతో దానిని కొరికి తీశాడు.",
+  "start": 613.98,
+  "end": 617.3,
+  "pasuram_before": [],
+  "gap_before": 1.29
+ },
+ {
+  "id": "N05-011",
+  "sec": 5,
+  "text": "ఆ బలాన్ని చూసి, పెళ్ళికొడుకు నవ్వుతూ అన్నాడు.",
+  "start": 618.59,
+  "end": 621.55,
+  "pasuram_before": [],
+  "gap_before": 1.29
+ },
+ {
+  "id": "N05-012",
+  "sec": 5,
+  "text": "నం కలియనో.",
+  "start": 622.06,
+  "end": 622.98,
+  "pasuram_before": [],
+  "gap_before": 0.51
+ },
+ {
+  "id": "N05-013",
+  "sec": 5,
+  "text": "అంటే, మా బలశాలి కదా.",
+  "start": 623.51,
+  "end": 625.45,
+  "pasuram_before": [],
+  "gap_before": 0.53
+ },
+ {
+  "id": "N05-014",
+  "sec": 5,
+  "text": "లోకాలన్నీ సృష్టించిన భగవంతుడే, బలశాలి అని మెచ్చుకున్నాడు.",
+  "start": 626.63,
+  "end": 630.87,
+  "pasuram_before": [],
+  "gap_before": 1.18
+ },
+ {
+  "id": "N05-015",
+  "sec": 5,
+  "text": "అలా వీరికి, కలియన్ అనే పేరు వచ్చింది.",
+  "start": 631.61,
+  "end": 634.13,
+  "pasuram_before": [],
+  "gap_before": 0.74
+ },
+ {
+  "id": "N05-016",
+  "sec": 5,
+  "text": "ఇప్పుడు ఆ ఆభరణాల మూట కట్టి, ఎత్తబోయాడు.",
+  "start": 635.4,
+  "end": 638.33,
+  "pasuram_before": [],
+  "gap_before": 1.27
+ },
+ {
+  "id": "N05-017",
+  "sec": 5,
+  "text": "కానీ ఎంత ప్రయత్నించినా, అది కదలలేదు.",
+  "start": 638.91,
+  "end": 641.79,
+  "pasuram_before": [],
+  "gap_before": 0.58
+ },
+ {
+  "id": "N05-018",
+  "sec": 5,
+  "text": "నీలుడు కత్తి తీసి, పెళ్ళికొడుకు మెడ మీద పెట్టాడు.",
+  "start": 642.95,
+  "end": 645.85,
+  "pasuram_before": [],
+  "gap_before": 1.16
+ },
+ {
+  "id": "N05-019",
+  "sec": 5,
+  "text": "నువ్వు ఏదో మంత్రం వేశావు.",
+  "start": 647.15,
+  "end": 648.56,
+  "pasuram_before": [],
+  "gap_before": 1.3
+ },
+ {
+  "id": "N05-020",
+  "sec": 5,
+  "text": "ఆ మంత్రం ఏమిటో చెప్పు, అన్నాడు.",
+  "start": 649.07,
+  "end": 651.04,
+  "pasuram_before": [],
+  "gap_before": 0.51
+ },
+ {
+  "id": "N05-021",
+  "sec": 5,
+  "text": "అవును, ఒక మంత్రం ఉంది.",
+  "start": 652.17,
+  "end": 653.75,
+  "pasuram_before": [],
+  "gap_before": 1.13
+ },
+ {
+  "id": "N05-022",
+  "sec": 5,
+  "text": "దగ్గరకు రా, చెబుతాను, అన్నాడు భగవంతుడు.",
+  "start": 654.09,
+  "end": 656.67,
+  "pasuram_before": [],
+  "gap_before": 0.34
+ },
+ {
+  "id": "N05-023",
+  "sec": 5,
+  "text": "నీలుడు చెవి దగ్గరకు తెచ్చాడు.",
+  "start": 657.94,
+  "end": 659.79,
+  "pasuram_before": [],
+  "gap_before": 1.27
+ },
+ {
+  "id": "N05-024",
+  "sec": 5,
+  "text": "భగవంతుడు, అష్టాక్షర మహామంత్రమైన తిరుమంత్రాన్ని, అతని చెవిలో ఉపదేశించాడు.",
+  "start": 661.11,
+  "end": 666.81,
+  "pasuram_before": [],
+  "gap_before": 1.32
+ },
+ {
+  "id": "N05-025",
+  "sec": 5,
+  "text": "ఆ క్షణంలోనే, మంత్రార్థం అంతా అతని మనసులో ప్రకాశించింది.",
+  "start": 668.04,
+  "end": 672.45,
+  "pasuram_before": [],
+  "gap_before": 1.23
+ },
+ {
+  "id": "N05-026",
+  "sec": 5,
+  "text": "ఎదురుగా ఉన్నది ఎవరో, అతనికి అర్థమైంది.",
+  "start": 673.77,
+  "end": 676.49,
+  "pasuram_before": [],
+  "gap_before": 1.32
+ },
+ {
+  "id": "N05-027",
+  "sec": 5,
+  "text": "ఆ క్షణం నుంచి, నీలుడు లేడు.",
+  "start": 677.22,
+  "end": 679.53,
+  "pasuram_before": [],
+  "gap_before": 0.73
+ },
+ {
+  "id": "N05-028",
+  "sec": 5,
+  "text": "తిరుమంగై ఆళ్వార్ ఉన్నారు.",
+  "start": 680.26,
+  "end": 681.53,
+  "pasuram_before": [],
+  "gap_before": 0.73
+ },
+ {
+  "id": "N06-001",
+  "sec": 6,
+  "text": "ఆనంద పారవశ్యంలో, ఆళ్వార్ నోటి నుంచి, మొదటి పాశురం వెలువడింది.",
+  "start": 683.89,
+  "end": 688.64,
+  "pasuram_before": [],
+  "gap_before": 2.36
+ },
+ {
+  "id": "N06-002",
+  "sec": 6,
+  "text": "నారాయణ అనే నామాన్ని, నేను కనుగొన్నాను, అని ఆళ్వార్ పాడారు.",
+  "start": 692.42,
+  "end": 697.41,
+  "pasuram_before": [
+   "〔పాశురం — పెరియ తిరుమొళి 1.1.1: వాడినేన్ వాడి వరుందినేన్ … నాన్ కండుకొండేన్ నారాయణా ఎన్నుం నామం〕"
+  ],
+  "gap_before": 3.78
+ },
+ {
+  "id": "N06-003",
+  "sec": 6,
+  "text": "నారాయణుడు అందరికీ ఆధారం.",
+  "start": 698.55,
+  "end": 700.88,
+  "pasuram_before": [],
+  "gap_before": 1.14
+ },
+ {
+  "id": "N06-004",
+  "sec": 6,
+  "text": "అది ఆయన పరత్వం.",
+  "start": 701.58,
+  "end": 702.84,
+  "pasuram_before": [],
+  "gap_before": 0.7
+ },
+ {
+  "id": "N06-005",
+  "sec": 6,
+  "text": "అదే నారాయణుడు, ప్రతి వస్తువు లోపల ఉంటాడు.",
+  "start": 704.04,
+  "end": 707.43,
+  "pasuram_before": [],
+  "gap_before": 1.2
+ },
+ {
+  "id": "N06-006",
+  "sec": 6,
+  "text": "అది ఆయన సౌలభ్యం.",
+  "start": 707.93,
+  "end": 709.32,
+  "pasuram_before": [],
+  "gap_before": 0.5
+ },
+ {
+  "id": "N06-007",
+  "sec": 6,
+  "text": "ఆళ్వార్ మనసును ఆకర్షించింది, ఆ సౌలభ్యమే.",
+  "start": 710.46,
+  "end": 714.18,
+  "pasuram_before": [],
+  "gap_before": 1.14
+ },
+ {
+  "id": "N06-008",
+  "sec": 6,
+  "text": "ఆ సౌలభ్యాన్ని అందరికీ అందుబాటులో చూపేది, దివ్యదేశాలలో అర్చా రూపంలో ఉన్న భగవంతుడే.",
+  "start": 714.98,
+  "end": 721.63,
+  "pasuram_before": [],
+  "gap_before": 0.8
+ },
+ {
+  "id": "N06-009",
+  "sec": 6,
+  "text": "అందుకే ఆళ్వార్, దివ్యదేశ యాత్రకు బయలుదేరారు.",
+  "start": 722.87,
+  "end": 726.4,
+  "pasuram_before": [],
+  "gap_before": 1.24
+ },
+ {
+  "id": "N06-010",
+  "sec": 6,
+  "text": "హిమాలయాలలోని తిరుప్పిరిది నుంచి మొదలుపెట్టి, బదరికాశ్రమం, సాలగ్రామం, నైమిశారణ్యం దర్శించారు.",
+  "start": 727.64,
+  "end": 734.52,
+  "pasuram_before": [],
+  "gap_before": 1.24
+ },
+ {
+  "id": "N06-011",
+  "sec": 6,
+  "text": "అక్కడి నుంచి, అహోబిలం, తిరుమల వేంకటాద్రి, తొండై నాడు, నడునాడు, చోళ దేశం, పాండ్య దేశం, మలై నాడు అంతా తిరిగారు.",
+  "start": 735.85,
+  "end": 745.42,
+  "pasuram_before": [],
+  "gap_before": 1.33
+ },
+ {
+  "id": "N06-012",
+  "sec": 6,
+  "text": "ప్రతి దివ్యదేశంలో, స్వామికి పాశురాలతో మంగళాశాసనం చేశారు.",
+  "start": 746.21,
+  "end": 750.6,
+  "pasuram_before": [],
+  "gap_before": 0.79
+ },
+ {
+  "id": "N06-013",
+  "sec": 6,
+  "text": "ఆళ్వార్ ఆరు ప్రబంధాలు అనుగ్రహించారు.",
+  "start": 751.83,
+  "end": 754.27,
+  "pasuram_before": [],
+  "gap_before": 1.23
+ },
+ {
+  "id": "N06-014",
+  "sec": 6,
+  "text": "పెరియ తిరుమొళి, తిరుక్కురుందాండకం, తిరువెళుక్కూట్రిరుక్కై, సిరియ తిరుమడల్, పెరియ తిరుమడల్, తిరునెడుందాండకం.",
+  "start": 755.41,
+  "end": 763.71,
+  "pasuram_before": [],
+  "gap_before": 1.14
+ },
+ {
+  "id": "N06-015",
+  "sec": 6,
+  "text": "నమ్మాళ్వార్ నాలుగు ప్రబంధాలు, నాలుగు వేదాలు అయితే, తిరుమంగై ఆళ్వార్ ఆరు ప్రబంధాలు, వాటికి ఆరు అంగాలు అని పెద్దలు చెబుతారు.",
+  "start": 764.46,
+  "end": 773.37,
+  "pasuram_before": [],
+  "gap_before": 0.75
+ },
+ {
+  "id": "N06-016",
+  "sec": 6,
+  "text": "పెరియ తిరుమొళిలో, వెయ్యికి పైగా పాశురాలు ఉన్నాయి.",
+  "start": 774.85,
+  "end": 777.74,
+  "pasuram_before": [],
+  "gap_before": 1.48
+ },
+ {
+  "id": "N06-017",
+  "sec": 6,
+  "text": "వాటిలో దాదాపు తొమ్మిది వందలు, దివ్యదేశాల గురించే.",
+  "start": 778.33,
+  "end": 782.06,
+  "pasuram_before": [],
+  "gap_before": 0.59
+ },
+ {
+  "id": "N06-018",
+  "sec": 6,
+  "text": "నూట ఎనిమిది దివ్యదేశాలలో, అత్యధిక దివ్యదేశాలకు మంగళాశాసనం చేసినది, తిరుమంగై ఆళ్వారే.",
+  "start": 782.78,
+  "end": 789.27,
+  "pasuram_before": [],
+  "gap_before": 0.72
+ },
+ {
+  "id": "N06-019",
+  "sec": 6,
+  "text": "తనకు సమాశ్రయణం చేసిన తిరునరైయూర్ నంబికి, మంత్రార్థం బోధించిన తిరుక్కణ్ణపురం శౌరిరాజ పెరుమాళ్ కు, ఆచార్యులుగా భావించి, చెరి వంద పాశురాలు సమర్పించారు.",
+  "start": 790.51,
+  "end": 801.85,
+  "pasuram_before": [],
+  "gap_before": 1.24
+ },
+ {
+  "id": "N06-020",
+  "sec": 6,
+  "text": "ఆచార్యునికి రెట్టింపు సమర్పించాలి, అనే శాస్త్ర వచనాన్ని, అలా ఆచరించి చూపారు.",
+  "start": 803.11,
+  "end": 808.73,
+  "pasuram_before": [],
+  "gap_before": 1.26
+ },
+ {
+  "id": "N07-001",
+  "sec": 7,
+  "text": "ఆళ్వార్ యాత్రలో, ఎన్నో అద్భుత సంఘటనలు జరిగాయి.",
+  "start": 811.03,
+  "end": 814.4,
+  "pasuram_before": [],
+  "gap_before": 2.3
+ },
+ {
+  "id": "N07-002",
+  "sec": 7,
+  "text": "సీర్కాళి దగ్గర, ఆళ్వార్ శిష్యులు, వారి బిరుదులను కీర్తిస్తూ నడుస్తున్నారు.",
+  "start": 815.14,
+  "end": 820.03,
+  "pasuram_before": [],
+  "gap_before": 0.74
+ },
+ {
+  "id": "N07-003",
+  "sec": 7,
+  "text": "అక్కడ ప్రసిద్ధ శివభక్తులైన తిరుజ్ఞానసంబంధర్ శిష్యులు, వారిని ఆపి, తమ ఆచార్యుల దగ్గరకు తీసుకువెళ్ళారని, సంప్రదాయ గ్రంథాలు చెబుతాయి.",
+  "start": 821.19,
+  "end": 830.67,
+  "pasuram_before": [],
+  "gap_before": 1.16
+ },
+ {
+  "id": "N07-004",
+  "sec": 7,
+  "text": "సంబంధర్ ఒక పాశురం పాడి, దానికి దీటుగా ఒక పాశురం పాడమన్నారు.",
+  "start": 832.03,
+  "end": 836.72,
+  "pasuram_before": [],
+  "gap_before": 1.36,
+  "fix": "start 830.72 -> 831.34 (measured speech onset, +0.62s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N07-005",
+  "sec": 7,
+  "text": "కానీ, ఆళ్వార్ కు భగవంతుని అర్చా రూపం చూస్తేనే, పాశురం వస్తుంది.",
+  "start": 837.75,
+  "end": 842.65,
+  "pasuram_before": [],
+  "gap_before": 1.03
+ },
+ {
+  "id": "N07-006",
+  "sec": 7,
+  "text": "అక్కడ ఎక్కడా స్వామి విగ్రహం లేదు.",
+  "start": 843.31,
+  "end": 845.15,
+  "pasuram_before": [],
+  "gap_before": 0.66
+ },
+ {
+  "id": "N07-007",
+  "sec": 7,
+  "text": "దూరంలో, ఒక వృద్ధ వైష్ణవ స్త్రీ కనిపించింది.",
+  "start": 846.57,
+  "end": 849.6,
+  "pasuram_before": [],
+  "gap_before": 1.42,
+  "fix": "start 845.26 -> 845.88 (measured speech onset, +0.62s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N07-008",
+  "sec": 7,
+  "text": "ఆమె తాను పూజించే తాడాళన్ అనే వామన మూర్తిని తెచ్చి చూపింది.",
+  "start": 850.45,
+  "end": 854.43,
+  "pasuram_before": [],
+  "gap_before": 0.85
+ },
+ {
+  "id": "N07-009",
+  "sec": 7,
+  "text": "ఆ దర్శనంతోనే, ఆళ్వార్ నోటి నుంచి, పాశురాల ప్రవాహం వెలువడింది.",
+  "start": 855.9,
+  "end": 860.62,
+  "pasuram_before": [],
+  "gap_before": 1.47
+ },
+ {
+  "id": "N07-010",
+  "sec": 7,
+  "text": "ఒకటి నుంచి ఏడు వరకు సంఖ్యలు, ఒకే పాశురంలో వచ్చేలా, అద్భుతంగా పాడారు.",
+  "start": 865.13,
+  "end": 870.55,
+  "pasuram_before": [
+   "〔పాశురం — పెరియ తిరుమొళి 3.4.1: ఒరు కుఱళాయ్ ఇరు నిలం మూవడి మణ్ వేండి … కాళిచ్చీరామ విణ్ణగరే〕"
+  ],
+  "gap_before": 4.51
+ },
+ {
+  "id": "N07-011",
+  "sec": 7,
+  "text": "ఆ కవితా సామర్థ్యానికి, సంబంధర్ ఆళ్వార్ ను ఎంతో గౌరవించారు.",
+  "start": 871.3,
+  "end": 875.51,
+  "pasuram_before": [],
+  "gap_before": 0.75
+ },
+ {
+  "id": "N07-012",
+  "sec": 7,
+  "text": "ఆశు కవిత, మధుర కవిత, విస్తర కవిత, చిత్ర కవిత.",
+  "start": 876.81,
+  "end": 881.46,
+  "pasuram_before": [],
+  "gap_before": 1.3
+ },
+ {
+  "id": "N07-013",
+  "sec": 7,
+  "text": "ఈ నాలుగు విధాలలోనూ నిపుణులు కాబట్టి, ఆళ్వార్ కు నాలుకవి పెరుమాళ్ అనే బిరుదు వచ్చింది.",
+  "start": 882.17,
+  "end": 888.27,
+  "pasuram_before": [],
+  "gap_before": 0.71
+ },
+ {
+  "id": "N07-014",
+  "sec": 7,
+  "text": "తిరునిండ్రవూర్ దివ్యదేశానికి ఆళ్వార్ వచ్చినప్పుడు, ఏదో కారణంగా ఆలయం మూసి ఉంది.",
+  "start": 889.39,
+  "end": 894.93,
+  "pasuram_before": [],
+  "gap_before": 1.12
+ },
+ {
+  "id": "N07-015",
+  "sec": 7,
+  "text": "దర్శనం లభించలేదు.",
+  "start": 895.39,
+  "end": 896.47,
+  "pasuram_before": [],
+  "gap_before": 0.46
+ },
+ {
+  "id": "N07-016",
+  "sec": 7,
+  "text": "ఆళ్వార్ మౌనంగా ముందుకు సాగిపోయారు.",
+  "start": 897.75,
+  "end": 900.08,
+  "pasuram_before": [],
+  "gap_before": 1.28
+ },
+ {
+  "id": "N07-017",
+  "sec": 7,
+  "text": "అక్కడి అమ్మవారు, ఎన్నై పెట్ర తాయార్.",
+  "start": 901.57,
+  "end": 904.23,
+  "pasuram_before": [],
+  "gap_before": 1.49
+ },
+ {
+  "id": "N07-018",
+  "sec": 7,
+  "text": "అంటే, నన్ను కన్న తల్లి.",
+  "start": 904.77,
+  "end": 906.61,
+  "pasuram_before": [],
+  "gap_before": 0.54
+ },
+ {
+  "id": "N07-019",
+  "sec": 7,
+  "text": "ఆమె స్వామితో అన్నారు.",
+  "start": 907.34,
+  "end": 908.74,
+  "pasuram_before": [],
+  "gap_before": 0.73
+ },
+ {
+  "id": "N07-020",
+  "sec": 7,
+  "text": "వారి మంగళాశాసనం లేకపోతే, మీ దివ్యదేశానికి కీర్తి ఉండదు.",
+  "start": 909.6,
+  "end": 913.6,
+  "pasuram_before": [],
+  "gap_before": 0.86
+ },
+ {
+  "id": "N07-021",
+  "sec": 7,
+  "text": "వెళ్ళి వారి పాశురం పొంది రండి.",
+  "start": 914.33,
+  "end": 916.13,
+  "pasuram_before": [],
+  "gap_before": 0.73
+ },
+ {
+  "id": "N07-022",
+  "sec": 7,
+  "text": "భక్తవత్సల స్వామి, ఆళ్వార్ వెంటే వెళ్ళి, తిరుక్కడల్మల్లైలో దర్శనమిచ్చారు.",
+  "start": 917.56,
+  "end": 922.57,
+  "pasuram_before": [],
+  "gap_before": 1.43,
+  "fix": "start 916.23 -> 916.87 (measured speech onset, +0.64s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N07-023",
+  "sec": 7,
+  "text": "ఒక్క పాశురమేనా, అని అమ్మవారు అంటే, స్వామి మళ్ళీ తిరుక్కణ్ణమంగైలో కనిపించి, ఇంకొక పాశురం పొందారని చెబుతారు.",
+  "start": 926.86,
+  "end": 934.73,
+  "pasuram_before": [
+   "〔పాశురం — నీణ్డవత్తైక్ కరుముకిలై … కణ్డదు నాన్ కడల్మల్లైత్ తలశయనత్తే〕"
+  ],
+  "gap_before": 4.29
+ },
+ {
+  "id": "N07-024",
+  "sec": 7,
+  "text": "తిరువిందళూరులో, ఆళ్వార్ ఆలస్యంగా చేరుకున్నారు.",
+  "start": 935.52,
+  "end": 938.55,
+  "pasuram_before": [],
+  "gap_before": 0.79
+ },
+ {
+  "id": "N07-025",
+  "sec": 7,
+  "text": "దర్శన సమయం అయిపోయిందని, ద్వారాలు మూసేశారు.",
+  "start": 939.2,
+  "end": 941.96,
+  "pasuram_before": [],
+  "gap_before": 0.65
+ },
+ {
+  "id": "N07-026",
+  "sec": 7,
+  "text": "ఆళ్వార్ ప్రేమతో కూడిన కోపంతో, స్వామితో మాట్లాడారు.",
+  "start": 943.39,
+  "end": 947.19,
+  "pasuram_before": [],
+  "gap_before": 1.43
+ },
+ {
+  "id": "N07-027",
+  "sec": 7,
+  "text": "సీతమ్మలాగా, నమ్మాళ్వార్ లాగా, మీ వియోగాన్ని ఓర్చుకోగలనని అనుకున్నారా.",
+  "start": 948.54,
+  "end": 953.59,
+  "pasuram_before": [],
+  "gap_before": 1.35
+ },
+ {
+  "id": "N07-028",
+  "sec": 7,
+  "text": "మీ దర్శనం లేకుండా నేను ఉండలేను.",
+  "start": 954.28,
+  "end": 956.29,
+  "pasuram_before": [],
+  "gap_before": 0.69
+ },
+ {
+  "id": "N07-029",
+  "sec": 7,
+  "text": "దర్శనం ఇవ్వకపోతే, మీరే సుఖంగా ఉండండి, అని పాడారు.",
+  "start": 957.53,
+  "end": 961.53,
+  "pasuram_before": [],
+  "gap_before": 1.24
+ },
+ {
+  "id": "N07-030",
+  "sec": 7,
+  "text": "తిరుక్కణ్ణమంగైలో, ఆళ్వార్ పాశురాలు విని, స్వామి ఎంతో సంతోషించాడు.",
+  "start": 965.65,
+  "end": 970.27,
+  "pasuram_before": [
+   "〔పాశురం — పెరియ తిరుమొళి 4.9: … వాళ్ందే పోం నీరే〕"
+  ],
+  "gap_before": 4.12
+ },
+ {
+  "id": "N07-031",
+  "sec": 7,
+  "text": "అప్పుడు ఆళ్వార్ అన్నారు.",
+  "start": 971.6,
+  "end": 972.96,
+  "pasuram_before": [],
+  "gap_before": 1.33
+ },
+ {
+  "id": "N07-032",
+  "sec": 7,
+  "text": "కావాలంటే, ఈ కవితా రహస్యాన్ని, నా దగ్గర నేర్చుకోవచ్చు.",
+  "start": 973.57,
+  "end": 977.37,
+  "pasuram_before": [],
+  "gap_before": 0.61,
+  "fix": "start 972.80 -> 972.88 (measured speech onset, +0.09s) [times in this note are v1/v3 recording times; v5 = +0.690 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N07-033",
+  "sec": 7,
+  "text": "ఆ మాట, తర్వాతి కాలంలో నెరవేరిందని పెద్దలు చెబుతారు.",
+  "start": 981.58,
+  "end": 985.18,
+  "pasuram_before": [
+   "〔పాశురం — పెరియ తిరుమొళి 7.10.10: … కఱ్కలాం కవియిన్ పొరుళ్ తానే〕"
+  ],
+  "gap_before": 4.21
+ },
+ {
+  "id": "N07-034",
+  "sec": 7,
+  "text": "ఆళ్వార్ అంశగా నంబిళ్ళై అవతరించారు.",
+  "start": 986.58,
+  "end": 989.32,
+  "pasuram_before": [],
+  "gap_before": 1.4
+ },
+ {
+  "id": "N07-035",
+  "sec": 7,
+  "text": "కృష్ణుని అంశగా పెరియవాచ్చాన్ పిళ్ళై వారి శిష్యులయ్యారు.",
+  "start": 990.03,
+  "end": 994.33,
+  "pasuram_before": [],
+  "gap_before": 0.71
+ },
+ {
+  "id": "N07-036",
+  "sec": 7,
+  "text": "దివ్య ప్రబంధాలన్నిటికీ మొట్టమొదట వ్యాఖ్యానం రచించినది, ఆ పెరియవాచ్చాన్ పిళ్ళైయే.",
+  "start": 994.93,
+  "end": 1000.64,
+  "pasuram_before": [],
+  "gap_before": 0.6
+ },
+ {
+  "id": "N08-001",
+  "sec": 8,
+  "text": "యాత్రలో ఆళ్వార్, శ్రీవైష్ణవ రాజధాని అయిన శ్రీరంగం చేరుకున్నారు.",
+  "start": 1002.97,
+  "end": 1007.79,
+  "pasuram_before": [],
+  "gap_before": 2.33
+ },
+ {
+  "id": "N08-002",
+  "sec": 8,
+  "text": "రంగనాథ స్వామి ఆలయాన్ని, గోపురాలతో, ప్రాకారాలతో, మండపాలతో, వైభవంగా నిర్మించాలని సంకల్పించారు.",
+  "start": 1008.51,
+  "end": 1016.38,
+  "pasuram_before": [],
+  "gap_before": 0.72
+ },
+ {
+  "id": "N08-003",
+  "sec": 8,
+  "text": "దానికి అపారమైన ధనం కావాలి.",
+  "start": 1017.66,
+  "end": 1019.91,
+  "pasuram_before": [],
+  "gap_before": 1.28
+ },
+ {
+  "id": "N08-004",
+  "sec": 8,
+  "text": "నాగపట్టణంలోని ఒక బౌద్ధ విహారంలో, బంగారు విగ్రహం ఉంది, అని సహచరులు చెప్పారు.",
+  "start": 1021.14,
+  "end": 1027.24,
+  "pasuram_before": [],
+  "gap_before": 1.23
+ },
+ {
+  "id": "N08-005",
+  "sec": 8,
+  "text": "అది ఎక్కడ, ఎలా దాచారో, ఎవరికీ తెలియదు.",
+  "start": 1028.81,
+  "end": 1031.84,
+  "pasuram_before": [],
+  "gap_before": 1.57
+ },
+ {
+  "id": "N08-006",
+  "sec": 8,
+  "text": "దానిని నిర్మించిన శిల్పి మాత్రమే, ఆ రహస్యం తెలిసినవాడు.",
+  "start": 1032.56,
+  "end": 1035.95,
+  "pasuram_before": [],
+  "gap_before": 0.72
+ },
+ {
+  "id": "N08-007",
+  "sec": 8,
+  "text": "ఆ శిల్పి దూరంగా ఒక ద్వీపంలో ఉంటున్నాడని తెలిసి, ఆళ్వార్ అక్కడికి వెళ్ళారు.",
+  "start": 1037.23,
+  "end": 1042.54,
+  "pasuram_before": [],
+  "gap_before": 1.28
+ },
+ {
+  "id": "N08-008",
+  "sec": 8,
+  "text": "శిల్పి వినేలా, ఆ విహారంలో విగ్రహం దొంగిలించబడిందట, అని శిష్యులతో మాట్లాడారు.",
+  "start": 1043.83,
+  "end": 1049.63,
+  "pasuram_before": [],
+  "gap_before": 1.29
+ },
+ {
+  "id": "N08-009",
+  "sec": 8,
+  "text": "అదెలా సాధ్యం, ఆ గొలుసు లాగకుండా తలుపు తెరుచుకోదే, అని శిల్పి కంగారులో రహస్యమంతా చెప్పేశాడు.",
+  "start": 1050.77,
+  "end": 1057.56,
+  "pasuram_before": [],
+  "gap_before": 1.14
+ },
+ {
+  "id": "N08-010",
+  "sec": 8,
+  "text": "ఆ రహస్యం తెలిసి, ఆళ్వార్ ఆ విగ్రహాన్ని శ్రీరంగానికి తెచ్చారు.",
+  "start": 1058.86,
+  "end": 1062.99,
+  "pasuram_before": [],
+  "gap_before": 1.3
+ },
+ {
+  "id": "N08-011",
+  "sec": 8,
+  "text": "దారిలో ఒక పొలంలో దాచిన విగ్రహం గురించి, ఒక రైతుతో వాదన వచ్చింది.",
+  "start": 1063.73,
+  "end": 1069.15,
+  "pasuram_before": [],
+  "gap_before": 0.74
+ },
+ {
+  "id": "N08-012",
+  "sec": 8,
+  "text": "రేపు పత్రాలతో మాట్లాడదాం అని చెప్పి, ఆ రాత్రే ముందుకు సాగిపోయారు.",
+  "start": 1069.95,
+  "end": 1073.88,
+  "pasuram_before": [],
+  "gap_before": 0.8
+ },
+ {
+  "id": "N08-013",
+  "sec": 8,
+  "text": "విహారానికి చెందినవారు వెంటాడి వచ్చి, ఉత్తమర్ కోయిల్ దగ్గర ఆళ్వార్ ను అడిగారు.",
+  "start": 1075.44,
+  "end": 1080.2,
+  "pasuram_before": [],
+  "gap_before": 1.56
+ },
+ {
+  "id": "N08-014",
+  "sec": 8,
+  "text": "వచ్చే ఫాల్గుణ రోహిణి నాడు, వేలు తగ్గకుండా తిరిగి ఇస్తాను, అని ఆళ్వార్ రాసి ఇచ్చారు.",
+  "start": 1081.48,
+  "end": 1087.16,
+  "pasuram_before": [],
+  "gap_before": 1.28
+ },
+ {
+  "id": "N08-015",
+  "sec": 8,
+  "text": "ఆ బంగారంతో, శ్రీరంగంలో గోపురాలు, ప్రాకారాలు, మండపాలు నిర్మించారు.",
+  "start": 1088.46,
+  "end": 1093.94,
+  "pasuram_before": [],
+  "gap_before": 1.3
+ },
+ {
+  "id": "N08-016",
+  "sec": 8,
+  "text": "గడువు రోజున వారు వస్తే, ఆళ్వార్ ఆ విగ్రహం యొక్క ఒక వేలి భాగాన్ని ఇచ్చారు.",
+  "start": 1094.73,
+  "end": 1100.51,
+  "pasuram_before": [],
+  "gap_before": 0.79
+ },
+ {
+  "id": "N08-017",
+  "sec": 8,
+  "text": "వేలు తగ్గకుండా ఇస్తానన్నాను కదా, అన్నారు.",
+  "start": 1101.24,
+  "end": 1103.69,
+  "pasuram_before": [],
+  "gap_before": 0.73
+ },
+ {
+  "id": "N08-018",
+  "sec": 8,
+  "text": "విషయం న్యాయస్థానానికి వెళ్ళింది.",
+  "start": 1104.96,
+  "end": 1106.93,
+  "pasuram_before": [],
+  "gap_before": 1.27
+ },
+ {
+  "id": "N08-019",
+  "sec": 8,
+  "text": "తోలావళక్కన్ వాదనతో, ఆళ్వార్ పక్షమే గెలిచింది.",
+  "start": 1107.62,
+  "end": 1111.22,
+  "pasuram_before": [],
+  "gap_before": 0.69
+ },
+ {
+  "id": "N08-020",
+  "sec": 8,
+  "text": "పరాశర భట్టర్, శ్రీరంగరాజ స్తవంలో, ఈ కైంకర్యాన్ని కీర్తించారు.",
+  "start": 1112.34,
+  "end": 1116.87,
+  "pasuram_before": [],
+  "gap_before": 1.12
+ },
+ {
+  "id": "N08-021",
+  "sec": 8,
+  "text": "ఇతర మతాల ప్రతిమలను కూడా, రంగనాథుని సేవకు మళ్ళించిన పరకాల కవికి నమస్కారం, అని.",
+  "start": 1117.6,
+  "end": 1123.5,
+  "pasuram_before": [],
+  "gap_before": 0.73
+ },
+ {
+  "id": "N08-022",
+  "sec": 8,
+  "text": "మళ్ళీ ఒకసారి గుర్తుచేసుకుందాం.",
+  "start": 1124.96,
+  "end": 1126.51,
+  "pasuram_before": [],
+  "gap_before": 1.46
+ },
+ {
+  "id": "N08-023",
+  "sec": 8,
+  "text": "ఆళ్వార్ ప్రతి పనీ, భగవంతుని కోసమే, నిస్వార్థంగా చేశారు.",
+  "start": 1127.23,
+  "end": 1131.45,
+  "pasuram_before": [],
+  "gap_before": 0.72
+ },
+ {
+  "id": "N08-024",
+  "sec": 8,
+  "text": "మత్ నిమిత్తం కృతం పాపం అపి పుణ్యాయ కల్పతే, అని భగవంతుడే చెప్పాడు.",
+  "start": 1133.005,
+  "end": 1138.318,
+  "pasuram_before": [],
+  "gap_before": 1.555,
+  "fix": "2026-11-24 pronunciation: మత్ నిమిత్తం కృతం పాపం (first half of the sloka line) replaced by the director's recording pronunciation/incoming/Manimittam.mp3 (v1 1132.292-1134.380, 2.088 s -> 2.002 s; narration-v3 1132.982-1134.985); 2026-11-24 gap restored (after): +35 ms of v1's own pause/closure audio so the gap is as long as in v1; 2026-11-24 pronunciation: అపి పుణ్యాయ కల్పతే (second half of the sloka line) replaced by the director's recording pronunciation/incoming/Manimittam.mp3 (v1 1134.589-1136.103, 1.515 s -> 1.503 s; narration-v3 1135.228-1136.731); start 1132.31 -> 1133.005 (speech onset of the new recording in narration v3)"
+ },
+ {
+  "id": "N08-025",
+  "sec": 8,
+  "text": "నా కోసం చేసినది, పుణ్యమే అవుతుంది.",
+  "start": 1139.098,
+  "end": 1141.378,
+  "pasuram_before": [],
+  "gap_before": 0.78
+ },
+ {
+  "id": "N08-026",
+  "sec": 8,
+  "text": "కానీ ఆ నిస్వార్థత మనకు లేనంత వరకు, మనం వారి చర్యలను అనుకరించకూడదు.",
+  "start": 1142.188,
+  "end": 1147.558,
+  "pasuram_before": [],
+  "gap_before": 0.81
+ },
+ {
+  "id": "N08-027",
+  "sec": 8,
+  "text": "వారి భక్తిని మాత్రమే అనుసరించాలి.",
+  "start": 1148.208,
+  "end": 1150.228,
+  "pasuram_before": [],
+  "gap_before": 0.65
+ },
+ {
+  "id": "N09-001",
+  "sec": 9,
+  "text": "ఇలా జీవితమంతా, భగవంతునికి, భక్తులకు, కైంకర్యం చేస్తూ గడిపారు తిరుమంగై ఆళ్వార్.",
+  "start": 1152.438,
+  "end": 1158.828,
+  "pasuram_before": [],
+  "gap_before": 2.21
+ },
+ {
+  "id": "N09-002",
+  "sec": 9,
+  "text": "చివరకు, తిరుక్కురుంగుడి దివ్యదేశంలో, ఆళ్వార్ పరమపదం చేరుకున్నారని చెబుతారు.",
+  "start": 1159.568,
+  "end": 1164.748,
+  "pasuram_before": [],
+  "gap_before": 0.74
+ },
+ {
+  "id": "N09-003",
+  "sec": 9,
+  "text": "ఆళ్వార్ కాలంలోనే, వారి దివ్య మంగళ విగ్రహం, తిరువాలి తిరునగరిలో ప్రతిష్ఠించబడింది.",
+  "start": 1166.008,
+  "end": 1171.498,
+  "pasuram_before": [],
+  "gap_before": 1.26
+ },
+ {
+  "id": "N09-004",
+  "sec": 9,
+  "text": "కుముదవల్లి నాచియార్ తో కలిసి, దంపతులుగా, ఈనాటికీ అక్కడ దర్శనమిస్తున్నారు.",
+  "start": 1172.78,
+  "end": 1177.994,
+  "pasuram_before": [],
+  "gap_before": 1.282,
+  "fix": "2026-11-24 pronunciation: కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్) replaced by the director's recording pronunciation/incoming/nacchiar.mp3 (v1 1172.113-1173.287, 1.174 s -> 1.415 s; narration-v3 1172.766-1174.181); 2026-11-24 gap restored (after): +12 ms of v1's own pause/closure audio so the gap is as long as in v1; 2026-11-24 gap restored (before): +25 ms of v1's own pause/closure audio so the gap is as long as in v1; start 1172.15 -> 1172.780 (speech onset of the new recording in narration v3)"
+ },
+ {
+  "id": "N09-005",
+  "sec": 9,
+  "text": "ఆ దివ్య మంగళ విగ్రహం ఎంత అందంగా ఉంటుందంటే, ఒకసారి చూసినవారి మనసును ఎన్నటికీ వదలదు, అని మణవాళ మామునులు కీర్తించారు.",
+  "start": 1179.454,
+  "end": 1188.784,
+  "pasuram_before": [],
+  "gap_before": 1.46,
+  "fix": "re-aligned 1178.56-1185.83 -> 1178.56-1187.89: v2 ended it at the 0.39 s breath after 'ani' (1185.83); its last words 'manavala mamunulu keertinchaaru' run to 1187.89 (2026-11-23) [times in this note are v1/v3 recording times; v5 = +0.894 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N09-006",
+  "sec": 9,
+  "text": "ఒకప్పుడు నీలుడు.",
+  "start": 1190.004,
+  "end": 1191.314,
+  "pasuram_before": [],
+  "gap_before": 1.22,
+  "fix": "re-aligned 1186.22-1187.89 -> 1189.11-1190.42: 'okappudu' matches N02-011 at 1189.11 (0.85 vs next 0.70), 'neeludu' matches N01-011/N04-017/N04-021 at 1189.8 (0.87-0.88); v2 had the tail of N09-005 here (2026-11-23) [times in this note are v1/v3 recording times; v5 = +0.894 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N09-007",
+  "sec": 9,
+  "text": "చివరకు, ఆళ్వార్లలో చిట్టచివరి దివ్యసూరి.",
+  "start": 1191.844,
+  "end": 1195.104,
+  "pasuram_before": [],
+  "gap_before": 0.53,
+  "fix": "re-aligned 1189.11-1190.42 -> 1190.95-1194.21: 'chivaraku' matches N09-002's at 1190.93 (0.78 vs next 0.70); v2 gave it 1.31 s for 17 syllables (13 syll/s) (2026-11-23) [times in this note are v1/v3 recording times; v5 = +0.894 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N09-008",
+  "sec": 9,
+  "text": "ఆ పరివర్తన వెనుక, కుముదవల్లి నాచియార్ ప్రేరణ.",
+  "start": 1196.194,
+  "end": 1199.873,
+  "pasuram_before": [],
+  "gap_before": 1.09,
+  "fix": "re-aligned 1190.95-1194.21 -> 1195.30-1198.71: 'aa pa(rivartana)' matches N01-015/N02-025 at 1195.30 (0.92-0.93), 'kumudavalli' matches N03-016/N09-004 at 1197.04 (0.89-0.90) (2026-11-23); 2026-11-24 pronunciation: కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్) replaced by the director's recording pronunciation/incoming/nacchiar.mp3 (v1 1197.029-1198.188, 1.159 s -> 1.418 s; narration-v3 1197.932-1199.350); 2026-11-24 gap restored (before): +10 ms of v1's own pause/closure audio so the gap is as long as in v1"
+ },
+ {
+  "id": "N09-009",
+  "sec": 9,
+  "text": "భగవంతుని అపార కృప.",
+  "start": 1200.523,
+  "end": 1202.223,
+  "pasuram_before": [],
+  "gap_before": 0.65,
+  "fix": "re-aligned 1195.29-1196.64 -> 1199.36-1201.06: 'bhagavantuni' matches N02-016 at 1199.36 (0.88 vs next 0.79) (2026-11-23) [times in this note are v1/v3 recording times; v5 = +1.163 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N09-010",
+  "sec": 9,
+  "text": "శ్రీమదాలి శ్రీనగరీనాథాయ కలివైరిణే, చతుష్కవి ప్రధానాయ పరకాలాయ మంగళం.",
+  "start": 1202.463,
+  "end": 1209.463,
+  "pasuram_before": [],
+  "gap_before": 0.24,
+  "placeholder": "mangala slokam NOT spoken in the recording: 1201.06-1208.30 is 7.24 s of digital silence left for it (like the pasuram placeholders); the line is silent until the slokam is recorded/sung [v1 times; v5 +1.163 s]",
+  "fix": "re-aligned 1197.05-1201.06 -> 1201.30-1208.30: v2 assumed it was spoken and gave it the speech of N09-008's second half + N09-009 (2026-11-23) [times in this note are v1/v3 recording times; v5 = +1.163 s after the 2026-11-24 pronunciation splices]"
+ },
+ {
+  "id": "N09-011",
+  "sec": 9,
+  "text": "తిరుమంగై ఆళ్వార్ తిరువడిగళే శరణం.",
+  "start": 1209.463,
+  "end": 1212.403,
+  "pasuram_before": [],
+  "gap_before": 0.0
+ }
+]

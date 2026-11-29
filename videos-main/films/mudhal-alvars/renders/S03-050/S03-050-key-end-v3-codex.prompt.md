@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S03-050-key-end-v2 (director's face notes) tone-matched to S03-050-key-end-v1 (per-channel mean/std) so the darkness and colour stay as approved. Painting prompt: see S03-050-key-end-v2-codex.prompt.md.

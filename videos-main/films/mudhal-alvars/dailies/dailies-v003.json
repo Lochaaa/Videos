@@ -1,0 +1,139 @@
+{
+ "date": "18 Nov 2026",
+ "status_line": "62 shots in the film (S05-020 omitted). Five retakes are new in this cut and await your motion approval: S03-060, S04-050, S04-060, S05-010, S05-040.",
+ "todo": [
+  "Approve the motion of the five retakes (S03-060, S04-050, S04-060, S05-010, S05-040), or mark any for another take.",
+  "Temporary sound bed (rain, thunder, wind, door, a low drone under the verses): the critic's biggest lift. Go ahead for a quote?",
+  "Free fixes ready to do: the lamp going out in S08-020, the indoor lightning in S03-040, the orange hut in S02-040."
+ ],
+ "critic": {
+  "overall": 5,
+  "verdict": "Handsome illustrations of the right story, but no sound for two-thirds of the film, and the hut never looks small enough for its premise.",
+  "scores": [
+   [
+    "Story clarity",
+    6
+   ],
+   [
+    "Emotional arc",
+    4
+   ],
+   [
+    "Visual style & craft",
+    6
+   ],
+   [
+    "Character consistency",
+    6
+   ],
+   [
+    "Animation quality",
+    5
+   ],
+   [
+    "Lighting & colour continuity",
+    5
+   ],
+   [
+    "Pacing & editing",
+    4
+   ]
+  ],
+  "strongest": "Strongest: Poigai wringing his cloth and lying down (<a href=\"#S02-050\">S02-050</a>–<a href=\"#S02-070\">070</a>), the niche lamp catching fire (<a href=\"#S06-040\">S06-040</a>), the dawn (<a href=\"#S09-040\">S09-040</a>); Peyalvar's tears (<a href=\"#S08-100\">S08-100</a>).",
+  "note": "A new critic each cut, so scores move a point either way on their own. Notes on your own choices (the early glow, the narration before the verses, the namam in S02-070) stay unless you say otherwise.",
+  "flags": {
+   "S02-040": [
+    "issue",
+    "Hut exterior glows hot orange with no source (not yet in the night grade)."
+   ],
+   "S02-050": [
+    "strong",
+    "With S02-060/070: Poigai wrings his cloth, lies down, sleeps: the most tactile acting."
+   ],
+   "S02-060": [
+    "issue",
+    "Room never looks small: floor on both sides of the sleeping Poigai."
+   ],
+   "S02-070": [
+    "issue",
+    "Namam reads as a cross through the window bars (director 18 Nov: fine)."
+   ],
+   "S03-030": [
+    "issue",
+    "Bhoothathalvar's shawl reads mustard, not saffron."
+   ],
+   "S03-040": [
+    "issue",
+    "Lightning bolt drawn inside the hut, rain indoors (window-flash artifact, ~0:57)."
+   ],
+   "S03-050": [
+    "issue",
+    "Body-width gap between the two seated: the hut doesn't look small."
+   ],
+   "S04-020": [
+    "issue",
+    "Mustard shawl; gym-built torso."
+   ],
+   "S04-040": [
+    "issue",
+    "Space around the standing pair: the hut doesn't look small."
+   ],
+   "S05-010": [
+    "issue",
+    "Peyalvar shows abs in the last second of the new take."
+   ],
+   "S05-030": [
+    "issue",
+    "Glow appears early (the climax 'spent'); open floor around the three (your design: warmth from the centre)."
+   ],
+   "S05-060": [
+    "issue",
+    "'They knew who it was' before any verse (your script)."
+   ],
+   "S06-020": [
+    "issue",
+    "Cosmic lamp: modern-map coastline and a spiral galaxy read as textbook/poster imagery."
+   ],
+   "S06-040": [
+    "strong",
+    "World-as-lamp resolves into the niche lamp catching fire; pays off S01-040."
+   ],
+   "S06-060": [
+    "issue",
+    "Static two-shot that leaves out the singer (2:17–2:22)."
+   ],
+   "S06-080": [
+    "issue",
+    "Dead static hold, silent (2:24–2:32)."
+   ],
+   "S07-060": [
+    "issue",
+    "Flat sepia 'daylight' grade; room bright before its source appears."
+   ],
+   "S07-070": [
+    "issue",
+    "Two side doors that don't match the earlier interior."
+   ],
+   "S08-020": [
+    "issue",
+    "VERIFIED: the niche lamp is unlit and a different bowl (spout handle); lit again in S08-030."
+   ],
+   "S08-030": [
+    "issue",
+    "Start of ~34 s of near-identical frontal Lord shots (S08-030..S08-110)."
+   ],
+   "S08-100": [
+    "strong",
+    "Peyalvar's tears: the one beat the critic felt."
+   ],
+   "S08-120": [
+    "issue",
+    "8 s hold on the face."
+   ],
+   "S09-040": [
+    "strong",
+    "With S09-010..030: radiant lamp, gold door, pink dawn: an earned colour resolution."
+   ]
+  }
+ }
+}

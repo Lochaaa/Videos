@@ -1,0 +1,32 @@
+Palar_river_vellore.jpg
+  page: https://commons.wikimedia.org/wiki/File:Palar_river,_vellore.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/a/af/Palar_river%2C_vellore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Bala27394
+  use: LANDSCAPE Palar (the Vegavati's parent river): broad dry sandy bed, seasonal water; the riverbank where treasure is dug and sand given as paddy
+  note: Palar river is one of non-perennial river flowing over the northern parts of Tamil nadu and ends into Bay of Bengal. The river is mostly dry and the water flows only once in many years. The picture wa
+
+Palar_river.jpg
+  page: https://commons.wikimedia.org/wiki/File:Palar_river.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/e/e9/Palar_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Rahuljeswin
+  use: LANDSCAPE Palar sand river bed and scrub banks, northern Tamil Nadu
+  note: Palar river
+
+
+Terminalia_arjuna_at_Kaveri_river_bank_near_Biligundlu_JEG3721.jpg
+  page: https://commons.wikimedia.org/wiki/File:Terminalia_arjuna_at_Kaveri_river_bank_near_Biligundlu_JEG3721.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/8/83/Terminalia_arjuna_at_Kaveri_river_bank_near_Biligundlu_JEG3721.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: PJeganathan
+  use: PLANT marutham (Terminalia arjuna) trees with dense dark crowns leaning over still river water (Kaveri at Biligundlu): the bank trees named for the Vegavati in the Alvar's time
+  note: Terminalia arjuna at Kaveri river bank near Biligundlu
+
+Terminalia_Arjuna.jpg
+  page: https://commons.wikimedia.org/wiki/File:Terminalia_Arjuna.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/9/99/Terminalia_Arjuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: AparnaVK
+  use: PLANT old marutham (Terminalia arjuna) on the Kaveri bank: pale trunk and a mat of spreading roots over river stones; a strong foreground tree for the Vegavati bank where the treasure is dug
+  note: Terminalia Arjuna at Cauvery river bank

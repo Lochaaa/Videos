@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. Camera: slow tilt down only, slow and steady; no other camera movement, no shake, no zoom pulsing.
+
+It begins: the image's bronze hands joined in anjali, the vel in the crook of the arms. It ends: the tilt descends along the garlands to his bronze feet on the golden pedestal, jasmine and red flowers and a small lamp at the feet; hold; fade to black.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Whenever hands are joined in anjali, both palms press flat and fully together from the heel of the hand to the fingertips, fingers aligned and pointing upward: no gap between the palms, never a peak or tent shape. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. No morphing, no smooth floaty motion, no new people, no text or lettering.

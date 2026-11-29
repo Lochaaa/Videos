@@ -1,0 +1,58 @@
+Nachiyar_koil_pano.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nachiyar_koil_pano.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/e/e8/Nachiyar_koil_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Nachiyar Koil, Thirunaraiyur (panorama). Avoid: later gopuram/painted stucco; take the raised (mada-koil) shrine idea, tank and flat delta setting
+  note: Nachiyarkoil
+
+Koranganthar_temple_Srinivasanallur_Trichy_district_2_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Koranganthar_temple,_Srinivasanallur,_Trichy_district_(2).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/3/3d/Koranganthar_temple%2C_Srinivasanallur%2C_Trichy_district_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: ANCHOR early Chola (c. 10th c) temple wall, Koranganatha: niches, pilasters, plain dressed stone; period surface for a Chola-country sanctum (no gopuram, no paint)
+  note: Koranganathar temple, Srinivasanallur
+
+Nachiyar_Kovil_1_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(1).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/8/8a/Nachiyar_Kovil_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Nachiyar Koil, carved stone panel on the temple (Garuda-type figures): carving texture only, not period-dated
+  note: Nachiyar Kovil
+
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+thirunaraiyur-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nachiyar_Koil,_Tamil_Nadu_612602,_India_-_panoramio_(1).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Nachiyar_Koil%2C_Tamil_Nadu_612602%2C_India_-_panoramio_%281%29.jpg/1920px-Nachiyar_Koil%2C_Tamil_Nadu_612602%2C_India_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY 3.0
+  author: Shankaran Murugan
+  use: NOW: the present 5-storey east rajagopuram (about 23 m), painted (later): form reference for base storey, guardian niches and storey rhythm; draw ours at 3 storeys, unpainted
+  note: Nachiyar Koil, Tamil Nadu 612602, India
+
+thirunaraiyur-gopuram-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil.jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nachiyar_Kovil.jpg/1920px-Nachiyar_Kovil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: SARANYAMANIVANNAN
+  use: NOW: close view of the same gopuram's upper storeys: the parapet strings of miniature pavilions, stucco figures, central openings and the wagon-roof crown (colours modern)
+  note: This is the primary tower of Nachiyar Kovil - Kal Garudar Temple.
+
+thirunaraiyur-vimana-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(4).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nachiyar_Kovil_%284%29.jpg/1920px-Nachiyar_Kovil_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: the high granite walls of the raised (madakkoil) sanctum with its tower above at left: the elevated-shrine massing for the samashrayanam scene (identification of the tower as the main vimana: UNSURE)
+  note: Nachiyar Kovil
+
+thirunaraiyur-steps-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Naachiyar_Temple_-_Srinivasaperusal_-_Near_Kumbakonam_(2).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Naachiyar_Temple_-_Srinivasaperusal_-_Near_Kumbakonam_%282%29.jpg/1920px-Naachiyar_Temple_-_Srinivasaperusal_-_Near_Kumbakonam_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Muralikrishna m
+  use: NOW: the flight of steps up to the raised sanctum (the 21 steps); take the steep climb and the stone doorway; IGNORE the steel railings, electric lights and painted arch (modern)
+  note: Naachiyar Temple - Srinivasaperusal - Near Kumbakonam

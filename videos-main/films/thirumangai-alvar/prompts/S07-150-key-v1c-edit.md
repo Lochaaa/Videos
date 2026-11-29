@@ -1,0 +1,3 @@
+Edit image 1, a hand-painted ink-and-watercolour animation frame (shot S07-150, the gathering in the hall's shade). Keep EVERYTHING exactly as it is (every person, face, pose, hands, costume, marks, the pillars, the hall, the street, the light, the framing and the painting style) EXCEPT the small bronze image the old woman holds up in her two hands.
+
+Replace that image with the SAME small bronze Vamana shown in image 2 (shot S07-090): the little standing dwarf-boy Vamana in bronze holding a small umbrella over his head, on a small round pedestal. Same size in her hands as the current image, same warm bronze colour and lighting, held in exactly the same place by her same hands. Take nothing else from image 2. Change nothing else. No text.

@@ -1,0 +1,16 @@
+Naimisharanya_Neemsar_01.jpg
+  page: https://commons.wikimedia.org/wiki/File:Naimisharanya_(Neemsar)_01.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/f4/Naimisharanya_%28Neemsar%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  author: Kshitij Vats 001
+  use: NOW view (AVOID-EXAMPLE): Chakra Tirtha, the circular sacred pool, today ringed by concrete and painted modern shrines; keep only the round pool idea in a forest clearing
+  note: Naimisharanya (Neemsar) is a land steeped with Hindu mythology linking it to Lord Brahma, Lord Vishnu, Goddess Sati and Lord Shiva.
+
+Naimisharanya_Neemsar_04.jpg
+  page: https://commons.wikimedia.org/wiki/File:Naimisharanya_(Neemsar)_04.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/0/08/Naimisharanya_%28Neemsar%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  author: Kshitij Vats 001
+  use: LANDSCAPE: the Gomti at Neemsar with a dense forest line beyond; keep the river and grove, paint out the modern ghat and shrines
+  note: Naimisharanya (Neemsar) is a land steeped with Hindu mythology linking it to Lord Brahma, Lord Vishnu, Goddess Sati and Lord Shiva.
+

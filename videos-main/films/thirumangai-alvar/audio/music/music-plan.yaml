@@ -1,0 +1,10 @@
+# Score cues laid by tools/music_layer.py (anchored to shots, so they follow re-cuts).
+cues:
+  - name: garuda-vision
+    # Director 2026-11-23: nadaswaram, highs at 1:58 (the Lord appears on Garuda) and 2:23, silent at 2:48;
+    # "the first version nadaswaram was better" (v1 chosen over the Carnatic ensemble v2).
+    file: audio/music/S05-garuda/S05-garuda-melody-v1.wav
+    anchor_shot: S05-250      # in S05-v004 S05-250 starts at 119.04 s; melody v1 starts at 91.5 s (high 1 at +26.5)
+    offset: -27.54
+    gain_db: 0
+    duck: {threshold: 0.02, ratio: 6, attack: 30, release: 500}

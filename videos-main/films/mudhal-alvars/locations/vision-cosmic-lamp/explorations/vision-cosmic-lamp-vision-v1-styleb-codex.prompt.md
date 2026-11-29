@@ -1,0 +1,13 @@
+STYLE: Cinematic digital painting in the manner of a loose, painterly Indian temple-festival illustrator: semi-realistic anatomy and faces, visible confident brushstrokes with soft blended edges, impressionistic detail that sharpens only on faces and focal points. Dramatic, warm, light-driven chiaroscuro: glowing oil lamps and golden sunlight create luminous amber and saffron highlights, bloom and atmospheric haze, strong rim light on skin and cloth, set against deep shadowy browns and maroons or a cool blue-teal night. Rich palette of gold, saffron, vermilion, jasmine white, temple-wall red-and-white stripes and deep indigo. Devotional, immersive, documentary mood, often framed as if seen from within the crowd of devotees. Not cartoon, not flat vector, not photoreal, not 3D.
+
+LOCATION RULES: Setting: Thirukovalur in the Tamil country, in the age of the first Alvars, long ago. Everything is hand-made, humble and pre-modern: mud, laterite, palm thatch, bamboo, wood, unglazed clay, brass and cotton. No electric light, glass windows, metal sheets, plastic, concrete, signage or modern objects anywhere. No people unless the scene names them. Thirukovalur is a very small, very old temple town surrounded by dense ancient forest, and its temple has one tall, majestic gopuram. Architecture and plants are South Indian (banyan, tamarind, neem, coconut and palmyra palms, banana, tulasi, lotus). The same place must look identical in every shot: keep layout, materials, colours and proportions fixed.
+
+LOCATION: A cosmic vision: in the vast deep-indigo void of space, the earth itself has become a great round clay lamp-bowl (agal vilakku), its rim formed of mountains and coastlines; the oceans pour into it as shimmering golden ghee; and the blazing sun rests at its spout as the flame, radiating light across the cosmos. Soft star fields and nebula haze. Majestic, serene and devotional. No people, no deity figure.
+
+SCENE: The vision alone (lighting state: cosmic).
+
+COMPOSITION: Cinematic wide shot, the earth-bowl lamp slightly below centre, the sun-flame rising from it, vast space around. Horizontal 16:9.
+
+REFERENCE IMAGES: Image 1 is a STYLE reference only, a collage of four paintings by another artist (used with permission): match their painterly brushwork, cinematic light, palette and atmosphere; do not copy their deities, people, compositions or architecture, and add no lettering or signature.
+
+AVOID: people, figures or silhouettes of people, deities, animals, modern objects, electric light, glass, concrete, any text or lettering, photorealism, 3D render, anime, flat vector or cartoon look

@@ -1,0 +1,19 @@
+{
+ "character": "old-vaishnava-woman",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1c",
+ "approved_by": "director, review app event 20261122-152116-cf8c on card q-20261122-151408-112",
+ "identity_refs": {
+  "c": [
+   "explorations/old-vaishnava-woman-explore-v1c.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/old-vaishnava-woman-turnaround-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-153651-0d2f (\"Looks good\" on card q-20261122-153051-117)"
+}

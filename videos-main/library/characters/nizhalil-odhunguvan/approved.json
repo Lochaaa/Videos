@@ -1,0 +1,44 @@
+{
+ "character": "nizhalil-odhunguvan",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v2a",
+ "approved_by": "director, review app event 20261122-143030-dcfe: accept, \"a\" (card q-20261121-215816-038)",
+ "identity_refs": {
+  "c": [
+   "explorations/nizhalil-odhunguvan-explore-v2a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/nizhalil-odhunguvan-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/nizhalil-odhunguvan-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-742e (\"Looks good\" on card q-20261122-151214-109, covering the three companions)",
+ "looks": {
+  "S": {
+   "name": "Nizhalil Odhunguvan as the Alvar's sishya",
+   "block": "gita.md::S",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-153651-c353 (accept on card q-20261122-153058-118: lineup films/thirumangai-alvar/characters/_lineups/companions-sishyas-explore-v1.png); decisions: event 20261122-150008-8f21 (\"yes his companions become his sishyas\") and event 20261122-143030-b0c8 (\"yes\": the Thenkalai tiruman after the Vedupari)",
+   "identity_refs": {
+    "c": [
+     "../../../films/thirumangai-alvar/characters/_lineups/companions-sishyas-nizhalil-odhunguvan-crop.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/nizhalil-odhunguvan-S-turnaround-c1b-codex.png"
+    }
+   },
+   "cast_rules": null,
+   "tiruman_diagram_last": true,
+   "note_2026_11_22": "the shawl hides his upper-arm marks and the lower-back mark (back view shows the back-of-neck mark only); small ear rings kept from the approved lineup",
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-162102-a4b1 (\"standing upright version approved.\")"
+  }
+ }
+}

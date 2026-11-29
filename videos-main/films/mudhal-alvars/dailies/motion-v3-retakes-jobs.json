@@ -1,0 +1,9 @@
+{
+ "model": "seedance_2_0",
+ "settings": "720p std 16:9 silent",
+ "credits": 36,
+ "jobs": {
+  "S02-020": "0ac2f92a-fcc2-4c1a-b6c6-f4e87380e3f1",
+  "S05-020": "b1aa6d0b-2250-495c-aeea-6ed781b367c0"
+ }
+}

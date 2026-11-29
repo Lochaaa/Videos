@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+It begins: the long straight sword hangs on the timber weapons rack in lamplight. His dark hand enters from frame left, closes around the brass hilt and lifts the sword off its pegs. It ends: the empty pegs.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. His white clay tiruman marks stay fixed on the skin and never slide, fade, multiply or change shape; the forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose. He wears no sacred thread. He keeps exactly the same face, dark skin, hair, build and costume as in the first frame. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. No morphing, no smooth floaty motion, no new people, no text or lettering.

@@ -1,0 +1,1376 @@
+<title>Mudhal Alvars Dailies</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a film-dailies sheet. Night-indigo ground (the film's storm), lamp-gold accent; cut + critic up top, then a slate card per shot, scene by scene. */
+:root {
+  --bg: #0f1226; --panel: #171b37; --panel-2: #1e2345; --ink: #ece7dc; --muted: #a3a2bb; --line: #2b3160;
+  --gold: #e3a640; --gold-ink: #1a1405; --saffron: #d97a35; --ok: #79c497; --warn: #ec8a6b;
+  --f-display: "Spectral", Georgia, "Times New Roman", serif;
+  --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+  --bg: #eef0f7; --panel: #ffffff; --panel-2: #f5f6fb; --ink: #1b1e38; --muted: #5a5d78; --line: #d6d9e8;
+  --gold: #a5650d; --gold-ink: #ffffff; --saffron: #b35a17; --ok: #2e7d52; --warn: #b5482b; color-scheme: light } }
+:root[data-theme="light"] {
+  --bg: #eef0f7; --panel: #ffffff; --panel-2: #f5f6fb; --ink: #1b1e38; --muted: #5a5d78; --line: #d6d9e8;
+  --gold: #a5650d; --gold-ink: #ffffff; --saffron: #b35a17; --ok: #2e7d52; --warn: #b5482b; color-scheme: light }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--f-body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; text-wrap: balance; margin: 0 }
+h1 { font-size: clamp(28px, 4.2vw, 44px); line-height: 1.1 }
+h2 { font-size: 22px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap }
+h2 .mono { font-size: 14px; color: var(--gold); letter-spacing: .04em }
+.eyebrow { font: 500 12px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--gold) }
+.lede { color: var(--muted); max-width: 68ch; margin: 10px 0 0 }
+.top { display: grid; gap: 28px; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); margin-top: 26px; align-items: start }
+@media (max-width: 900px) { .top { grid-template-columns: 1fr } }
+.cutbox video { width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 6px; display: block }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 12px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 13px }
+.facts b { color: var(--ink); font-weight: 500 }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px }
+.scores { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px }
+.scores li { display: grid; grid-template-columns: minmax(0, 1fr) 90px 56px; gap: 10px; align-items: center; font-size: 13.5px }
+.bar { height: 6px; background: var(--panel-2); border-radius: 3px; overflow: hidden; border: 1px solid var(--line) }
+.bar i { display: block; height: 100%; width: calc(var(--v) * 10%); background: var(--gold) }
+.sv { text-align: right; color: var(--ink) }
+.delta { color: var(--muted); font-size: 11px }
+.overall { display: flex; align-items: baseline; gap: 10px; margin-top: 6px }
+.overall .big { font: 600 40px/1 var(--f-display); color: var(--gold) }
+.small { font-size: 13px; color: var(--muted) }
+.todo { margin: 14px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px }
+nav.scenes { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+  margin: 34px 0 6px; padding: 10px 0; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: thin }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+nav.scenes a { flex: none; color: var(--ink); text-decoration: none; font-size: 13px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel) }
+nav.scenes a .mono { color: var(--gold); font-size: 12px }
+nav.scenes a:hover, nav.scenes a:focus-visible { border-color: var(--gold); outline: none }
+.scene { margin-top: 30px; scroll-margin-top: 64px }
+.count { font: 400 13px var(--f-body); color: var(--muted) }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 16px; margin-top: 14px }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 70px }
+.card.marked-approve { border-color: var(--ok) } .card.marked-retake { border-color: var(--warn) }
+.media video { width: 100%; aspect-ratio: 16/9; display: block; background: #000; object-fit: cover }
+.body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; flex: 1 }
+.slate { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px }
+.slate .id { font-weight: 500; color: var(--gold) }
+.pill { font: 500 11px/1 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; padding: 4px 7px; border-radius: 4px; background: var(--panel-2); color: var(--ok); border: 1px solid var(--line) }
+.tc { font-size: 12px; color: var(--muted); margin-left: auto }
+.card h3 { font-size: 17px; line-height: 1.3 }
+.line { margin: 0; font-size: 13.5px; font-style: italic; color: var(--ink) } .line .who { font-style: normal; color: var(--muted); font-size: 12px }
+.flag, .note { margin: 0; font-size: 13px; color: var(--muted); padding: 7px 9px; border-radius: 5px; background: var(--panel-2); border-left: 3px solid var(--line) }
+.flag-issue { border-left-color: var(--warn) } .flag-strong { border-left-color: var(--ok) }
+.flag-k, .note-k { display: block; font: 500 11px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); margin-bottom: 2px }
+.review { margin-top: auto; display: grid; gap: 8px; padding-top: 6px; border-top: 1px dashed var(--line) }
+.verdict { display: flex; gap: 6px }
+button { font: 500 13px var(--f-body); border-radius: 5px; padding: 7px 12px; cursor: pointer; border: 1px solid var(--line); background: var(--panel-2); color: var(--ink) }
+button:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
+.verdict button[data-v="approve"][aria-pressed="true"] { background: var(--ok); border-color: var(--ok); color: var(--bg) }
+.verdict button[data-v="retake"][aria-pressed="true"] { background: var(--warn); border-color: var(--warn); color: var(--bg) }
+button.save { background: var(--gold); border-color: var(--gold); color: var(--gold-ink) }
+button:disabled { opacity: .45; cursor: default }
+textarea { width: 100%; resize: vertical; font: 14px/1.45 var(--f-body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 7px 9px }
+.row { display: flex; align-items: center; gap: 10px } .saved { font-size: 12.5px; color: var(--muted) }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
+.sync { font-size: 12.5px; color: var(--muted); margin-top: 8px }
+.faces { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px }
+.faces figure { margin: 0; width: 118px } .faces img { width: 118px; height: 118px; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); display: block }
+.faces figcaption { font-size: 12.5px; color: var(--muted); margin-top: 5px }
+footer { margin-top: 44px; color: var(--muted); font-size: 12.5px }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important } }
+</style>
+
+<div class="wrap">
+  <p class="eyebrow">Dailies · cut v003 · 18 Nov 2026</p>
+  <h1>Mudhal Alvars</h1>
+  <p class="lede">62 shots in the film (S05-020 omitted). Five retakes are new in this cut and await your motion approval: S03-060, S04-050, S04-060, S05-010, S05-040. Cut v003 runs 4:12 (6050 frames at 24 fps) with the singer's three verses and English subtitles. Narration and dialogue show as yellow temporary captions until they are voiced; there is no music or sound design yet.</p>
+
+  <div class="top">
+    <section class="cutbox" aria-label="Cut v003">
+      <video src="media/cut-v003.mp4" controls preload="metadata" playsinline></video>
+      <ul class="facts">
+        <li><b>4:12</b> running time</li><li><b>62</b> shots, hard cuts</li><li>Verses <b>V1–V3</b> at −16 LUFS</li><li>Preview copy, 360p</li>
+      </ul>
+      <div class="panel" style="margin-top:14px">
+        <p class="eyebrow">Your call on the cut</p>
+        <ol class="todo"><li>Approve the motion of the five retakes (S03-060, S04-050, S04-060, S05-010, S05-040), or mark any for another take.</li><li>Temporary sound bed (rain, thunder, wind, door, a low drone under the verses): the critic's biggest lift. Go ahead for a quote?</li><li>Free fixes ready to do: the lamp going out in S08-020, the indoor lightning in S03-040, the orange hut in S02-040.</li></ol>
+        <div class="review" data-review data-shot="cut-v003" style="margin-top:14px">
+          <div class="verdict" role="group" aria-label="Verdict for the cut">
+            <button type="button" data-v="approve" aria-pressed="false">Approve cut</button>
+            <button type="button" data-v="retake" aria-pressed="false">Needs changes</button>
+          </div>
+          <label class="sr" for="n-cut">Note on the cut</label>
+          <textarea id="n-cut" rows="3" placeholder="Notes on the cut and the questions above"></textarea>
+          <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel" aria-label="Blind critic">
+      <p class="eyebrow">Blind critic · watched cold</p>
+      <div class="overall"><span class="big">5</span><span class="small">/ 10 overall (was 5). Handsome illustrations of the right story, but no sound for two-thirds of the film, and the hut never looks small enough for its premise.</span></div>
+      <ul class="scores"><li><span class="sk">Story clarity</span><span class="bar" style="--v:6"><i></i></span><span class="mono sv">6 <span class="delta">(-1)</span></span></li><li><span class="sk">Emotional arc</span><span class="bar" style="--v:4"><i></i></span><span class="mono sv">4 <span class="delta">(-2)</span></span></li><li><span class="sk">Visual style &amp; craft</span><span class="bar" style="--v:6"><i></i></span><span class="mono sv">6 <span class="delta">(+1)</span></span></li><li><span class="sk">Character consistency</span><span class="bar" style="--v:6"><i></i></span><span class="mono sv">6 <span class="delta">(+1)</span></span></li><li><span class="sk">Animation quality</span><span class="bar" style="--v:5"><i></i></span><span class="mono sv">5</span></li><li><span class="sk">Lighting &amp; colour continuity</span><span class="bar" style="--v:5"><i></i></span><span class="mono sv">5</span></li><li><span class="sk">Pacing &amp; editing</span><span class="bar" style="--v:4"><i></i></span><span class="mono sv">4 <span class="delta">(-1)</span></span></li></ul>
+      <p class="small" style="margin-top:14px">Strongest: Poigai wringing his cloth and lying down (<a href="#S02-050">S02-050</a>–<a href="#S02-070">070</a>), the niche lamp catching fire (<a href="#S06-040">S06-040</a>), the dawn (<a href="#S09-040">S09-040</a>); Peyalvar's tears (<a href="#S08-100">S08-100</a>). Flags are on each shot below.</p>
+      <p class="small">A new critic each cut, so scores move a point either way on their own. Notes on your own choices (the early glow, the narration before the verses, the namam in S02-070) stay unless you say otherwise.</p>
+    </aside>
+  </div>
+
+  <p class="sync" id="sync">Connecting to saved notes…</p>
+  <nav class="scenes" aria-label="Scenes"><a href="#scene-1"><span class="mono">S01</span> The storm</a><a href="#scene-2"><span class="mono">S02</span> The first arrives</a><a href="#scene-3"><span class="mono">S03</span> The second arrives</a><a href="#scene-4"><span class="mono">S04</span> The third arrives</a><a href="#scene-5"><span class="mono">S05</span> The fourth</a><a href="#scene-6"><span class="mono">S06</span> The lamp of the world</a><a href="#scene-7"><span class="mono">S07</span> The lamp of love</a><a href="#scene-8"><span class="mono">S08</span> The vision</a><a href="#scene-9"><span class="mono">S09</span> The first pasurams</a></nav>
+  <section class="scene" id="scene-1"><h2><span class="mono">S01</span> The storm<span class="count">4 shots</span></h2><div class="grid">
+<article class="card" id="S01-010" data-shot="S01-010">
+  <div class="media"><video src="media/S01-010-v003.mp4" poster="media/S01-010-S01-010-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S01-010</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:00:00 · 6 s · 144 fr</span></header>
+    <h3>Storm over Thirukovalur: the single gopuram above the forest</h3>
+    <p class="line">“It was a dark and stormy night in Thirukovalur.”<span class="who"> narrator</span></p>
+    <p class="note"><span class="note-k">Latest note</span> free fix for cut v002 (blind critic: lightning bolt frozen ~2.5 s): raw frames 0-53 all hold the bolt. take-01-patched4-raw -&gt; patched4-post-v3 (storm-colour), timed in frame pairs because the post look runs on twos: strike (raw 0-1),…</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S01-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S01-010">Note for S01-010</label>
+      <textarea id="n-S01-010" rows="2" placeholder="Note for S01-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S01-020" data-shot="S01-020">
+  <div class="media"><video src="media/S01-020-v003.mp4" poster="media/S01-020-S01-020-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S01-020</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:06:00 · 5 s · 120 fr</span></header>
+    <h3>Rain lashes the tiny temple town</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S01-020">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S01-020">Note for S01-020</label>
+      <textarea id="n-S01-020" rows="2" placeholder="Note for S01-020"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S01-030" data-shot="S01-030">
+  <div class="media"><video src="media/S01-030-v003.mp4" poster="media/S01-030-S01-030-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S01-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:11:00 · 5 s · 120 fr</span></header>
+    <h3>The ashrama stands alone in its clearing, without a lamp</h3>
+    <p class="line">“In the ashrama of Mrugandu Maharishi, every lamp had gone out.”<span class="who"> narrator</span></p>
+    <p class="note"><span class="note-k">Latest note</span> free fix for cut v002 (blind critic: the hut glows sunset-orange right after &#x27;every lamp had gone out&#x27;): warm pixels darkened ~33%, partly desaturated and cooled toward storm light (paper border kept); sky, rain and foliage untouched.…</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S01-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S01-030">Note for S01-030</label>
+      <textarea id="n-S01-030" rows="2" placeholder="Note for S01-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S01-040" data-shot="S01-040">
+  <div class="media"><video src="media/S01-040-v003.mp4" poster="media/S01-040-S01-040-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S01-040</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:16:00 · 4 s · 96 fr</span></header>
+    <h3>Inside, the niche lamp has gone out</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director (notes on cut v001/v002): &quot;All lights go out. There is light coming from the bottom corner when we show the shot of the lamp.&quot; Fixed free: both lightning flashes dropped (they drew bolts inside the niche; raw 0-25 + 58-96,…</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S01-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S01-040">Note for S01-040</label>
+      <textarea id="n-S01-040" rows="2" placeholder="Note for S01-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section><section class="scene" id="scene-2"><h2><span class="mono">S02</span> The first arrives<span class="count">7 shots</span></h2><div class="grid">
+<article class="card" id="S02-010" data-shot="S02-010">
+  <div class="media"><video src="media/S02-010-v003.mp4" poster="media/S02-010-S02-010-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S02-010</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:20:00 · 4 s · 96 fr</span></header>
+    <h3>Poigai Alvar walks alone through the storm</h3>
+    <p class="line">“First came Poigai Alvar, looking for shelter from the storm.”<span class="who"> narrator</span></p>
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S02-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S02-010">Note for S02-010</label>
+      <textarea id="n-S02-010" rows="2" placeholder="Note for S02-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S02-020" data-shot="S02-020">
+  <div class="media"><video src="media/S02-020-v003.mp4" poster="media/S02-020-S02-020-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S02-020</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:24:00 · 3 s · 72 fr</span></header>
+    <h3>Lightning shows him the way</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> take-02 (namam rule in the prompt) STILL turns the namam into horizontal lines after the lightning flash (~1.8 s on): rejected. Next: start + end frame (end painted with the correct namam) so Seedance interpolates between two correct…</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S02-020">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S02-020">Note for S02-020</label>
+      <textarea id="n-S02-020" rows="2" placeholder="Note for S02-020"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S02-030" data-shot="S02-030">
+  <div class="media"><video src="media/S02-030-v003.mp4" poster="media/S02-030-S02-030-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S02-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:27:00 · 3 s · 72 fr</span></header>
+    <h3>His POV: a lone hut in the clearing</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> free fix for cut v002 (blind critic: hut glows orange, the brightest thing in a night frame): same night fix as S01-030 (warm pixels darkened, partly desaturated, cooled). post-v3-night.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S02-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S02-030">Note for S02-030</label>
+      <textarea id="n-S02-030" rows="2" placeholder="Note for S02-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S02-040" data-shot="S02-040">
+  <div class="media"><video src="media/S02-040-v003.mp4" poster="media/S02-040-S02-040-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S02-040</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:30:00 · 4 s · 96 fr</span></header>
+    <h3>He crosses the clearing to the door</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Hut exterior glows hot orange with no source (not yet in the night grade).</p>
+    <p class="note"><span class="note-k">Latest note</span> motion: take-02 (retake) removes the lantern Seedance added in take-01.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S02-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S02-040">Note for S02-040</label>
+      <textarea id="n-S02-040" rows="2" placeholder="Note for S02-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S02-050" data-shot="S02-050">
+  <div class="media"><video src="media/S02-050-v003.mp4" poster="media/S02-050-S02-050-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S02-050</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:34:00 · 4 s · 96 fr</span></header>
+    <h3>He steps into the dark idaikazhi</h3>
+    <p class="line">“In the dark hut he found the idaikazhi and lay down to sleep.”<span class="who"> narrator</span></p><p class="flag flag-strong"><span class="flag-k">Critic: strong</span> With S02-060/070: Poigai wrings his cloth, lies down, sleeps: the most tactile acting.</p>
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S02-050">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S02-050">Note for S02-050</label>
+      <textarea id="n-S02-050" rows="2" placeholder="Note for S02-050"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S02-060" data-shot="S02-060">
+  <div class="media"><video src="media/S02-060-v003.mp4" poster="media/S02-060-S02-060-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S02-060</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:38:00 · 4 s · 96 fr</span></header>
+    <h3>Room for one to lie: he lies down, his arm for a pillow</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Room never looks small: floor on both sides of the sleeping Poigai.</p>
+    <p class="note"><span class="note-k">Latest note</span> director (notes on cut v001/v002): &quot;fine&quot; (critic&#x27;s baggy-dhoti note declined). No change.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S02-060">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S02-060">Note for S02-060</label>
+      <textarea id="n-S02-060" rows="2" placeholder="Note for S02-060"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S02-070" data-shot="S02-070">
+  <div class="media"><video src="media/S02-070-v003.mp4" poster="media/S02-070-S02-070-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S02-070</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:42:00 · 3 s · 72 fr</span></header>
+    <h3>He sleeps</h3>
+    <p class="line">“There was room enough for one to lie.”<span class="who"> narrator</span></p><p class="flag flag-issue"><span class="flag-k">Critic flag</span> Namam reads as a cross through the window bars (director 18 Nov: fine).</p>
+    <p class="note"><span class="note-k">Latest note</span> director (notes on cut v001/v002): &quot;no issue, it is fine&quot; (critic&#x27;s namam-as-cross note declined). No change.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S02-070">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S02-070">Note for S02-070</label>
+      <textarea id="n-S02-070" rows="2" placeholder="Note for S02-070"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section><section class="scene" id="scene-3"><h2><span class="mono">S03</span> The second arrives<span class="count">6 shots</span></h2><div class="grid">
+<article class="card" id="S03-010" data-shot="S03-010">
+  <div class="media"><video src="media/S03-010-v003.mp4" poster="media/S03-010-S03-010-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S03-010</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:45:00 · 4 s · 96 fr</span></header>
+    <h3>Bhoothathalvar knocks: &#x27;Is there room for one more?&#x27;</h3>
+    <p class="line">“Is there room for one more?”<span class="who"> bhoothathalvar</span></p>
+    <p class="note"><span class="note-k">Latest note</span> free fix for cut v002 (blind critic: hut wall glows orange): night fix only on the door, the wall right of it and the wall below/above his arm (boxes that Bhoothathalvar never enters); his skin and shawl untouched. Partial: the wall…</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S03-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S03-010">Note for S03-010</label>
+      <textarea id="n-S03-010" rows="2" placeholder="Note for S03-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S03-020" data-shot="S03-020">
+  <div class="media"><video src="media/S03-020-v003.mp4" poster="media/S03-020-S03-020-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S03-020</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:49:00 · 4 s · 96 fr</span></header>
+    <h3>Poigai wakes and sits up</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director (notes on cut v001/v002): &quot;fine&quot; (critic&#x27;s baggy-dhoti note declined). No change.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S03-020">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S03-020">Note for S03-020</label>
+      <textarea id="n-S03-020" rows="2" placeholder="Note for S03-020"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S03-030" data-shot="S03-030">
+  <div class="media"><video src="media/S03-030-v003.mp4" poster="media/S03-030-S03-030-key-v6-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S03-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:53:00 · 3 s · 72 fr</span></header>
+    <h3>Bhoothathalvar ducks in</h3>
+    <p class="line">“Come, come in.”<span class="who"> poigai-alvar</span></p><p class="flag flag-issue"><span class="flag-k">Critic flag</span> Bhoothathalvar&#x27;s shawl reads mustard, not saffron.</p>
+    <p class="note"><span class="note-k">Latest note</span> take-02 opens on the empty passage and he ducks in, ending on the keyframe pose (simple smile); use 0.9-3.9 s so the 3 s shot keeps the entry and the end.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S03-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S03-030">Note for S03-030</label>
+      <textarea id="n-S03-030" rows="2" placeholder="Note for S03-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S03-040" data-shot="S03-040">
+  <div class="media"><video src="media/S03-040-v003.mp4" poster="media/S03-040-S03-040-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S03-040</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">00:56:00 · 7 s · 168 fr</span></header>
+    <h3>&#x27;One to sleep, two to sit, three to stand&#x27;</h3>
+    <p class="line">“This place is only enough for one to sleep, two to sit, and three to stand. Let us sit.”<span class="who"> poigai-alvar</span></p><p class="flag flag-issue"><span class="flag-k">Critic flag</span> Lightning bolt drawn inside the hut, rain indoors (window-flash artifact, ~0:57).</p>
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S03-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S03-040">Note for S03-040</label>
+      <textarea id="n-S03-040" rows="2" placeholder="Note for S03-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S03-050" data-shot="S03-050">
+  <div class="media"><video src="media/S03-050-v003.mp4" poster="media/S03-050-S03-050-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S03-050</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:03:00 · 4 s · 96 fr</span></header>
+    <h3>The two sit facing each other</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Body-width gap between the two seated: the hut doesn&#x27;t look small.</p>
+    <p class="note"><span class="note-k">Latest note</span> director approved the repainted frame(s) for the face notes: S03-050-key-v4-codex.png, end end-v3.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S03-050">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S03-050">Note for S03-050</label>
+      <textarea id="n-S03-050" rows="2" placeholder="Note for S03-050"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S03-060" data-shot="S03-060">
+  <div class="media"><video src="media/S03-060-v003.mp4" poster="media/S03-060-S03-060-key-v6-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S03-060</span><span class="pill">keyframe ok</span>
+      <span class="mono tc" title="record in / duration">01:07:00 · 4 s · 96 fr</span></header>
+    <h3>They talk softly in the dark</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> take-03 (motion-v3): turn-taking checked on mouth crops: Bhoothathalvar speaks while Poigai listens with closed lips, then Poigai answers. Selected for cut v003; awaiting the director&#x27;s motion approval.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S03-060">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S03-060">Note for S03-060</label>
+      <textarea id="n-S03-060" rows="2" placeholder="Note for S03-060"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section><section class="scene" id="scene-4"><h2><span class="mono">S04</span> The third arrives<span class="count">6 shots</span></h2><div class="grid">
+<article class="card" id="S04-010" data-shot="S04-010">
+  <div class="media"><video src="media/S04-010-v003.mp4" poster="media/S04-010-S04-010-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S04-010</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:11:00 · 4 s · 96 fr</span></header>
+    <h3>Peyalvar at the door: &#x27;Shelter, for one more?&#x27;</h3>
+    <p class="line">“Shelter, for one more?”<span class="who"> peyalvar</span></p>
+    <p class="note"><span class="note-k">Latest note</span> free fix for cut v002 (blind critic: hut wall glows orange): night fix only on the door, the right wall, the thatch above his head and the low wall right of him (boxes Peyalvar never enters); his skin and crimson angavastram untouched.…</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S04-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S04-010">Note for S04-010</label>
+      <textarea id="n-S04-010" rows="2" placeholder="Note for S04-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S04-020" data-shot="S04-020">
+  <div class="media"><video src="media/S04-020-v003.mp4" poster="media/S04-020-S04-020-key-v5-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S04-020</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:15:00 · 5 s · 120 fr</span></header>
+    <h3>Bhoothathalvar smiles at Poigai and welcomes him</h3>
+    <p class="line">“Come in. Two may sit... and three may stand.”<span class="who"> bhoothathalvar</span></p><p class="flag flag-issue"><span class="flag-k">Critic flag</span> Mustard shawl; gym-built torso.</p>
+    <p class="note"><span class="note-k">Latest note</span> director approved the repainted frame(s) for the face notes: S04-020-key-v5-codex.png.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S04-020">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S04-020">Note for S04-020</label>
+      <textarea id="n-S04-020" rows="2" placeholder="Note for S04-020"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S04-030" data-shot="S04-030">
+  <div class="media"><video src="media/S04-030-v003.mp4" poster="media/S04-030-S04-030-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S04-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:20:00 · 3 s · 72 fr</span></header>
+    <h3>&#x27;Then let us stand.&#x27;</h3>
+    <p class="line">“Then let us stand.”<span class="who"> poigai-alvar</span></p>
+    <p class="note"><span class="note-k">Latest note</span> take-01: Poigai starts to stand at ~3.0 s and his head leaves the frame; use 0.0-2.9 s (trim).</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S04-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S04-030">Note for S04-030</label>
+      <textarea id="n-S04-030" rows="2" placeholder="Note for S04-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S04-040" data-shot="S04-040">
+  <div class="media"><video src="media/S04-040-v003.mp4" poster="media/S04-040-S04-040-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S04-040</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:23:00 · 4 s · 96 fr</span></header>
+    <h3>The two rise to make room</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Space around the standing pair: the hut doesn&#x27;t look small.</p>
+    <p class="note"><span class="note-k">Latest note</span> director approved the repainted frame(s) for the face notes: S04-040-key-v4-codex.png, end end-v5.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S04-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S04-040">Note for S04-040</label>
+      <textarea id="n-S04-040" rows="2" placeholder="Note for S04-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S04-050" data-shot="S04-050">
+  <div class="media"><video src="media/S04-050-v003.mp4" poster="media/S04-050-S04-050-key-v7-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S04-050</span><span class="pill">keyframe ok</span>
+      <span class="mono tc" title="record in / duration">01:27:00 · 5 s · 120 fr</span></header>
+    <h3>Peyalvar ducks in; the three draw into a small circle</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> take-03 (motion-v3, start v7 + end v5 at the same wide framing): Peyalvar steps in, the door shuts, the three settle; no zoom/transform. Selected for cut v003; awaiting the director&#x27;s motion approval.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S04-050">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S04-050">Note for S04-050</label>
+      <textarea id="n-S04-050" rows="2" placeholder="Note for S04-050"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S04-060" data-shot="S04-060">
+  <div class="media"><video src="media/S04-060-v003.mp4" poster="media/S04-060-S04-060-key-v6-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S04-060</span><span class="pill">keyframe ok</span>
+      <span class="mono tc" title="record in / duration">01:32:00 · 4 s · 96 fr</span></header>
+    <h3>The three stood, in a space made for one</h3>
+    <p class="line">“And so the three stood, in a space made for one.”<span class="who"> narrator</span></p>
+    <p class="note"><span class="note-k">Latest note</span> take-03 (motion-v3): flicker gone (2 luma jumps &gt;3 vs 15 in take-02); Bhoothathalvar speaks, the others listen; ends quiet. Selected for cut v003; awaiting the director&#x27;s motion approval.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S04-060">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S04-060">Note for S04-060</label>
+      <textarea id="n-S04-060" rows="2" placeholder="Note for S04-060"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section><section class="scene" id="scene-5"><h2><span class="mono">S05</span> The fourth<span class="count">8 shots</span></h2><div class="grid">
+<article class="card" id="S05-010" data-shot="S05-010">
+  <div class="media"><video src="media/S05-010-v003.mp4" poster="media/S05-010-S05-010-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S05-010</span><span class="pill">keyframe ok</span>
+      <span class="mono tc" title="record in / duration">01:36:00 · 4 s · 96 fr</span></header>
+    <h3>Something presses them outward</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Peyalvar shows abs in the last second of the new take.</p>
+    <p class="note"><span class="note-k">Latest note</span> take-02 (motion-v3): opens on calm faces matching S04-060&#x27;s end; pressed outward; lean builds mostly hold (a little more muscle by the last second). Selected for cut v003; awaiting the director&#x27;s motion approval.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S05-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S05-010">Note for S05-010</label>
+      <textarea id="n-S05-010" rows="2" placeholder="Note for S05-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S05-022" data-shot="S05-022">
+  <div class="media"><video src="media/S05-022-v003.mp4" poster="media/S05-022-S05-022-key-v3-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S05-022</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:40:00 · 1.3 s · 31 fr</span></header>
+    <h3>Poigai&#x27;s eyes widen: someone is here</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> free fix for cut v002 (blind critic: one blown-out white frame on Poigai&#x27;s face): raw frames 28-39 carried a white lightning flash while the eyes open; replaced by the dark frames either side (27/29 eyes half open, a 4-frame blend, 40…</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S05-022">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S05-022">Note for S05-022</label>
+      <textarea id="n-S05-022" rows="2" placeholder="Note for S05-022"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S05-024" data-shot="S05-024">
+  <div class="media"><video src="media/S05-024-v003.mp4" poster="media/S05-024-S05-024-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S05-024</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:41:07 · 1.3 s · 31 fr</span></header>
+    <h3>Bhoothathalvar&#x27;s closed eyes open wide</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director: moved after the top shot S05-020 (order S05-010, S05-020, eyes, S05-030); renumbered from S05-014.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S05-024">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S05-024">Note for S05-024</label>
+      <textarea id="n-S05-024" rows="2" placeholder="Note for S05-024"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S05-026" data-shot="S05-026">
+  <div class="media"><video src="media/S05-026-v003.mp4" poster="media/S05-026-S05-026-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S05-026</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:42:14 · 1.3 s · 31 fr</span></header>
+    <h3>Peyalvar&#x27;s eyes widen further</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director: moved after the top shot S05-020 (order S05-010, S05-020, eyes, S05-030); renumbered from S05-016.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S05-026">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S05-026">Note for S05-026</label>
+      <textarea id="n-S05-026" rows="2" placeholder="Note for S05-026"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S05-030" data-shot="S05-030">
+  <div class="media"><video src="media/S05-030-v003.mp4" poster="media/S05-030-S05-030-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S05-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:43:21 · 4 s · 96 fr</span></header>
+    <h3>A warmth radiates from the centre of their circle</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Glow appears early (the climax &#x27;spent&#x27;); open floor around the three (your design: warmth from the centre).</p>
+    <p class="note"><span class="note-k">Latest note</span> director: light builds gradually to Perumal; ramp step 1 glow (room near-black, gold only on the faces nearest the centre); relit by edit.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S05-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S05-030">Note for S05-030</label>
+      <textarea id="n-S05-030" rows="2" placeholder="Note for S05-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S05-040" data-shot="S05-040">
+  <div class="media"><video src="media/S05-040-v003.mp4" poster="media/S05-040-S05-040-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S05-040</span><span class="pill">keyframe ok</span>
+      <span class="mono tc" title="record in / duration">01:47:21 · 4 s · 96 fr</span></header>
+    <h3>&#x27;There is a fourth among us...&#x27;</h3>
+    <p class="line">“(whispering) There is a fourth among us...”<span class="who"> peyalvar</span></p>
+    <p class="note"><span class="note-k">Latest note</span> take-03 (motion-v3) + tame_glow on the chest (same settings as take-02): Poigai&#x27;s hair black; Peyalvar whispers. Selected for cut v003; awaiting the director&#x27;s motion approval.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S05-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S05-040">Note for S05-040</label>
+      <textarea id="n-S05-040" rows="2" placeholder="Note for S05-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S05-050" data-shot="S05-050">
+  <div class="media"><video src="media/S05-050-v003.mp4" poster="media/S05-050-S05-050-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S05-050</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:51:21 · 4 s · 96 fr</span></header>
+    <h3>&#x27;Who else could fill a space with such nearness?&#x27;</h3>
+    <p class="line">“(softly) Who else could fill a space with such nearness?”<span class="who"> poigai-alvar</span></p>
+    <p class="note"><span class="note-k">Latest note</span> director: light builds gradually to Perumal; ramp step 1 glow (room near-black, gold only on the faces nearest the centre); relit by edit.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S05-050">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S05-050">Note for S05-050</label>
+      <textarea id="n-S05-050" rows="2" placeholder="Note for S05-050"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S05-060" data-shot="S05-060">
+  <div class="media"><video src="media/S05-060-v003.mp4" poster="media/S05-060-S05-060-key-v12-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S05-060</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">01:55:21 · 5 s · 120 fr</span></header>
+    <h3>They know who it is</h3>
+    <p class="line">“In the darkness, they felt a fourth presence among them, and a warmth that radiated from their midst. And they knew who it was.”<span class="who"> narrator</span></p><p class="flag flag-issue"><span class="flag-k">Critic flag</span> &#x27;They knew who it was&#x27; before any verse (your script).</p>
+    <p class="note"><span class="note-k">Latest note</span> director: v7 too bright (&#x27;lighting starts slowly, evolves fully when Perumal comes&#x27;) and palms must touch completely. Relit (v9), palms together (v10 -&gt; end-v1), hands-apart start (v11 -&gt; v12). Director approved the pair.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S05-060">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S05-060">Note for S05-060</label>
+      <textarea id="n-S05-060" rows="2" placeholder="Note for S05-060"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section><section class="scene" id="scene-6"><h2><span class="mono">S06</span> The lamp of the world<span class="count">8 shots</span></h2><div class="grid">
+<article class="card" id="S06-010" data-shot="S06-010">
+  <div class="media"><video src="media/S06-010-v003.mp4" poster="media/S06-010-S06-010-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S06-010</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:00:21 · 3.5 s · 84 fr</span></header>
+    <h3>Poigai closes his eyes and begins V1</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director: light builds gradually to Perumal; this shot is ramp step 1 glow; relit by edit (new version).</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S06-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S06-010">Note for S06-010</label>
+      <textarea id="n-S06-010" rows="2" placeholder="Note for S06-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S06-020" data-shot="S06-020">
+  <div class="media"><video src="media/S06-020-v003.mp4" poster="media/S06-020-S06-020-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S06-020</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:04:09 · 3.1 s · 74 fr</span></header>
+    <h3>Vision: the earth becomes the lamp-bowl, the ocean its ghee</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Cosmic lamp: modern-map coastline and a spiral galaxy read as textbook/poster imagery.</p>
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S06-020">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S06-020">Note for S06-020</label>
+      <textarea id="n-S06-020" rows="2" placeholder="Note for S06-020"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S06-030" data-shot="S06-030">
+  <div class="media"><video src="media/S06-030-v003.mp4" poster="media/S06-030-S06-030-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S06-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:07:11 · 3.5 s · 84 fr</span></header>
+    <h3>Vision: the blazing sun becomes the flame</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S06-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S06-030">Note for S06-030</label>
+      <textarea id="n-S06-030" rows="2" placeholder="Note for S06-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S06-040" data-shot="S06-040">
+  <div class="media"><video src="media/S06-040-v003.mp4" poster="media/S06-040-S06-040-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S06-040</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:10:23 · 3.0 s · 72 fr</span></header>
+    <h3>The niche lamp kindles by itself</h3>
+    <p class="flag flag-strong"><span class="flag-k">Critic: strong</span> World-as-lamp resolves into the niche lamp catching fire; pays off S01-040.</p>
+    <p class="note"><span class="note-k">Latest note</span> director: light builds gradually to Perumal; this shot is ramp step 2 first lamp; relit by edit (new version). Was keyframe_ok; back to draft until the relit frame is approved (keyframe.approved keeps the earlier approval).</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S06-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S06-040">Note for S06-040</label>
+      <textarea id="n-S06-040" rows="2" placeholder="Note for S06-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S06-050" data-shot="S06-050">
+  <div class="media"><video src="media/S06-050-v003.mp4" poster="media/S06-050-S06-050-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S06-050</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:13:23 · 3.5 s · 84 fr</span></header>
+    <h3>The garland of words laid at the Lord&#x27;s feet</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director: light builds gradually to Perumal; this shot is ramp step 2 first lamp; relit by edit (new version).</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S06-050">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S06-050">Note for S06-050</label>
+      <textarea id="n-S06-050" rows="2" placeholder="Note for S06-050"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S06-060" data-shot="S06-060">
+  <div class="media"><video src="media/S06-060-v003.mp4" poster="media/S06-060-S06-060-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S06-060</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:17:11 · 5.6 s · 134 fr</span></header>
+    <h3>The others watch the flame steady</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Static two-shot that leaves out the singer (2:17–2:22).</p>
+    <p class="note"><span class="note-k">Latest note</span> director approved the face repaint (simple smile / level heads): S06-060-key-v4-codex.png.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S06-060">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S06-060">Note for S06-060</label>
+      <textarea id="n-S06-060" rows="2" placeholder="Note for S06-060"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S06-070" data-shot="S06-070">
+  <div class="media"><video src="media/S06-070-v003.mp4" poster="media/S06-070-S06-070-key-v4-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S06-070</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:23:01 · 6 s · 144 fr</span></header>
+    <h3>A real, warm light glows between the three</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director: narration cut (chose the blind critic&#x27;s note on cut v001: no narration restating the verse just sung). The hold now plays without narration.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S06-070">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S06-070">Note for S06-070</label>
+      <textarea id="n-S06-070" rows="2" placeholder="Note for S06-070"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S06-080" data-shot="S06-080">
+  <div class="media"><video src="media/S06-080-v003.mp4" poster="media/S06-080-S06-080-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S06-080</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:29:01 · 4 s · 96 fr</span></header>
+    <h3>The first lamp burns steady</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Dead static hold, silent (2:24–2:32).</p>
+    <p class="note"><span class="note-k">Latest note</span> director: light builds gradually to Perumal; this shot is ramp step 2 first lamp; relit by edit (new version).</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S06-080">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S06-080">Note for S06-080</label>
+      <textarea id="n-S06-080" rows="2" placeholder="Note for S06-080"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section><section class="scene" id="scene-7"><h2><span class="mono">S07</span> The lamp of love<span class="count">7 shots</span></h2><div class="grid">
+<article class="card" id="S07-010" data-shot="S07-010">
+  <div class="media"><video src="media/S07-010-v003.mp4" poster="media/S07-010-S07-010-key-v5-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S07-010</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:33:01 · 6.1 s · 146 fr</span></header>
+    <h3>Bhoothathalvar joins his hands and begins V2</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director approved the face repaint (simple smile / level heads): S07-010-key-v5-codex.png.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S07-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S07-010">Note for S07-010</label>
+      <textarea id="n-S07-010" rows="2" placeholder="Note for S07-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S07-020" data-shot="S07-020">
+  <div class="media"><video src="media/S07-020-v003.mp4" poster="media/S07-020-S07-020-key-v5-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S07-020</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:39:03 · 3.2 s · 77 fr</span></header>
+    <h3>A glow kindles at his heart</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director approved the face repaint (simple smile / level heads): S07-020-key-v5-codex.png.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S07-020">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S07-020">Note for S07-020</label>
+      <textarea id="n-S07-020" rows="2" placeholder="Note for S07-020"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S07-030" data-shot="S07-030">
+  <div class="media"><video src="media/S07-030-v003.mp4" poster="media/S07-030-S07-030-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S07-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:42:08 · 4.5 s · 108 fr</span></header>
+    <h3>Vision: the lamp of love forms and kindles</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S07-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S07-030">Note for S07-030</label>
+      <textarea id="n-S07-030" rows="2" placeholder="Note for S07-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S07-040" data-shot="S07-040">
+  <div class="media"><video src="media/S07-040-v003.mp4" poster="media/S07-040-S07-040-key-v5-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S07-040</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:46:20 · 3.2 s · 77 fr</span></header>
+    <h3>He sings to Narayana</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director approved the face repaint (simple smile / level heads): S07-040-key-v5-codex.png.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S07-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S07-040">Note for S07-040</label>
+      <textarea id="n-S07-040" rows="2" placeholder="Note for S07-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S07-050" data-shot="S07-050">
+  <div class="media"><video src="media/S07-050-v003.mp4" poster="media/S07-050-S07-050-key-v3-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S07-050</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:50:01 · 3.9 s · 94 fr</span></header>
+    <h3>The second glow joins the first lamp</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director: light builds gradually to Perumal; this shot is ramp step 3 lamp of love; relit by edit (new version).</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S07-050">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S07-050">Note for S07-050</label>
+      <textarea id="n-S07-050" rows="2" placeholder="Note for S07-050"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S07-060" data-shot="S07-060">
+  <div class="media"><video src="media/S07-060-v003.mp4" poster="media/S07-060-S07-060-key-v3-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S07-060</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:53:23 · 4 s · 96 fr</span></header>
+    <h3>Peyalvar watches the light grow</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Flat sepia &#x27;daylight&#x27; grade; room bright before its source appears.</p>
+    <p class="note"><span class="note-k">Latest note</span> director: narration cut (chose the blind critic&#x27;s note on cut v001: no narration restating the verse just sung). The hold now plays without narration.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S07-060">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S07-060">Note for S07-060</label>
+      <textarea id="n-S07-060" rows="2" placeholder="Note for S07-060"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S07-070" data-shot="S07-070">
+  <div class="media"><video src="media/S07-070-v003.mp4" poster="media/S07-070-S07-070-key-v5-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S07-070</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">02:57:23 · 6 s · 144 fr</span></header>
+    <h3>The passage glows golden and steady</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Two side doors that don&#x27;t match the earlier interior.</p>
+    <p class="note"><span class="note-k">Latest note</span> take-02: no halo; but it opens with the niche lamp unlit for ~1.5 s (continuity: lit since S06-040). Edited: 1.6-6.0 s slowed to fill 6 s -&gt; take-02-patched-post-v3.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S07-070">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S07-070">Note for S07-070</label>
+      <textarea id="n-S07-070" rows="2" placeholder="Note for S07-070"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section><section class="scene" id="scene-8"><h2><span class="mono">S08</span> The vision<span class="count">12 shots</span></h2><div class="grid">
+<article class="card" id="S08-010" data-shot="S08-010">
+  <div class="media"><video src="media/S08-010-v003.mp4" poster="media/S08-010-S08-010-key-v6-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-010</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:03:23 · 3 s · 72 fr</span></header>
+    <h3>The radiance in the centre swells</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director approved the face repaint (simple smile / level heads): S08-010-key-v6-codex.png, end end-v3.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-010">Note for S08-010</label>
+      <textarea id="n-S08-010" rows="2" placeholder="Note for S08-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-020" data-shot="S08-020">
+  <div class="media"><video src="media/S08-020-v003.mp4" poster="media/S08-020-S08-020-key-v3-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-020</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:06:23 · 3 s · 72 fr</span></header>
+    <h3>Peyalvar&#x27;s eyes widen first</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> VERIFIED: the niche lamp is unlit and a different bowl (spout handle); lit again in S08-030.</p>
+    <p class="note"><span class="note-k">Latest note</span> director: light builds gradually to Perumal; this shot is ramp step 4 swell; relit by edit (new version).</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-020">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-020">Note for S08-020</label>
+      <textarea id="n-S08-020" rows="2" placeholder="Note for S08-020"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-030" data-shot="S08-030">
+  <div class="media"><video src="media/S08-030-v003.mp4" poster="media/S08-030-S08-030-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:09:23 · 5 s · 120 fr</span></header>
+    <h3>REVEAL: the radiance takes form</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> Start of ~34 s of near-identical frontal Lord shots (S08-030..S08-110).</p>
+    <p class="note"><span class="note-k">Latest note</span> free fix for cut v002 (blind critic: muddy, greenish double-exposure dissolve): rebuilt from the raw (not the post file, so the paper texture is not doubled) as a dip through warm gold light that peaks mid-transition and hides the…</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-030">Note for S08-030</label>
+      <textarea id="n-S08-030" rows="2" placeholder="Note for S08-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-040" data-shot="S08-040">
+  <div class="media"><video src="media/S08-040-v003.mp4" poster="media/S08-040-S08-040-key-v3-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-040</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:14:23 · 4 s · 96 fr</span></header>
+    <h3>All three see Him</h3>
+    
+    <p class="note"><span class="note-k">Latest note</span> director approved the face repaint (simple smile / level heads): S08-040-key-v3-codex.png.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-040">Note for S08-040</label>
+      <textarea id="n-S08-040" rows="2" placeholder="Note for S08-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-050" data-shot="S08-050">
+  <div class="media"><video src="media/S08-050-v003.mp4" poster="media/S08-050-S08-050-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-050</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:18:23 · 3.4 s · 82 fr</span></header>
+    <h3>Overcome, Peyalvar begins V3</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-050">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-050">Note for S08-050</label>
+      <textarea id="n-S08-050" rows="2" placeholder="Note for S08-050"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-060" data-shot="S08-060">
+  <div class="media"><video src="media/S08-060-v003.mp4" poster="media/S08-060-S08-060-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-060</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:22:09 · 3.6 s · 86 fr</span></header>
+    <h3>&#x27;I have seen Lakshmi&#x27;: Periya Piratti on His chest</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-060">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-060">Note for S08-060</label>
+      <textarea id="n-S08-060" rows="2" placeholder="Note for S08-060"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-070" data-shot="S08-070">
+  <div class="media"><video src="media/S08-070-v003.mp4" poster="media/S08-070-S08-070-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-070</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:25:23 · 3.4 s · 82 fr</span></header>
+    <h3>&#x27;The beauty that shines like the sun&#x27;: His face</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-070">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-070">Note for S08-070</label>
+      <textarea id="n-S08-070" rows="2" placeholder="Note for S08-070"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-080" data-shot="S08-080">
+  <div class="media"><video src="media/S08-080-v003.mp4" poster="media/S08-080-S08-080-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-080</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:29:09 · 4.2 s · 101 fr</span></header>
+    <h3>&#x27;The golden discus&#x27;: Sudarshana on His fingertip</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-080">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-080">Note for S08-080</label>
+      <textarea id="n-S08-080" rows="2" placeholder="Note for S08-080"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-090" data-shot="S08-090">
+  <div class="media"><video src="media/S08-090-v003.mp4" poster="media/S08-090-S08-090-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-090</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:33:14 · 3.4 s · 82 fr</span></header>
+    <h3>&#x27;The spiral conch in His hand&#x27;</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-090">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-090">Note for S08-090</label>
+      <textarea id="n-S08-090" rows="2" placeholder="Note for S08-090"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-100" data-shot="S08-100">
+  <div class="media"><video src="media/S08-100-v003.mp4" poster="media/S08-100-S08-100-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-100</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:37:00 · 5.3 s · 127 fr</span></header>
+    <h3>&#x27;...in my ocean-hued Lord, today&#x27;</h3>
+    <p class="flag flag-strong"><span class="flag-k">Critic: strong</span> Peyalvar&#x27;s tears: the one beat the critic felt.</p>
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-100">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-100">Note for S08-100</label>
+      <textarea id="n-S08-100" rows="2" placeholder="Note for S08-100"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-110" data-shot="S08-110">
+  <div class="media"><video src="media/S08-110-v003.mp4" poster="media/S08-110-S08-110-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-110</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:42:07 · 3.8 s · 91 fr</span></header>
+    <h3>The Lord blesses, in silence</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-110">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-110">Note for S08-110</label>
+      <textarea id="n-S08-110" rows="2" placeholder="Note for S08-110"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S08-120" data-shot="S08-120">
+  <div class="media"><video src="media/S08-120-v003.mp4" poster="media/S08-120-S08-120-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S08-120</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:46:02 · 8 s · 192 fr</span></header>
+    <h3>The Lord with His divine consort</h3>
+    <p class="flag flag-issue"><span class="flag-k">Critic flag</span> 8 s hold on the face.</p>
+    <p class="note"><span class="note-k">Latest note</span> director: narration cut (chose the blind critic&#x27;s note on cut v001: no narration restating the verse just sung). The hold now plays without narration.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S08-120">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S08-120">Note for S08-120</label>
+      <textarea id="n-S08-120" rows="2" placeholder="Note for S08-120"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section><section class="scene" id="scene-9"><h2><span class="mono">S09</span> The first pasurams<span class="count">4 shots</span></h2><div class="grid">
+<article class="card" id="S09-010" data-shot="S09-010">
+  <div class="media"><video src="media/S09-010-v003.mp4" poster="media/S09-010-S09-010-key-v3-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S09-010</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:54:02 · 5 s · 120 fr</span></header>
+    <h3>All three bow before the Lord</h3>
+    <p class="line">“In that narrow passage, all three Alvars saw the Lord, and sang the first pasurams of the Nalayira Divya Prabandham.”<span class="who"> narrator</span></p>
+    <p class="note"><span class="note-k">Latest note</span> director approved the face repaint (simple smile / level heads): S09-010-key-v3-codex.png.</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S09-010">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S09-010">Note for S09-010</label>
+      <textarea id="n-S09-010" rows="2" placeholder="Note for S09-010"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S09-020" data-shot="S09-020">
+  <div class="media"><video src="media/S09-020-v003.mp4" poster="media/S09-020-S09-020-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S09-020</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">03:59:02 · 3 s · 72 fr</span></header>
+    <h3>The two lamps burn on</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S09-020">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S09-020">Note for S09-020</label>
+      <textarea id="n-S09-020" rows="2" placeholder="Note for S09-020"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S09-030" data-shot="S09-030">
+  <div class="media"><video src="media/S09-030-v003.mp4" poster="media/S09-030-S09-030-key-v1-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S09-030</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">04:02:02 · 6 s · 144 fr</span></header>
+    <h3>Out through the doorway into dawn</h3>
+    
+    
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S09-030">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S09-030">Note for S09-030</label>
+      <textarea id="n-S09-030" rows="2" placeholder="Note for S09-030"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article>
+<article class="card" id="S09-040" data-shot="S09-040">
+  <div class="media"><video src="media/S09-040-v003.mp4" poster="media/S09-040-S09-040-key-v2-codex.jpg" controls preload="none" playsinline></video></div>
+  <div class="body">
+    <header class="slate"><span class="mono id">S09-040</span><span class="pill">motion ok</span>
+      <span class="mono tc" title="record in / duration">04:08:02 · 4 s · 96 fr</span></header>
+    <h3>Dawn over the ashrama; title</h3>
+    <p class="flag flag-strong"><span class="flag-k">Critic: strong</span> With S09-010..030: radiant lamp, gold door, pink dawn: an earned colour resolution.</p>
+    <p class="note"><span class="note-k">Latest note</span> director approved the fixed keyframe (S09-040-key-v2).</p>
+    <div class="review" data-review>
+      <div class="verdict" role="group" aria-label="Verdict for S09-040">
+        <button type="button" data-v="approve" aria-pressed="false">Approve</button>
+        <button type="button" data-v="retake" aria-pressed="false">Retake</button>
+      </div>
+      <label class="sr" for="n-S09-040">Note for S09-040</label>
+      <textarea id="n-S09-040" rows="2" placeholder="Note for S09-040"></textarea>
+      <div class="row"><button type="button" class="save" disabled>Save</button><span class="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</article></div></section>
+
+  <section class="scene" id="characters">
+    <h2>Characters <span class="count">all four sheets approved in Style C; nothing awaiting review</span></h2>
+    <div class="faces"><figure><img src="media/face-poigai-alvar.jpg" alt="poigai-alvar approved face, Style C" loading="lazy"><figcaption>Poigai Alvar</figcaption></figure><figure><img src="media/face-bhoothathalvar.jpg" alt="bhoothathalvar approved face, Style C" loading="lazy"><figcaption>Bhoothathalvar</figcaption></figure><figure><img src="media/face-peyalvar.jpg" alt="peyalvar approved face, Style C" loading="lazy"><figcaption>Peyalvar</figcaption></figure><figure><img src="media/face-perumal.jpg" alt="perumal approved face, Style C" loading="lazy"><figcaption>Perumal</figcaption></figure></div>
+  </section>
+  <footer>Preview clips are cut frame-accurately from the cut master, so they carry the temp captions and the verse audio. Notes you save here are read back by Claude.</footer>
+</div>
+
+<script>
+(() => {
+  const blocks = [...document.querySelectorAll('[data-review]')];
+  const sync = document.getElementById('sync');
+  const state = new Map();   // id -> {verdict, note, dirty}
+  const idOf = b => b.dataset.shot || b.closest('[data-shot]').dataset.shot;
+  const paint = (b, s) => {
+    b.querySelectorAll('[data-v]').forEach(x => x.setAttribute('aria-pressed', String(s.verdict === x.dataset.v)));
+    const card = b.closest('.card');
+    if (card) { card.classList.toggle('marked-approve', s.verdict === 'approve'); card.classList.toggle('marked-retake', s.verdict === 'retake'); }
+  };
+  blocks.forEach(b => { state.set(idOf(b), { verdict: '', note: '', dirty: false }); b.querySelectorAll('button, textarea').forEach(x => x.disabled = true); });
+  const setReadOnly = msg => { sync.textContent = msg; };
+  let db = null;
+  const init = async () => {
+    const use = window.claude && window.claude.use;
+    if (!use) { setReadOnly('Notes save only when this page is opened in Claude.'); return; }
+    let user = null;
+    try { db = await window.claude.use('db'); } catch (e) { db = null; }
+    try { user = await window.claude.use('user'); } catch (e) { user = null; }
+    if (!db) { setReadOnly('Notes can’t be saved in this view (sign in to Claude to leave notes).'); return; }
+    let canWrite = null;
+    try { canWrite = user && user.can ? await user.can('data.write') : null; } catch (e) { canWrite = null; }
+    let uid = null;
+    try { uid = user && user.id ? await user.id() : null; } catch (e) { uid = null; }
+    blocks.forEach(b => {
+      const id = idOf(b), s = state.get(id), ta = b.querySelector('textarea'), save = b.querySelector('.save'), msg = b.querySelector('.saved');
+      if (canWrite === false) return;   // read-only viewer: keep controls disabled
+      b.querySelectorAll('[data-v], textarea').forEach(x => x.disabled = false);
+      b.querySelectorAll('[data-v]').forEach(btn => btn.addEventListener('click', () => {
+        s.verdict = s.verdict === btn.dataset.v ? '' : btn.dataset.v; s.dirty = true; paint(b, s); save.disabled = false; msg.textContent = '';
+      }));
+      ta.addEventListener('input', () => { s.note = ta.value; s.dirty = true; save.disabled = false; msg.textContent = ''; });
+      save.addEventListener('click', async () => {
+        save.disabled = true; msg.textContent = 'Saving…';
+        try {
+          await db.doc('reviews/' + id).set({ verdict: s.verdict, note: s.note, by: uid || '', at: new Date().toISOString() });
+          s.dirty = false; msg.textContent = 'Saved';
+        } catch (e) {
+          save.disabled = false;
+          msg.textContent = e && e.code === 'invalid_argument' ? 'You can view notes but not save them.' : 'Not saved. Try again.';
+        }
+      });
+    });
+    if (canWrite === false) setReadOnly('You can read saved notes; only contributors can add them.');
+    const timer = setTimeout(() => { sync.textContent = 'Saved notes can’t be reached yet; anything shown may be out of date.'; }, 10000);
+    db.collection('reviews').onSnapshot(snap => {
+      if (!snap.metadata.fromCache) clearTimeout(timer);
+      let n = 0;
+      snap.docs.forEach(d => {
+        const v = d.data() || {}, s = state.get(d.id);
+        if (!s) return;
+        if (v.verdict || v.note) n++;
+        if (s.dirty) return;
+        s.verdict = v.verdict || ''; s.note = v.note || '';
+        const b = blocks.find(x => idOf(x) === d.id);
+        if (b) { b.querySelector('textarea').value = s.note; paint(b, s); if (v.at) b.querySelector('.saved').textContent = 'Saved ' + new Date(v.at).toLocaleString(); }
+      });
+      if (!snap.metadata.fromCache && canWrite !== false) sync.textContent = n ? n + ' shot' + (n === 1 ? '' : 's') + ' have saved notes. Mark a shot Approve or Retake, add a note, then Save.' : 'Mark a shot Approve or Retake, add a note, then Save. Claude reads your saved notes.';
+    }, () => { clearTimeout(timer); sync.textContent = 'Saved notes are unavailable right now.'; });
+  };
+  init();
+})();
+</script>

@@ -1,0 +1,19 @@
+{
+  "location": "thirukovalur-storm",
+  "status": "approved",
+  "approved": "2026-11-17",
+  "set_plates": {
+    "establish": {
+      "a": "explorations/thirukovalur-storm-establish-v1-stylea-codex.png",
+      "b": "explorations/thirukovalur-storm-establish-v1-styleb-codex.png",
+      "c": "sheet/style-c/thirukovalur-storm-establish-c1-codex.png"
+    }
+  },
+  "lighting_states_pending": [],
+  "higgsfield_elements": {
+    "a": null,
+    "b": null,
+    "c": null
+  },
+  "style_c_approved": "2026-11-17 (director: all Style C plates approved; dark-storm = near-black c1b for moments before anything happens, c1 indigo where the room must read)"
+}

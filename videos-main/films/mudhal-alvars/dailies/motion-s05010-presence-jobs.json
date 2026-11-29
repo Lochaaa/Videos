@@ -1,0 +1,7 @@
+{
+ "approved": "director 2026-11-19 standing approval ('you have my approval to spend credits. Only ask ... if more than 100 or the remaining credits fall below 200'); balance 640.36 before; two takes, 36 credits",
+ "credits": 36,
+ "jobs": {"S05-010": {"model": "seedance_2_0", "dur": 4, "count": 2, "start_media": "c8981489-30c2-4e62-bd4c-2815ed0fabc9", "end_media": "bce46dd1-c49a-48af-a765-70aa44740ebb",
+   "jobs": ["8107c78a-1c28-40af-a5c7-7494a407b01c", "567d0b51-03d7-4c4a-869f-b32c2b04334a"], "prompt": "prompts/S05-010-motion-v5.md (adjusted before sending)",
+   "out": ["renders/S05-010/S05-010-take-05-seedance-raw.mp4", "renders/S05-010/S05-010-take-06-seedance-raw.mp4"]}}
+}

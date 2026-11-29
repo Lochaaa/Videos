@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-18): S02-020-key-end-v5-codex tone-matched to the start S02-020-key-v4-codex (per-channel mean/std) so the end frame keeps the start's colour. Painting prompt: see S02-020-key-end-v5-codex.prompt.md.

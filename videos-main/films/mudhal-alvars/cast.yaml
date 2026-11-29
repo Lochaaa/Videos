@@ -1,0 +1,8 @@
+# Characters this film uses from the studio library (library/characters/). Managed by tools/cast.py;
+# films/<slug>/characters/<id> are symlinks into the library, so edits there are shared with every film.
+characters:
+- bhoothathalvar
+- perumal
+- peyalvar
+- poigai-alvar
+rules: alvars-cast-rules

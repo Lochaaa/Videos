@@ -1,0 +1,31 @@
+# Reference images: srirangam-ranganatha
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-moolavar-ranganatha-painting.jpg
+  shows: Periya Perumal reclining on five-hooded Adisesha, head at viewer's left (west), right hand by the head, left arm along the body; Namperumal with consorts standing in front.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=908
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L1_908.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Ranganathar" (a painting, not a photograph)
+
+file: dinamalar-utsavar-namperumal.jpg
+  shows: Namperumal in procession alankaram under a golden arch.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=908
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L3_908.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar Namperumal"
+
+file: dinamalar-thayar-ranganayaki.jpg
+  shows: Ranganayaki seated, four arms, with the utsava Thayar in front.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=908
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L9_908.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Thayar Ranganayaki"
+
+file: commons-namperumal-Sriranganathaswamy.jpg
+  shows: Utsava murthy (Namperumal), Vaikuntha Ekadashi alankaram.
+  source page: https://commons.wikimedia.org/wiki/File:Sriranganathaswamy.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/b/b6/Sriranganathaswamy.jpg
+  licence: CC BY-SA 4.0
+  author / credit: Achukombra (Wikimedia Commons)

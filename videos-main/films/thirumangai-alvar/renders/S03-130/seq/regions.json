@@ -1,0 +1,12 @@
+{
+  "_doc": "seq_clean.py regions for S03-130 (pixels of key-v1.png, 1672x941). Non-person regions never touch 'protect'.",
+  "fire": {"ellipse": [845, 690, 55, 55], "feather": 12},
+  "lamps": [{"ellipse": [614, 612, 30, 36]}, {"ellipse": [1056, 612, 30, 36]}],
+  "petals": [{"rect": [640, 285, 1050, 400]}, {"rect": [835, 405, 885, 560]}, {"rect": [990, 400, 1050, 540]}],
+  "festoons": [{"rect": [150, 205, 1470, 300]}],
+  "banana": [{"rect": [0, 150, 300, 445]}, {"rect": [1390, 150, 1672, 445]}],
+  "boy": {"ellipse": [1478, 568, 44, 54], "person": true},
+  "wife": {"ellipse": [1122, 368, 62, 72], "person": true},
+  "protect": [{"ellipse": [572, 330, 52, 48]}, {"ellipse": [1122, 368, 62, 72]}, {"ellipse": [770, 460, 70, 85]}, {"ellipse": [940, 468, 52, 68]}, {"ellipse": [1478, 568, 44, 54]}],
+  "boy_head": {"ellipse": [1478, 556, 62, 60], "person": true}
+}

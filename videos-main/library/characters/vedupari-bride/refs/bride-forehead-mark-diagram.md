@@ -1,0 +1,1 @@
+Drawn by `library/characters/_sheet-build-tm-divine-c1b.py` (2026-11-22): a flat diagram of the bride's forehead mark as her block gives it (one thin vertical red-orange srichurnam line and, just below it, a very small, short horizontal white dash). Reference for mark SHAPE and PLACEMENT only; attach LAST. Not a design.

@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Review</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<style>
+  :root { --bg:#111214; --panel:#1a1c20; --panel2:#22252a; --line:#2e3238; --text:#e8e6e1; --muted:#9aa0a8; --accent:#e0a84a;
+          --ok:#5bb98c; --kf:#6aa5e8; --draft:#8a8f98; --warn:#e07a5f; --radius:10px; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  header { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:10px 16px;
+           background:rgba(17,18,20,.94); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
+  header h1 { font-size:15px; margin:0 8px 0 0; letter-spacing:.02em; color:var(--accent); }
+  select, button, textarea, input { font:inherit; color:var(--text); }
+  select, input { background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:5px 8px; }
+  button { background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:5px 11px; cursor:pointer; }
+  button:hover { border-color:var(--accent); }
+  button.primary { background:var(--accent); color:#1b1408; border-color:var(--accent); font-weight:600; }
+  button.ok { border-color:var(--ok); color:var(--ok); }
+  nav { display:flex; gap:4px; }
+  nav button.on { background:var(--accent); color:#1b1408; border-color:var(--accent); }
+  .badge { display:inline-block; min-width:18px; padding:0 6px; border-radius:9px; background:var(--warn); color:#fff; font-size:12px; margin-left:4px; }
+  main { padding:16px; max-width:1500px; margin:0 auto; }
+  .muted { color:var(--muted); }
+  .chip { display:inline-block; padding:1px 8px; border-radius:10px; font-size:12px; border:1px solid var(--line); white-space:nowrap; }
+  .st-motion_ok,.st-locked { color:var(--ok); border-color:var(--ok); }
+  .bulk { margin-left:auto; display:flex; gap:6px; } .pick input { transform:scale(1.3); margin-right:6px; vertical-align:middle; }
+  .card.picked { outline:3px solid var(--kf); }
+  .kfs figure.cand { cursor:pointer; opacity:.7; } .kfs figure.cand.cur { opacity:1; outline:2px solid var(--kf); }
+  .st-keyframe_ok { color:var(--kf); border-color:var(--kf); }
+  .st-draft { color:var(--draft); }
+  .st-omitted { color:var(--muted); text-decoration:line-through; }
+  .filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; align-items:center; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:14px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; }
+  .card .hd { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:9px 12px; border-bottom:1px solid var(--line); }
+  .card .hd b { font-size:15px; }
+  .card video, .card img.big { width:100%; aspect-ratio:16/9; background:#000; display:block; object-fit:contain; }
+  .card .bd { padding:9px 12px; display:flex; flex-direction:column; gap:7px; }
+  .kfs { display:flex; gap:6px; }
+  .kfs figure { margin:0; flex:0 0 calc(50% - 3px); cursor:zoom-in; }
+  .kfs img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:6px; border:1px solid var(--line); }
+  .kfs figcaption { font-size:11px; color:var(--muted); }
+  .takes { display:flex; flex-wrap:wrap; gap:5px; }
+  .takes .chip { cursor:pointer; }
+  .takes .chip.cur { background:var(--accent); color:#1b1408; border-color:var(--accent); }
+  .takes .chip.gone { text-decoration:line-through; opacity:.45; cursor:default; }
+  details summary { cursor:pointer; color:var(--muted); }
+  .notes li { margin-bottom:4px; color:#cfcbc3; }
+  .actions { display:flex; flex-wrap:wrap; gap:6px; padding:9px 12px; border-top:1px solid var(--line); margin-top:auto; }
+  .doc { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:18px 26px; max-width:980px; }
+  .doc table { border-collapse:collapse; width:100%; font-size:13px; } .doc td,.doc th { border:1px solid var(--line); padding:4px 7px; vertical-align:top; }
+  .doc h1,.doc h2,.doc h3 { color:var(--accent); }
+  .two { display:grid; grid-template-columns:240px 1fr; gap:16px; }
+  .list button { display:block; width:100%; text-align:left; margin-bottom:6px; }
+  .list button.on { border-color:var(--accent); }
+  .player video { width:100%; background:#000; border-radius:var(--radius); }
+  .now { display:flex; gap:10px; align-items:center; margin:8px 0; flex-wrap:wrap; }
+  .ev { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:10px 14px; margin-bottom:10px; }
+  .ev .meta { display:flex; gap:8px; flex-wrap:wrap; align-items:center; font-size:12px; color:var(--muted); }
+  .ev .reply { margin-top:8px; padding:8px 10px; background:var(--panel2); border-left:3px solid var(--accent); border-radius:6px; white-space:pre-wrap; }
+  .s-new { color:var(--warn); border-color:var(--warn); } .s-done { color:var(--ok); border-color:var(--ok); }
+  .s-working,.s-seen { color:var(--kf); border-color:var(--kf); } .s-question { color:var(--accent); border-color:var(--accent); }
+  .sheets { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; padding:8px; }
+  .sheets img { width:100%; border-radius:4px; cursor:zoom-in; }
+  dialog { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:var(--radius); width:min(560px,92vw); }
+  dialog::backdrop { background:rgba(0,0,0,.6); }
+  dialog textarea { width:100%; min-height:130px; background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:8px; }
+  #lightbox { max-width:96vw; width:auto; padding:6px; } #lightbox img { max-width:92vw; max-height:86vh; display:block; }
+  #sel-note { position:fixed; display:none; z-index:9; }
+  .brow { display:grid; grid-template-columns:1fr auto; gap:6px 10px; padding:8px 0; border-bottom:1px solid var(--line); }
+  .brow textarea { min-height:52px; }
+  .brow .t { font-size:12px; color:var(--muted); }
+  .indraft { color:var(--kf); font-size:12px; font-weight:600; }
+  .snd-top { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:10px; }
+  .snd-grid { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr); gap:14px; align-items:start; }
+  .snd-player video { width:100%; border-radius:var(--radius); background:#000; display:block; }
+  #tl { width:100%; height:64px; display:block; margin-top:6px; background:var(--panel); border:1px solid var(--line); border-radius:8px; cursor:pointer; }
+  .recbar { display:none; gap:10px; align-items:center; padding:10px 12px; margin-bottom:8px; border:1px solid var(--warn); border-radius:var(--radius); background:#2a1c18; }
+  .recbar .big { font-size:20px; line-height:1.4; flex:1; }
+  .recbar .cd { font-size:28px; font-weight:700; color:var(--warn); min-width:120px; text-align:center; }
+  .ln { display:grid; grid-template-columns:64px 1fr; gap:4px 10px; padding:9px 10px; border-bottom:1px solid var(--line); }
+  .ln.cur { background:#232018; }
+  .ln .te { font-size:16px; } .ln .en { color:var(--muted); font-size:12px; }
+  .ln .ctl { grid-column:2; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .ln input[type=number] { width:70px; }
+  .ln select { max-width:230px; }
+  .fit-ok { color:var(--ok); border-color:var(--ok); } .fit-stretch { color:var(--accent); border-color:var(--accent); } .fit-long { color:var(--warn); border-color:var(--warn); }
+  .file { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:8px 10px; margin-bottom:8px; }
+  .file canvas { width:100%; height:38px; display:block; margin:6px 0; }
+  .file .clips { display:flex; flex-wrap:wrap; gap:5px; }
+  .card.needs { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset; }
+  .needs-tag { color:var(--accent); font-size:12px; font-weight:600; }
+  .rv { display:grid; grid-template-columns:minmax(260px,420px) 1fr; gap:14px; background:var(--panel); border:1px solid var(--line);
+        border-radius:var(--radius); padding:12px; margin-bottom:12px; }
+  .rv.sent { opacity:.6; }
+  .rv video, .rv img { width:100%; border-radius:8px; background:#000; display:block; }
+  .rv .media { display:flex; flex-direction:column; gap:6px; }
+  .rv h3 { margin:2px 0 6px; font-size:16px; }
+  .kind { display:inline-block; font-size:11px; letter-spacing:.04em; text-transform:uppercase; padding:1px 7px; border-radius:6px; background:var(--panel2); color:var(--accent); margin-right:6px; }
+  .rv .look { white-space:pre-wrap; margin:6px 0 10px; }
+  .rv .btns { display:flex; gap:8px; flex-wrap:wrap; }
+  h2.sec { font-size:14px; color:var(--muted); font-weight:600; margin:18px 0 8px; text-transform:uppercase; letter-spacing:.05em; }
+  @media (max-width:760px) { .rv { grid-template-columns:1fr; } }
+  .lfbar { position:sticky; z-index:4; background:var(--bg); padding:6px 0; }
+  .sl { display:grid; grid-template-columns:150px minmax(0,1fr) 200px; gap:6px 12px; padding:9px 10px; border-bottom:1px solid var(--line); align-items:start; }
+  .sl.edited { background:#1d2119; }
+  .slmeta { display:flex; flex-direction:column; font-size:12px; } .slmeta b { font-size:13px; }
+  .slte { color:var(--muted); font-size:13px; margin-bottom:4px; }
+  .sl textarea { width:100%; resize:none; overflow:hidden; background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:6px 8px; font-size:15px; line-height:1.45; }
+  .sl textarea:focus { outline:none; border-color:var(--accent); }
+  .slwas { display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:12px; margin-top:4px; } .slwas:empty { display:none; }
+  .slwas button { padding:1px 8px; font-size:12px; }
+  .slfit { text-align:right; }
+  .edl { display:grid; grid-template-columns:70px 1fr; gap:8px; padding:4px 0; border-top:1px solid var(--line); font-size:13px; }
+  @media (max-width:760px) { .sl { grid-template-columns:1fr; } .slfit { text-align:left; } }
+  #toast { position:fixed; right:16px; bottom:16px; background:var(--accent); color:#1b1408; padding:9px 14px; border-radius:8px; display:none; font-weight:600; }
+  @media (max-width:760px) { .two { grid-template-columns:1fr; } .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Studio Review</h1>
+  <select id="film"></select>
+  <nav id="tabs">
+    <button data-tab="review">To review <span id="revN"></span></button><button data-tab="shots">Shots</button><button data-tab="cuts">Cuts</button><button data-tab="script">Script</button>
+    <button data-tab="characters">Characters</button><button data-tab="sound">Sound</button><button data-tab="inbox">Inbox <span id="openN"></span></button>
+  </nav>
+  <button id="batchBtn" class="primary" style="display:none"></button>
+  <span class="muted" id="summary"></span>
+</header>
+<main id="main"><p class="muted">Loading…</p></main>
+<button id="sel-note" class="primary">Note on selection</button>
+<div id="toast"></div>
+
+<dialog id="noteDlg">
+  <form method="dialog" id="noteForm">
+    <h3 id="noteTitle" style="margin-top:0">Note</h3>
+    <p class="muted" id="noteCtx"></p>
+    <textarea id="noteText" placeholder="What should change? (one note per thing works best)"></textarea>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px">
+      <button value="cancel" formnovalidate>Cancel</button><button value="send" title="Send this one note immediately">Send now</button><button class="primary" value="batch">Add to batch</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="batchDlg" style="width:min(820px,94vw)">
+  <form method="dialog">
+    <h3 style="margin-top:0">Your batch for Claude</h3>
+    <p class="muted">Everything here goes to Claude together. Edit or remove anything before sending; the batch is kept if you close this page.</p>
+    <div id="batchList"></div>
+    <textarea id="batchComment" placeholder="Anything else? A general note for the whole batch (optional)" style="min-height:70px;margin-top:8px"></textarea>
+    <div style="display:flex;gap:8px;justify-content:space-between;margin-top:10px;flex-wrap:wrap">
+      <button value="clear" formnovalidate style="border-color:var(--warn);color:var(--warn)">Discard batch</button>
+      <span style="display:flex;gap:8px"><button value="cancel" formnovalidate>Keep collecting</button><button class="primary" value="sendall" id="sendAll">Send all to Claude</button></span>
+    </div>
+  </form>
+</dialog>
+<dialog id="lightbox"><img id="lbImg" alt=""><form method="dialog"><button style="margin-top:6px">Close</button></form></dialog>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const md = s => (window.marked ? marked.parse(s || "") : `<pre style="white-space:pre-wrap">${esc(s)}</pre>`);
+const fmt = t => { t = Math.max(0, t || 0); return `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`; };
+let FILM = null, DATA = null, TAB = localStorage.getItem("tab") || "review";
+const media = rel => `/media/${FILM}/${rel.split("/").map(encodeURIComponent).join("/")}`;
+
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; setTimeout(() => t.style.display = "none", 2600); }
+function lightbox(src) { $("#lbImg").src = src; $("#lightbox").showModal(); }
+
+async function api(path, body) {
+  let r;
+  try { r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)} : {}); }
+  catch (e) { throw new Error(`the review app server did not answer (${e.message}); is it running?`); }
+  if (!r.ok) { let j = {}; try { j = await r.json(); } catch {} throw new Error(j.error || `HTTP ${r.status}`); }
+  return r.json();
+}
+
+// ---------- batch: notes collect here and go to Claude together ----------
+const draftKey = () => `drafts-${FILM}`;
+function drafts() { try { return JSON.parse(localStorage.getItem(draftKey()) || "[]"); } catch { return []; } }
+function saveDrafts(d) { try { localStorage.setItem(draftKey(), JSON.stringify(d)); } catch {} paintBatch(); }
+function paintBatch() {
+  const n = drafts().length, b = $("#batchBtn");
+  b.style.display = n ? "" : "none"; b.textContent = `Batch (${n}) · review & send`;
+}
+const KLABEL = {note: "Note", approve_motion: "Approve motion", approve_keyframe: "Approve keyframe", accept: "Looks good", reply: "Reply", voice_render: "Mix voice into a cut", script_edits: "Wording edits"};
+function openBatch() {
+  const d = drafts();
+  $("#batchList").innerHTML = d.map((x, i) => `<div class="brow" data-i="${i}">
+      <div><div class="t"><b>${KLABEL[x.kind] || x.kind}</b> · ${esc(x.title || evTarget(x.target))}</div>
+      <textarea data-i="${i}" placeholder="${x.kind === "note" || x.kind === "reply" ? "Note text" : "Optional comment"}">${esc(x.text)}</textarea></div>
+      <button type="button" data-del="${i}" title="Remove from batch">✕</button></div>`).join("") || `<p class="muted">The batch is empty.</p>`;
+  $("#batchList").querySelectorAll("textarea").forEach(ta => ta.oninput = () => { const d2 = drafts(); d2[+ta.dataset.i].text = ta.value; saveDrafts(d2); });
+  $("#batchList").querySelectorAll("[data-del]").forEach(bt => bt.onclick = () => { const d2 = drafts(); d2.splice(+bt.dataset.del, 1); saveDrafts(d2); openBatch(); });
+  const dlg = $("#batchDlg"); if (!dlg.open) dlg.showModal();
+  dlg.onclose = async () => {
+    if (dlg.returnValue === "clear") { if (confirmDiscard()) { saveDrafts([]); $("#batchComment").value = ""; toast("Batch discarded"); } return; }
+    if (dlg.returnValue !== "sendall") return;
+    const items = drafts(), comment = $("#batchComment").value.trim();
+    const empty = items.find(x => ["note", "reply"].includes(x.kind) && !(x.text || "").trim());
+    if (empty) { toast("A note in the batch is empty: fill it in or remove it"); return openBatch(); }
+    if (!items.length && !comment) return;
+    try {
+      const r = await api("/api/feedback/batch", {film: FILM, items: items.map(({title, ...x}) => x), comment});
+      saveDrafts([]); $("#batchComment").value = ""; toast(`Sent ${r.events.length} notes to Claude`); await refreshInbox(true);
+    } catch (e) { toast("Could not send: " + e.message); openBatch(); }
+  };
+}
+let discardArmed = 0;
+function confirmDiscard() { const now = Date.now(); if (now - discardArmed < 4000) return true; discardArmed = now; toast("Click Discard again within 4 s to throw the batch away"); setTimeout(openBatch, 50); return false; }
+
+function note({title, ctx, target, kind = "note", re = null, needText = true, queue_id = null, onSend = null}) {
+  $("#noteTitle").textContent = title; $("#noteCtx").textContent = ctx || ""; $("#noteText").value = "";
+  $("#noteText").placeholder = needText ? "What should change? (one note per thing works best)" : "Optional comment";
+  $("#noteForm").querySelector('button[value="batch"]').style.display = onSend ? "none" : "";
+  const dlg = $("#noteDlg"); dlg.showModal();
+  dlg.onclose = async () => {
+    const how = dlg.returnValue;
+    if (how !== "send" && how !== "batch") return;
+    const text = $("#noteText").value.trim();
+    if (onSend) return onSend(text);   // e.g. wording edits: sent through their own endpoint, never via the batch
+    if (needText && !text) return toast("Empty note not added");
+    const item = {kind, target, text, re, queue_id, title};
+    if (how === "batch") {
+      const d = drafts(); d.push(item); saveDrafts(d); toast(`Added to batch (${d.length})`);
+      if (TAB === "review") renderReview();
+      return;
+    }
+    try { await api("/api/feedback", {film: FILM, kind, target, text, re, queue_id}); toast("Sent to Claude's inbox"); await refreshInbox(true); }
+    catch (e) {   // never lose what the director typed: keep it in the batch to resend
+      const d = drafts(); d.push(item); saveDrafts(d);
+      toast(`Could not send: ${e.message}. Kept in your batch (${d.length}); send it from there.`);
+    }
+  };
+}
+
+// ---------- to review ----------
+const KIND = {motion: "Motion approval", keyframe: "Keyframe approval", look: "Look at this", script: "Script", decision: "Decision"};
+function rvTarget(t) { return t ? evTarget(t) : "general"; }
+function rvCard(i) {
+  const tm = i.target && i.target.t != null ? +i.target.t : null;
+  const med = (i.media || []).map((m, k) => /\.(mp4|mov|webm)$/i.test(m)
+      ? `<video controls preload="none" playsinline data-t="${tm ?? ""}" data-lazy="${media(m)}#t=${tm != null && /cut\//.test(m) ? tm : 0.1}"></video>`
+      : /\.(png|jpe?g|webp)$/i.test(m) ? `<img src="${media(m)}" data-src="${media(m)}" loading="lazy" alt="">` : `<a href="${media(m)}" target="_blank">${esc(m)}</a>`).join("");
+  const take = (i.media || []).find(m => /renders\/.*\.mp4$/.test(m));
+  const inDraft = drafts().some(d => d.queue_id === i.id);
+  const btns = i.answered ? `<span class="muted">Sent: waiting for Claude${i.answers.length ? " (" + i.answers.join(", ") + ")" : ""}</span>`
+    : inDraft ? `<span class="indraft">In your batch (not sent yet)</span> <button data-a="note">Add another note</button>`
+    : i.kind === "motion" ? `<button class="ok" data-a="approve_motion">Approve motion</button><button class="primary" data-a="note">Note</button>`
+    : i.kind === "keyframe" ? `<button class="ok" data-a="approve_keyframe">Approve keyframe</button><button class="primary" data-a="note">Note</button>`
+    : `<button class="ok" data-a="accept">Looks good</button><button class="primary" data-a="note">Note</button>`;
+  const elang = i.kind === "script" && ((i.target || {}).file || "").match(/script-[a-z]+-v\d+-([a-z]{2})\.md$/);
+  const editBtn = elang && (DATA.script_langs || []).some(l => l.lang === elang[1]) ? ` <button data-edit="${elang[1]}">Edit wording</button>` : "";
+  return `<div class="rv ${i.answered ? "sent" : ""}" data-q="${esc(i.id)}">
+    <div class="media">${med || '<span class="muted">(nothing to play)</span>'}</div>
+    <div><span class="kind">${KIND[i.kind] || i.kind}</span><span class="muted">${esc(rvTarget(i.target))}${i.since ? " · raised " + esc(i.since.replace("T", " ").slice(0, 16)) : ""}</span>
+      <h3>${esc(i.title)}</h3><div class="look">${esc(i.look_for || "")}</div><div class="btns">${btns}${editBtn}</div></div></div>`;
+}
+// Load a video only when it scrolls into view (2026-11-23): the To review tab can hold 200+ videos, and loading
+// them all at once used up the browser's 6 connections to this server, so notes and approvals stalled.
+let LAZY_IO = null;
+function lazyVideos(root) {
+  if (LAZY_IO) LAZY_IO.disconnect();
+  LAZY_IO = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const v = e.target; LAZY_IO.unobserve(v);
+    v.preload = "metadata"; v.src = v.dataset.lazy;
+  }), {rootMargin: "200px"});
+  (root || document).querySelectorAll("video[data-lazy]").forEach(v => LAZY_IO.observe(v));
+}
+function renderReview() {
+  const q = DATA.queue || [], open = q.filter(i => !i.answered), sent = q.filter(i => i.answered);
+  $("#main").innerHTML = `<div style="max-width:1200px">
+    <h2 class="sec">Waiting for you (${open.length})</h2>
+    ${open.map(rvCard).join("") || `<p class="muted">Nothing waiting. New takes, fixes and decisions show up here as Claude makes them.</p>`}
+    ${sent.length ? `<h2 class="sec">Sent, waiting for Claude (${sent.length})</h2>${sent.map(rvCard).join("")}` : ""}</div>`;
+  lazyVideos($("#main"));
+  document.querySelectorAll(".rv").forEach(card => {
+    const i = q.find(x => x.id === card.dataset.q);
+    card.querySelectorAll("img[data-src]").forEach(im => im.onclick = () => lightbox(im.dataset.src));
+    card.querySelectorAll("[data-edit]").forEach(b => b.onclick = () => { lsSet("scriptMode-" + FILM, "edit"); lsSet("scriptLang-" + FILM, b.dataset.edit); setTab("script"); });
+    card.querySelectorAll("video[data-t]").forEach(v => { const t = parseFloat(v.dataset.t); if (!isNaN(t)) v.addEventListener("loadedmetadata", () => { v.currentTime = t; }, {once: true}); });
+    card.querySelectorAll("[data-a]").forEach(b => b.onclick = () => {
+      const target = {...(i.target || {type: "general"})};
+      const take = (i.media || []).find(m => /renders\/.*\.mp4$/.test(m));
+      if (target.type === "shot" && take) target.take = take;
+      const a = b.dataset.a;
+      if (a === "note") return note({title: `Note: ${i.title}`, ctx: i.look_for, target, queue_id: i.id});
+      const label = {approve_motion: "Approve motion", approve_keyframe: "Approve keyframe", accept: "Looks good"}[a];
+      note({title: `${label}: ${i.title}`, ctx: "Optional comment, then Send.", target, kind: a, needText: false, queue_id: i.id});
+    });
+  });
+}
+
+// ---------- shots ----------
+function renderShots() {
+  const scenes = [...new Set(DATA.shots.map(s => s.scene))];
+  const fs = JSON.parse(localStorage.getItem("shotFilter") || "{}");
+  const statuses = [...new Set(DATA.shots.map(s => s.status))];
+  $("#main").innerHTML = `
+    <div class="filters">
+      <select id="fScene"><option value="">All scenes</option>${scenes.map(s => `<option ${fs.scene === s ? "selected" : ""}>${s}</option>`).join("")}</select>
+      <select id="fStatus"><option value="">All statuses</option>${statuses.map(s => `<option ${fs.status === s ? "selected" : ""}>${s}</option>`).join("")}</select>
+      <input id="fText" placeholder="Search shot, beat, action" value="${esc(fs.text || "")}">
+      <span class="muted" id="fCount"></span>
+      <span class="bulk"><button id="selAll" title="Tick every shot shown that is waiting for a keyframe or motion approval">Select all shown</button>
+      <button id="selNone">Clear</button>
+      <button class="ok" id="bulkKf" disabled>Approve selected (0)</button></span>
+    </div><div class="grid" id="grid"></div>`;
+  const draw = () => {
+    const f = {scene: $("#fScene").value, status: $("#fStatus").value, text: $("#fText").value.toLowerCase()};
+    localStorage.setItem("shotFilter", JSON.stringify(f));
+    const list = DATA.shots.filter(s => (!f.scene || s.scene === f.scene) && (!f.status || s.status === f.status) &&
+      (!f.text || (s.id + s.beat + s.action).toLowerCase().includes(f.text)));
+    $("#fCount").textContent = `${list.length} shots`;
+    $("#grid").innerHTML = list.map(shotCard).join("");
+    list.forEach(bindShot);
+    SHOWN = list; paintSel();
+  };
+  $("#selAll").onclick = () => { SHOWN.filter(canBulk).forEach(s => SEL.add(s.id)); draw(); };
+  $("#selNone").onclick = () => { SEL.clear(); draw(); };
+  $("#bulkKf").onclick = () => {   // every ticked shot becomes one approve_keyframe item in the batch; the batch dialog confirms
+    const d = drafts(); let n = 0;
+    [...SEL].forEach(id => {
+      const s = DATA.shots.find(x => x.id === id); if (!s || !canBulk(s)) return;
+      const kind = canBulkKf(s) ? "approve_keyframe" : "approve_motion";
+      const file = kind === "approve_keyframe" ? (s.keyframe.candidates[KC[id] || 0] || s.keyframe.candidates[0]) : s.select;
+      if (!file || d.some(x => x.kind === kind && x.target && x.target.id === id)) return;
+      d.push({kind, target: {type: "shot", id, take: file, t: null}, text: "", re: null, queue_id: null, title: `${id} · ${kind === "approve_motion" ? "motion " : ""}${file.split("/").pop()}`}); n++;
+    });
+    SEL.clear(); saveDrafts(d); draw(); toast(`${n} approvals added to your batch`); openBatch();
+  };
+  ["fScene", "fStatus"].forEach(id => $("#" + id).onchange = draw); $("#fText").oninput = draw; draw();
+}
+
+const SEL = new Set(), KC = {}; let SHOWN = [];
+const canBulkKf = s => s.status === "draft" && !s.keyframe.approved && (s.keyframe.candidates || []).length;
+const canBulkMo = s => s.status === "keyframe_ok" && !!s.select;
+const canBulk = s => canBulkKf(s) || canBulkMo(s);
+function paintSel() { const b = $("#bulkKf"); if (!b) return; b.textContent = `Approve selected (${SEL.size})`; b.disabled = !SEL.size; }
+function shotCard(s) {
+  const cands = s.keyframe.approved ? [] : (s.keyframe.candidates || []);
+  const poster = s.keyframe.approved ? media(s.keyframe.approved) : (cands[0] ? media(cands[0]) : "");
+  const vid = s.select ? `<video id="v-${s.id}" controls preload="none" playsinline ${poster ? `poster="${poster}"` : ""} src="${media(s.select)}"></video>`
+                       : (poster ? `<img class="big" id="p-${s.id}" src="${poster}" loading="lazy" alt="">` : `<div class="big muted" style="padding:40px;text-align:center">no keyframe yet</div>`);
+  const takes = s.takes.map((t, i) => `<span class="chip ${t.selected ? "cur" : ""} ${t.exists ? "" : "gone"}" data-i="${i}" title="${esc(t.path)}${t.exists ? "" : " (removed in cleanup)"}">${esc(t.path.split("/").pop().replace(s.id + "-", "").replace(".mp4", ""))}${t.approved ? " ✓" : ""}</span>`).join("");
+  const kf = ["approved", "end"].filter(k => s.keyframe[k]).map(k => `<figure data-src="${media(s.keyframe[k])}"><img src="${media(s.keyframe[k])}" loading="lazy" alt=""><figcaption>${k === "approved" ? "start" : "end"} keyframe</figcaption></figure>`).join("")
+    + (cands.length > 1 ? cands.map((c, i) => `<figure class="cand ${i ? "" : "cur"}" data-c="${i}" data-src="${media(c)}"><img src="${media(c)}" loading="lazy" alt=""><figcaption>${esc(c.split("/").pop().replace(".png", ""))}${i ? "" : " (newest)"}</figcaption></figure>`).join("") : "");
+  const notes = s.notes.slice(-3).reverse().map(n => `<li>${esc(n)}</li>`).join("");
+  const q = (DATA.queue || []).find(i => !i.answered && i.target && i.target.type === "shot" && i.target.id === s.id);
+  return `<div class="card ${q ? "needs" : ""}" id="c-${s.id}">
+    <div class="hd"><b>${canBulk(s) ? `<label class="pick" title="Select for bulk approve"><input type="checkbox" data-sel="${s.id}" ${SEL.has(s.id) ? "checked" : ""}> </label>` : ""}${s.id}</b><span>${q ? `<span class="needs-tag">needs your review</span> ` : ""}<span class="chip st-${s.status}">${s.status}</span> <span class="muted">${s.duration_s ?? ""}s</span></span></div>
+    ${q ? `<div class="bd" style="border-bottom:1px solid var(--line)"><b>${esc(q.title)}</b><span class="muted">${esc(q.look_for)}</span></div>` : ""}
+    ${vid}
+    <div class="bd">
+      <div>${esc(s.beat)}</div>
+      ${kf ? `<div class="kfs">${kf}</div>` : ""}
+      ${s.takes.length ? `<div class="takes">${takes}</div>` : ""}
+      <details><summary>Action, camera, light</summary><p>${esc(s.action)}</p><p class="muted">${esc(s.camera)} · ${esc(s.lighting)} · ${esc(s.characters.join(", "))}</p></details>
+      ${notes ? `<details><summary>Latest notes (${s.notes.length})</summary><ul class="notes">${notes}</ul></details>` : ""}
+    </div>
+    <div class="actions">
+      <button class="primary" data-act="note">Note</button>
+      ${s.status === "draft" && (cands.length || s.keyframe.approved) ? `<button class="ok" data-act="kf">Approve keyframe</button>` : ""}
+      ${s.status === "keyframe_ok" && s.select ? `<button class="ok" data-act="motion">Approve motion</button>` : ""}
+    </div></div>`;
+}
+
+function bindShot(s) {
+  const c = $("#c-" + s.id); let cur = s.takes.findIndex(t => t.selected);
+  const cands = s.keyframe.approved ? [] : (s.keyframe.candidates || []); let kc = 0;
+  c.querySelectorAll(".kfs figure:not(.cand)").forEach(f => f.onclick = () => lightbox(f.dataset.src));
+  c.querySelectorAll(".kfs figure.cand").forEach(f => f.onclick = () => {   // pick which frame to approve
+    kc = +f.dataset.c; KC[s.id] = kc; const p = $("#p-" + s.id); if (p) p.src = f.dataset.src;
+    c.querySelectorAll(".kfs figure.cand").forEach(x => x.classList.remove("cur")); f.classList.add("cur");
+  });
+  const big = $("#p-" + s.id); if (big) big.onclick = () => lightbox(big.src);
+  const cb = c.querySelector("[data-sel]"); if (cb) cb.onchange = () => { cb.checked ? SEL.add(s.id) : SEL.delete(s.id); c.classList.toggle("picked", cb.checked); paintSel(); };
+  if (SEL.has(s.id)) c.classList.add("picked");
+  c.querySelectorAll(".takes .chip").forEach(ch => ch.onclick = () => {
+    const t = s.takes[+ch.dataset.i]; if (!t.exists) return;
+    const v = $("#v-" + s.id); if (!v) return; v.src = media(t.path); v.play();
+    c.querySelectorAll(".takes .chip").forEach(x => x.classList.remove("cur")); ch.classList.add("cur"); cur = +ch.dataset.i;
+  });
+  c.querySelectorAll("[data-act]").forEach(b => b.onclick = () => {
+    const take = cur >= 0 ? s.takes[cur]?.path : s.select;
+    const v = $("#v-" + s.id), t = v && !isNaN(v.currentTime) ? +v.currentTime.toFixed(2) : null;
+    const target = {type: "shot", id: s.id, take, t};
+    if (b.dataset.act === "note") note({title: `Note on ${s.id}`, ctx: `${s.beat}${take ? " · take " + take.split("/").pop() : ""}${t ? " · at " + t + " s" : ""}`, target});
+    if (b.dataset.act === "kf") { const kfile = cands[kc] || s.keyframe.approved;
+      note({title: `Approve keyframe of ${s.id}?`, ctx: `Frame: ${kfile ? kfile.split("/").pop() : "?"}. Claude records the approval (status keyframe_ok).`, target: {...target, take: kfile}, kind: "approve_keyframe", needText: false}); }
+    if (b.dataset.act === "motion") note({title: `Approve motion of ${s.id}?`, ctx: `Take: ${take?.split("/").pop()}. Claude records it (status motion_ok).`, target, kind: "approve_motion", needText: false});
+  });
+}
+
+// ---------- cuts ----------
+function renderCuts() {
+  if (!DATA.cuts.length) { $("#main").innerHTML = `<p class="muted">No cuts yet.</p>`; return; }
+  let ver = localStorage.getItem("cut-" + FILM); if (!DATA.cuts.find(c => c.version === ver)) ver = DATA.cuts[0].version;
+  const cut = DATA.cuts.find(c => c.version === ver);
+  $("#main").innerHTML = `<div class="two">
+    <div class="list">${DATA.cuts.map(c => `<button data-v="${c.version}" class="${c.version === ver ? "on" : ""}">${c.version}${c.review ? "" : " (no review copy)"}</button>`).join("")}</div>
+    <div class="player">
+      ${cut.review ? `<video id="cutv" controls preload="metadata" src="${media(cut.review)}">${cut.subs.map((s, i) => `<track kind="subtitles" label="${esc(s)}" src="/vtt/${FILM}/cut/${encodeURIComponent(s)}" ${i === 0 ? "default" : ""}>`).join("")}</video>` : `<p class="muted">No review copy for ${ver}.</p>`}
+      <div class="now"><span class="chip" id="nowShot">–</span><button class="primary" id="cutNote">Note at current time</button><button id="cutGeneral">General note on ${ver}</button></div>
+      <div class="doc">${md(cut.notes || "_No notes for this cut._")}${cut.critic ? "<hr>" + md(cut.critic) : ""}</div>
+    </div></div>`;
+  document.querySelectorAll(".list button").forEach(b => b.onclick = () => { localStorage.setItem("cut-" + FILM, b.dataset.v); renderCuts(); });
+  const v = $("#cutv");
+  const shotAt = t => cut.shots.find(s => t >= s.in && t < s.out);
+  if (v) v.ontimeupdate = () => { const s = shotAt(v.currentTime); $("#nowShot").textContent = `${fmt(v.currentTime)} · ${s ? s.id : "–"}`; };
+  $("#cutNote").onclick = () => {
+    const t = v ? v.currentTime : 0, s = shotAt(t); v && v.pause();
+    note({title: `Note on ${ver} at ${fmt(t)}`, ctx: s ? `Shot ${s.id}` : "", target: {type: "cut", version: ver, t: +t.toFixed(2)}});
+  };
+  $("#cutGeneral").onclick = () => note({title: `Note on cut ${ver}`, target: {type: "cut", version: ver}});
+}
+
+// ---------- script ----------
+const lsGet = k => { try { return localStorage.getItem(k); } catch { return null; } };
+const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+function renderScript() {
+  const langs = DATA.script_langs || [];
+  const mode = langs.length && lsGet("scriptMode-" + FILM) === "edit" ? "edit" : "read";
+  const modeBar = langs.length ? `<div class="filters"><b style="margin-right:4px">Script</b>
+      <button data-mode="edit" class="${mode === "edit" ? "primary" : ""}">Edit wording (line by line)</button>
+      <button data-mode="read" class="${mode === "read" ? "primary" : ""}">Read documents</button></div>` : "";
+  if (mode === "edit") return renderLineEditor(modeBar);
+  if (!DATA.scripts.length) { $("#main").innerHTML = modeBar + `<p class="muted">No script yet.</p>`; bindMode(); return; }
+  let name = lsGet("script-" + FILM); if (!DATA.scripts.find(s => s.name === name)) name = DATA.scripts[0].name;
+  const sc = DATA.scripts.find(s => s.name === name);
+  $("#main").innerHTML = modeBar + `<div class="filters">${DATA.scripts.map(s => `<button data-n="${esc(s.name)}" class="${s.name === name ? "primary" : ""}">${esc(s.name)}</button>`).join("")}
+    <button id="scriptNote">Note on ${esc(name)}</button><span class="muted">Tip: select text to note on that passage.</span></div>
+    <div class="doc" id="scriptDoc">${md(sc.text)}</div>`;
+  bindMode();
+  document.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { lsSet("script-" + FILM, b.dataset.n); renderScript(); });
+  $("#scriptNote").onclick = () => note({title: `Note on ${name}`, target: {type: "script", file: name}});
+}
+function bindMode() { document.querySelectorAll("[data-mode]").forEach(b => b.onclick = async () => { await flushLineSaves(); lsSet("scriptMode-" + FILM, b.dataset.mode); renderScript(); }); }
+
+// Line editor (director 2026-11-25: "enable me to change the script wording in the app"). Each edit is saved as a
+// draft on the server (scripts/edits/), shown with its timing fit; "Send to Claude" puts all unsent edits in ONE inbox
+// event and Claude writes the next script version. Timing rules mirror tools/script_lines.py.
+const RATE = {en: 2.7, hi: 6.0, ta: 5.5};
+const enSyl = w => { w = w.toLowerCase(); let n = (w.match(/[aeiouy]+/g) || []).length; if (n > 1 && w.endsWith("e") && !/(le|ee|ye)$/.test(w)) n--; return Math.max(1, n); };
+function speechUnits(lang, t) {
+  t = (t || "").replace(/\[[^\]]*\]/g, "");
+  if (lang === "en") {
+    let u = 0;
+    for (const w of t.match(/[A-Za-zÀ-ɏ]+(?:['’][A-Za-z]+)?/g) || []) {
+      const s = enSyl(w); u += /^[A-ZÀ-Þ]/.test(w) ? (s >= 6 ? 3 : s >= 4 ? 2 : 1) : (s >= 5 ? 2 : 1);
+    }
+    return u + (t.match(/\d+/g) || []).length * 2;
+  }
+  const [cons, vir, vow] = lang === "hi" ? [/[क-हक़-य़]़?(्)?/g, 1, /[ऄ-औॠॡ]/g]
+                                         : [/[க-ஹ](்)?/g, 1, /[அ-ஔ]/g];
+  let n = 0; for (const m of t.matchAll(cons)) if (!m[vir]) n++;
+  return n + (t.match(vow) || []).length;
+}
+const estSec = (lang, t) => speechUnits(lang, t) / RATE[lang];
+function lineFit(L, l, est) {
+  if (l.placeholder) return "ok";
+  const lim = (l.room_s || 0) - L.gap;
+  if (est > lim + 0.005) return "over";
+  if (est > lim - 0.15) return "tight";
+  if (l.te_dur_s && est > l.te_dur_s * L.soft) return "long";
+  return "ok";
+}
+const FITTXT = {ok: "fits", tight: "tight", over: "too long", long: "longer than Telugu"};
+let LINES = null, LINE_RUN = {}, LINE_TO = {}, LINE_FLIGHT = new Set();   // per line id: pending save, its debounce timer; saves in flight
+async function flushLineSaves() {
+  Object.values(LINE_TO).forEach(clearTimeout); LINE_TO = {};
+  const p = Object.values(LINE_RUN).map(f => f()); LINE_RUN = {};
+  await Promise.all([...p, ...LINE_FLIGHT]);
+}
+window.addEventListener("beforeunload", () => { Object.values(LINE_RUN).forEach(f => f(true)); });
+async function renderLineEditor(modeBar) {
+  const langs = DATA.script_langs;
+  let lang = lsGet("scriptLang-" + FILM); if (!langs.find(l => l.lang === lang)) lang = langs[0].lang;
+  $("#main").innerHTML = modeBar + `<p class="muted">Loading ${esc(langs.find(l => l.lang === lang).name)} lines…</p>`; bindMode();
+  try { LINES = await api(`/api/lines/${FILM}/${lang}`); } catch (e) { $("#main").innerHTML = modeBar + `<p class="muted">Could not load the lines: ${esc(e.message)}</p>`; bindMode(); return; }
+  const L = LINES, f = JSON.parse(lsGet("lineFilter-" + FILM) || "{}");
+  const sections = [...new Set(L.lines.map(l => l.section))];
+  $("#main").innerHTML = modeBar + `<div class="filters lfbar">
+      ${langs.map(l => `<button data-lang="${l.lang}" class="${l.lang === lang ? "primary" : ""}">${esc(l.name)} v${l.version}</button>`).join("")}
+      <select id="lfSec"><option value="">All sections</option>${sections.map(s => `<option value="${s}" ${f.sec === s ? "selected" : ""}>Section ${+s}</option>`).join("")}</select>
+      <select id="lfShow"><option value="">All lines</option><option value="edited" ${f.show === "edited" ? "selected" : ""}>My edits</option>
+        <option value="flag" ${f.show === "flag" ? "selected" : ""}>Tight or too long</option></select>
+      <input id="lfText" placeholder="Search id or words" value="${esc(f.text || "")}" style="min-width:180px">
+      <span class="muted" id="lfCount"></span>
+      <span class="bulk"><span id="lfState" class="muted"></span><button class="primary" id="lfSend" disabled>Send edits to Claude</button></span>
+    </div>
+    <p class="muted" style="margin:0 0 10px">Type straight into a line; it saves as you go. Time = estimated read ÷ the room before the next line
+      (picture is fixed). <span class="chip fit-ok">fits</span> <span class="chip fit-stretch">tight</span> <span class="chip fit-long">too long</span>.
+      Nothing changes in the script until you press <b>Send edits to Claude</b>; Claude then writes ${esc(L.name)} v${L.version + 1}.</p>
+    <div id="lines"></div>`;
+  bindMode();
+  $(".lfbar").style.top = $("header").offsetHeight + "px";
+  document.querySelectorAll("[data-lang]").forEach(b => b.onclick = async () => { await flushLineSaves(); lsSet("scriptLang-" + FILM, b.dataset.lang); renderScript(); });
+  const rowHtml = l => {
+    const cur = l.draft ? l.draft.text : l.text;
+    return `<div class="sl" data-id="${l.id}">
+      <div class="slmeta"><b>${l.id}</b><span class="muted">${esc(l.cut_time || "")}</span><span class="muted" title="Telugu read time / room before the next line">te ${l.te_dur_s ?? "–"}s · room ${l.room_s ?? "–"}s</span></div>
+      <div class="slbody"><div class="slte">${esc(l.te)}</div>
+        ${l.placeholder ? `<div class="muted">${esc(l.text)} <i>(sung, not narrated)</i></div>` :
+        `<textarea lang="${L.lang}" rows="1" spellcheck="${L.lang === "en"}">${esc(cur)}</textarea>`}
+        <div class="slwas"></div></div>
+      <div class="slfit"></div></div>`;
+  };
+  $("#lines").innerHTML = L.lines.map(rowHtml).join("");
+  const byId = Object.fromEntries(L.lines.map(l => [l.id, l]));
+  const grow = ta => { ta.style.height = "auto"; ta.style.height = ta.scrollHeight + 2 + "px"; };
+  const paintRow = row => {
+    const l = byId[row.dataset.id], ta = row.querySelector("textarea");
+    const txt = ta ? ta.value : l.text, est = l.placeholder ? 0 : estSec(L.lang, txt), ft = lineFit(L, l, est);
+    const lim = Math.max(0, (l.room_s || 0) - L.gap);
+    row.querySelector(".slfit").innerHTML = l.placeholder ? "" : `<span class="chip ${ft === "over" ? "fit-long" : ft === "tight" || ft === "long" ? "fit-stretch" : "fit-ok"}"
+        title="${ft === "long" ? "Inside the room, but more than 15 % longer than the Telugu read" : ""}">${est.toFixed(1)} / ${lim.toFixed(1)} s · ${FITTXT[ft]}</span>`;
+    const edited = ta && ta.value.replace(/\s+/g, " ").trim() !== l.text;
+    row.classList.toggle("edited", !!edited);
+    row.querySelector(".slwas").innerHTML = edited ? `<span class="muted">was: ${esc(l.text)}</span>
+        ${l.draft && l.draft.sent && l.draft.text === ta.value.replace(/\s+/g, " ").trim() ? `<span class="chip s-working">sent, waiting for Claude</span>` : `<span class="chip s-new">not sent yet</span>`}
+        <button data-revert="${l.id}" title="Put the current script text back">Revert</button>` : "";
+    const rb = row.querySelector("[data-revert]");
+    if (rb) rb.onclick = () => { ta.value = l.text; grow(ta); save(row, true); };
+  };
+  const paintState = () => {
+    const ds = L.lines.filter(l => l.draft), un = ds.filter(l => !l.draft.sent), sent = ds.length - un.length;
+    $("#lfState").textContent = ds.length ? `${un.length} not sent${sent ? ` · ${sent} sent, waiting for Claude` : ""}` : "no edits yet";
+    $("#lfSend").disabled = !un.length; $("#lfSend").textContent = un.length ? `Send ${un.length} edit${un.length > 1 ? "s" : ""} to Claude` : "Send edits to Claude";
+  };
+  const save = (row, now = false) => {
+    const id = row.dataset.id, ta = row.querySelector("textarea"), l = byId[id];
+    const run = async (beacon = false) => {
+      delete LINE_RUN[id]; clearTimeout(LINE_TO[id]); delete LINE_TO[id];
+      const body = JSON.stringify({id, text: ta.value});
+      if (beacon) { try { fetch(`/api/lines/${FILM}/${L.lang}/draft`, {method: "POST", keepalive: true, headers: {"Content-Type": "application/json"}, body}); } catch {} return; }
+      const pr = api(`/api/lines/${FILM}/${L.lang}/draft`, JSON.parse(body)); LINE_FLIGHT.add(pr);
+      try { const r = await pr; l.draft = r.draft; paintRow(row); paintState(); }
+      catch (e) { toast(`Could not save ${id}: ${e.message}`); }
+      finally { LINE_FLIGHT.delete(pr); }
+    };
+    if (now) return run();
+    LINE_RUN[id] = run; clearTimeout(LINE_TO[id]);
+    LINE_TO[id] = setTimeout(() => LINE_RUN[id] && LINE_RUN[id](), 700);
+  };
+  const filter = () => {
+    const ff = {sec: $("#lfSec").value, show: $("#lfShow").value, text: $("#lfText").value.toLowerCase()};
+    lsSet("lineFilter-" + FILM, JSON.stringify(ff));
+    let n = 0;
+    document.querySelectorAll(".sl").forEach(row => {
+      const l = byId[row.dataset.id], ta = row.querySelector("textarea"), txt = ta ? ta.value : l.text;
+      const ft = row.querySelector(".slfit .chip")?.className || "";
+      const ok = (!ff.sec || l.section === ff.sec) && (!ff.text || (l.id + " " + txt + " " + l.te).toLowerCase().includes(ff.text)) &&
+        (!ff.show || (ff.show === "edited" ? row.classList.contains("edited") : /fit-long|fit-stretch/.test(ft)));
+      row.style.display = ok ? "" : "none"; if (ok) n++;
+    });
+    $("#lfCount").textContent = `${n} of ${L.lines.length} lines`;
+  };
+  document.querySelectorAll(".sl").forEach(row => {
+    paintRow(row);
+    const ta = row.querySelector("textarea"); if (!ta) return;
+    requestAnimationFrame(() => grow(ta));
+    ta.oninput = () => { grow(ta); paintRow(row); save(row); };
+    ta.onblur = () => { if (LINE_RUN[row.dataset.id]) save(row, true); };
+    ta.onkeydown = e => { if (e.key === "Enter" && !e.shiftKey) e.preventDefault(); };   // one line = one sentence
+  });
+  ["#lfSec", "#lfShow"].forEach(s => $(s).onchange = filter); $("#lfText").oninput = filter;
+  filter(); paintState();
+  $("#lfSend").onclick = async () => {
+    await flushLineSaves();
+    const un = L.lines.filter(l => l.draft && !l.draft.sent);
+    const over = un.filter(l => lineFit(L, l, estSec(L.lang, l.draft.text)) === "over").map(l => l.id);
+    note({title: `Send ${un.length} ${L.name} wording edit${un.length > 1 ? "s" : ""} to Claude`,
+          ctx: `${un.map(l => l.id).join(", ")}${over.length ? `. Too long for the picture: ${over.join(", ")} (Claude will flag them).` : ""} Optional comment, then Send now.`,
+          target: {type: "script", lang: L.lang}, kind: "script_edits", needText: false, onSend: async comment => {
+            try { const ev = await api(`/api/lines/${FILM}/${L.lang}/send`, {comment}); toast(`Sent to Claude (${ev.edits.length} edits)`); await refreshInbox(true); renderScript(); }
+            catch (e) { toast("Could not send: " + e.message); }
+          }});
+  };
+}
+document.addEventListener("mouseup", e => {
+  const btn = $("#sel-note"); if (e.target === btn) return;
+  const sel = window.getSelection(), doc = $("#scriptDoc");
+  if (TAB !== "script" || !doc || !sel || sel.isCollapsed || !doc.contains(sel.anchorNode)) { btn.style.display = "none"; return; }
+  const r = sel.getRangeAt(0).getBoundingClientRect();
+  btn.style.left = Math.min(window.innerWidth - 180, r.left) + "px"; btn.style.top = (r.bottom + 6) + "px"; btn.style.display = "block";
+  const quote = sel.toString().trim().slice(0, 600), file = localStorage.getItem("script-" + FILM) || DATA.scripts[0].name;
+  btn.onclick = () => { btn.style.display = "none"; note({title: `Note on ${file}`, ctx: `“${quote}”`, target: {type: "script", file, quote}}); };
+});
+
+// ---------- characters ----------
+function renderCharacters() {
+  $("#main").innerHTML = `<div class="grid">${DATA.characters.map(c => `<div class="card">
+    <div class="hd"><b>${esc(c.title)}</b><span class="chip">${c.shared ? "shared library" : "film only"}</span>${c.sheets_label === "explorations" && c.sheets.length ? ` <span class="chip">explorations (no sheet yet)</span>` : ""}</div>
+    <div class="sheets">${c.sheets.map(p => `<img src="${media(p)}" loading="lazy" data-src="${media(p)}" alt="">`).join("") || `<span class="muted">no sheets</span>`}</div>
+    <div class="bd"><span class="muted">${esc(c.status)}</span><details><summary>Gita</summary><div class="doc" style="padding:8px 12px">${md(c.gita)}</div></details></div>
+    <div class="actions"><button class="primary" data-c="${c.id}">Note</button></div></div>`).join("") || `<p class="muted">No characters.</p>`}</div>`;
+  document.querySelectorAll(".sheets img").forEach(i => i.onclick = () => lightbox(i.dataset.src));
+  document.querySelectorAll("[data-c]").forEach(b => b.onclick = () => note({title: `Note on ${b.dataset.c}`, ctx: "Shared characters change in every film that uses them.", target: {type: "character", id: b.dataset.c}}));
+}
+
+
+// ---------- sound: voice tracks (Telugu narration) ----------
+let V = null, VTRACK = "te-narration", ACTX = null, BUF = {}, PLAYING = [], REC = null, saveTimer = null;
+const showDlg = () => localStorage.getItem("snd-dialogue") === "1";
+function vfit(l, p) {
+  const d = p.out - p.in, r = d / l.slot;
+  return {dur: d, ratio: r, state: r <= 1 ? "ok" : r <= V.max_stretch ? "stretch" : "long"};
+}
+function clipById(id) { return V.clips.find(c => c.id === id); }
+function fileOf(c) { return V.files[c.file]; }
+async function loadVoice() { V = await api(`/api/voice/${FILM}/${VTRACK}`); }
+function ac() { if (!ACTX) ACTX = new (window.AudioContext || window.webkitAudioContext)(); return ACTX; }
+async function buffer(fid) {
+  if (BUF[fid]) return BUF[fid];
+  const f = V.files[fid]; const r = await fetch(media(f.wav)); BUF[fid] = await ac().decodeAudioData(await r.arrayBuffer());
+  return BUF[fid];
+}
+function stopAll() { PLAYING.forEach(s => { try { s.stop(); } catch {} }); PLAYING = []; }
+function playClip(fid, t0, t1, when = 0, gainDb = 0) {
+  return buffer(fid).then(b => {
+    const ctx = ac(), s = ctx.createBufferSource(), g = ctx.createGain();
+    g.gain.value = Math.pow(10, gainDb / 20); s.buffer = b; s.connect(g).connect(ctx.destination);
+    s.start(ctx.currentTime + Math.max(0, when), Math.max(0, t0), Math.max(0.01, t1 - t0)); PLAYING.push(s);
+  });
+}
+function schedule() {
+  stopAll();
+  const v = $("#sv"); if (!v || v.paused || REC || !$("#pv").checked) return;
+  const now = v.currentTime;
+  for (const [lid, p] of Object.entries(V.placement)) {
+    const l = V.lines.find(x => x.id === lid), c = clipById(p.clip); if (!l || !c) continue;
+    const st = (l.start_now ?? l.start) + (+p.nudge || 0), dur = p.out - p.in;
+    if (st + dur <= now) continue;
+    const skip = Math.max(0, now - st);
+    playClip(c.file, p.in + skip, p.out, Math.max(0, st - now), +p.gain_db || 0);
+  }
+}
+function savePlacement() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(async () => {
+    try { await api(`/api/voice/${FILM}/${VTRACK}/placement`, {placement: V.placement}); paintTimeline(); } catch (e) { toast("Not saved: " + e.message); }
+  }, 500);
+}
+function paintTimeline() {
+  const cv = $("#tl"); if (!cv || !V) return;
+  const W = cv.clientWidth * devicePixelRatio, H = cv.clientHeight * devicePixelRatio; cv.width = W; cv.height = H;
+  const g = cv.getContext("2d"), T = V.shots.length ? V.shots[V.shots.length - 1].out : 270, x = t => t / T * W;
+  g.clearRect(0, 0, W, H);
+  V.shots.forEach((s, i) => { g.fillStyle = i % 2 ? "#202328" : "#25292f"; g.fillRect(x(s.in), 0, x(s.out) - x(s.in), H * .35); });
+  for (const l of V.lines) {
+    if (l.kind !== "narration" && !showDlg()) continue;
+    const st = l.start_now ?? l.start;
+    g.fillStyle = "rgba(154,160,168,.25)"; g.fillRect(x(st), H * .42, Math.max(2, x(st + l.slot) - x(st)), H * .2);
+    const p = V.placement[l.id];
+    if (p) { const f = vfit(l, p); g.fillStyle = f.state === "ok" ? "#5bb98c" : f.state === "stretch" ? "#e0a84a" : "#e07a5f";
+      g.fillRect(x(st + (+p.nudge || 0)), H * .68, Math.max(2, x(f.dur) ), H * .26); }
+  }
+  const v = $("#sv"); if (v) { g.fillStyle = "#fff"; g.fillRect(x(v.currentTime) - 1, 0, 2 * devicePixelRatio, H); }
+}
+function paintWave(cv, f) {
+  const W = cv.clientWidth * devicePixelRatio, H = cv.clientHeight * devicePixelRatio; cv.width = W; cv.height = H;
+  const g = cv.getContext("2d"), pk = f.peaks || [], n = pk.length || 1, x = t => t / f.duration * W;
+  V.clips.filter(c => c.file === f.id && !c.split).forEach(c => {
+    const used = Object.values(V.placement).some(p => p.clip === c.id);
+    g.fillStyle = used ? "rgba(91,185,140,.28)" : "rgba(224,168,74,.18)"; g.fillRect(x(c.in), 0, x(c.out) - x(c.in), H);
+  });
+  g.fillStyle = "#9aa0a8";
+  pk.forEach((v, i) => { const h = Math.max(1, v * H * .9); g.fillRect(i / n * W, (H - h) / 2, Math.max(1, W / n - .5), h); });
+}
+function lineLabel(lid) { const l = V.lines.find(x => x.id === lid); return l ? `${l.id} (${fmt(l.start_now ?? l.start)})` : lid; }
+
+async function renderSound() {
+  $("#main").innerHTML = `<p class="muted">Loading the voice track…</p>`;
+  try { await loadVoice(); } catch (e) { $("#main").innerHTML = `<p class="muted">Sound needs a cut with captions first (${esc(e.message)}).</p>`; return; }
+  const lines = V.lines.filter(l => l.kind === "narration" || showDlg());
+  const placed = lines.filter(l => V.placement[l.id]).length;
+  const stale = V.lines_cut !== V.cut;
+  const used = new Set(Object.values(V.placement).map(p => p.clip));
+  const opts = sel => `<option value="">— no recording —</option>` + V.clips.filter(c => !c.split).map(c =>
+      `<option value="${esc(c.id)}" ${c.id === sel ? "selected" : ""}>${esc(c.name)} · ${(c.out - c.in).toFixed(1)}s${used.has(c.id) && c.id !== sel ? " (used)" : ""}</option>`).join("");
+  $("#main").innerHTML = `
+  <div class="snd-top">
+    <b>Telugu narration</b><span class="muted">${placed}/${lines.length} lines have a recording · cut ${esc(V.cut || "–")}</span>
+    ${stale ? `<span class="chip fit-stretch" title="Lines were built on ${esc(V.lines_cut)}">lines from ${esc(V.lines_cut)}</span><button id="relines">Refresh lines from ${esc(V.cut)}</button>` : ""}
+    <label class="muted"><input type="checkbox" id="sdlg" ${showDlg() ? "checked" : ""}> show dialogue lines</label>
+    <span style="flex:1"></span>
+    <label class="primary" style="display:inline-block;padding:5px 11px;border-radius:8px;background:var(--panel2);border:1px solid var(--line);cursor:pointer">Upload audio<input type="file" id="up" accept="audio/*,video/*" multiple hidden></label>
+    <button id="auto" title="${V.whisper ? "Matches by listening (Whisper)" : "Fills empty lines in order with unused recordings"}">Auto-assign</button>
+    <button class="primary" id="mix">Send to Claude: mix into a cut</button>
+  </div>
+  <div class="recbar" id="recbar"><div class="big" id="rectext"></div><div class="cd" id="reccd"></div><button id="recstop" class="primary">Stop</button><button id="reccancel">Cancel</button></div>
+  <div class="snd-grid">
+    <div>
+      <div class="snd-player">
+        ${V.review ? `<video id="sv" controls preload="metadata" playsinline src="${media(V.review)}"></video>` : `<p class="muted">No review copy of ${esc(V.cut)}.</p>`}
+        <canvas id="tl" title="Grey: room for each line · bar: the recording placed (green fits, amber sped up a little, red too long). Click to jump."></canvas>
+        <div class="now"><label><input type="checkbox" id="pv" checked> Telugu voice in preview</label><span class="muted">Use headphones when recording.</span></div>
+      </div>
+      <div class="doc" style="padding:0;max-width:none">${lines.map(l => {
+        const p = V.placement[l.id], f = p ? vfit(l, p) : null;
+        return `<div class="ln" data-l="${l.id}">
+          <div><b>${l.id}</b><div class="muted">${fmt(l.start_now ?? l.start)}</div><div class="muted">${esc(l.shot)}</div></div>
+          <div><div class="te">${esc(l.text || "(no Telugu text)")}</div><div class="en">${l.kind === "dialogue" ? esc(l.speaker) + ": " : ""}${esc(l.text_en)}</div></div>
+          <div class="ctl">
+            <button data-rec="${l.id}" style="border-color:var(--warn);color:var(--warn)">● Record</button>
+            <button data-ctx="${l.id}">▶ in film</button>
+            <select data-pick="${l.id}">${opts(p && p.clip)}</select>
+            ${p ? `<span class="chip fit-${f.state}" title="room ${l.slot}s">${f.dur.toFixed(1)}s / ${l.slot}s${f.state === "stretch" ? " · sped up " + Math.round((f.ratio - 1) * 100) + "%" : f.state === "long" ? " · too long" : ""}</span>
+              <span class="muted">in</span><input type="number" step="0.05" data-in="${l.id}" value="${p.in}">
+              <span class="muted">out</span><input type="number" step="0.05" data-out="${l.id}" value="${p.out}">
+              <span class="muted">shift</span><button data-nd="${l.id}" data-d="-0.1">−</button><input type="number" step="0.05" data-nudge="${l.id}" value="${p.nudge}"><button data-nd="${l.id}" data-d="0.1">+</button>
+              <span class="muted">dB</span><input type="number" step="1" data-gain="${l.id}" value="${p.gain_db}" style="width:56px">` : `<span class="muted">room ${l.slot}s</span>`}
+          </div></div>`; }).join("")}</div>
+    </div>
+    <div>
+      <h2 class="sec" style="margin-top:0">Recordings (${Object.keys(V.files).length})</h2>
+      ${Object.values(V.files).reverse().map(f => {
+        const cl = V.clips.filter(c => c.file === f.id && !c.split);
+        const whole = V.clips.find(c => c.id === "c-" + f.id);
+        return `<div class="file" data-f="${f.id}"><div style="display:flex;justify-content:space-between;gap:6px"><b>${esc(f.name)}</b><span class="muted">${f.duration.toFixed(1)}s · ${esc(f.source)}${f.line ? " · " + esc(f.line) : ""}</span></div>
+          <canvas data-wave="${f.id}"></canvas>
+          <div class="clips">${cl.map(c => { const at = Object.entries(V.placement).find(([, p]) => p.clip === c.id);
+            return `<span class="chip" data-play="${esc(c.id)}" style="cursor:pointer" title="play">▶ ${esc(c.source === "split" ? "part " + c.id.slice(-2) : "whole")} ${(c.out - c.in).toFixed(1)}s${at ? " → " + esc(lineLabel(at[0])) : ""}</span>`; }).join("")}
+            ${whole && !whole.split && f.duration > 6 ? `<button data-split="${f.id}">Split on pauses</button>` : ""}</div></div>`; }).join("") || `<p class="muted">No recordings yet. Upload one long file or several, or press ● Record on a line.</p>`}
+    </div>
+  </div>`;
+  const v = $("#sv");
+  if (v) { ["play", "seeked", "ratechange"].forEach(ev => v.addEventListener(ev, schedule)); v.addEventListener("pause", stopAll);
+    v.addEventListener("timeupdate", paintTimeline); }
+  $("#pv").onchange = schedule;
+  $("#tl").onclick = e => { if (!v) return; const r = e.target.getBoundingClientRect(), T = V.shots[V.shots.length - 1].out; v.currentTime = (e.clientX - r.left) / r.width * T; };
+  $("#sdlg").onchange = e => { localStorage.setItem("snd-dialogue", e.target.checked ? "1" : "0"); renderSound(); };
+  if ($("#relines")) $("#relines").onclick = async () => { await api(`/api/voice/${FILM}/${VTRACK}/relines`, {}); toast("Lines refreshed"); renderSound(); };
+  $("#up").onchange = async e => {
+    const files = [...e.target.files]; let i = 0;
+    for (const f of files) {
+      toast(`Uploading ${++i}/${files.length}: ${f.name}`);
+      const r = await fetch(`/api/voice/${FILM}/${VTRACK}/upload?name=${encodeURIComponent(f.name)}`, {method: "PUT", body: f});
+      if (!r.ok) toast(`${f.name}: ${(await r.json()).error}`);
+    }
+    toast(files.length > 1 ? "Uploaded. Auto-assign will match them to lines." : "Uploaded. Split it on pauses if it holds several lines."); renderSound();
+  };
+  $("#auto").onclick = async () => { const r = await api(`/api/voice/${FILM}/${VTRACK}/autoassign`, {dialogue: showDlg()});
+    toast(`${Object.keys(r.assigned).length} lines filled (${r.method === "whisper" ? "matched by listening" : "in order: check them"})`); renderSound(); };
+  $("#mix").onclick = () => {
+    const ls = V.lines.filter(l => V.placement[l.id]), long = ls.filter(l => vfit(l, V.placement[l.id]).state === "long").map(l => l.id);
+    if (!ls.length) return toast("Place at least one recording first");
+    note({title: "Mix the Telugu narration into a cut", ctx: `${ls.length} lines placed${long.length ? "; too long: " + long.join(", ") : ""}. Claude cleans the audio, mixes it under the music, and builds a Telugu cut with Telugu subtitles.`,
+          target: {type: "voice", track: VTRACK}, kind: "voice_render", needText: false});
+  };
+  document.querySelectorAll("canvas[data-wave]").forEach(cv => paintWave(cv, V.files[cv.dataset.wave]));
+  document.querySelectorAll("[data-play]").forEach(ch => ch.onclick = () => { stopAll(); const c = clipById(ch.dataset.play); playClip(c.file, c.in, c.out); });
+  document.querySelectorAll("[data-split]").forEach(b => b.onclick = async () => { const r = await api(`/api/voice/${FILM}/${VTRACK}/split`, {file: b.dataset.split}); toast(`Split into ${r.clips.length} parts`); renderSound(); });
+  document.querySelectorAll("[data-pick]").forEach(s => s.onchange = () => {
+    const lid = s.dataset.pick, c = clipById(s.value);
+    if (!c) delete V.placement[lid]; else V.placement[lid] = {clip: c.id, in: c.in, out: c.out, nudge: 0, gain_db: 0};
+    savePlacement(); setTimeout(renderSound, 550);
+  });
+  const num = (attr, key) => document.querySelectorAll(`[data-${attr}]`).forEach(inp => inp.onchange = () => {
+    const p = V.placement[inp.dataset[attr]]; if (!p) return; p[key] = +inp.value; savePlacement(); setTimeout(renderSound, 550); });
+  num("in", "in"); num("out", "out"); num("nudge", "nudge"); num("gain", "gain_db");
+  document.querySelectorAll("[data-nd]").forEach(b => b.onclick = () => { const p = V.placement[b.dataset.nd]; p.nudge = Math.round((+p.nudge + +b.dataset.d) * 100) / 100; savePlacement(); setTimeout(renderSound, 550); });
+  document.querySelectorAll("[data-ctx]").forEach(b => b.onclick = () => { const l = V.lines.find(x => x.id === b.dataset.ctx); if (!v) return;
+    $("#pv").checked = true; v.currentTime = Math.max(0, (l.start_now ?? l.start) - 1.5); v.play(); });
+  document.querySelectorAll("[data-rec]").forEach(b => b.onclick = () => startRecording(V.lines.find(x => x.id === b.dataset.rec)));
+  for (const p of Object.values(V.placement)) { const c = clipById(p.clip); if (c) buffer(c.file).catch(() => {}); }
+  paintTimeline();
+}
+
+async function startRecording(l) {
+  const v = $("#sv"); if (!v) return toast("No cut to record against");
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: false, noiseSuppression: false, autoGainControl: false}}); }
+  catch (e) { return toast("Microphone not available: " + e.message); }
+  const st = l.start_now ?? l.start, pre = 3;
+  const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"].find(m => window.MediaRecorder && MediaRecorder.isTypeSupported(m)) || "";
+  const rec = new MediaRecorder(stream, mime ? {mimeType: mime} : {}), chunks = []; let tRec = 0, anchor = null, cancelled = false;
+  REC = rec; stopAll();
+  $("#recbar").style.display = "flex";
+  $("#rectext").innerHTML = `<b>${esc(l.id)}</b> ${esc(l.text || l.text_en)}<div class="muted" style="font-size:13px">${esc(l.text_en)} · room ${l.slot}s · the film plays from ${pre}s before the line; speak on GO</div>`;
+  v.pause(); v.currentTime = Math.max(0, st - pre);
+  await new Promise(r => v.addEventListener("seeked", r, {once: true}));
+  rec.ondataavailable = e => e.data.size && chunks.push(e.data);
+  rec.onstart = () => { tRec = performance.now(); v.play(); };
+  v.addEventListener("playing", () => { anchor = v.currentTime - (performance.now() - tRec) / 1000; }, {once: true});
+  const tick = setInterval(() => {
+    const left = st - v.currentTime;
+    $("#reccd").textContent = left > 0 ? left.toFixed(1) : (v.currentTime < st + l.slot ? "GO" : "…");
+    if (v.currentTime > st + l.slot + 1.2) finish();
+  }, 100);
+  const finish = () => { if (rec.state !== "inactive") rec.stop(); };
+  $("#recstop").onclick = finish;
+  $("#reccancel").onclick = () => { cancelled = true; finish(); };
+  rec.onstop = async () => {
+    clearInterval(tick); v.pause(); stream.getTracks().forEach(t => t.stop()); REC = null; $("#recbar").style.display = "none";
+    if (cancelled || !chunks.length) return toast("Recording discarded");
+    const blob = new Blob(chunks, {type: rec.mimeType || "audio/webm"}), ext = (rec.mimeType || "").includes("mp4") ? "m4a" : "webm";
+    toast("Saving the take…");
+    const r = await fetch(`/api/voice/${FILM}/${VTRACK}/upload?name=${encodeURIComponent(`rec-${l.id}-${new Date().toISOString().slice(11, 19).replace(/:/g, "")}.${ext}`)}&line=${l.id}&anchor=${(anchor ?? st - pre).toFixed(3)}`, {method: "PUT", body: blob});
+    if (!r.ok) return toast("Could not save: " + (await r.json()).error);
+    toast(`Take saved and placed on ${l.id}. Press ▶ in film to hear it.`); renderSound();
+  };
+  rec.start(250);
+}
+
+// ---------- inbox ----------
+function evTarget(t) {
+  if (!t) return "general";
+  if (t.type === "shot") return `shot ${t.id}${t.take ? " · " + t.take.split("/").pop() : ""}${t.t != null ? " @" + t.t + "s" : ""}`;
+  if (t.type === "cut") return `cut ${t.version}${t.t != null ? " @" + fmt(t.t) : ""}${t.shot ? " (" + t.shot + ")" : ""}`;
+  if (t.type === "script") return `${t.file || (t.lang ? t.lang + " narration" : "script")}${t.quote ? ": “" + t.quote.slice(0, 80) + "”" : ""}`;
+  if (t.type === "character") return `character ${t.id}`;
+  if (t.type === "location") return `location ${t.id}`;
+  if (t.type === "voice") return `voice track ${t.track}`;
+  return t.type;
+}
+function renderInbox() {
+  const evs = [...DATA.inbox].reverse();
+  $("#main").innerHTML = `<div style="max-width:900px">
+    <div class="filters"><button class="primary" id="genNote">New general note</button><span class="muted">Claude answers here; states: new → seen → working → done (or question).</span></div>
+    ${evs.map(e => `<div class="ev"><div class="meta"><span class="chip s-${esc(e.status.state)}">${esc(e.status.state)}</span><span>${esc(e.ts.replace("T", " "))}</span>
+      <span>${esc(e.kind.replace("_", " "))}</span><span>${esc(evTarget(e.target))}</span>${e.re ? `<span>reply to ${esc(e.re)}</span>` : ""}</div>
+      <div style="margin-top:6px;white-space:pre-wrap">${esc(e.text) || '<span class="muted">(no comment)</span>'}</div>
+      ${e.edits ? `<details style="margin-top:6px"><summary>${e.edits.length} line${e.edits.length > 1 ? "s" : ""}</summary>${e.edits.map(x =>
+        `<div class="edl"><b>${esc(x.id)}</b><div><div class="muted"><s>${esc(x.old)}</s></div><div>${esc(x.new)}</div></div></div>`).join("")}</details>` : ""}
+      ${e.status.reply ? `<div class="reply"><b>Claude:</b> ${esc(e.status.reply)}</div>` : ""}
+      ${["question", "done"].includes(e.status.state) ? `<div style="margin-top:8px"><button data-re="${esc(e.id)}">Reply</button></div>` : ""}
+    </div>`).join("") || `<p class="muted">No notes yet.</p>`}</div>`;
+  $("#genNote").onclick = () => note({title: "General note", target: {type: "general"}});
+  document.querySelectorAll("[data-re]").forEach(b => b.onclick = () => {
+    const e = DATA.inbox.find(x => x.id === b.dataset.re);
+    note({title: "Reply to Claude", ctx: e?.status?.reply || "", target: e?.target, kind: "reply", re: b.dataset.re});
+  });
+}
+
+// ---------- shell ----------
+const RENDER = {review: renderReview, sound: renderSound, shots: renderShots, cuts: renderCuts, script: renderScript, characters: renderCharacters, inbox: renderInbox};
+function setTab(t) {
+  if (TAB === "sound" && t !== "sound") stopAll();
+  if (TAB === "script" && t !== "script") flushLineSaves();
+  TAB = t; localStorage.setItem("tab", t);
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
+  RENDER[t]();
+}
+function paintSummary() {
+  const s = DATA.summary, open = DATA.inbox.filter(e => !["done", "declined"].includes(e.status.state)).length;
+  $("#summary").textContent = `${s.title} · ${s.shots} shots · ${Object.entries(s.status_counts).map(([k, v]) => `${v} ${k}`).join(", ")}${s.latest_cut ? " · latest cut " + s.latest_cut : ""}`;
+  $("#openN").innerHTML = open ? `<span class="badge">${open}</span>` : "";
+  const rv = (DATA.queue || []).filter(i => !i.answered).length;
+  $("#revN").innerHTML = rv ? `<span class="badge">${rv}</span>` : "";
+}
+async function loadFilm(slug) {
+  await flushLineSaves();
+  FILM = slug; localStorage.setItem("film", slug);
+  DATA = await api(`/api/film/${slug}`); paintSummary(); paintBatch(); setTab(TAB);
+}
+let lastReplies = null;
+async function refreshInbox(force = false) {
+  if (!FILM) return;
+  const d = await api(`/api/film/${FILM}`);
+  const sig = JSON.stringify([d.inbox.map(e => [e.id, e.status.state, e.status.reply]), d.queue.map(i => [i.id, i.answered])]);
+  if (lastReplies && sig !== lastReplies && !force) toast("Claude updated the review list or inbox");
+  if (sig !== lastReplies || force) {
+    DATA = d; paintSummary();
+    if (["inbox", "review"].includes(TAB)) RENDER[TAB]();
+  }
+  lastReplies = sig;
+}
+(async () => {
+  document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => setTab(b.dataset.tab));
+  $("#batchBtn").onclick = openBatch;
+  const films = await api("/api/films");
+  $("#film").innerHTML = films.map(f => `<option value="${f.slug}">${esc(f.title)}</option>`).join("");
+  const qs = new URLSearchParams(location.search);
+  if (qs.get("tab") && RENDER[qs.get("tab")]) TAB = qs.get("tab");
+  const want = qs.get("film") || localStorage.getItem("film"); const slug = films.find(f => f.slug === want) ? want : films[0]?.slug;
+  if (!slug) { $("#main").innerHTML = `<p class="muted">No films yet. Start one under films/&lt;slug&gt;/.</p>`; return; }
+  $("#film").value = slug; $("#film").onchange = e => loadFilm(e.target.value);
+  await loadFilm(slug);
+  setInterval(() => refreshInbox(), 10000);
+})();
+</script>
+</body>
+</html>

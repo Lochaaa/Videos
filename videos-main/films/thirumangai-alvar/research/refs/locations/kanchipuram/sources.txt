@@ -1,0 +1,82 @@
+Front_View_-_Kailasanathar_Temple_Kanchipuram_43604942765_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Front_View_-_Kailasanathar_Temple,_Kanchipuram_(43604942765).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/7/74/Front_View_-_Kailasanathar_Temple%2C_Kanchipuram_%2843604942765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: Shrini from Chennai, India
+  use: ANCHOR Kailasanathar, c. 700 CE, sandstone, small entrance gopura-wall and stepped vimana: what a royal Kanchi temple looked like in the Alvar's lifetime
+  note: Front View - Kailasanathar Temple, Kanchipuram
+
+Varadharaja_Perumal_temple_tank_Kanchipuram_Tamil_Nadu_-_6.jpg
+  page: https://commons.wikimedia.org/wiki/File:Varadharaja_Perumal_temple_tank,_Kanchipuram_Tamil_Nadu_-_6.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/f8/Varadharaja_Perumal_temple_tank%2C_Kanchipuram_Tamil_Nadu_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ms Sarah Welch
+  use: NOW Varadaraja (Hastigiri) temple tank. Avoid: 16th c gopurams, mandapas, stucco; keep only the idea of a tank below a hill shrine
+  note: Varadharaja Perumal temple is major Vaishnava temple in Kanchipuram, Tamilnadu. The earliest mentions of the temple suggest it existed in the 7th-century. The Cholas renovated and expanded the temple 
+
+
+A_view_of_Tiru_Parameswara_Vinnagaram_temple_3_1956.jpg
+  page: https://commons.wikimedia.org/wiki/File:A_view_of_Tiru_Parameswara_Vinnagaram_temple_3_1956.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/17/A_view_of_Tiru_Parameswara_Vinnagaram_temple_3_1956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain
+  author: Photo Division, Government of India
+  use: ANCHOR 1956 photo (PD, Govt of India Photo Division) of the Vaikunta Perumal / Paramesvara Vinnagaram, built under Nandivarman II and praised by the Alvar: the stacked vimana and plain enclosure before modern restoration
+  note: DPD/February,1956,A04b Vaikunta Perumal temple aka Tiru Parameswara Vinnagaram temple, Kanchipuram, India in 1956. DPD/February,1956,A04bVAIKUNTAPERUMAL TEMPLE, KANCHEEPURAM.Built by the Pallava Kings
+
+Henry_Salt_-_Pagoda_at_Conjeveram.jpg
+  page: https://commons.wikimedia.org/wiki/File:Henry_Salt_-_Pagoda_at_Conjeveram.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/3/3a/Henry_Salt_-_Pagoda_at_Conjeveram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain
+  author: James Sargant Storer / After Henry Salt
+  use: LATER c. 1800 aquatint (Henry Salt) of a Kanchi temple with a pyramidal stone tower and a long colonnade in an open plain with palms: a pre-modern Kanchi townscape mood, before the modern town. Check the structure shown before using it as an 8th-c. form
+  note: Plate 12, Pagoda at Conjeveram
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+kanchipuram-gopuram-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Varadaraja_Perumal_Temple_Kanchipuram_(24).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Varadaraja_Perumal_Temple_Kanchipuram_%2824%29.jpg/1920px-Varadaraja_Perumal_Temple_Kanchipuram_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: Varadaraja temple, an inner whitewashed gopuram with its finial row, the gilded flagstaff and a gilded pavilion on the axis (all later than the Alvar); shows the axis order gopuram, flagstaff, hall; gold and whitewash are modern
+  note: varadharaja Perumal temple
+
+kanchipuram-sanctum-wall-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Temple_Side_walls_of_Sanctum_in_Varadaraja_perumal_temple_kanchipuram.jpeg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Temple_Side_walls_of_Sanctum_in_Varadaraja_perumal_temple_kanchipuram.jpeg/1920px-Temple_Side_walls_of_Sanctum_in_Varadaraja_perumal_temple_kanchipuram.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 3.0
+  author: Ravindraboopathi
+  use: NOW: Varadaraja temple, outer walls of a sanctum in bare granite: moulded base bands, flat pilasters, rectangular niches under small cornices, curved overhanging eave; the wall vocabulary of section 1.3 (Chola or later work)
+  note: Side walls of Sanctum in Varadaraja perumal temple kanchipuram.
+
+kanchipuram-vimana-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Vaikunda_Perumal_Temple_of_Kanchipuram.jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Vaikunda_Perumal_Temple_of_Kanchipuram.jpg/1920px-Vaikunda_Perumal_Temple_of_Kanchipuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ravichandran KP
+  use: ANCHOR (8th c.): the same vimana in colour, seen over the cloister wall of dressed sandstone blocks: scale of vimana against enclosure; surfaces now bare (originally plastered and painted)
+  note: Thiru Parameswara Vinnagaram or Vaikunta Perumal Temple is dedicated to Mahavishnu and located in Kanchipuram in Tamil Nadu. Constructed with Dravidian Temple A
+
+kanchipuram-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Gopuram_of_Varadaraja_temple,_Kanchipuram.JPG
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Gopuram_of_Varadaraja_temple%2C_Kanchipuram.JPG/1280px-Gopuram_of_Varadaraja_temple%2C_Kanchipuram.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 3.0
+  author: రహ్మానుద్దీన్
+  use: NOW: Varadaraja temple rajagopuram (Vijayanagara era, about 40 m, 7 storeys), whitewashed: form reference only; it did not exist in the Alvar's time (research 2.8)
+  note: Gopuram of Varadaraja temple, Kanchipuram
+
+kanchipuram-gopuram-3.jpg
+  page: https://commons.wikimedia.org/wiki/File:Varadaraja_perumal_temple_Gopuram.jpeg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Varadaraja_perumal_temple_Gopuram.jpeg/1280px-Varadaraja_perumal_temple_Gopuram.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 3.0
+  author: Ravindraboopathi
+  use: NOW: a Varadaraja temple gopuram in bare grey stucco and stone with a small pillared pavilion with a cupola in front: shows the true gopuram build and a weathered, unpainted surface; later than the Alvar
+  note: Varadaraja perumal temple Gopuram.
+
+kanchipuram-vimana-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:A_view_of_Tiru_Parameswara_Vinnagaram_temple_1956.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/d/dd/A_view_of_Tiru_Parameswara_Vinnagaram_temple_1956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain
+  author: Photo Division, Government of India
+  use: ANCHOR (8th c., the temple the Alvar himself praised): Vaikunta Perumal / Paramesvara Vinnagaram, 1956 photo (PD): the three-storeyed vimana with its pavilion parapets, neck and cupola rising over the pilastered sanctum walls; the vimana is the tallest thing. Exact model for an 8th-c. royal Vishnu vimana
+  note: DPD/February,1956,A04b Vaikunta Perumal temple aka Tiru Parameswara Vinnagaram temple, Kanchipuram, India in 1956

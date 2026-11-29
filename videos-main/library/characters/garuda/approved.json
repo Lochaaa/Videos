@@ -1,0 +1,20 @@
+{
+ "character": "garuda",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1a (variant a, moustache)",
+ "approved_by": "director, review app event 20261122-143030-9e39 (accept, \"a\", card q-20261121-220222-055)",
+ "identity_refs": {
+  "c": [
+   "explorations/garuda-explore-v1a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/garuda-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/garuda-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-17fa (\"Looks good\" on card q-20261122-151051-105, covering Garuda and Kapila Maharshi)"
+}

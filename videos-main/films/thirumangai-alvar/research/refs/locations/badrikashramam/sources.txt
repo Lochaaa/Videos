@@ -1,0 +1,32 @@
+Badrinath_Temple_front_view_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Badrinath_Temple_(front_view).JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/2/27/Badrinath_Temple_%28front_view%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Neilsatyam
+  use: NOW view (AVOID-EXAMPLE): the present painted facade (late, repeatedly rebuilt after earthquakes/avalanches); do not use for the Alvar's era
+  note: This is a photo of ASI monument number
+
+Badrinath_Temple_Tapt_Kund_hot_springs.jpg
+  page: https://commons.wikimedia.org/wiki/File:Badrinath_Temple_Tapt_Kund_hot_springs.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/f7/Badrinath_Temple_Tapt_Kund_hot_springs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  author: Shobhit Gosain
+  use: NOW view: Tapt Kund hot spring steam by the river; take the steam and rocks, avoid the concrete steps and railings
+  note: Tapt Kund hot springs at Badrinath Temple, Uttarakhand
+
+Badrinath_landscape.jpg
+  page: https://commons.wikimedia.org/wiki/File:Badrinath_landscape.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/6/68/Badrinath_landscape.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain 
+  author: Greatartistssteal
+  use: LANDSCAPE: snow peaks above the Badrinath valley, skyline; NOTE a modern road and pilgrims in the foreground, paint them out
+  note: badrinath landscape
+
+Badrinath_Valley_along_the_Alaknanda_River_Uttarakhand.jpg
+  page: https://commons.wikimedia.org/wiki/File:Badrinath_Valley,_along_the_Alaknanda_River,_Uttarakhand.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/e/e6/Badrinath_Valley%2C_along_the_Alaknanda_River%2C_Uttarakhand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: Subarno Banerjee from Farakka, India
+  use: LANDSCAPE / NOW: the high bare Badrinath valley along the Alaknanda; take the valley shape and treeless slopes, the dense town is modern, paint it out
+  note: Badrinath Valley, along the Alaknanda River, Uttarakhand.
+

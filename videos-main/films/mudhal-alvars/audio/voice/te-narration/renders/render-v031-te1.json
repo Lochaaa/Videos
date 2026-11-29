@@ -1,0 +1,158 @@
+{
+ "version": "v031-te1",
+ "base_cut": "v031",
+ "track": "te-narration",
+ "base_sheet": "audio/sound-design-v7.yaml",
+ "verse_subs": "audio/verse-subtitles-v3.yaml",
+ "lines": [
+  {
+   "line": "L01",
+   "cue": 1,
+   "kind": "narration",
+   "clip": "c-20261121-142356-3898",
+   "in": 0.0,
+   "out": 38.348,
+   "nudge": 0.5,
+   "start": 0.5,
+   "dur": 38.348,
+   "end": 38.848,
+   "slot": 10.85,
+   "fit": "long",
+   "tempo": 1.0
+  },
+  {
+   "line": "L02",
+   "cue": 2,
+   "kind": "narration",
+   "clip": "c-20261121-144017-05a9",
+   "in": 16.4,
+   "out": 20.57,
+   "nudge": 131.0,
+   "start": 142.0,
+   "dur": 4.17,
+   "end": 146.17,
+   "slot": 8.85,
+   "fit": "ok",
+   "tempo": 1.0
+  },
+  {
+   "line": "L03",
+   "cue": 3,
+   "kind": "narration",
+   "clip": "c-20261121-144017-05a9",
+   "in": 22.34,
+   "out": 30.87,
+   "nudge": 152.0,
+   "start": 172.0,
+   "dur": 8.53,
+   "end": 180.53,
+   "slot": 13.85,
+   "fit": "ok",
+   "tempo": 1.0
+  },
+  {
+   "line": "L05",
+   "cue": 5,
+   "kind": "narration",
+   "clip": "c-20261121-143155-b97f",
+   "in": 0.0,
+   "out": 31.242,
+   "nudge": -2.9,
+   "start": 39.1,
+   "dur": 31.242,
+   "end": 70.342,
+   "slot": 5.0,
+   "fit": "long",
+   "tempo": 1.0
+  },
+  {
+   "line": "L12",
+   "cue": 12,
+   "kind": "narration",
+   "clip": "c-20261121-143643-709a",
+   "in": 0.0,
+   "out": 31.556,
+   "nudge": -20.7,
+   "start": 71.3,
+   "dur": 31.556,
+   "end": 102.856,
+   "slot": 13.875,
+   "fit": "long",
+   "tempo": 1.0
+  },
+  {
+   "line": "L15",
+   "cue": 15,
+   "kind": "narration",
+   "clip": "c-20261121-144017-05a9",
+   "in": 0.0,
+   "out": 14.72,
+   "nudge": -11.5,
+   "start": 104.375,
+   "dur": 14.72,
+   "end": 119.095,
+   "slot": 5.33,
+   "fit": "long",
+   "tempo": 1.0
+  },
+  {
+   "line": "L16",
+   "cue": 32,
+   "kind": "narration",
+   "clip": "c-20261121-144017-05a9",
+   "in": 32.56,
+   "out": 38.426,
+   "nudge": 0.5,
+   "start": 220.333,
+   "dur": 5.866,
+   "end": 226.199,
+   "slot": 17.0,
+   "fit": "ok",
+   "tempo": 1.0
+  }
+ ],
+ "stretched": [],
+ "too_long": [
+  "L01",
+  "L05",
+  "L12",
+  "L15"
+ ],
+ "duck_spans": [
+  [
+   "S01-010",
+   0.2,
+   "S05-015",
+   3.256
+  ],
+  [
+   "S05-022",
+   0.075,
+   "S05-060",
+   3.62
+  ],
+  [
+   "S06-070",
+   1.45,
+   "S06-080",
+   0.32
+  ],
+  [
+   "S07-070",
+   1.825,
+   "S08-020",
+   2.055
+  ],
+  [
+   "S09-010",
+   0.2,
+   "S09-020",
+   1.766
+  ]
+ ],
+ "bed": "audio/voice/te-narration/renders/bed-v031-te1.wav",
+ "stem": "audio/voice/te-narration/renders/voice-stem-v031-te1.wav",
+ "subs": "audio/voice/te-narration/renders/subs-v031-te1.srt",
+ "assemble_rc": 0,
+ "assemble_err": ""
+}

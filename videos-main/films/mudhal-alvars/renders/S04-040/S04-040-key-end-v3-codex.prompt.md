@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S04-040-key-end-v2 (edited from the approved S04-050 v2 circle frame minus Peyalvar, for the tight room scale) tone-matched to the start S04-040-key-v2. Painting prompt: see S04-040-key-end-v2-codex.prompt.md.

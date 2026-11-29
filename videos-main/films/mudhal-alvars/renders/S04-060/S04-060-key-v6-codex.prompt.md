@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-18): S04-060-key-v5 tone-matched to the approved S04-060-key-v4 (per-channel mean/std), because the Codex edit brightened it. Painting prompt: see prompts/S04-060-key-v5.md (edit of v4: director-approved critic retake).

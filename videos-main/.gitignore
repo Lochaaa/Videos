@@ -1,0 +1,91 @@
+# Video AI Studio: git holds the text of the project (scripts, gitas, prompts, shots.yaml, EDLs, subtitles,
+# timing, tools, agents/skills). ALL media is ignored by file type and shared separately (see CLAUDE.md, "Setup").
+
+# ---- media: video
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.avi
+*.mxf
+# ---- media: images
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.tif
+*.tiff
+*.bmp
+*.heic
+*.heif
+*.psd
+*.exr
+*.avif
+# ---- media: audio
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.aif
+*.aiff
+*.caf
+# (patterns above match upper-case extensions too: core.ignorecase is on for macOS; on Linux add them if needed)
+*.PNG
+*.JPG
+*.JPEG
+*.MP4
+*.MOV
+*.WAV
+*.MP3
+
+# ---- exception (director 2026-11-26): character images that every prompt attaches ARE in git:
+#      approved model sheets (library/characters/<id>/sheet/style-*/) and each film's cast line-ups.
+#      Explorations stay out (share them with the media).
+!library/characters/*/sheet/**/*.png
+!library/characters/*/sheet/**/*.jpg
+!library/characters/*/sheet/**/*.jpeg
+!library/characters/*/sheet/**/*.webp
+!films/*/characters/_lineups/**/*.png
+!films/*/characters/_lineups/**/*.jpg
+!films/*/characters/_lineups/**/*.jpeg
+!films/*/characters/_lineups/**/*.webp
+
+# ---- models and big binaries (whisper-cpp models etc.)
+tools/models/
+*.bin
+*.gguf
+*.safetensors
+*.ckpt
+
+# ---- logs and run transcripts (Codex writes <out>.log / .last.txt next to each image)
+*.log
+*.last.txt
+
+# ---- runtime state that is not the project's record
+*.lock
+.lock
+*.tmp
+*.bak
+*.bak-*
+*.bak[0-9]*
+# Word / Office lock files
+~$*
+
+# ---- Python / Node / OS / editor
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
+.idea/
+.vscode/
+
+# ---- personal Claude Code settings (shared settings live in .claude/settings.json)
+.claude/settings.local.json
+CLAUDE.local.md

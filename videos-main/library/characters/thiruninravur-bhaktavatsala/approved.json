@@ -1,0 +1,23 @@
+{
+ "character": "thiruninravur-bhaktavatsala",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v2",
+ "approved_by": "director, review app event 20261122-152116-a5a4 on card q-20261122-151051-107",
+ "identity_refs": {
+  "c": [
+   "explorations/thiruninravur-bhaktavatsala-explore-v2.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "identity": "../perumal/sheet/style-c/perumal-turnaround-c1-codex.png + perumal-expressions-c1-codex.png (the LOCKED Perumal)",
+   "pose": "explorations/thiruninravur-bhaktavatsala-explore-v2.png (approved stepping pose; the step is acted in the shot)",
+   "rejected": [
+    "turnaround c1, c1b, c1c, c1d, c1e-paintfix, c2a, c2b-paintfix (legs)"
+   ]
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-162951-7208 (\"Looks good\" on decision card q-20261122-162929-141: option 1, the recommendation)"
+}

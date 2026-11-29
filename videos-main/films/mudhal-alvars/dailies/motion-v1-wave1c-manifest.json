@@ -1,0 +1,11 @@
+[
+ {
+  "id": "S04-040",
+  "start": "renders/S04-040/S04-040-key-v2-codex.png",
+  "end": "renders/S04-040/S04-040-key-end-v3-codex.png",
+  "duration": 4,
+  "gen_duration": 4,
+  "prompt_file": "prompts/S04-040-motion-v1.md",
+  "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. Camera: WS, 24mm, static (P rising to M height) only, slow and steady; no other camera movement, no shake, no zoom pulsing.\n\nIt begins: the profile two-shot, seated facing each other. They rise together, heads just under the rafters. Poigai steps toward the inner-door side (frame right) and Bhoothathalvar back against the niche wall in the middle, leaving room by the front door (frame left). It ends: two standing, turned toward the middle of the passage.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.\n"
+ }
+]

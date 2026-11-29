@@ -1,0 +1,1388 @@
+# Thirumangai Alvar: shot list, ACT I part = sections 1-3 (storyboard-dp, draft v1, 2026-11-22)
+# Brief: storyboard/brief-v1.md. Governs: cinematography-v1.md (format = its section 8). Text only: no keyframes, no prompts.
+# Source: script-final-v1-te.md (narration verbatim). Section titles are not spoken (README-narration-v1.md).
+#
+# TIMING: audio/voice/te-narration/narration-timing-v1.json (the director's TTS narration, alignment +/-0.5 s).
+#   narration_ids = the sentences a shot covers; audio_in = start of its first sentence in the narration file (s).
+#   duration_s = audio_in of this shot -> audio_in of the next narrated shot (the last shot of a section runs to the next
+#   section's first sentence, so it holds through the section pause). A sentence split over two shots carries the same id
+#   in both (second one marked (cont.)); the split point is given in the shot. breath_s = silence added ON TOP of the
+#   narration timeline (S01-010 head, S02-290, S03-140): recompute keeps it.
+#   Section spans from the file: §1 0-107.6 (to 109.8), §2 109.8-272.8 (to 274.9), §3 274.9-354.4 (to 356.5).
+#   Totals: §1 22 shots 111.8 s | §2 35 shots 168.1 s | §3 16 shots 85.1 s | 73 shots, 365.0 s (6:05).
+#
+# COLOUR SCRIPT (sequence: palette | mood)
+#   S01-010..030 Prologue ........ one clay-lamp flame in black; dark bronze, muted silks, lamp-gold | stillness, reverence
+#   S01-040..100 Karthigai night . lamp-gold points in night indigo, wet street shining, his dark skin lit warm | tenderness, a blessed birth
+#   S01-110..140 Youth ........... green-gold morning, raking low sun, dust in the light, long blue banyan shadows | vigour, rising power
+#   S01-150..190 The chieftain ... Chola madder-and-gold court; hard white sun and peacock teal in his own hall; amber night | pride, plenty, emptiness
+#   S01-200..220 Grace waiting ... evening temple gold, then the first moonlit lilac and silver | promise
+#   S02-010..090 The lily tank ... moonlit lilac and silver, cold blue water; the apsaras' pale gold/coral/aqua glows; the physician's lamp the one warm point | wonder, then loneliness, then rescue
+#   S02-100..170 Kapila .......... snow white and ice blue with a warm divine glow; the curse drains it to violet-grey; the softening returns gold | awe, fault, grace
+#   S02-180..210 The new home .... warm interior gold, one square of morning sun in the courtyard; herb green, brick red, lilac | belonging
+#   S02-220..240 The word spreads  plain street daylight; the cool shade of his hall, teal | curiosity
+#   S02-250..350 The first sight . dim umber front room; the courtyard a bright gold-white square; her lilac in the sun | the world goes quiet
+#   S03-010..050 Conditions ...... the same room and courtyard; the sun square now behind her | resolve
+#   S03-060..100 Thirunaraiyur ... late-gold on the Kaveri, then temple dusk: ghee-lamp gold, brazier red, the darshan gold | humility, awe
+#   S03-110..140 Vow and wedding . morning courtyard, then dawn rose with every bronze lamp still burning; water catching light | joy
+#   S03-150..160 Mangai Madam .... noon white outside, cool shade under the long thatch, banana-leaf green | service begins
+#
+# BLOCKING AND SCREEN DIRECTION
+#   Neelan travels and faces SCREEN RIGHT (toward his destiny) in every journey and two-shot (cinematography 4).
+#   Training ground: Neelan left facing right, the king on the platform at right facing left. Court: the same sides.
+#   Physician's front room (S02-260..S03-050): master side-on at seated height; Neelan LEFT facing right, the physician
+#   RIGHT facing left; the back doorway to the sunlit courtyard is in the background BEHIND THE PHYSICIAN (right half),
+#   so Neelan's eyes slide past the physician into it. Kumudavalli appears in that doorway and looks screen LEFT at him.
+#   Courtyard vow (S03-110): Neelan left facing right, Kumudavalli right facing left (same line).
+#   Kapila (S02-100..170): frontal shots centre Kapila; the apsara is off frame LEFT; in the profile shot she is left
+#   facing right, Kapila right facing left.
+#   Deities: frontal, symmetrical, still, slightly low, warm light; never cut at awkward points (cinematography 5).
+#   Looks: Neelan C (S01-080..100), D (S01-110..120), A (S01-130..S03-090), A2 from S03-110. Kumudavalli APSARA ->
+#   GIRL at the tank (director 2026-11-22: found as a CHILD) -> A from S02-210. A and D get no tiruman diagram; A2 does.
+#
+# style: c on every shot; status: draft on every shot.
+
+film: thirumangai-alvar
+part: act1 (sections 1-3)
+fps: 24
+aspect: "16:9"
+
+shots:
+  # ================================================================ §1 జననం, బాల్యం (birth and childhood)
+
+  # ---------------------------------------------------------------- Prologue
+  - id: S01-010
+    beat: "Prologue: one clay lamp kindles in a dark sanctum"
+    narration: "తిరుమంగై ఆళ్వార్ దివ్య చరిత్ర."
+    narration_ids: [N01-001]
+    audio_in: 0.0
+    breath_s: 2.0   # black and the first flame before the narrator speaks
+    duration_s: 5.7
+    style: c
+    characters: []
+    location: thiruvali-thirunagari
+    lighting: sanctum (lamp only)
+    camera: "ECU, macro, eye level, static"
+    action: "Start: near-black; a tiny ember glows on the wick of a single clay lamp (agal) standing on a dark stone ledge. The flame swells slowly to a full, steady tongue of gold. End: the flame burns calm and upright, its glow just touching the clay rim and the dark stone."
+    composition: "The flame dead-centre, low third; everything else black. A faint edge of silk drape far behind, out of focus."
+    emotion: "Hush. The film begins in reverence, with the lamp that ends it."
+    colour: "one point of warm gold in black"
+    gen: video
+    needs: "the sanctum setting at Thiruvali-Thirunagari for the temple images (only the scene note in thirumangai-alvar-archa/gita.md: silk drapes, bell-lamp, dark doorway; no plate)"
+    status: draft
+
+  - id: S01-020
+    beat: "The temple image of the Alvar emerges in the lamplight"
+    narration: "పన్నెండు మంది ఆళ్వార్లలో చిట్టచివరివారు, తిరుమంగై ఆళ్వార్."
+    narration_ids: [N01-002]
+    audio_in: 3.71
+    duration_s: 4.8
+    style: c
+    characters: [thirumangai-alvar-archa:A+DRESS]
+    location: thiruvali-thirunagari
+    lighting: sanctum (lamp only)
+    camera: "MS, 50mm, slightly low, slow tilt up"
+    action: "Start: the lamp flame in the foreground, soft, and behind it the bare bronze feet and garland ends of the Alvar's temple image on its golden pedestal. The camera tilts slowly up the image: the garlands, the joined hands in anjali, the vel in the crook of his arms. End: framed from the waist up, the white-and-red headcloth and the namam lit warm by the lamp."
+    composition: "Frontal and symmetrical; the Alvar's image centred. Kumudavalli's image stays OUT of frame left (kept for the coda)."
+    emotion: "Who this man became: the saint we bow to, before we meet the warrior."
+    colour: "dark bronze, lamp-gold, the silks muted (white, green, red) in shadow"
+    gen: still
+    needs: "as S01-010"
+    status: draft
+
+  - id: S01-030
+    beat: "His names: Parakalan, Kaliyan, Kalidhvamsi"
+    narration: "వీరిని పరకాలుడు అని, కలియన్ అని, కలిధ్వంసి అని కూడా పిలుస్తారు."
+    narration_ids: [N01-003]
+    audio_in: 8.5
+    duration_s: 6.4
+    style: c
+    characters: [thirumangai-alvar-archa:A+DRESS]
+    location: thiruvali-thirunagari
+    lighting: sanctum (lamp only)
+    camera: "CU, 85mm, slightly low, very slow push-in"
+    action: "The bronze face of the Alvar's image, calm and gracious, the namam clear, the vel blade rising past his left shoulder. The lamp flame breathes and its light moves softly over the bronze. End: closer on the eyes and the namam. Nothing else moves."
+    composition: "Face centred, the vel blade a vertical line at frame right edge, black around."
+    emotion: "Majesty and gentleness in one face; three names, one person."
+    colour: "bronze and lamp-gold; the white namam and its red line the brightest marks"
+    gen: still
+    needs: "as S01-010"
+    status: draft
+
+  # ---------------------------------------------------------------- Karthigai night: the birth
+  - id: S01-040
+    beat: "From the beginning: a Karthigai lamp on a wet thinnai"
+    narration: "అంతటి మహాపురుషుని చరిత్రను, మొదటి నుంచి తెలుసుకుందాం."
+    narration_ids: [N01-004]
+    audio_in: 14.86
+    duration_s: 4.6
+    style: c
+    characters: []
+    location: thirukkuraiyalur
+    lighting: karthigai-night
+    camera: "ECU to MS, 50mm, low (thinnai height), slow pull-out"
+    action: "Start: one small clay agal flame fills the frame (a match on the flame of S01-010), a raindrop on its rim. The camera pulls slowly back: it is one of a row of lamps along a polished mud thinnai, the rain just stopped. End: the row of flames runs away down the wet, shining street, thatch eaves dripping."
+    composition: "The near flame left of centre; the lamp row leads the eye diagonally into depth toward screen right."
+    emotion: "We step back in time into a humble, blessed night."
+    colour: "lamp-gold points in deep indigo; wet street reflecting gold"
+    gen: video
+    status: draft
+
+  - id: S01-050
+    beat: "Karthigai month, Krittika star: the sky above the hamlet"
+    narration: "కార్తీక మాసంలో, కృత్తికా నక్షత్రాన, వీరు అవతరించారు."
+    narration_ids: [N01-005]
+    audio_in: 19.5
+    duration_s: 4.8
+    style: c
+    characters: []
+    location: thirukkuraiyalur
+    lighting: karthigai-night
+    camera: "EWS, 24mm, slow tilt down (tall plate)"
+    action: "Start: torn monsoon clouds part around the full moon, and beside it the small bright cluster of the Krittika stars. The tilt carries down past palmyra crowns. End: the little hamlet in its flooded paddy, every roofline traced with lamps, the moon mirrored in the paddy water."
+    composition: "Moon and Krittika upper third at start; at end the hamlet a thin band of gold across the lower third, sky and water filling the rest."
+    emotion: "The heavens mark the night: grace comes from above."
+    colour: "indigo sky, silver moon, a band of lamp-gold, silver paddy"
+    gen: still
+    status: draft
+
+  - id: S01-060
+    beat: "Thirukkuraiyalur near Thiruvali-Thirunagari: the lamp-lit street"
+    narration: "తిరువాలి తిరునగరి దివ్యదేశానికి దగ్గరలో ఉన్న, తిరుక్కురైయలూరు అనే ఊరు, వీరి అవతార స్థలం."
+    narration_ids: [N01-006]
+    audio_in: 24.3
+    duration_s: 8.0
+    style: c
+    characters: []
+    location: thirukkuraiyalur
+    lighting: karthigai-night
+    camera: "WS, 28mm, eye level, very slow push-in down the street"
+    action: "The one beaten-earth street, wet and shining: lamps on every thinnai and threshold, kolams half washed by rain, the small temple's gopuram at the far end with lamps at its doorway. Halfway along on the left, the family's house with its short verandah on two timber posts, a few more lamps than its neighbours. A thread of smoke from a roof. No people."
+    composition: "One-point perspective: the street runs to the temple at the vanishing point; the family's verandah at left middle ground, where the push-in ends."
+    emotion: "An ordinary village, a holy night; something is about to happen in that one house."
+    colour: "lamp-gold rows, lime-white walls gone blue, indigo sky"
+    gen: still
+    status: draft
+
+  - id: S01-070
+    beat: "An ordinary family: the father hears his son's first cry"
+    narration: "ఒక సాధారణ కుటుంబంలో, నల్లని మేని ఛాయతో, ఒక బిడ్డ పుట్టాడు."
+    narration_ids: [N01-007]
+    audio_in: 32.28
+    duration_s: 5.5
+    style: c
+    characters: [neelan-parents:A]
+    location: thirukkuraiyalur
+    lighting: karthigai-night
+    camera: "MS, 50mm, eye level, static"
+    action: "Start: Neelan's father sits waiting on the thinnai of his verandah among the lamps, elbows on his knees. A newborn's cry sounds from inside. He springs to his feet and turns toward the doorway. End: standing at the threshold, one hand on the door frame, joy breaking over his face."
+    composition: "Father left of centre, the dark doorway at frame right; lamps along the ledge in the foreground."
+    emotion: "Simple human joy in a humble house."
+    colour: "warm lamp-gold on his face and the rust-red sash; the doorway deep blue-black"
+    gen: video
+    status: draft
+
+  - id: S01-080
+    beat: "The naming: the father whispers 'Neela' into the baby's ear"
+    narration: "నల్లగా ఉన్నాడని, ఆ బిడ్డకు నీలుడు అని పేరు పెట్టారు."
+    narration_ids: [N01-008]
+    audio_in: 37.82
+    duration_s: 5.1
+    style: c
+    characters: [neelan-parents:A, thirumangai-alvar:C, neelan-parents:B (arms only)]
+    location: thirukkuraiyalur
+    lighting: karthigai-night
+    camera: "CU, 85mm, eye level, static"
+    action: "Start: the newborn, wrapped in unbleached cloth, lies in his mother's arms (only her arms and bangles in frame). The father bends close and whispers the name into the baby's right ear. End: the father draws back a little, smiling; the baby's eyes open wide."
+    composition: "Father's profile at frame left facing right, the baby's face centre-right, both in one plane of focus."
+    emotion: "Tenderness. PLANT: a word whispered into his ear names him; in §5 the Lord will whisper the mantra into the same ear."
+    colour: "lamp-gold; the baby's very dark skin lit warm with a cool rim from the night"
+    gen: video
+    status: draft
+
+  - id: S01-090
+    beat: "Neela means dark: the mother and her dark baby"
+    narration: "నీల అంటే నల్లని అని అర్థం."
+    narration_ids: [N01-009]
+    audio_in: 42.88
+    duration_s: 3.3
+    style: c
+    characters: [neelan-parents:B, thirumangai-alvar:C]
+    location: thirukkuraiyalur
+    lighting: karthigai-night
+    camera: "MS, 50mm, eye level, static"
+    action: "The mother sits on the thinnai with the baby in her arms, lamps along the ledge beside her. She looks down at him and gently rocks him once. End: her cheek bent close to his head."
+    composition: "Mother centred on the verandah, the two timber posts framing her; the lamp row receding behind."
+    emotion: "His darkness is beautiful, like the Lord's: a mother's pride."
+    colour: "leaf-green saree, lamp-gold; the baby clearly darker than her, glowing warm"
+    gen: video
+    status: draft
+
+  - id: S01-100
+    beat: "Neelavarnan: the baby's hand grips his father's finger"
+    narration: "అలా వీరికి నీలవర్ణుడు అనే పేరు కూడా వచ్చింది."
+    narration_ids: [N01-010]
+    audio_in: 46.22
+    duration_s: 4.5
+    style: c
+    characters: [thirumangai-alvar:C, neelan-parents:A (finger only)]
+    location: thirukkuraiyalur
+    lighting: karthigai-night
+    camera: "ECU, macro, static"
+    action: "Start: the baby's tiny dark hand open on the cloth; the father's finger comes in from frame right. End: the small fingers close firmly around it and hold."
+    composition: "The two hands centred; lamp flare soft behind."
+    emotion: "MOTIF, hands: the first grip. It becomes the sword grip (S01-110), the robber's grasp (Act II) and finally anjali."
+    colour: "warm gold on deep brown skin, soft unbleached cloth"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- Youth
+  - id: S01-110
+    beat: "He grew up, handsome and strong: the youth on the training ground"
+    narration: "నీలుడు పెరిగి పెద్దవాడయ్యాడు. చాలా అందంగా, బలంగా ఉండేవాడు."
+    narration_ids: [N01-011, N01-012]
+    audio_in: 50.72
+    duration_s: 5.5
+    style: c
+    characters: [thirumangai-alvar:D]
+    location: training-ground
+    lighting: early-morning
+    camera: "ECU to MCU, 50mm, low angle, slow tilt up"
+    action: "DISSOLVE from S01-100 (the baby's grip). Start: a young hand tightens on the grip of a wooden practice sword. The camera tilts up his arm and chest. End: Neelan at sixteen, three-quarter facing screen right, the low sun behind his shoulder, a quick confident grin, eyes on an opponent off screen right."
+    composition: "Hand centre-low at start; at end his face upper third, the banyan's hanging roots soft behind."
+    emotion: "The same grip, grown: eager, fearless, alive."
+    colour: "green-gold morning; faded teal sash; warm key on his dark skin, a cool rim of sky"
+    gen: video
+    status: draft
+
+  - id: S01-120
+    beat: "Master of the arts of war: one clean stroke"
+    narration: "యుద్ధ విద్యల్లో ఆరితేరాడు."
+    narration_ids: [N01-013]
+    audio_in: 56.18
+    duration_s: 2.4
+    style: c
+    characters: [thirumangai-alvar:D]
+    location: training-ground
+    lighting: early-morning
+    camera: "FS, 28mm, low angle, static"
+    action: "Start: the youth, sideways to camera facing screen right, steps in and swings the wooden sword in one clean arc, dust lifting from his feet. End: the sword raised high, held still, his silhouette against the low sun."
+    composition: "Full figure left of centre; the hero stones small at right; the end pose is the match frame for S01-130."
+    emotion: "Speed and certainty."
+    colour: "backlit gold dust, long blue shadows"
+    gen: video
+    status: draft
+
+  - id: S01-130
+    beat: "No one could stand against him: the youth becomes the man"
+    narration: "అతని పరాక్రమానికి ఎదురు నిలిచేవారు ఎవరూ లేరు."
+    narration_ids: [N01-014]
+    audio_in: 58.54
+    duration_s: 4.3
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: training-ground
+    lighting: early-morning
+    camera: "FS, 28mm, low angle, static (same framing as S01-120's end)"
+    action: "MATCH DISSOLVE from S01-120. Start: Kaliyan, grown, in the same pose: the long brass-hilted sword raised against the sun, the round shield on his forearm. He lowers the sword. End: chin up, he looks down at a knocked-away round hide shield lying in the dust before him, still rocking to rest."
+    composition: "Same position as S01-120; the fallen shield in the foreground right (its owner unseen)."
+    emotion: "Years pass in a breath; unbeatable pride."
+    colour: "peacock teal and gold now, the same green-gold light"
+    gen: video
+    status: draft
+
+  - id: S01-140
+    beat: "The Chola king watches and admires"
+    narration: "ఆ పరాక్రమాన్ని చూసి, చోళ రాజు ఎంతో మెచ్చుకున్నాడు."
+    narration_ids: [N01-015]
+    audio_in: 62.88
+    duration_s: 4.3
+    style: c
+    characters: [chola-king:A]
+    location: training-ground
+    lighting: early-morning
+    camera: "MS, 50mm, eye level, static"
+    action: "The Chola king stands on the low earthen platform under the banyan, watching screen left (toward Kaliyan). A slow nod; a broad smile of admiration spreads under the drooping moustache. End: he lifts one hand in approval."
+    composition: "King right of centre facing left; banyan roots and the weapons rack behind him."
+    emotion: "Royal recognition: the reward is coming."
+    colour: "madder red and gold against green shade"
+    gen: video
+    status: draft
+
+  - id: S01-150
+    beat: "The king garlands him lord of Thirumangai"
+    narration: "తిరుమంగై అనే ప్రాంతాన్ని అతనికి అప్పగించి, దానికి అధిపతిని చేశాడు."
+    narration_ids: [N01-016]
+    audio_in: 67.16
+    duration_s: 5.1
+    style: c
+    characters: [chola-king:A, thirumangai-alvar:A]
+    location: chola-court
+    lighting: day
+    camera: "MS two-shot, 35mm, slightly low, static"
+    action: "Start: in the throne hall the king (screen right, on the lowest step of the dais, facing left) lifts a heavy garland of white and red flowers. Kaliyan (screen left, facing right) bows his head only slightly. End: the garland rests on his shoulders; he straightens, proud."
+    composition: "Profiles left and right; between them, centred in depth, the empty lion throne under the white parasol: symmetry of power."
+    emotion: "Honour received, not humbly: the only bow the proud man gives."
+    colour: "madder red, gold, white parasol; his teal the cool note"
+    gen: video
+    status: draft
+
+  - id: S01-160
+    beat: "Thirumangai Mannan: he rides home into his own compound"
+    narration: "అందుకే వీరికి, తిరుమంగై మన్నన్ అనే పేరు వచ్చింది. అంటే, తిరుమంగై రాజు."
+    narration_ids: [N01-017, N01-018]
+    audio_in: 72.27
+    duration_s: 5.1
+    style: c
+    characters: [thirumangai-alvar:A, adal-ma]
+    location: neelan-hall
+    lighting: day
+    camera: "WS, 24mm, low angle from the yard, static"
+    action: "Start: the iron-studded gateway doors stand open; Kaliyan, still garlanded, rides Adal Ma through them at the high-stepping, dancing walk, bells chiming. He crosses toward screen right. End: he reins in; Adal Ma arches its neck and paws once; Kaliyan sits tall, chin up."
+    composition: "Gateway at frame left, the hall on its plinth at right; horse and rider large against a hard blue sky."
+    emotion: "Power at its height; we look up at him."
+    colour: "hard white sun, moon-white horse, teal saddle cloth and veshti"
+    gen: video
+    status: draft
+
+  - id: S01-170
+    beat: "Position, wealth, splendour"
+    narration: "పదవి ఉంది. సంపద ఉంది. వైభవం ఉంది."
+    narration_ids: [N01-019, N01-020, N01-021]
+    audio_in: 77.32
+    duration_s: 7.0
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: neelan-hall
+    lighting: day
+    camera: "WS, 24mm, low (floor level) down the central aisle, slow push-in"
+    action: "Kaliyan sits on the low seat on the dais, sword across his knees, the weapons rack behind him and a bronze lamp at each side. Before the dais lie heaps of brass vessels full of gold coins, bolts of silk and sacks of paddy, lit by shafts of sun from the side lattices. He leans back against the bolster, at ease. End: closer, master of it all."
+    composition: "Perfect symmetry: pillar rows converge on him; the treasure in the foreground."
+    emotion: "Everything a man could want."
+    colour: "gold, brass, cream walls, cool shade cut by white sun shafts"
+    gen: video
+    status: draft
+
+  - id: S01-180
+    beat: "But no devotion: the tulasi madam's lamp niche is empty"
+    narration: "కానీ భగవంతుని పట్ల భక్తి మాత్రం, కొంచెం కూడా లేదు."
+    narration_ids: [N01-022]
+    audio_in: 84.3
+    duration_s: 4.8
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: neelan-hall
+    lighting: day
+    camera: "WS, 35mm, eye level, static"
+    action: "Foreground: the tulasi madam in the yard, the tulasi alive but unattended: no lamp in its niche, no kolam at its base, dust and a few dry leaves on the ledge. Behind it Kaliyan strides down the five hall steps and crosses screen right past it without a glance. End: he is gone out of frame right; the cold, empty niche holds the frame."
+    composition: "The madam large at frame left, in shade; Kaliyan small in the sunlit background."
+    emotion: "Absence. MOTIF, lamps: the missing lamp is his missing devotion."
+    colour: "the madam in cool shadow, the yard white-hot behind"
+    gen: video
+    status: draft
+
+  - id: S01-190
+    beat: "Lost in worldly things: he admires his blade at night"
+    narration: "లోక విషయాలలోనే మునిగి ఉండేవాడు."
+    narration_ids: [N01-023]
+    audio_in: 89.12
+    duration_s: 3.4
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: neelan-hall
+    lighting: night
+    camera: "MCU, 50mm, slightly low, static"
+    action: "Kaliyan sits beside a bronze standing lamp and turns his sword slowly in his hand; the lamp flame slides along the steel and his own eyes are reflected in the blade. End: a proud half-smile."
+    composition: "Face right of centre, the blade a bright diagonal across frame left."
+    emotion: "Pride and self-regard; the lamp serves only his steel."
+    colour: "amber lamp pools, blue-black doorways; warm key on his face, cool rim"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- Grace waiting
+  - id: S01-200
+    beat: "The Lord had already resolved: the temple at Thirunagari at dusk"
+    narration: "అయితే, ఈ నీలుడిని సరైన మార్గంలోకి తీసుకురావాలని, భగవంతుడు ముందే సంకల్పించాడు."
+    narration_ids: [N01-024]
+    audio_in: 92.53
+    duration_s: 6.6
+    style: c
+    characters: []
+    location: thiruvali-thirunagari (block A, Thirunagari)
+    lighting: evening-lamps
+    camera: "WS, 28mm, slightly low, frontal, slow push-in"
+    action: "The rajagopuram of Thirunagari, its timber doors open, warm lamp glow deep inside; rows of small lamps lighting along the wall copings; the vimana's golden kalasa catching the last light above the walls. The push-in moves gently toward the open doorway. No people."
+    composition: "Dead-centre symmetry; the doorway glow at the vanishing point."
+    emotion: "Calm certainty: the Lord of this temple (Vayalali Manavalan, the bridegroom of §5) is already waiting."
+    colour: "evening gold sinking to dusk violet, lamp-gold points"
+    gen: still
+    status: draft
+
+  - id: S01-210
+    beat: "A divine maiden is about to come: the moon breaks through"
+    narration: "ఆ సంకల్పం నెరవేరడానికి, ఒక దివ్య కన్య అతని జీవితంలోకి రాబోతోంది."
+    narration_ids: [N01-025]
+    audio_in: 99.1
+    duration_s: 6.2
+    style: c
+    characters: []
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "WS, 28mm, low angle up into the sky, static"
+    action: "The black lace of the great banyan's leaves and hanging roots against a night sky; clouds slide away and the full moon comes out, flooding the leaves with silver. End: the moon clear and bright."
+    composition: "Banyan silhouette framing the upper left; the moon in the clean right third (negative space)."
+    emotion: "The film's first cool, still place: a new, gentle presence."
+    colour: "moonlit lilac and silver on indigo"
+    gen: still
+    status: draft
+
+  - id: S01-220
+    beat: "She is Kumudavalli Nachiyar: a kumuda opens to the moon"
+    narration: "ఆమే, కుముదవల్లి నాచియార్."
+    narration_ids: [N01-026]
+    audio_in: 105.3
+    duration_s: 4.5
+    style: c
+    characters: []
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "ECU, macro, high angle onto the water, static"
+    action: "A white kumuda (night water-lily) on the dark water slowly opens its star-shaped petals; the reflection of the moon trembles beside it. End: fully open, glowing. Holds through the section pause."
+    composition: "Flower centre, the moon's reflection lower right, black water around."
+    emotion: "Her emblem before her face: purity, quiet, promise."
+    colour: "white and silver on black-violet water"
+    gen: video
+    status: draft
+
+  # ================================================================ §2 కుముదవల్లి నాచియార్
+
+  # ---------------------------------------------------------------- The lily tank
+  - id: S02-010
+    beat: "Thiruvellakkulam (Annan Koil) under the full moon"
+    narration: "తిరునాంగూరు దివ్యదేశాలలో, తిరువెళ్ళక్కుళం అనే దివ్యదేశం ఉంది. దీనినే అణ్ణన్ కోయిల్ అని కూడా అంటారు."
+    narration_ids: [N02-001, N02-002]
+    audio_in: 109.8
+    duration_s: 4.6
+    style: c
+    characters: []
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "EWS, 24mm, high angle, slow push-in"
+    action: "From high over the tank: the square of still water starred with open white lilies, the brick steps, and beyond the pale sand the small temple, its gopuram and taller vimana pale in moonlight, one lamp glowing in its doorway. No people."
+    composition: "Tank lower half, temple centred on the far bank, moon high right."
+    emotion: "A sacred, hushed place."
+    colour: "silver, lilac, pale ochre plaster gone blue"
+    gen: still
+    status: draft
+
+  - id: S02-020
+    beat: "The Sweta Pushkarini, a beautiful tank"
+    narration: "అక్కడ శ్వేత పుష్కరిణి అనే అందమైన కోనేరు ఉంది."
+    narration_ids: [N02-003]
+    audio_in: 114.43
+    duration_s: 3.3
+    style: c
+    characters: []
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "WS, 28mm, water level, slow lateral truck right"
+    action: "Just above the surface: lily pads and open kumuda flowers slide past in the foreground; the moon's reflection lies in the middle distance; the moss-dark steps and the banyan's roots beyond. No people."
+    composition: "Lilies across the lower third, reflection centre, steps and trees above."
+    emotion: "Stillness; water as the place of grace."
+    colour: "black-violet water, white flowers, silver"
+    gen: still
+    status: draft
+
+  - id: S02-030
+    beat: "The apsaras come down to play, seen in the water"
+    narration: "ఒకనాడు కొందరు అప్సరసలు, ఆ కోనేటిలో జలక్రీడలు ఆడడానికి వచ్చారు."
+    narration_ids: [N02-004]
+    audio_in: 117.68
+    duration_s: 5.0
+    style: c
+    characters: [apsaras:A, apsaras:B, apsaras:C, kumudavalli-nachiyar:APSARA]
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "WS, 35mm, high angle onto the water (reflection), static"
+    action: "Start: the still water holds the moon's reflection. Into the reflection, from above, four softly glowing celestial maidens drift down, their scarves floating. End: they alight on the far granite ghat (seen small at the top of frame) and a ring of ripples spreads across their reflections as one trails her fingers in the water."
+    composition: "The reflection fills the frame; the real figures only a small band at the top edge. Wide and small: four figures never in close shot."
+    emotion: "Wonder and lightness."
+    colour: "pale gold, coral, aqua and lilac glows on silver water"
+    gen: video
+    status: draft
+
+  - id: S02-040
+    beat: "One apsara wanders off to pick flowers"
+    narration: "వారిలో ఒక అప్సరస, పువ్వులు కోయడానికి కొంచెం దూరం వెళ్ళింది."
+    narration_ids: [N02-005]
+    audio_in: 122.68
+    duration_s: 6.0
+    style: c
+    characters: [kumudavalli-nachiyar:APSARA]
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "MS, 50mm, eye level, slow pan right following her"
+    action: "Start: Kumudavalli in her apsara form walks screen right along the lowest step, away from her companions (their glow and soft splashing far behind at left, out of focus). End: she kneels at the water's edge by a cluster of open kumuda and gently picks one white flower on its long stem."
+    composition: "She moves into the right half of frame, toward screen right (toward her destiny); the companions recede at left."
+    emotion: "Gentle delight, a moment's innocent distance."
+    colour: "lilac saree, silver scarf, her quiet inner glow"
+    gen: video
+    status: draft
+
+  - id: S02-050
+    beat: "She turns back: her companions have gone"
+    narration: "ఆమె తిరిగి వచ్చేసరికి, సఖులందరూ ఆమెను వదిలి వెళ్ళిపోయారు."
+    narration_ids: [N02-006]
+    audio_in: 128.7
+    duration_s: 5.7
+    style: c
+    characters: [kumudavalli-nachiyar:APSARA]
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "WS, 35mm, over her shoulder from behind, static"
+    action: "Start: she rises with the kumuda and turns back toward the ghat. It is empty; the last ripples fade on the water. High above, three small lights rise into the clouds beside the moon. End: the lights vanish; she stands very still."
+    composition: "Her back three-quarter in the right foreground; the empty ghat and wide dark water fill the frame; the vanishing lights tiny at top left (negative space)."
+    emotion: "Sudden abandonment."
+    colour: "the warm glows leave; cold silver and black water remain"
+    gen: video
+    status: draft
+
+  - id: S02-060
+    beat: "Her divine form fades; a human child stands there (in the reflection)"
+    narration: "ఆమె దివ్య రూపం పోయి, మనుష్య రూపం వచ్చింది."
+    narration_ids: [N02-007]
+    audio_in: 134.42
+    duration_s: 5.2
+    style: c
+    characters: [kumudavalli-nachiyar:APSARA, kumudavalli-nachiyar:GIRL]
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "CU, 85mm, high angle onto her reflection, static"
+    action: "Start (keyframe 1): her reflection among the lily pads: the gold crown band, the floating scarf, the inner glow, the kumuda in her hands. A tear falls into the water and a ripple rings out across the reflection; the glow, the crown and the scarf dissolve like mist. End (keyframe 2): the ripple settles: the reflection is now a little girl of about ten in a lilac skirt, holding the same kumuda."
+    composition: "Reflection centred among dark lily pads; the moon's reflection at the frame edge."
+    emotion: "Loss, told softly: no morph on her body, only the water changing."
+    colour: "glow draining from gold-silver to plain cool moonlight"
+    gen: video
+    status: draft
+
+  - id: S02-070
+    beat: "A little girl alone on the steps, a kumuda in her hand, crying"
+    narration: "చేతిలో ఒక కుముద పుష్పంతో, అక్కడే నిలబడి ఏడుస్తోంది."
+    narration_ids: [N02-008]
+    audio_in: 139.64
+    duration_s: 3.5
+    style: c
+    characters: [kumudavalli-nachiyar:GIRL]
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "WS, 28mm, high angle, static"
+    action: "The girl stands alone on the broad brick steps holding the white kumuda; she lifts the back of her other hand to her eyes and her shoulders shake with crying."
+    composition: "She is tiny in the lower third; vast steps and black water around her (negative space for loneliness)."
+    emotion: "Utter loneliness."
+    colour: "cold blue-silver; her lilac the only colour"
+    gen: video
+    status: draft
+
+  - id: S02-080
+    beat: "A physician passing by sees her"
+    narration: "అటుగా వచ్చిన ఒక వైద్యుడు, ఆమెను చూసి, ఏమైందమ్మా అని అడిగాడు."
+    narration_ids: [N02-009]
+    audio_in: 143.15
+    duration_s: 5.4
+    style: c
+    characters: [vaidya:A]
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "MS, 50mm, low angle from the steps, static"
+    action: "Start: the physician comes along the top of the steps from screen left with his bamboo staff and a small clay lamp cupped in his left hand. He stops and looks down toward her (frame right, below), concern on his kind face. End: he starts down the steps toward her."
+    composition: "Him against the night sky and the banyan; his lamp the one warm point in the frame."
+    emotion: "Rescue arrives, gently."
+    colour: "silver night; the lamp's warm gold on his face and herb-green cloth"
+    gen: video
+    status: draft
+
+  - id: S02-090
+    beat: "She tells him her story"
+    narration: "ఆమె తన కథ చెప్పింది."
+    narration_ids: [N02-010]
+    audio_in: 148.51
+    duration_s: 5.6
+    style: c
+    characters: [vaidya:A, kumudavalli-nachiyar:GIRL]
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "MCU two-shot, 50mm, eye level, slow push-in onto her"
+    action: "The physician crouches beside her on the step, the lamp between them. She looks up at him and speaks through her tears. The camera pushes in until her wet eyes fill the frame. Hard cut to the flashback."
+    composition: "Physician at left facing right, the girl at right facing left and up; the lamp low centre."
+    emotion: "Trust; a story is about to open."
+    colour: "warm lamp-gold on both faces against cool silver"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- Kapila (flashback)
+  - id: S02-100
+    beat: "Long ago in the Himalaya, Kapila teaches his disciples"
+    narration: "ఒకప్పుడు హిమాలయాలలో, భగవంతుని అవతారమైన కపిల మహర్షి, శిష్యులకు ఉపదేశం చేస్తున్నారు."
+    narration_ids: [N02-011]
+    audio_in: 154.13
+    duration_s: 2.9   # the file gives this 9-word sentence only 1.5 s: likely misaligned with N02-012; expect ~4.5 s after refinement
+    style: c
+    characters: [kapila-maharshi, kapila-disciples:A, kapila-disciples:B]
+    location: kapila-ashram
+    lighting: high-morning
+    camera: "WS, 28mm, slightly low, frontal, static"
+    action: "Hard cut from the night: Kapila sits in padmasana on the flat rock under the great deodar, his right hand raised in the teaching gesture; snow peaks blaze behind him; a thread of smoke rises from the fire altar. Two disciples sit on kusha mats in the soft foreground, backs to us. Only the smoke, the stream and the deodar move."
+    composition: "Kapila dead-centre and symmetrical, the peaks rising behind him; disciples framing the lower corners."
+    emotion: "Colour shock and awe: a divine teacher in a pure, high world."
+    colour: "snow white, ice-blue shadow, a warm divine glow around Kapila"
+    gen: video
+    status: draft
+
+  - id: S02-110
+    beat: "The apsara looks at one disciple and laughs"
+    narration: "ఆ శిష్యులలో ఒకరి రూపాన్ని చూసి, నేను నవ్వాను."
+    narration_ids: [N02-012]   # first half; split at 160.64
+    audio_in: 157.06
+    duration_s: 3.6
+    style: c
+    characters: [kumudavalli-nachiyar:APSARA]
+    location: kapila-ashram
+    lighting: high-morning
+    camera: "MS, 50mm, eye level, static"
+    action: "At the edge of the clearing among pale birches, the apsara pauses, scarf floating, and looks toward the disciples (screen right). A laugh escapes her and her hand rises to her mouth. End: still laughing behind her fingers."
+    composition: "She stands left of centre facing right; birch trunks frame her; the clearing bright beyond."
+    emotion: "A careless moment (the fault, not a joke)."
+    colour: "her lilac and silver against snow-light and birch white"
+    gen: video
+    status: draft
+
+  - id: S02-120
+    beat: "The disciple turns: calm, untroubled"
+    narration: "(cont.) ఆ శిష్యులలో ఒకరి రూపాన్ని చూసి, నేను నవ్వాను."
+    narration_ids: [N02-012]   # second half, from 160.64
+    audio_in: 160.64
+    duration_s: 3.6
+    style: c
+    characters: [kapila-disciples:C]
+    location: kapila-ashram
+    lighting: high-morning
+    camera: "CU, 85mm, eye level, static"
+    action: "The elderly disciple of unusual appearance slowly turns his head toward her (screen left). His large, calm eyes meet hers with a faint, kind smile: no hurt, only peace."
+    composition: "His face right of centre, looking left; soft snow-light behind."
+    emotion: "His dignity is the point: the camera holds on his calm, never on a joke."
+    colour: "warm, kindly key light on weathered dark skin, white beard, bark brown"
+    gen: video
+    status: draft
+
+  - id: S02-130
+    beat: "Kapila lifts his eyes: the curse"
+    narration: "కపిల మహర్షి కోపించి, నువ్వు మనుష్య జన్మ ఎత్తుతావు, అని శపించారు."
+    narration_ids: [N02-013]
+    audio_in: 164.23
+    duration_s: 5.1
+    style: c
+    characters: [kapila-maharshi]
+    location: kapila-ashram
+    lighting: curse
+    camera: "CU, 85mm, slightly low, frontal, static"
+    action: "Kapila's half-lowered eyes lift, slowly, toward her (just off lens left): grave, not furious. A cloud shadow sweeps across his face and the whole clearing; the light drains to violet-grey; wind stirs his locks."
+    composition: "Face centred and symmetrical; the jata crown at the top of frame."
+    emotion: "The weight of a word from a sage."
+    colour: "gold glow fading to violet and grey"
+    gen: video
+    status: draft
+
+  - id: S02-140
+    beat: "She falls at his feet and begs for mercy"
+    narration: "నేను వారి పాదాలపై పడి, దయ చూపమని వేడుకున్నాను."
+    narration_ids: [N02-014]
+    audio_in: 169.3
+    duration_s: 5.8
+    style: c
+    characters: [kumudavalli-nachiyar:APSARA, kapila-maharshi]
+    location: kapila-ashram
+    lighting: curse
+    camera: "WS, 35mm, side-on, eye level, static"
+    action: "Start: the apsara (screen left) sinks to her knees on the grass before Kapila's rock (screen right). She bows until her forehead touches the ground before his seat, hands joined. End: her scarf settles on the grass; Kapila sits unmoving."
+    composition: "Profiles: she low at left facing right, Kapila seated high at right facing left; the deodar arching over both."
+    emotion: "Surrender. MOTIF, feet: the first image of falling at holy feet."
+    colour: "violet-grey light, wind in the deodars"
+    gen: video
+    status: draft
+
+  - id: S02-150
+    beat: "Kapila softens the curse"
+    narration: "అప్పుడు వారు శాపాన్ని ఇలా మార్చారు."
+    narration_ids: [N02-015]
+    audio_in: 175.1
+    duration_s: 4.8
+    style: c
+    characters: [kapila-maharshi]
+    location: kapila-ashram
+    lighting: high-morning
+    camera: "CU, 85mm, slightly low, frontal, static"
+    action: "The cloud passes; warm sun returns over Kapila. Compassion fills his face, and his raised teaching hand opens gently toward her in blessing. End: the warm glow around him again."
+    composition: "Same frame as S02-130, so the change of light reads."
+    emotion: "Grace inside the punishment."
+    colour: "violet-grey returning to snow-light and warm gold"
+    gen: video
+    status: draft
+
+  - id: S02-160
+    beat: "The prophecy: the Lord's Sarnga bow, a great soul to be born"
+    narration: "భగవంతుని శార్ఙ్గ ధనుస్సు అంశతో, ఒక మహాపురుషుడు భూమిపై అవతరిస్తాడు."
+    narration_ids: [N02-016]
+    audio_in: 179.88
+    duration_s: 3.3
+    style: c
+    characters: []
+    location: kapila-ashram
+    lighting: high-morning
+    camera: "EWS, 24mm, low angle to the peaks and sky, static"
+    action: "Above the snow peaks, soft gold light draws itself into the arc of a great bow across the sky. From it a single bright point of light falls away, streaking down and south like a star."
+    composition: "The arc of light spans the upper half; the peaks along the bottom; the falling light exits lower right."
+    emotion: "Destiny. RHYME: the falling light is the Krittika star of the birth (S01-050)."
+    colour: "warm gold light on ice-blue sky and white peaks"
+    gen: video
+    needs: "a light effect only (no object design): the Sarnga bow as an arc of gold light; director to confirm it is fitting"
+    status: draft
+
+  - id: S02-170
+    beat: "'You will bring him to the right path'"
+    narration: "అతనిని సరైన మార్గంలోకి తీసుకువచ్చేది, నువ్వే."
+    narration_ids: [N02-017]
+    audio_in: 183.18
+    duration_s: 6.2
+    style: c
+    characters: [kumudavalli-nachiyar:APSARA]
+    location: kapila-ashram
+    lighting: high-morning
+    camera: "MCU, 85mm, eye level, very slow push-in"
+    action: "Still kneeling, the apsara lifts her tear-wet face toward Kapila (off screen right). Warm light falls on her. End: understanding, then a faint smile through the tears."
+    composition: "Her face left of centre looking right and up; soft deodar dark behind."
+    emotion: "A fall turned into a mission: hope."
+    colour: "warm gold on lilac, cool snow-light behind"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The new home
+  - id: S02-180
+    beat: "The childless physician brings her home to his wife"
+    narration: "పిల్లలు లేని ఆ వైద్యుడు, ఆమెను ఇంటికి తీసుకువెళ్ళి, భార్యకు అప్పగించాడు."
+    narration_ids: [N02-018]
+    audio_in: 189.38
+    duration_s: 4.2
+    style: c
+    characters: [vaidya-wife:A, kumudavalli-nachiyar:GIRL, vaidya:A (hand and side only)]
+    location: vaidya-house
+    lighting: morning (first light)
+    camera: "MS, 35mm, eye level, static"
+    action: "Hard cut back, at first light. Start: at the threshold with its white kolam, the physician's wife kneels and opens her arms; the girl, her hand in the physician's (his arm and side at frame right), still holds the kumuda. End: the girl steps into the wife's arms and is held close."
+    composition: "Wife at left, the girl centre, the carved door frame behind them; the physician cut by the right edge."
+    emotion: "A home found; a mother's arms."
+    colour: "first warm light on lime-white walls; brick-red saree, lilac"
+    gen: video
+    status: draft
+
+  - id: S02-190
+    beat: "Found with a kumuda, so named Kumudavalli"
+    narration: "కుముద పుష్పంతో దొరికింది కాబట్టి, ఆమెకు కుముదవల్లి అని పేరు పెట్టారు."
+    narration_ids: [N02-019]
+    audio_in: 193.53
+    duration_s: 5.9
+    style: c
+    characters: [kumudavalli-nachiyar:GIRL (hands), vaidya-wife:A (hands)]
+    location: vaidya-house
+    lighting: morning
+    camera: "CU insert, 85mm, high angle, static"
+    action: "At the foot of the courtyard tulasi madam, the wife holds a wide brass bowl of water. The girl's small hands lower the white kumuda onto it. End: it floats and turns slowly in the sunlit water."
+    composition: "Bowl centred; the tulasi madam's lime-white base behind; a square of sun on the water."
+    emotion: "Her name is her flower. MOTIF, water: grace kept in the house."
+    colour: "brass gold, white flower, tulasi green"
+    gen: video
+    status: draft
+
+  - id: S02-200
+    beat: "They raise her as their own"
+    narration: "ఆ దంపతులు, ఆమెను కన్న బిడ్డలా పెంచారు."
+    narration_ids: [N02-020]
+    audio_in: 199.45
+    duration_s: 6.3
+    style: c
+    characters: [vaidya-wife:A, kumudavalli-nachiyar:GIRL]
+    location: vaidya-house
+    lighting: morning
+    camera: "MS, 50mm, eye level, static"
+    action: "The wife sits on the edge of the courtyard verandah, plaiting the girl's long hair; the girl sits on the step below, her small tulasi garland in her lap, smiling. The wife ties in a string of jasmine. End: she pats the plait and smiles."
+    composition: "Wife above-left, girl below-right; the sun square of the courtyard behind them; the plait is the centre of the frame."
+    emotion: "Ordinary, total love."
+    colour: "warm courtyard gold, brick red and lilac, jasmine white"
+    gen: video
+    status: draft
+
+  - id: S02-210
+    beat: "She grew up (match dissolve on the plait)"
+    narration: "ఆమె పెరిగి పెద్దదయింది."
+    narration_ids: [N02-021]
+    audio_in: 205.74
+    duration_s: 4.1
+    style: c
+    characters: [vaidya-wife:A, kumudavalli-nachiyar:A (from behind)]
+    location: vaidya-house
+    lighting: evening
+    camera: "MS, 50mm, eye level, static (same framing as S02-200)"
+    action: "MATCH DISSOLVE from S02-200. The same verandah at evening: the wife plaits a far longer plait; the grown Kumudavalli sits on the step below, seen from behind (lilac saree, the jasmine string), her face NOT shown. End: the wife lays the finished plait down her back."
+    composition: "Identical to S02-200; the young woman's back where the child sat."
+    emotion: "Years in one breath; we are kept from her face for Neelan's first sight."
+    colour: "evening: violet courtyard sky, one niche lamp lit"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The word spreads
+  - id: S02-220
+    beat: "The whole village talks of her beauty"
+    narration: "ఆమె అందం గురించి, ఊరంతా చెప్పుకోసాగారు."
+    narration_ids: [N02-022]
+    audio_in: 209.85
+    duration_s: 2.3
+    style: c
+    characters: [srivaishnava-devotees:D, srivaishnava-devotees:A, kumudavalli-nachiyar:A (soft foreground; face unseen)]
+    location: vaidya-house
+    lighting: morning
+    camera: "WS, 35mm, eye level, static"
+    action: "Across the sandy street, a woman and an elder on a thinnai turn their heads together, following someone who passes through the soft foreground (a lilac pallu and a long plait crossing out of frame right). End: they lean together and whisper, smiling with approval."
+    composition: "Neighbours at frame centre-left on the thinnai; the blurred lilac passing right."
+    emotion: "Gentle admiration, never gossip-comedy."
+    colour: "plain morning daylight, lime-white walls, a lilac blur"
+    gen: video
+    status: draft
+
+  - id: S02-230
+    beat: "The word reaches Neelan's ear"
+    narration: "ఆ మాట, నీలుని చెవిన కూడా పడింది."
+    narration_ids: [N02-023]
+    audio_in: 212.13
+    duration_s: 4.2
+    style: c
+    characters: [thirumangai-alvar:A, tholavazhakkan:A]
+    location: neelan-hall
+    lighting: day
+    camera: "MCU two-shot, 50mm, slightly low, static"
+    action: "Kaliyan sits on his dais seat, three-quarter facing screen right. Tholavazhakkan leans in from frame right and speaks low near his ear. Kaliyan's eyes turn toward him; interest kindles into a slow smile."
+    composition: "Kaliyan centre-left, Tholavazhakkan's head close at right; a shaft of sun between them."
+    emotion: "Curiosity awakens. MOTIF, the ear (S01-080, §5)."
+    colour: "cool hall shade, teal and gold, white sun shaft"
+    gen: video
+    status: draft
+
+  - id: S02-240
+    beat: "Neelan rides to the physician's house"
+    narration: "ఆమెను చూడాలని, నీలుడు ఆ వైద్యుని ఇంటికి వెళ్ళాడు."
+    narration_ids: [N02-024]
+    audio_in: 216.29
+    duration_s: 3.8
+    style: c
+    characters: [thirumangai-alvar:A, adal-ma]
+    location: vaidya-house
+    lighting: morning
+    camera: "WS, 28mm, low angle, slow pan right"
+    action: "Kaliyan rides Adal Ma down the quiet sandy street at the high-stepping walk, screen right, toward the physician's house; the bells chime; the old neem across the street passes in the foreground. End: he draws up before the house."
+    composition: "Horse and rider large, moving left to right; the house's thatched eave at frame right."
+    emotion: "Purpose; the proud chieftain in a humble street."
+    colour: "morning gold, moon-white horse, teal"
+    gen: video
+    status: draft
+
+  - id: S02-250
+    beat: "The physician welcomes the lord of the land with great courtesy"
+    narration: "ఆ ప్రాంతానికే అధిపతి వచ్చాడని, వైద్యుడు ఎంతో మర్యాదగా లోపలికి ఆహ్వానించాడు."
+    narration_ids: [N02-025]
+    audio_in: 220.09
+    duration_s: 4.9
+    style: c
+    characters: [vaidya:A, thirumangai-alvar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "MS two-shot, 35mm, slightly low, static"
+    action: "Start: at his doorway the physician (screen right, facing left) bows deeply with joined hands. Kaliyan (screen left, facing right, dismounted, sword in hand) stands tall. End: the physician straightens and sweeps an open hand toward the doorway; Kaliyan gives a nod."
+    composition: "Kaliyan larger and taller at left; the physician by the carved lotus lintel at right; the kolam on the ground between them."
+    emotion: "Courtesy and rank: the guest still looks down."
+    colour: "morning sun on lime-white, herb green, teal"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The first sight
+  - id: S02-260
+    beat: "Inside, the physician talks on"
+    narration: "వైద్యుడు మాట్లాడుతూనే ఉన్నాడు."
+    narration_ids: [N02-026]
+    audio_in: 224.94
+    duration_s: 7.0   # 3 words given 5.7 s in the file: check the N02-026/027 boundary by ear
+    style: c
+    characters: [thirumangai-alvar:A, vaidya:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "WS two-shot, 35mm, seated eye level, side-on master, static"
+    action: "In the dim front room both sit on mats: Kaliyan at left facing right, sword across his knees; the physician at right facing left, talking warmly with open hands. Behind the physician's shoulder the back doorway glows with the sunlit courtyard."
+    composition: "MASTER: the bright doorway in the right background behind the physician; dark polished floor; the scene's 180 line."
+    emotion: "Politeness; Kaliyan only half here."
+    colour: "dim umber room, the doorway a gold-white rectangle"
+    gen: video
+    status: draft
+
+  - id: S02-270
+    beat: "His eyes search only for her"
+    narration: "కానీ నీలుని కళ్ళు మాత్రం, ఆమె కోసమే వెతుకుతున్నాయి."
+    narration_ids: [N02-027]
+    audio_in: 231.94
+    duration_s: 7.2
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "CU, 85mm, eye level, slow push-in"
+    action: "Kaliyan, three-quarter facing screen right, nods politely at the physician (off right); then his eyes leave him and slide past him toward the glowing doorway, searching. End: his gaze held on the doorway."
+    composition: "Face left of centre looking right; the courtyard's reflected gold on his near cheek."
+    emotion: "Restless longing under good manners."
+    colour: "warm courtyard bounce on dark skin, cool room shadow"
+    gen: video
+    status: draft
+
+  - id: S02-280
+    beat: "He sees her once (his POV through the doorway)"
+    narration: "ఒక్కసారి ఆమెను చూశాడు."
+    narration_ids: [N02-028]
+    audio_in: 239.18
+    duration_s: 2.2
+    style: c
+    characters: [kumudavalli-nachiyar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "WS POV, 50mm, seated eye level, static"
+    action: "Through the dark doorway: in the bright courtyard, Kumudavalli stands at the tulasi madam and pours water from a small brass pot at its base."
+    composition: "The door frame dead-centre and black; she stands RIGHT of centre inside the bright square, breaking the symmetry."
+    emotion: "The first sight."
+    colour: "gold-white sun, her lilac, tulasi green, black frame"
+    gen: video
+    status: draft
+
+  - id: S02-290
+    beat: "Held close-up: she lifts her eyes (no narration)"
+    narration: null
+    narration_ids: []
+    breath_s: 3.0
+    duration_s: 3.0
+    style: c
+    characters: [kumudavalli-nachiyar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "CU, 85mm, eye level, static"
+    action: "Kumudavalli, the brass pot still in her hands, lifts her calm eyes toward the doorway (just off lens left) for one steady moment, then lowers them back to the tulasi."
+    composition: "Face right of centre, looking left; sunlit jasmine and plait behind her shoulder."
+    emotion: "The world goes quiet: music only, a trickle of water, a bird."
+    colour: "soft sunlit lilac, warm skin, white thiruman and red srichurnam crisp"
+    gen: video
+    status: draft
+
+  - id: S02-300
+    beat: "At once he loses his heart"
+    narration: "వెంటనే మనసు పారేసుకున్నాడు."
+    narration_ids: [N02-029]
+    audio_in: 241.39
+    duration_s: 3.0
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "CU, 85mm, eye level, slow push-in"
+    action: "Kaliyan's proud face goes completely still; the hard set of his jaw softens and his lips part."
+    composition: "Eye level now (the first time); face centred."
+    emotion: "Wonder: the warrior disarmed."
+    colour: "warm courtyard light on his face"
+    gen: video
+    status: draft
+
+  - id: S02-310
+    beat: "'If I marry, it will be her': his hand closes on the hilt"
+    narration: "పెళ్ళంటూ చేసుకుంటే, ఈమెనే చేసుకుంటాను, అని నిశ్చయించుకున్నాడు."
+    narration_ids: [N02-030]
+    audio_in: 244.37
+    duration_s: 4.8
+    style: c
+    characters: [thirumangai-alvar:A (hand)]
+    location: vaidya-house
+    lighting: morning
+    camera: "ECU, macro, static"
+    action: "His right hand rests loosely on the brass hilt of the sword lying across his knee. The fingers close, slowly and firmly, around the grip."
+    composition: "Hand and hilt centred; teal veshti and the gold border soft below."
+    emotion: "Decision. MOTIF, hands: the same grip, now for her."
+    colour: "brass, dark skin, teal"
+    gen: video
+    status: draft
+
+  - id: S02-320
+    beat: "The physician: 'This girl I found must be married'"
+    narration: "మాటల మధ్యలో వైద్యుడు అన్నాడు. నాకు దొరికిన ఈ అమ్మాయికి, పెళ్ళి చేయాలి."
+    narration_ids: [N02-031, N02-032]
+    audio_in: 249.19
+    duration_s: 6.0
+    style: c
+    characters: [vaidya:A, thirumangai-alvar:A (shoulder)]
+    location: vaidya-house
+    lighting: morning
+    camera: "MCU over-the-shoulder, 50mm, seated eye level, static"
+    action: "Past Kaliyan's soft shoulder and topknot (frame left), the physician (facing left) glances fondly over his shoulder toward the courtyard, then turns back to Kaliyan and speaks."
+    composition: "Physician right of centre; the bright doorway behind him at right."
+    emotion: "A father's fond worry, innocently opening the door."
+    colour: "herb green, grey beard, white namam; the doorway glow"
+    gen: video
+    status: draft
+
+  - id: S02-330
+    beat: "Neelan at once: 'I will marry her'"
+    narration: "వెంటనే నీలుడు అన్నాడు. నేను పెళ్ళి చేసుకుంటాను."
+    narration_ids: [N02-033, N02-034]
+    audio_in: 255.14
+    duration_s: 4.5
+    style: c
+    characters: [thirumangai-alvar:A, vaidya:A (shoulder)]
+    location: vaidya-house
+    lighting: morning
+    camera: "MCU reverse over-the-shoulder, 50mm, seated eye level, static"
+    action: "Past the physician's soft shoulder (frame right), Kaliyan (facing right) leans forward at once and speaks, eager and earnest."
+    composition: "Kaliyan left of centre; dark wall behind him (the light is all on her side)."
+    emotion: "Impulse; the proud man in a hurry."
+    colour: "warm bounce on his face, cool umber behind"
+    gen: video
+    status: draft
+
+  - id: S02-340
+    beat: "The physician: 'Happy to; but we must ask her too' (she has come to the doorway)"
+    narration: "వైద్యుడు అన్నాడు. మీకు ఇవ్వడానికి నాకు సంతోషమే. కానీ, అమ్మాయిని కూడా అడగాలి కదా."
+    narration_ids: [N02-035, N02-036, N02-037]
+    audio_in: 259.65
+    duration_s: 7.3
+    style: c
+    characters: [vaidya:A, thirumangai-alvar:A, kumudavalli-nachiyar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "WS, 28mm, seated eye level, from deeper in the room, static"
+    action: "The two men small in the dim room. The physician smiles and nods, then turns his head toward the back doorway. In it, backlit by the courtyard sun, Kumudavalli has come to stand."
+    composition: "The doorway centred in the background with her small figure in it; Kaliyan left, physician right (same sides as the master)."
+    emotion: "The question passes to her."
+    colour: "umber room, the gold-white doorway, her lilac silhouette"
+    gen: video
+    status: draft
+
+  - id: S02-350
+    beat: "Kumudavalli: 'I will marry. But I have two conditions'"
+    narration: "కుముదవల్లి నాచియార్ అన్నారు. నేను పెళ్ళి చేసుకుంటాను. కానీ, నాకు రెండు షరతులు ఉన్నాయి."
+    narration_ids: [N02-038, N02-039, N02-040]
+    audio_in: 266.92
+    duration_s: 8.0
+    style: c
+    characters: [kumudavalli-nachiyar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "MCU, 50mm, eye level, frontal, static"
+    action: "Kumudavalli stands framed dead-centre in the doorway, rim-lit by the courtyard sun, hands joined lightly before her. She speaks to Kaliyan (just off lens left): calm, kind, unwavering. End: she holds his gaze through the section pause."
+    composition: "Symmetrical in the door frame: she now holds the frame's power."
+    emotion: "Quiet authority; the turn of the story."
+    colour: "lilac and deep violet, sun rim on the plait and jasmine, dim umber frame"
+    gen: video
+    status: draft
+
+  # ================================================================ §3 పంచ సంస్కారం, తదీయారాధన
+
+  # ---------------------------------------------------------------- The conditions
+  - id: S03-010
+    beat: "First condition: Pancha Samskaram"
+    narration: "మొదటి షరతు. మీరు పంచ సంస్కారాలు పొంది, శ్రీవైష్ణవులు కావాలి."
+    narration_ids: [N03-001, N03-002]
+    audio_in: 274.89
+    duration_s: 5.6
+    style: c
+    characters: [kumudavalli-nachiyar:A, thirumangai-alvar:A (back of head and shoulder)]
+    location: vaidya-house
+    lighting: morning
+    camera: "MS over-the-shoulder, 35mm, seated eye level, static"
+    action: "Past Kaliyan's dark shoulder and teal-bound topknot (soft, frame left), Kumudavalli in the doorway speaks the first condition, steady."
+    composition: "She right of centre in the bright door frame; he a dark mass at left."
+    emotion: "She sets the terms."
+    colour: "bright doorway, lilac; his teal dark in the foreground"
+    gen: video
+    status: draft
+
+  - id: S03-020
+    beat: "Second condition: feed a thousand Srivaishnavas every day for a year"
+    narration: "రెండవ షరతు. ఒక సంవత్సరం పాటు, ప్రతిరోజూ వెయ్యి మంది శ్రీవైష్ణవులకు, తదీయారాధన చేయాలి."
+    narration_ids: [N03-003, N03-004]
+    audio_in: 280.45
+    duration_s: 8.7
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "CU, 85mm, eye level, slow push-in"
+    action: "Kaliyan listens, three-quarter facing screen right. The size of it lands: a breath, a flicker of the brows. Then his chin lifts slightly. End: steady eyes."
+    composition: "Face left of centre, looking right toward her."
+    emotion: "Weighing, then accepting the challenge."
+    colour: "warm bounce, cool shadow side"
+    gen: video
+    status: draft
+
+  - id: S03-030
+    beat: "Tadiyar: those who belong to the Lord (the physician's namam)"
+    narration: "తదీయులు అంటే, భగవంతునికి చెందినవారు. అంటే భక్తులు."
+    narration_ids: [N03-005, N03-006]
+    audio_in: 289.15
+    duration_s: 5.6
+    style: c
+    characters: [vaidya:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "MCU, 50mm, eye level, static"
+    action: "The physician, in profile facing left, turns his head to look back at his daughter in the doorway with quiet pride and nods slowly. The courtyard light catches the white namam on his forehead and his tulasi mala."
+    composition: "His profile right of centre; the namam the brightest shape in frame."
+    emotion: "Belonging made visible: the mark of the Lord's own."
+    colour: "white clay and red line, herb green, warm light"
+    gen: video
+    status: draft
+
+  - id: S03-040
+    beat: "Prasadam: food offered to the Lord, then served"
+    narration: "వారికి భగవత్ ప్రసాదాన్ని భోజనంగా పెట్టి సేవించడమే, తదీయారాధన."
+    narration_ids: [N03-007]
+    audio_in: 294.78
+    duration_s: 6.1
+    style: c
+    characters: [kumudavalli-nachiyar:A (hand)]
+    location: vaidya-house
+    lighting: morning
+    camera: "CU insert, 85mm, high angle, static"
+    action: "Before the base of the courtyard tulasi madam, a small clay lamp burns beside a banana leaf with a mound of white rice. Kumudavalli's hand places a single tulasi leaf on top of the rice."
+    composition: "Leaf and rice centred, the leaf tip pointing left; lamp at right; lime-white madam behind."
+    emotion: "Simple holiness; PLANT for the feeding hall (S03-160)."
+    colour: "banana-leaf green, rice white, lamp-gold"
+    gen: video
+    status: draft
+
+  - id: S03-050
+    beat: "He does not hesitate: for her, any condition"
+    narration: "నీలుడు దేనికీ వెనుకాడలేదు. ఆమె కోసం, ఏ షరతుకైనా సిద్ధమే."
+    narration_ids: [N03-008, N03-009]
+    audio_in: 300.9
+    duration_s: 6.1
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "MS, 35mm, low angle, static"
+    action: "Start: Kaliyan seated on the mat, sword in hand. He rises in one movement to his full height. End: standing, facing screen right toward her, he gives one firm nod."
+    composition: "He rises into the upper frame; low ceiling beams above him."
+    emotion: "Resolve without a second thought."
+    colour: "teal and gold in umber shade, warm key"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- Thirunaraiyur
+  - id: S03-060
+    beat: "At once he rides to Thirunaraiyur"
+    narration: "వెంటనే, తిరునరైయూర్ దివ్యదేశానికి వెళ్ళాడు."
+    narration_ids: [N03-010]
+    audio_in: 307.01
+    duration_s: 3.5
+    style: c
+    characters: [thirumangai-alvar:A, adal-ma]
+    location: montage (block chola-nadu)
+    lighting: chola-nadu
+    camera: "EWS, 24mm, eye level, slow pan right"
+    action: "On the sandy bank of the full, shining Kaveri, a tiny horseman (Kaliyan on Adal Ma) gallops screen right, a trail of dust behind; palms and banana groves line the bank."
+    composition: "Rider small in the lower third moving right; river and sky fill the frame."
+    emotion: "Urgency; a man going toward his change."
+    colour: "golden late afternoon, long palm shadows"
+    gen: video
+    status: draft
+
+  - id: S03-070
+    beat: "Nachiyar Koil: he leaves his sword below and climbs the 21 steps"
+    narration: "దీనినే నాచియార్ కోయిల్ అంటారు."
+    narration_ids: [N03-011]
+    audio_in: 310.47
+    duration_s: 3.4
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: thirunaraiyur
+    lighting: steps-day
+    camera: "WS, 24mm, low angle up the stairs, static"
+    action: "The steep, narrow flight of twenty-one stone steps between plain walls rises to a dark doorway with lamp glow inside. On the bottom step in the foreground lie his sword and shield. Kaliyan, small, climbs away from us toward the doorway."
+    composition: "Dead-centre symmetry; the weapons large in the foreground, the man small in the middle, the doorway at the top."
+    emotion: "Humility begins: he goes up unarmed."
+    colour: "late gold on the stone, the doorway dark with gold within"
+    gen: video
+    needs: "thirunaraiyur 'steps-day' exterior (listed in the gita, not drawn yet)"
+    status: draft
+
+  - id: S03-080
+    beat: "There the Mother comes first"
+    narration: "అక్కడ అమ్మవారికే ప్రాధాన్యం."
+    narration_ids: [N03-012]
+    audio_in: 313.88
+    duration_s: 3.2
+    style: c
+    characters: [thayar:B, thirunaraiyur-nambi]
+    location: thirunaraiyur
+    lighting: lamp-lit
+    camera: "WS, 35mm, slightly low, frontal, slow push-in"
+    action: "In the lamp-lit sanctum Vanjulavalli Nachiyar stands a step ahead on the Lord's right (viewer's left), lit first and brightest; Thirunaraiyur Nambi stands just behind, the chakra and conch held forward at His face. Both utterly still; only the lamp flames move."
+    composition: "Symmetrical frame through the dark stone doorway; she nearer the camera at left of centre."
+    emotion: "Awe, and the gentleness of the Mother's precedence."
+    colour: "ghee-lamp gold, deep stone dark, her golden glow"
+    gen: still
+    status: draft
+
+  - id: S03-090
+    beat: "Nambi Himself gives Neelan samashrayanam"
+    narration: "అక్కడి భగవంతుడైన తిరునరైయూర్ నంబియే, స్వయంగా నీలునికి సమాశ్రయణం చేశాడని, పెద్దలు చెబుతారు."
+    narration_ids: [N03-013]
+    audio_in: 317.04
+    duration_s: 7.7
+    style: c
+    characters: [thirumangai-alvar:A (back), thirunaraiyur-nambi]
+    location: thirunaraiyur
+    lighting: lamp-lit
+    camera: "MS over-the-shoulder from behind Neelan, 50mm, low (kneeling height), static"
+    action: "Kaliyan kneels at the sanctum threshold, head bowed, his bare back and shoulders dark in the foreground. Beyond him, frontal and still, Nambi holds the chakra and conch forward. Warm gold light flows from the chakra onto Kaliyan's right shoulder and from the conch onto his left, and settles there; his shoulders rise with one deep breath."
+    composition: "Kaliyan's back lower left of centre; Nambi centred and whole in the doorway; the brazier glowing red at frame edge."
+    emotion: "The proud back bowed; God's own hand marks him."
+    colour: "lamp-gold and brazier red; the gold light on dark skin"
+    gen: video
+    status: draft
+
+  - id: S03-100
+    beat: "To this day He holds conch and chakra the samashrayanam way"
+    narration: "అందుకే ఈనాటికీ, అక్కడ స్వామి శంఖ చక్రాలను, సమాశ్రయణం చేసే విధంగా ధరించి దర్శనమిస్తాడు."
+    narration_ids: [N03-014]
+    audio_in: 324.74
+    duration_s: 8.5
+    style: c
+    characters: [thirunaraiyur-nambi]
+    location: thirunaraiyur
+    lighting: lamp-lit
+    camera: "CU, 85mm, slightly low, frontal, very slow push-in"
+    action: "Nambi's face, serene, framed by the chakra standing upright beside His right cheek (viewer's left), flat face to us, and the conch beside His left cheek (viewer's right), mouth to us. Perfectly still; lamp light moves softly on gold."
+    composition: "Symmetrical: face centred, chakra and conch at equal height; the crown never cut at the top."
+    emotion: "Present-tense darshan: the gesture is still offered today."
+    colour: "deep blue skin glowing gold, white conch, gold chakra with small flames"
+    gen: still
+    status: draft
+
+  # ---------------------------------------------------------------- Vow and wedding
+  - id: S03-110
+    beat: "He returns marked and vows the tadiyaradhana"
+    narration: "తిరిగి వచ్చి, తదీయారాధన చేస్తానని, నీలుడు ప్రతిజ్ఞ చేశాడు."
+    narration_ids: [N03-015]
+    audio_in: 333.26
+    duration_s: 5.7
+    style: c
+    characters: [thirumangai-alvar:A2, kumudavalli-nachiyar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "MS two-shot, 50mm, eye level, side-on, static"
+    action: "In the courtyard by the tulasi madam, Kaliyan, now with the fresh white tiruman on his forehead and arms and the two malas (look A2), stands before Kumudavalli (screen right, facing left). He lays his right hand flat on his chest and speaks his vow."
+    composition: "He left facing right, she right facing left; the tulasi madam between them in the sun square. His near (left) arm mark faces camera."
+    emotion: "The first reveal of the new man: eye level now, earnest."
+    colour: "morning gold; white clay and red lines; teal and lilac side by side"
+    gen: video
+    status: draft
+
+  - id: S03-120
+    beat: "Kumudavalli accepts"
+    narration: "కుముదవల్లి నాచియార్ అంగీకరించారు."
+    narration_ids: [N03-016]
+    audio_in: 338.91
+    duration_s: 2.9
+    style: c
+    characters: [kumudavalli-nachiyar:A]
+    location: vaidya-house
+    lighting: morning
+    camera: "CU, 85mm, eye level, static"
+    action: "A slow, serene smile; she lowers her eyes and joins her palms in anjali."
+    composition: "Face right of centre looking left; her joined hands rise into the bottom of frame."
+    emotion: "Consent and blessing. MOTIF, hands: the film's first anjali is hers."
+    colour: "sunlit lilac, warm skin"
+    gen: video
+    status: draft
+
+  - id: S03-130
+    beat: "The physician holds their wedding in splendour"
+    narration: "వైద్యుడు ఎంతో వైభవంగా, వారి కళ్యాణం జరిపించాడు."
+    narration_ids: [N03-017]
+    audio_in: 341.78
+    duration_s: 5.1
+    style: c
+    characters: [thirumangai-alvar:A2, kumudavalli-nachiyar:A, vaidya:A, vaidya-wife:A, srivaishnava-devotees:A, srivaishnava-devotees:B, srivaishnava-devotees:C, srivaishnava-devotees:D, srivaishnava-devotees:E]
+    location: wedding-mandapam
+    lighting: dawn
+    camera: "WS, 28mm, eye level, frontal, static"
+    action: "Under the coconut-frond roof, the couple sit side by side before the small fire altar, both garlanded, between the two tall bronze lamps; the physician and his wife stand behind them; guests sit in rows on mats at both sides. Flower petals drift down over the couple. Everyone else stays still."
+    composition: "Perfect symmetry on the fire altar; couple centred; guests as two still rows (wide and small)."
+    emotion: "Joy and splendour, held calm."
+    colour: "dawn rose turning gold, every lamp burning; jasmine and mango-leaf green"
+    gen: video
+    status: draft
+
+  - id: S03-140
+    beat: "Kanyadanam: his sword hand receives her hand under poured water (no narration)"
+    narration: null
+    narration_ids: []
+    breath_s: 3.5
+    duration_s: 3.5
+    style: c
+    characters: [thirumangai-alvar:A2 (hand), kumudavalli-nachiyar:A (hand), vaidya:A (hand)]
+    location: wedding-mandapam
+    lighting: dawn
+    camera: "ECU, macro, static"
+    action: "Kumudavalli's hand, with its gold bangles, rests in Kaliyan's open palm; the physician's hand pours a thin stream of water from a small brass vessel over their joined hands; the water catches the dawn light and runs off."
+    composition: "Hands centred, the stream entering from top right."
+    emotion: "Nadaswaram swells. MOTIFS: the sword hand now receives; water marks grace."
+    colour: "brass and gold, dark and brown skin, water lit rose-gold"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- Mangai Madam
+  - id: S03-150
+    beat: "At Mangai Madam they build a choultry"
+    narration: "మంగై మడం అనే చోట, సత్రం ఏర్పాటు చేసి, ప్రతిరోజూ వెయ్యి మంది భక్తులకు తదీయారాధన ప్రారంభించారు."
+    narration_ids: [N03-018]   # first part ('మంగై మడం అనే చోట, సత్రం ఏర్పాటు చేసి,'), split at 350.85
+    audio_in: 346.85
+    duration_s: 4.0
+    style: c
+    characters: [srivaishnava-devotees (tiny; distant)]
+    location: mangai-madam
+    lighting: midday
+    camera: "EWS, 24mm, high angle, slow push-in"
+    action: "The long open thatched hall stands in open paddy country; white kitchen smoke rises behind it; tiny lines of devotees walk along the paddy bunds toward it from every side."
+    composition: "Hall across the middle third; bunds as converging lines; smoke a vertical at right."
+    emotion: "Scale: a vow made into a place."
+    colour: "noon white, paddy green, thatch gold, white smoke"
+    gen: still
+    status: draft
+
+  - id: S03-160
+    beat: "The daily feeding of a thousand begins: he bends to serve"
+    narration: "(cont.) మంగై మడం అనే చోట, సత్రం ఏర్పాటు చేసి, ప్రతిరోజూ వెయ్యి మంది భక్తులకు తదీయారాధన ప్రారంభించారు."
+    narration_ids: [N03-018]   # second part, from 350.85; holds through the section pause
+    audio_in: 350.85
+    duration_s: 5.6
+    style: c
+    characters: [thirumangai-alvar:A2, kumudavalli-nachiyar:A, srivaishnava-devotees:A, srivaishnava-devotees:B, srivaishnava-devotees:C, srivaishnava-devotees:D, srivaishnava-devotees:E]
+    location: mangai-madam
+    lighting: midday
+    camera: "WS, 28mm, seated eye level (the devotees' height), static"
+    action: "Down the long hall two rows of seated devotees face their banana leaves, running to the small shrine and its lamp at the far end. In the middle ground Kaliyan bends low and serves rice from a brass vessel onto a leaf; Kumudavalli follows a step behind with a brass pot of ghee."
+    composition: "One-point perspective to the shrine lamp; the couple right of centre in the middle ground; still rows of devotees framing both sides."
+    emotion: "The proud man bending to serve, seen at the level of those he serves: the coming down has begun."
+    colour: "cool shade under the thatch, banana-leaf green, white rice, sun bars through the open sides"
+    gen: video
+    status: draft

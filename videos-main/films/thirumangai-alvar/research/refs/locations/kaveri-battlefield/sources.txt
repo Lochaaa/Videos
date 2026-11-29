@@ -1,0 +1,24 @@
+Kollidam_River.jpg
+  page: https://commons.wikimedia.org/wiki/File:Kollidam_River.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/6/66/Kollidam_River.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Arivazhakan
+  use: LANDSCAPE Kollidam/Kaveri delta: wide sandy river plain where delta armies would meet
+  note: Vadargam Kollidam River
+
+Nandivarma_panels_on_outer_mandapas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nandivarma_panels_on_outer_mandapas.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/4/45/Nandivarma_panels_on_outer_mandapas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Rmuthuprakash
+  use: ANCHOR Vaikunta Perumal history panels (Nandivarman II era): Pallava soldiers, elephants, sieges, as carved in the 8th c
+  note: This is a photo of ASI monument number
+
+Paddy_Fields_Thanjavur.jpg
+  page: https://commons.wikimedia.org/wiki/File:Paddy_Fields_Thanjavur.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/9/94/Paddy_Fields_Thanjavur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: Ricardo.martins
+  use: LANDSCAPE flat Thanjavur paddy plain with palms: the open delta ground beyond the river
+  note: Paddy Fields in Thanjavur district of Tamil Nadu
+

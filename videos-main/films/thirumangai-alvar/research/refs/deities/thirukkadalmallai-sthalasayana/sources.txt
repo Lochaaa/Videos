@@ -1,0 +1,38 @@
+# Reference images: thirukkadalmallai-sthalasayana
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-sthala-purana-painting.jpg
+  shows: Story painting: the Lord reclining on the shore, sage Pundarika bailing the sea. NOT a picture of the moolavar's exact pose.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=649
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L6_649.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Sthalasayana Perumal" (but it is a monochrome sthala-purana painting)
+
+file: dinamalar-utsavar-ulaguyya-ninran.jpg
+  shows: Utsavar Ulaguyya Ninran (standing, four arms) with consorts.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=649
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L9_649.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar"
+
+file: dinamalar-moolavar-nilamangai-thayar.jpg
+  shows: Nilamangai Thayar in her shrine.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=649
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L7_649.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Nilamangai"
+
+file: commons-temple-Thirukadalmallai-3.jpg
+  shows: The Sthalasayana Perumal temple at Mamallapuram (location context).
+  source page: https://commons.wikimedia.org/wiki/File:Thirukadalmallai_(3).jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Thirukadalmallai_%283%29.jpg/1280px-Thirukadalmallai_%283%29.jpg
+  licence: CC BY-SA 4.0
+  author / credit: Ssriram mt (Wikimedia Commons)
+
+file: acharya-utsavar-small.jpg
+  shows: Small photo of the utsavar with consorts.
+  source page: http://acharya.org/dd/k/thiru-kadalmallai.html
+  image URL: http://acharya.org/iweb/dd108/thirukkadalmallai_s.jpg
+  licence: No licence stated (acharya.org). Internal look-only reference.
+  author / credit: acharya.org divya desam page

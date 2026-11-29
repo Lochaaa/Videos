@@ -1,0 +1,37 @@
+# English verse subtitles v2, timed to the director's TAKE2 verse recordings (2026-11-18: "I uploaded a better rendition
+# of the three verses ... Can you just stitch it back into this video?"). Used by cut v007 on
+# (tools/assemble_cut.py --verse-subs audio/verse-subtitles-v2.yaml); audio/verse-subtitles.yaml (take1) stays for v001-v006.
+# TEXT: identical to v1 (script.md SUBTITLE lines, verbatim; V3 says "Lakshmi").
+# TIMES: seconds into the take2 stems. Each take1 cue was carried over by a DTW alignment of take1 -> take2 (log-mel
+# features), then snapped: `in` = the take2 phrase onset (end of the pause, silencedetect -32 dB / 0.12 s) minus 0.12 s,
+# `out` = the end of the cue's last take2 phrase plus 0.1 s, kept 0.05 s short of the next cue.
+# The take2 renditions are slower (V1 +2.5 s, V2 +4.2 s, V3 +2.0 s of recording) and sung a major third higher.
+
+V1:
+  stem: audio/stems/v1-clean-t2.wav
+  scene: 6
+  cues:
+    - {in: 0.48, out: 2.96, lines: L1a, sung: "vaiyam thagaLiyA", text: "With the world as the bowl,"}
+    - {in: 3.09, out: 6.63, lines: L1b, sung: "vArkadalE neyyAga", text: "the vast ocean as the ghee,"}
+    - {in: 6.90, out: 11.43, lines: L2, sung: "veyya kadhirOn viLakkAga - seyya", text: "the blazing sun as the flame,"}
+    - {in: 11.65, out: 18.95, lines: L3, sung: "sudarAzhiyAn adikkE sUttinEn solmAlai", text: "I have laid this garland of words at the feet of the One who holds the radiant discus,"}
+    - {in: 19.23, out: 23.25, lines: L4, sung: "idarAzhi nIngugavE enRu", text: "that the ocean of sorrow may pass."}
+V2:
+  stem: audio/stems/v2-clean-t2.wav
+  scene: 7
+  cues:
+    - {in: 0.22, out: 3.00, lines: L1a, sung: "anbE thagaLiyA", text: "With love as the bowl,"}
+    - {in: 3.24, out: 6.79, lines: L1b, sung: "ArvamE neyyAga", text: "longing as the ghee,"}
+    - {in: 7.38, out: 11.13, lines: L2, sung: "inburugu sindhai iduthiriyA", text: "and a mind melting in joy as the wick,"}
+    - {in: 11.83, out: 17.14, lines: L2-L3, sung: "nanburugi gnAnach chudar viLakkERRinEn", text: "I, who sing the Tamil of wisdom,"}
+    - {in: 17.59, out: 23.87, lines: L3-L4, sung: "nAraNaRku / gnAnath thamizh purindha nAn", text: "have lit the bright lamp of knowledge for Narayana."}
+V3:
+  stem: audio/stems/v3-clean-t2.wav
+  scene: 8
+  cues:
+    - {in: 1.09, out: 4.20, lines: L1a, sung: "thirukkaNdEn", text: "I have seen Lakshmi;"}
+    - {in: 4.25, out: 7.63, lines: L1b, sung: "pon mEni kaNdEn", text: "I have seen the golden form;"}
+    - {in: 8.03, out: 14.29, lines: L1c-L2, sung: "thigazhum arukkan aNi niRamum kaNdEn", text: "I have seen the beauty that shines like the sun;"}
+    - {in: 14.84, out: 19.61, lines: L2-L3, sung: "serukkiLarum ponnAzhi kaNdEn", text: "I have seen the golden discus, fierce in battle;"}
+    - {in: 19.93, out: 23.74, lines: L3, sung: "puri sangam kaikkaNdEn", text: "I have seen the spiral conch in His hand,"}
+    - {in: 24.07, out: 28.51, lines: L4, sung: "ennAzhi vaNNan pAl inRu", text: "today, in my ocean-hued Lord."}

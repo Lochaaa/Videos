@@ -1,0 +1,1 @@
+FRAME GRAB, no generation (2026-11-19): frame at 0.9 s of S03-030-take-02-seedance-raw.mp4 (the approved take's in-point: the door open, Bhoothathalvar entering), used as the start frame of the neck/leaner retake.

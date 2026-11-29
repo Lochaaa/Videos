@@ -1,0 +1,64 @@
+S01-010: look
+S01-020: look
+S01-030: look + night
+S01-040: look
+S02-010: exists
+S02-020: look
+S02-030: look + night
+S02-040: look + night
+S02-050: look + coolskin
+S02-060: look + coolskin
+S02-070: look + coolskin
+S03-010: look + night
+S03-020: look + coolskin
+S03-030: look + coolskin
+S03-040: look + coolskin
+S03-050: look + coolskin
+S03-060: look + coolskin
+S04-010: look + night
+S04-020: look + coolskin
+S04-030: look + coolskin
+S04-040: look + coolskin
+S04-050: look + coolskin
+S04-060: look
+S05-010: look
+S05-015: look
+S05-022: look
+S05-024: look
+S05-026: look
+S05-040: look
+S05-050: look
+S05-060: exists
+S06-010: look
+S06-020: look
+S06-030: look
+S06-040: look
+S06-050: look
+S06-060: look
+S06-070: look
+S06-080: look
+S07-010: look
+S07-020: look
+S07-030: look
+S07-040: look
+S07-050: look
+S07-060: look
+S07-070: look + dehalo
+S08-010: look
+S08-020: look
+S08-030: look
+S08-040: exists
+S08-050: look
+S08-060: look
+S08-070: look
+S08-075: look
+S08-080: look
+S08-090: look
+S08-100: look
+S08-110: look
+S08-120: look
+S09-010: look
+S09-020: look
+S09-030: look
+S09-040: look
+take-map: 63 of 64 shots ready

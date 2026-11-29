@@ -1,0 +1,5 @@
+# Cut v015: notes (2026-11-18)
+Director notes on v014 (0:26 walking on the spot; 0:52 cloth moving unrealistically). 36 credits (2 x 18, Seedance 2.0, 4 s).
+- 0:49-0:53 S03-020 take-02: new start/end frames with the pink cloth spread on the floor under him (as he laid it in S02-060); the cloth stays put while he wakes and sits up; it goes on his shoulder during the S03-030 cutaway (on his shoulder in S03-040). Awaiting the director's motion approval.
+- 0:24-0:27 S02-020 take-04: camera moves back ahead of him, so the walk now travels. BUT the hut is behind him, so he walks away from it (director's late note: he should walk toward the home). In this cut only so the walk can be judged. Being restaged: three-quarter view walking screen right toward the hut (same direction as S02-010 and S02-040), camera trucking alongside, hut drawing closer; new frames being painted (free), retake 18 credits after the director approves them.
+- Nothing else changed: 64 shots, 6,422 frames = 4:27.58, verses drift 0 / 0 / -0.2, -17.5 LUFS / -1.2 dBTP.

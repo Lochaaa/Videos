@@ -1,0 +1,19 @@
+{
+ "character": "sculptor-shilpi",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1",
+ "approved_by": "director, review app event 20261122-143030-267d: \"accept\" (no note) on card q-20261121-215816-043 \"The sculptor on the island\"",
+ "identity_refs": {
+  "c": [
+   "explorations/sculptor-shilpi-explore-v1.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/sculptor-shilpi-turnaround-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152917-375f (\"Looks good\" on card q-20261122-150644-098, covering the six one-scene sheets)"
+}

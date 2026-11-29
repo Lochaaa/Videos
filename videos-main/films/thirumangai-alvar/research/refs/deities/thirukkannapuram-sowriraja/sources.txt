@@ -1,0 +1,24 @@
+# Reference images: thirukkannapuram-sowriraja
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-stucco-sowriraja.jpg
+  shows: Painted stucco of the standing four-armed Lord with consorts and devotees (temple wall art, not the moolavar).
+  source page: https://temple.dinamalar.com/en/new_en.php?id=246
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L7_246.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Saurirajaperumal sculpture" (painted stucco)
+
+file: dinamalar-sauriraja-shrine.jpg
+  shows: Shrine with a framed picture of the Lord (small, low detail).
+  source page: https://temple.dinamalar.com/en/new_en.php?id=246
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L4_246.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Sauriraja Perumal"
+
+file: commons-temple-Tirukannapuram.jpg
+  shows: Temple exterior (location context).
+  source page: https://commons.wikimedia.org/wiki/File:Tirukannapuram.JPG
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Tirukannapuram.JPG/1280px-Tirukannapuram.JPG
+  licence: CC BY-SA 4.0
+  author / credit: Ssriram mt (Wikimedia Commons)

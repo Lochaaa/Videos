@@ -1,0 +1,41 @@
+Koranganthar_temple_Srinivasanallur_Trichy_district_1_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Koranganthar_temple,_Srinivasanallur,_Trichy_district_(1).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/2/2b/Koranganthar_temple%2C_Srinivasanallur%2C_Trichy_district_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: ANCHOR early Chola (c. 10th c) stone vimana and mandapa near the Kaveri, no gopuram: period-true small temple
+  note: Koranganathar temple, Srinivasanallur
+
+N-TN-C149_Vijayalayacholisvaram_and_the_group_of_subshrines.jpg
+  page: https://commons.wikimedia.org/wiki/File:N-TN-C149_Vijayalayacholisvaram_and_the_group_of_subshrines.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/8/88/N-TN-C149_Vijayalayacholisvaram_and_the_group_of_subshrines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: R.K.Lakshmi
+  use: ANCHOR 9th c early Chola/Muttaraiyar stone temple on bare rock with ruined subshrines: lonely hill temple for the night captivity
+  note: This is a photo of ASI monument number
+
+Vijayalayacholisvaram_from_front_view.jpg
+  page: https://commons.wikimedia.org/wiki/File:Vijayalayacholisvaram_from_front_view.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/a/a8/Vijayalayacholisvaram_from_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: RameshM
+  use: ANCHOR front: small stone vimana and ruined pillars; scale of a lonely temple. NOTE Shaiva temple (Nandi/linga visible): take architecture only, no Shaiva markers
+  note: This is a photo of ASI monument number
+
+Vijayalayacholisvaram_with_Natural_pond.jpg
+  page: https://commons.wikimedia.org/wiki/File:Vijayalayacholisvaram_with_Natural_pond.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/1a/Vijayalayacholisvaram_with_Natural_pond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: RameshM
+  use: LANDSCAPE rock pool beside the temple: night reflections, isolation
+  note: This is a photo of ASI monument number
+
+
+# --- added 2026-11-22 by location art department, batch temples-d (location brief v3, Chola style)
+
+captivity-narttamalai-chola-crop.jpg
+  page: https://commons.wikimedia.org/wiki/File:N-TN-C149_Vijayalayacholisvaram_Narttamalai.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/7/74/N-TN-C149_Vijayalayacholisvaram_Narttamalai.jpg
+  licence: CC BY-SA 4.0 (this file is a derivative of the copy in _period-anchors/: cropped to remove a visitor, the Nandi pavilion and the foreground stones, a phone mast painted out, and the modern door grille filled dark; same licence)
+  author: R.K.Lakshmi
+  use: ARCH-REF for captivity-temple v3: the lonely early Chola stone temple on bare rock (Vijayalaya Cholisvaram, Narttamalai, 9th c.): solid stepped granite vimana with round cupola, pilastered sanctum with rectangular niches, ruined subshrines on the rock. Shaiva temple: architecture only, no Shaiva markers left in the crop

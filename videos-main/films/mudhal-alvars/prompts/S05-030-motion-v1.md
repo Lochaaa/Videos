@@ -1,0 +1,5 @@
+Hand-painted 2D animated film shot, painterly and stylised, deliberate restrained hand-animated motion. Very slow, gentle push-in toward the three saints.
+
+Night inside a tiny dark mud-and-thatch hut during a storm. Three saints stand close in a circle. From the EMPTY dark space in the very centre between them, a soft, formless golden warmth slowly begins to glow and grows, gradually lighting their faces, chests and the white clay marks on their skin with warm gold; soft golden haze gathers in the air between them. Their expressions slowly soften from puzzlement to gentle wonder: subtle breathing, small head turns as they look at one another, eyes catching the light. The long loose hair of the saint on the left stirs slightly. Faint cold blue lightning flickers once or twice at the door on the far left.
+
+No figure, face, silhouette or hands ever appear in the glowing centre: it is light only. The three saints keep exactly the same faces, hair, costumes, malas and white clay marks throughout. The painted brushwork texture stays stable. No new people, no morphing, no camera shake, no text.

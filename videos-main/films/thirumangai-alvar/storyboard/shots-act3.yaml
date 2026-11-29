@@ -1,0 +1,2512 @@
+# Thirumangai Alvar: shot list, ACT III = script sections 6, 7, 8, 9 (storyboard-dp, 2026-11-22, draft v1)
+# Brief: storyboard/brief-v1.md. Governs: cinematography-v1.md (format = its section 8). Source: script-final-v1-te.md.
+# Text only: no keyframes, no prompts, nothing paid. Every shot is status: draft and style: c.
+#
+# CONVENTIONS
+# - narration: verbatim Telugu. A sentence split over 2-3 shots is cut at a comma; the later pieces start with
+#   "(cont.) ". Joining the pieces (dropping "(cont.) ") gives the script sentence back exactly.
+# - narration_ids: sentence ids of audio/voice/te-narration/narration-timing-v1.json (a split sentence is listed on
+#   every shot that carries a piece of it).
+# - duration_s: from the director's real narration, audio/voice/te-narration/narration-timing-v2.json: start of the
+#   shot's first words to the start of the next narrated shot's first words (a split sentence is shared by word count),
+#   plus breath_s where I want a held silence after the words. The shot before each pasuram ends 0.8 s after its
+#   sentence (+ breath_s); the sung pasuram (40 s, its shots listed with pasuram_before = the sentence it precedes)
+#   replaces the ~4 s placeholder pause. Breathing-beat shots (narration: null, no pasuram) are time on top. The two
+#   montages (S06-140..240, S08-200..240) use design lengths and carry timing: their lines are split at the commas
+#   and staggered over the plates (never sped up): +11.4 s and +13.5 s of music against the spoken spans.
+#   Act III total: about 12:53 (§6 3:01, §7 5:46, §8 2:48, §9 1:18), pasurams included.
+# - Look B and the vel: by tradition Thirugnanasambandar gives the Alvar his vel at Sirkazhi (his approved design holds
+#   it). Before S07-170 the Alvar is look B WITHOUT the vel (needs a director yes: a one-sentence prompt note or a
+#   B-novel variant); from S07-170 on, look B is complete.
+# - The Alvar's companions are always look S (sishyas). Deities: frontal, symmetrical, still, slightly low, warm light.
+#   The vihara's image: only its finger is ever seen. Sowriraja, Nampillai, Periyavachan Pillai, Parasara Bhattar and
+#   Manavala Mamunigal are never shown.
+#
+# COLOUR SCRIPT (sequence: palette | key light | feeling)
+# S06a The first pasuram (Vayalali, S06-010..080) .. moon silver-blue turning rose-pink, then gold; the channel a pink
+#      mirror; his white veshti glowing, the thin teal border | the setting moon, then the first sun | rebirth, hush
+# S06b Paratvam / saulabhyam (S06-090..130) ........ fresh green-gold morning, dew silver, banyan shade blue | low sun | wonder, tenderness
+# S06c The pilgrimage montage (S06-140..240) ........ cold north to warm south: Himalayan pink-gold and ice blue,
+#      Saligramam deep blue noon, Naimisaranyam green, Ahobilam red cliff, Tirumala silver-green mist, Tondai orange-violet,
+#      Nadu nadu pale sand, Chola gold, Pandya ochre, Malai nadu slate and deep green rain | each plate's own light | time, distance
+# S06d The songs and the acharyas (S06-250..330) .... Kanchi hot white morning; Mangai Madam blue dusk with orange
+#      cauldron glow and lamp gold; palm-leaf honey; Thirunaraiyur deep lamp-gold and brazier red | lamps | gratitude, humility
+# S07a Sirkazhi (S07-010..190) ...................... morning white-gold, long cool blue shadows; the hall's cool shade
+#      against a glaring street; Thadalan's worn warm bronze; Sambandar's gold cymbals and ash white; the old woman's
+#      ochre and maroon | raking sun, bounce in the shade | respect, wonder, joy
+# S07b Thiruninravur (S07-200..270) ................. copper-rose evening, laterite red, lake copper; then violet dusk
+#      and one lamp-gold; Thayar's lotus red and gold in deep shrine dark | low sun, then lamps | quiet hurt, a mother's love
+# S07c Thirukkadalmallai (S07-280..320) ............. sea dawn: rose, saffron, pale violet; granite rimmed gold; the
+#      Lord's rain-cloud blue and yellow silk haloed by the sunrise | the sun behind the Lord | darshan, surrender
+# S07d Thiruvindalur (S07-330..440) ................. Thayar's lamp gold (S07-330); Kannamangai's misty morning
+#      (S07-340); then violet and indigo dusk, a saffron afterglow band on the Kaveri, thin warm lamplight in the door
+#      seam | afterglow, lamp slivers | longing, loving anger
+# S07e Thirukkannamangai (S07-450..540) ............. bright morning gold, white mist, the tank's mirror, pastel
+#      stucco; then warm amber evening and lamp gold for the acharya coda | sun, then lamps | play, fulfilment
+# S08a Srirangam arrival (S08-010..050) ............. Kaveri dawn mist, pale pink-gold; the golden vimana the brightest
+#      point; the sanctum near-black with gold accents | dawn, lamps | reverence, resolve
+# S08b The vihara and the island (S08-060..130) ...... moonlit blue-black with one gleam of gold (vihara); pearly
+#      silver haze and orange furnace glow (island) | moon, haze | mystery, a gentle caper
+# S08c The field (S08-140..160) ..................... cold blue moon, silver stubble, one warm lamp in the watch-hut | moon, one lamp | tension, then escape
+# S08d Uthamar Koil (S08-170..190) .................. hot dusty afternoon, pale gold sand, the island hazy blue-green | low hard sun | confrontation, a promise
+# S08e The building (S08-200..240) .................. gold in darkness (match cut) to noon dust gold, lime white,
+#      brick red, kiln smoke | harsh noon | scale, joy of work
+# S08f The due day and the court (S08-250..290) ..... golden evening at the new gateway; then cool court daylight,
+#      deep stone shade cut by hard sun shapes | sun | irony, justice
+# S08g Praise and the pause (S08-300..340) .......... golden evening over the finished walls; dusk gold on still
+#      water; one steady lamp | evening, lamp | stillness, reflection
+# S09  Mangalam (S09-010..130) ...................... evening lamp-gold service; Thirukkurungudi dawn stillness (pale
+#      gold, blue mist, mirror pools); evening gold to the lamp-lit sanctum; moon lilac for the Kumudavalli and Vayalali
+#      recalls; the last shot warm bronze, jasmine white, lamp gold | lamps | peace, permanence
+#
+# SCREEN DIRECTION AND BLOCKING (180-degree lines)
+# - Journeys move screen RIGHT (walking, never riding). Grace comes from BEHIND him or from above, never through a door.
+# - S06 Vayalali: he faces the sunrise at frame right. Thirunaraiyur: deities frontal, the Alvar past the camera.
+# - S07 Sirkazhi: pilgrims move screen right; Sambandar's people come from the right. In the hall: Alvar LEFT facing
+#   right; Sambandar and the old woman RIGHT facing left.
+# - S07 Thiruninravur: Ennai Petra Thayar's shrine is on the Lord's right (viewer's LEFT): she turns to frame right, He
+#   to frame left. Kadalmallai: the sea and sun at frame left; the Alvar walks right, turns back left; the Lord stands at
+#   left with the sun behind Him. Thiruvindalur: river frame left, doors dead-centre. Kannamangai: the Lord in the
+#   pavilion above, the Alvar on the tank steps below (the camera looks up at Him, down at the Alvar).
+# - S08 Uthamar Koil, the due day, the court: the vihara people LEFT, the Alvar's side RIGHT. Field: the farmer RIGHT
+#   facing left, the Alvar LEFT; the party slips away screen right.
+# - PLAN camera (S08-040 before, S08-220 during, S08-300 after): one high aerial set-up on Srirangam, the same framing
+#   in all three states (the approved v6 plates share it).
+#
+# MOTIF LEDGER (act III)
+# - Hands: S06-040 the sword hand becomes anjali (Act IV hands close-up); S06-110 the sun in cupped palms; S08-180 the
+#   promise written (Act V hands close-up); S08-260 the finger given; S09-130 the archa's anjali (the last one).
+# - Teal: S06-130 the thin teal border on the first step; S09-090 the border at the frame edge. - Feet: S07-270 the
+#   Lord steps off His lotus; S07-320 the Alvar at the Lord's feet; S09-130 the feet of the temple image (last shot).
+# - Doors (dead-centre, he small): S07-210 Thiruninravur, S07-360/370 Thiruvindalur, S08-060/110/120 the vihara.
+#   Open door = grace near: S06-120 Thiruvali. - Water calm at grace: S06-110, S07-310/320, S07-500, S08-320.
+# - Lamps: S06-290 the row of lamps, S07-520 one flame lights another, S08-330 the pause lamp, S09-130 the last lamp.
+# - Match cut (b) of cinematography-v1 §4: S08-200 gold in the dark -> S08-210 the golden vimana.
+
+film: thirumangai-alvar
+part: act3
+sections: [6, 7, 8, 9]
+style: c
+fps: 24
+aspect: "16:9"
+
+shots:
+  # ============================================================ §6 THE FIRST PASURAM, THE DIVYADESAM PILGRIMAGE
+  # ---------------------------------------------- S06a Vayalali at first dawn: the first pasuram
+  - id: S06-010
+    beat: "Dawn after the night of grace: the new saint alone on the Vayalali road (breathing beat, music)"
+    narration: null
+    narration_ids: []
+    duration_s: 5
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: "dawn (moon setting at frame left, first pink at the horizon at frame right)"
+    camera: "EWS, 24mm, low (track level), locked; post: very slow push"
+    action: "Start and end: the pale rutted track runs straight to the great banyan; the Alvar is a tiny figure kneeling on the track before it, quite still. The wedding party is gone, only wheel ruts remain. Mist lifts off the channel."
+    composition: "Banyan mass upper left; the kneeling figure on the track's vanishing line just right of centre; sky two-thirds of the frame (negative space); the channel lower right mirrors the pink sky."
+    emotion: "The hush after the miracle: a man emptied and made new, alone under a huge sky."
+    colour: "moon silver-blue turning rose-pink at the horizon; banyan blue-black"
+    gen: still
+    needs: "vayalali dawn lighting state; look B without the vel"
+    notes: ["May absorb the 2.36 s section break before N06-001."]
+    status: draft
+
+  - id: S06-020
+    beat: "The first pasuram rises in him"
+    narration: "ఆనంద పారవశ్యంలో, ఆళ్వార్ నోటి నుంచి, మొదటి పాశురం వెలువడింది."
+    narration_ids: [N06-001]
+    duration_s: 5.5
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: dawn
+    camera: "MCU, 85mm, eye level (kneeling height), slow push-in"
+    action: "Start: he kneels three-quarter to camera facing screen right, eyes closed, tear tracks catching the first light, lips still. End: his lips part and his chin lifts a little as the song begins; the eyes stay closed."
+    composition: "Face on the right third with lead room to screen right; banyan roots soft behind; warm first light from frame right as key, cool moon rim from frame left."
+    emotion: "Bliss too large to hold: the song comes before thought."
+    colour: "rose-gold key on deep warm brown skin, silver rim, blue-violet background"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-030
+    beat: "Vaadinen vaadi: he sings to the rising light"
+    pasuram: "పెరియ తిరుమొళి 1.1.1: వాడినేన్ వాడి వరుందినేన్ … నాన్ కండుకొండేన్ నారాయణా ఎన్నుం నామం (shot 1 of 5)"
+    pasuram_before: N06-002
+    narration: null
+    narration_ids: []
+    duration_s: 8
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: dawn
+    camera: "CU, 85mm, eye level, locked"
+    action: "Start: CU three-quarter facing screen right, singing with eyes closed. End: the sun's first rim touches his face and his eyes open into it, still singing."
+    composition: "Face right of centre, horizon low behind the jaw; the namam fully readable."
+    emotion: "Pure gratitude: the first sight of a world that belongs to the Lord."
+    colour: "the sun's gold arriving on his cheek; sky pink to pale gold"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-040
+    beat: "The hands that held the sword join in anjali (act IV hands close-up)"
+    pasuram: "పెరియ తిరుమొళి 1.1.1 (shot 2 of 5)"
+    pasuram_before: N06-002
+    narration: null
+    narration_ids: []
+    duration_s: 7
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: dawn
+    camera: "Insert CU, 85mm macro, chest height, locked"
+    action: "Start: his two empty hands rest palms-up on his knees, the old callus of the sword grip on the right palm in the dawn light. End: the hands rise slowly and meet in anjali before his chest."
+    composition: "Centred and symmetrical; the thin teal border of the white veshti across the bottom of frame."
+    emotion: "The whole change in one gesture: grasping becomes offering."
+    colour: "warm gold on brown skin, white cloth, one line of teal"
+    gen: video
+    status: draft
+
+  - id: S06-050
+    beat: "He rises to his feet, singing, under the banyan"
+    pasuram: "పెరియ తిరుమొళి 1.1.1 (shot 3 of 5)"
+    pasuram_before: N06-002
+    narration: null
+    narration_ids: []
+    duration_s: 9
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: dawn
+    camera: "WS, 28mm, low (knee height), locked"
+    action: "Start: he kneels on the track in anjali, the banyan's aerial roots like temple pillars behind him. End: he rises slowly to standing, hands still joined, singing toward the sunrise at screen right."
+    composition: "Figure on the left third, banyan filling the upper left, the long track leading screen right to the bright horizon."
+    emotion: "A new man stands for the first time."
+    colour: "pink-gold light on the white veshti; banyan deep blue-green"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-060
+    beat: "The vast delta, one small singer"
+    pasuram: "పెరియ తిరుమొళి 1.1.1 (shot 4 of 5)"
+    pasuram_before: N06-002
+    narration: null
+    narration_ids: []
+    duration_s: 9
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: dawn
+    camera: "EWS, 24mm, high (crane height), slow pull-out"
+    action: "Start: the Alvar standing small on the track, singing with joined hands. End: the pull-out reveals the endless harvested fields, the channel shining pink-gold and the tiny temple vimana on the horizon; he is a white speck."
+    composition: "Track a strong diagonal from lower left to the vanishing point upper right; figure on the lower third; sky and fields as negative space."
+    emotion: "Smallness that is not loneliness: he belongs to everything now."
+    colour: "pale stubble gold, pink channel, sky pink to gold"
+    gen: still
+    status: draft
+
+  - id: S06-070
+    beat: "'Naan kandukonden Narayana ennum namam': the name found"
+    pasuram: "పెరియ తిరుమొళి 1.1.1 (shot 5 of 5, the last line)"
+    pasuram_before: N06-002
+    narration: null
+    narration_ids: []
+    duration_s: 7
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: "dawn (sun up)"
+    camera: "MCU, 50mm, eye level, slow push-in"
+    action: "Start: three-quarter front facing screen right, he sings the last line with wet eyes open, looking up at the risen sun. End: the line ends; he smiles and lets out a breath; still."
+    composition: "Face left of centre looking into the light at frame right; the banyan out of focus behind."
+    emotion: "Discovery: the treasure that was always in his hands."
+    colour: "full warm gold on the face, sky pale gold"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-080
+    beat: "The name he found: the sun clears the horizon"
+    narration: "నారాయణ అనే నామాన్ని, నేను కనుగొన్నాను, అని ఆళ్వార్ పాడారు."
+    narration_ids: [N06-002]
+    duration_s: 6.1
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: "dawn (sunrise)"
+    camera: "WS, 35mm, eye level, locked; backlit"
+    action: "Start: the Alvar stands on the track, back three-quarter to camera, facing the rising sun at frame right, hands in anjali. End: the full sun clears the horizon and his long shadow stretches back toward camera along the ruts."
+    composition: "Figure right of centre, the sun just beyond his shoulder; the shadow a strong line to frame bottom."
+    emotion: "Arrival and beginning in one image."
+    colour: "backlit gold rim, long blue shadow on the pale track"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  # ---------------------------------------------- S06b Paratvam and saulabhyam
+  - id: S06-090
+    beat: "Paratvam: the banyan that holds up the sky"
+    narration: "నారాయణుడు అందరికీ ఆధారం. అది ఆయన పరత్వం."
+    narration_ids: [N06-003, N06-004]
+    duration_s: 5.5
+    style: c
+    characters: []
+    location: vayalali
+    lighting: "early morning"
+    camera: "WS, 24mm, very low looking up, slow tilt up"
+    action: "Start: a forest of aerial roots, each a pillar, rising from the dry ground. End: the tilt rises to the vast crown spread across the morning sky, held up by all of them. No people."
+    composition: "Symmetrical upward perspective; roots converge to the crown at frame top."
+    emotion: "Awe at the support of everything."
+    colour: "blue-green shade, gold light breaking through the crown"
+    gen: still
+    needs: "vayalali early-morning state (or the dawn state)"
+    status: draft
+
+  - id: S06-100
+    beat: "The same Lord within each thing: the sun inside a dewdrop"
+    narration: "అదే నారాయణుడు, ప్రతి వస్తువు లోపల ఉంటాడు."
+    narration_ids: [N06-005]
+    duration_s: 3.9
+    style: c
+    characters: []
+    location: vayalali
+    lighting: "early morning"
+    camera: "Macro insert, 100mm equivalent, locked, shallow focus"
+    action: "Start: a single dewdrop hangs at the tip of a banyan leaf, the whole rising sun held inside it. End: the drop trembles and swells with light but does not fall."
+    composition: "The drop at the centre; leaf diagonal from upper left; soft gold discs behind."
+    emotion: "Intimacy: the infinite made small."
+    colour: "leaf green, silver drop, one gold sun inside it"
+    gen: video
+    status: draft
+
+  - id: S06-110
+    beat: "Saulabhyam: the sun in his cupped hands"
+    narration: "అది ఆయన సౌలభ్యం. ఆళ్వార్ మనసును ఆకర్షించింది, ఆ సౌలభ్యమే."
+    narration_ids: [N06-006, N06-007]
+    duration_s: 7.0
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: "early morning"
+    camera: "MS, 50mm, kneeling eye level, locked"
+    action: "Start: the Alvar kneels at the edge of the irrigation channel and lifts water in his cupped hands. End: he holds it still before his face; the sun's reflection trembles in his palms and he gazes at it with a slow, tender smile."
+    composition: "Profile three-quarter facing screen right; the bright channel across the foreground; the track soft behind."
+    emotion: "Tenderness: the Lord who lets Himself be held."
+    colour: "gold water in brown hands; cool green-blue channel"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-120
+    beat: "The archa: the Lord who waits in the temple for everyone (an open door)"
+    narration: "ఆ సౌలభ్యాన్ని అందరికీ అందుబాటులో చూపేది, దివ్యదేశాలలో అర్చా రూపంలో ఉన్న భగవంతుడే."
+    narration_ids: [N06-008]
+    duration_s: 7.9
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: "thiruvali-thirunagari (block B, Thiruvali)"
+    lighting: morning
+    camera: "WS, 28mm, eye level, symmetrical, slow push-in toward the doorway"
+    action: "Start: the open gopuram doorway dead-centre, deep inside a warm gold glow where the sanctum lamp burns (the image only a gold shape in shadow); the Alvar stands small at the threshold, back to camera, in anjali. End: he bows his head."
+    composition: "Dead-centre symmetry, the doorway a gold slot; open, unlike every shut door that follows."
+    emotion: "Welcome: here God is close enough to see."
+    colour: "soft dawn mist outside, deep gold within"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-130
+    beat: "The first step of the pilgrimage (feet, teal)"
+    narration: "అందుకే ఆళ్వార్, దివ్యదేశ యాత్రకు బయలుదేరారు."
+    narration_ids: [N06-009]
+    duration_s: 4.8
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: "early morning"
+    camera: "CU, 50mm, ground level, locked"
+    action: "Start: his bare right foot steps into frame from the left onto the pale rutted track, the white hem with its thin teal border swinging. End: the left foot follows and both walk out of frame right, leaving prints in the dust."
+    composition: "Low horizon; the track's ruts as leading lines to screen right."
+    emotion: "Resolve without hurry: the road begins."
+    colour: "pale dust, white hem, the teal line"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------- S06c The pilgrimage montage (dissolves; place names fall on their plates)
+  - id: S06-140
+    beat: "Montage 1/11: Thiruppiridi, the Himalaya"
+    narration: "హిమాలయాలలోని తిరుప్పిరిది నుంచి మొదలుపెట్టి,"
+    narration_ids: [N06-010]
+    duration_s: 3
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: "montage (block thiruppiridi)"
+    lighting: thiruppiridi
+    camera: "EWS, 24mm, high, slow lateral truck right"
+    action: "A tiny line of five pilgrims walks screen right along a mountain path; peaks pink-gold above, the valley still cold blue."
+    composition: "Peaks across the top third; the path a thin diagonal; figures specks on the lower third."
+    emotion: "The immensity of the vow."
+    colour: "pink-gold peaks, ice-blue valley"
+    gen: still
+    notes: ["Montage S06-140..240: the editor splits N06-010 and N06-011 at their commas and lays each place name on its plate (staggered, never sped up); the montage runs about 17 s longer than the two sentences, carried by music. Director's call: keep it or cut plates."]
+    status: draft
+
+  - id: S06-150
+    beat: "Montage 2/11: Badrikashramam"
+    narration: "(cont.) బదరికాశ్రమం,"
+    narration_ids: [N06-010]
+    duration_s: 2.5
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "montage (block badrikashramam)"
+    lighting: badrikashramam
+    camera: "WS, 28mm, eye level, slow push-in; dissolve in"
+    action: "The cold clear valley, the hot spring's steam lit gold against ice-blue shadow. No figures."
+    composition: "Steam column centre-left, peaks behind."
+    emotion: "Purity, cold air, devotion that does not flinch."
+    colour: "ice blue, steam gold"
+    gen: still
+    status: draft
+
+  - id: S06-160
+    beat: "Montage 3/11: Saligramam on the Gandaki"
+    narration: "(cont.) సాలగ్రామం,"
+    narration_ids: [N06-010]
+    duration_s: 2.5
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: "montage (block saligramam)"
+    lighting: saligramam
+    camera: "WS, 24mm, high, locked; dissolve in"
+    action: "The wide stony riverbed under a hard noon; the black saligrama stones glinting; the Alvar a small figure bending to the water at frame right."
+    composition: "Riverbed as a broad diagonal; figure small on the right third."
+    emotion: "The Lord in every stone."
+    colour: "deep blue sky, grey-white stones, black glints"
+    gen: still
+    status: draft
+
+  - id: S06-170
+    beat: "Montage 4/11: Naimisaranyam"
+    narration: "(cont.) నైమిశారణ్యం దర్శించారు."
+    narration_ids: [N06-010]
+    duration_s: 3
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "montage (block naimisaranyam)"
+    lighting: naimisaranyam
+    camera: "WS, 35mm, eye level, slow tilt down from the canopy to the pool; dissolve in"
+    action: "Sunbeams fall through the forest canopy onto the still pool. No figures."
+    composition: "Beams as diagonals into the pool at the centre."
+    emotion: "Stillness of the sages' forest."
+    colour: "soft green morning, gold beams"
+    gen: still
+    status: draft
+
+  - id: S06-180
+    beat: "Montage 5/11: Ahobilam"
+    narration: "అక్కడి నుంచి, అహోబిలం,"
+    narration_ids: [N06-011]
+    duration_s: 3
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: "montage (block ahobilam)"
+    lighting: ahobilam
+    camera: "EWS, 24mm, low, slow tilt up the red cliff; dissolve in"
+    action: "Warm late light on the red cliffs over the green gorge; the five pilgrims small on the gorge path, moving screen right."
+    composition: "Cliff fills the right two-thirds; figures at its foot."
+    emotion: "Fierce grandeur (Narasimha's hills)."
+    colour: "red cliff, deep green shadow"
+    gen: still
+    status: draft
+
+  - id: S06-190
+    beat: "Montage 6/11: Tirumala Venkatadri"
+    narration: "(cont.) తిరుమల వేంకటాద్రి,"
+    narration_ids: [N06-011]
+    duration_s: 2.5
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "montage (block tirumala)"
+    lighting: tirumala
+    camera: "WS, 28mm, eye level, slow push-in; dissolve in"
+    action: "Misty monsoon morning; the hill shrine soft through the mist. No figures."
+    composition: "Shrine small centre; mist bands across the frame."
+    emotion: "The holy hill, half veiled."
+    colour: "silver-green mist"
+    gen: still
+    status: draft
+
+  - id: S06-200
+    beat: "Montage 7/11: Tondai nadu"
+    narration: "(cont.) తొండై నాడు,"
+    narration_ids: [N06-011]
+    duration_s: 2.5
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "montage (block tondai-nadu)"
+    lighting: tondai-nadu
+    camera: "WS, 24mm, water level, slow lateral truck right; dissolve in"
+    action: "Sunset over a temple tank, palmyra silhouettes; the small temple reflected in orange and violet."
+    composition: "Horizon on the lower third; reflection doubling the temple."
+    emotion: "Warmth of the Tamil country begins."
+    colour: "orange and violet"
+    gen: still
+    status: draft
+
+  - id: S06-210
+    beat: "Montage 8/11: Nadu nadu"
+    narration: "(cont.) నడునాడు,"
+    narration_ids: [N06-011]
+    duration_s: 2.5
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: "montage (block nadu-nadu)"
+    lighting: nadu-nadu
+    camera: "WS, 28mm, eye level, locked; dissolve in"
+    action: "Pale sand and warm grey boulders in clear morning; the Alvar a small figure crossing the sand screen right toward the small temple."
+    composition: "Boulders frame left; temple right; figure between."
+    emotion: "Steady going."
+    colour: "pale sand, warm grey"
+    gen: still
+    status: draft
+
+  - id: S06-220
+    beat: "Montage 9/11: Chola nadu"
+    narration: "(cont.) చోళ దేశం,"
+    narration_ids: [N06-011]
+    duration_s: 2.5
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "montage (block chola-nadu)"
+    lighting: chola-nadu
+    camera: "EWS, 24mm, high, slow lateral truck right; dissolve in"
+    action: "The shining river in golden late afternoon, long palm shadows, the small temple on the bank. No figures."
+    composition: "River a bright S-curve through the frame."
+    emotion: "Abundance: the land of temples."
+    colour: "river gold, palm green"
+    gen: still
+    status: draft
+
+  - id: S06-230
+    beat: "Montage 10/11: Pandya nadu"
+    narration: "(cont.) పాండ్య దేశం,"
+    narration_ids: [N06-011]
+    duration_s: 2.5
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: "montage (block pandya-nadu)"
+    lighting: pandya-nadu
+    camera: "WS, 28mm, low, locked; dissolve in"
+    action: "The ochre hill glowing against a pale sky; the five pilgrims small on the road below, moving screen right."
+    composition: "Hill as one great shape upper centre; road along the bottom."
+    emotion: "Heat and endurance."
+    colour: "ochre, pale gold sky"
+    gen: still
+    status: draft
+
+  - id: S06-240
+    beat: "Montage 11/11: Malai nadu in the rain"
+    narration: "(cont.) మలై నాడు అంతా తిరిగారు."
+    narration_ids: [N06-011]
+    duration_s: 3.5
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "montage (block malai-nadu)"
+    lighting: malai-nadu
+    camera: "WS, 35mm, eye level, locked; dissolve in"
+    action: "Monsoon rain over deep green backwaters and hills; mist drifting. No figures."
+    composition: "Layered greens receding into mist."
+    emotion: "The journey's far end, washed clean."
+    colour: "deep greens, slate blue"
+    gen: still
+    status: draft
+
+  # ---------------------------------------------- S06d The songs and the acharyas
+  - id: S06-250
+    beat: "At every shrine, a song: at Kanchi, before the Lord of his dream"
+    narration: "ప్రతి దివ్యదేశంలో, స్వామికి పాశురాలతో మంగళాశాసనం చేశారు."
+    narration_ids: [N06-012]
+    duration_s: 5.6
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, thaladhuvan:S]
+    location: kanchipuram
+    lighting: day-arrival
+    camera: "MWS, 35mm, eye level, locked"
+    action: "Start: the Alvar stands on the tank steps facing the Varadaraja temple across the water, two sishyas behind him. End: he raises his joined hands above his head and sings; the sishyas join their hands."
+    composition: "Figures in the lower left third, backs three-quarter; the temple and its reflection fill the right."
+    emotion: "Thanksgiving: the Lord who once gave him gold in a dream now receives his song (callback to §4)."
+    colour: "hot white morning, red earth, gold reflections"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-260
+    beat: "The songs are written down"
+    narration: "ఆళ్వార్ ఆరు ప్రబంధాలు అనుగ్రహించారు."
+    narration_ids: [N06-013]
+    duration_s: 3.6
+    style: c
+    characters: [thaladhuvan:S, thirumangai-alvar:B]
+    location: mangai-madam
+    lighting: evening
+    camera: "MS, 35mm, seated eye level, locked"
+    action: "Start: in the blue dusk of the hall Thaladhuvan sits cross-legged before a clay lamp, incising a palm leaf with an iron stylus; behind him, soft, the Alvar sits with eyes closed, singing. End: Thaladhuvan lifts the finished leaf to the lamp to read it, and smiles."
+    composition: "Thaladhuvan sharp on the left third; the Alvar soft on the right; the cauldron glow far back."
+    emotion: "Quiet permanence: the songs will outlive them."
+    colour: "blue dusk, lamp gold, palm-leaf honey"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-270
+    beat: "Six prabandhams, six bundles (one per name)"
+    narration: "పెరియ తిరుమొళి, తిరుక్కురుందాండకం, తిరువెళుక్కూట్రిరుక్కై, సిరియ తిరుమడల్, పెరియ తిరుమడల్, తిరునెడుందాండకం."
+    narration_ids: [N06-014]
+    duration_s: 9.0
+    style: c
+    characters: []
+    location: mangai-madam
+    lighting: evening
+    camera: "Insert, 50mm, table height, slow lateral truck right"
+    action: "Six palm-leaf manuscripts, each tied between wooden boards with cord, lie in a row on a white cloth beside a lamp; the truck passes them one by one. The first, Periya Thirumozhi, is by far the thickest. No hands."
+    composition: "Bundles on the lower half in a line; lamp glow from frame left."
+    emotion: "Treasure counted."
+    colour: "honey palm leaf, white cloth, lamp gold"
+    gen: still
+    needs: "props: palm-leaf manuscripts between wooden boards (from the approved olai, props-sheet-b-v1b cell 1)"
+    status: draft
+
+  - id: S06-280
+    beat: "Four Vedas, six angas: four bundles ringed by six"
+    narration: "నమ్మాళ్వార్ నాలుగు ప్రబంధాలు, నాలుగు వేదాలు అయితే, తిరుమంగై ఆళ్వార్ ఆరు ప్రబంధాలు, వాటికి ఆరు అంగాలు అని పెద్దలు చెబుతారు."
+    narration_ids: [N06-015]
+    duration_s: 10.4
+    style: c
+    characters: []
+    location: mangai-madam
+    lighting: evening
+    camera: "Top-down, 35mm, slow pull-out"
+    action: "Start: tight top-down on four large bundles side by side on a silk cloth on a low wooden altar, a lamp at the top of frame. End: the pull-out reveals six smaller bundles laid around them like limbs around a body, the lamp at the head."
+    composition: "Perfect symmetry around the centre."
+    emotion: "Order and completeness: his songs as the limbs of the Tamil Veda."
+    colour: "silk saffron, palm-leaf honey, lamp gold on dark wood"
+    gen: still
+    needs: "props: as S06-270"
+    status: draft
+
+  - id: S06-290
+    beat: "A thousand songs, a thousand lamps"
+    narration: "పెరియ తిరుమొళిలో, వెయ్యికి పైగా పాశురాలు ఉన్నాయి. వాటిలో దాదాపు తొమ్మిది వందలు, దివ్యదేశాల గురించే."
+    narration_ids: [N06-016, N06-017]
+    duration_s: 7.9
+    style: c
+    characters: []
+    location: "thiruvali-thirunagari (block A)"
+    lighting: evening-lamps
+    camera: "Insert MCU, 50mm, coping height, slow lateral truck right"
+    action: "Rows of small clay lamps burn along the temple's wall coping into the far distance; the truck travels along them, flame after flame. No people."
+    composition: "Lamps a converging line from frame left into depth; the striped wall soft below."
+    emotion: "Abundance and steadiness: each song a lamp lit for the Lord."
+    colour: "lamp gold on dusk violet, red and white stripes soft"
+    gen: video
+    status: draft
+
+  - id: S06-300
+    beat: "The map of his songs: most of the 108 lamps are his"
+    narration: "నూట ఎనిమిది దివ్యదేశాలలో, అత్యధిక దివ్యదేశాలకు మంగళాశాసనం చేసినది, తిరుమంగై ఆళ్వారే."
+    narration_ids: [N06-018]
+    duration_s: 7.7
+    style: c
+    characters: []
+    location: "insert (a painted pilgrimage cloth)"
+    lighting: "lamp-lit"
+    camera: "Top-down insert, 35mm, locked"
+    action: "Start: an old painted cloth in ink and watercolour (no text): the land from the Himalaya to the southern sea as hills, rivers and coast, with 108 tiny temple marks, all dark. End: small lamp glows kindle on the marks one after another from north to south until most of the land is lit; a few stay dark."
+    composition: "The cloth fills the frame; the south at the bottom."
+    emotion: "The scale of a life: he sang to almost the whole sacred land."
+    colour: "faded cloth ochre and indigo; points of lamp gold"
+    gen: still
+    needs: "painted pilgrimage cloth (map with 108 temple marks, no text)"
+    notes: ["Alternative without a new asset: a second lamp-row shot (S06-290 continued)."]
+    status: draft
+
+  - id: S06-310
+    beat: "His first acharya: Thirunaraiyur Nambi"
+    narration: "తనకు సమాశ్రయణం చేసిన తిరునరైయూర్ నంబికి,"
+    narration_ids: [N06-019]
+    duration_s: 4.3
+    breath_s: 1.0
+    style: c
+    characters: [thirunaraiyur-nambi, "thayar:B", thirumangai-alvar:B]
+    location: thirunaraiyur
+    lighting: lamp-lit
+    camera: "MS over-the-shoulder, 50mm, slightly low toward the deities, locked"
+    action: "Start and end: in the dark sanctum Nambi stands frontal and still in lamp gold (archa treatment, garlanded), Vanjulavalli Nachiyar a step forward at His right; past the Alvar's soft shoulder and topknot (lower left foreground) the Alvar sings, hands joined; only the lamps move."
+    composition: "Deities centred and symmetrical; the Alvar's shoulder a soft dark mass at lower left."
+    emotion: "Homecoming to the Lord who marked him."
+    colour: "deep lamp gold, brazier red, near-black"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S06-320
+    beat: "Two acharyas, a hundred songs each (Sowriraja is not shown)"
+    narration: "(cont.) మంత్రార్థం బోధించిన తిరుక్కణ్ణపురం శౌరిరాజ పెరుమాళ్ కు, ఆచార్యులుగా భావించి, చెరి వంద పాశురాలు సమర్పించారు."
+    narration_ids: [N06-019]
+    duration_s: 9.3
+    style: c
+    characters: []
+    location: thirunaraiyur
+    lighting: lamp-lit
+    camera: "Insert, 50mm, floor height, slow push-in"
+    action: "Two equal palm-leaf bundles, each tied with red cord and a tulasi sprig, rest side by side on a brass plate at the sanctum threshold, a ghee lamp between them. No people."
+    composition: "Symmetrical pair, the lamp on the axis."
+    emotion: "Gratitude made exact."
+    colour: "brass, palm-leaf honey, tulasi green, lamp gold"
+    gen: still
+    needs: "props: as S06-270"
+    status: draft
+
+  - id: S06-330
+    beat: "Full prostration before the acharya"
+    narration: "ఆచార్యునికి రెట్టింపు సమర్పించాలి, అనే శాస్త్ర వచనాన్ని, అలా ఆచరించి చూపారు."
+    narration_ids: [N06-020]
+    duration_s: 7.9
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thirunaraiyur
+    lighting: lamp-lit
+    camera: "Top-down, 28mm, high, slow push-in"
+    action: "Start and end: the Alvar lies in full prostration on the stone floor of the lamp-lit hall, arms stretched forward with hands joined toward the sanctum at frame top; still; only the lamp light trembles."
+    composition: "His body a long line pointing up-frame to the sanctum glow."
+    emotion: "Humility: the warrior flat on the ground."
+    colour: "lamp gold on stone, the white veshti, a thread of teal"
+    gen: still
+    status: draft
+
+  # ============================================================ §7 MIRACLES IN THE DIVYADESAMS
+  # ---------------------------------------------- S07a Sirkazhi
+  - id: S07-010
+    beat: "On the road: the saint and his sishyas"
+    narration: "ఆళ్వార్ యాత్రలో, ఎన్నో అద్భుత సంఘటనలు జరిగాయి."
+    narration_ids: [N07-001]
+    duration_s: 4.1
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: "sirkazhi (outskirts: palms and paddy beyond the street)"
+    lighting: morning
+    camera: "EWS, 24mm, high, slow lateral truck right"
+    action: "The five pilgrims, small, walk screen right along a paddy bund toward the palms and roofs of Sirkazhi; long morning shadows."
+    composition: "Town on the right third, figures crossing the lower third."
+    emotion: "Expectation: something will happen here."
+    colour: "white-gold sun, cool blue shadows, green paddy"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S07-020
+    beat: "The sishyas sing their master's titles"
+    narration: "సీర్కాళి దగ్గర, ఆళ్వార్ శిష్యులు, వారి బిరుదులను కీర్తిస్తూ నడుస్తున్నారు."
+    narration_ids: [N07-002]
+    duration_s: 6.0
+    style: c
+    characters: [neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S, thirumangai-alvar:B]
+    location: sirkazhi
+    lighting: morning
+    camera: "MWS, 35mm, eye level, slow pull-out (leading them)"
+    action: "Start: the four sishyas walk toward camera down the temple-car street, singing and calling out his titles, Neermel Nadappan's staff raised, Tholavazhakkan's hand lifted in praise; the Alvar a few paces behind, soft, head bowed. End: they keep coming as the camera leads."
+    composition: "Sishyas in a loose wedge, faces readable; the Alvar half-hidden centre back."
+    emotion: "The disciples' proud joy, the master's modesty."
+    colour: "morning gold on the white marks, blue street shadows"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S07-030
+    beat: "Sambandar's disciples bar the road, courteously"
+    narration: "అక్కడ ప్రసిద్ధ శివభక్తులైన తిరుజ్ఞానసంబంధర్ శిష్యులు, వారిని ఆపి,"
+    narration_ids: [N07-003]
+    duration_s: 4.7
+    style: c
+    characters: ["sambandar-disciples:A", "sambandar-disciples:B"]
+    location: sirkazhi
+    lighting: morning
+    camera: "MS, 50mm, eye level, locked"
+    action: "Start: the two disciples stand in the street facing screen left, the elder with his staff. End: the elder raises his open right palm, a courteous 'please stop', the younger half a step beside him; both calm."
+    composition: "Both on the right half facing left, against the pilgrims' direction."
+    emotion: "Surprise, held in courtesy."
+    colour: "ash white and saffron in white-gold light"
+    gen: video
+    status: draft
+
+  - id: S07-040
+    beat: "Led to the master's hall"
+    narration: "(cont.) తమ ఆచార్యుల దగ్గరకు తీసుకువెళ్ళారని, సంప్రదాయ గ్రంథాలు చెబుతాయి."
+    narration_ids: [N07-003]
+    duration_s: 5.5
+    style: c
+    characters: ["sambandar-disciples:A", "sambandar-disciples:B", thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: sirkazhi
+    lighting: morning
+    camera: "WS, 28mm, eye level, slow pan right"
+    action: "Start: Sambandar's disciples lead the pilgrims across the street toward the open pillared hall beside the tank. End: the pan follows them screen right as they step up into the hall's shade."
+    composition: "Tank and hall frame right; figures small in mid-ground."
+    emotion: "Curiosity; a meeting of two great traditions."
+    colour: "glare on the street, cool hall shade"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S07-050
+    beat: "Sambandar sings and invites a reply"
+    narration: "సంబంధర్ ఒక పాశురం పాడి, దానికి దీటుగా ఒక పాశురం పాడమన్నారు."
+    narration_ids: [N07-004]
+    duration_s: 6.3
+    style: c
+    characters: [thirugnanasambandar]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MS, 50mm, eye level, locked"
+    action: "Start: Thirugnanasambandar sits on a low platform in the cool shade of the hall facing screen left, striking his small golden cymbals as he ends his song; his vel leans against the pillar beside him. End: he stills the cymbals and opens his right hand toward screen left with a warm, challenging smile."
+    composition: "He sits on the right third looking left; the white-gold street glare between the pillars behind."
+    emotion: "A respectful challenge between poets."
+    colour: "cool shade, gold cymbals, ash white"
+    gen: video
+    needs: "sirkazhi hall-midday state (hall interior)"
+    status: draft
+
+  - id: S07-060
+    beat: "His songs come only at the sight of the Lord"
+    narration: "కానీ, ఆళ్వార్ కు భగవంతుని అర్చా రూపం చూస్తేనే, పాశురం వస్తుంది."
+    narration_ids: [N07-005]
+    duration_s: 5.6
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MCU, 85mm, eye level, locked"
+    action: "Start: the Alvar stands in anjali at frame left facing screen right toward Sambandar, about to answer. End: his eyes drop and turn away to search the bright street beyond the pillars; a gentle, helpless pause."
+    composition: "Face on the left third; pillar edge soft at frame right."
+    emotion: "His song is not his own: it needs the Lord."
+    colour: "cool shade, bounce gold from the street"
+    gen: video
+    needs: "look B without the vel; sirkazhi hall-midday state"
+    status: draft
+
+  - id: S07-070
+    beat: "No image anywhere: the ruined shrine (his point of view)"
+    narration: "అక్కడ ఎక్కడా స్వామి విగ్రహం లేదు."
+    narration_ids: [N07-006]
+    duration_s: 4.1
+    breath_s: 1.5
+    style: c
+    characters: []
+    location: sirkazhi
+    lighting: morning
+    camera: "WS, 35mm, eye level, slow push-in"
+    action: "The glaring street seen between two dark hall pillars; at its end, under the great tree, the small ruined Vishnu shrine stands empty, its doorway dark. No people."
+    composition: "Pillars as a dark frame; the ruin small and centred."
+    emotion: "Absence."
+    colour: "white glare, dark doorway"
+    gen: still
+    status: draft
+
+  - id: S07-080
+    beat: "In the distance, an old woman"
+    narration: "దూరంలో, ఒక వృద్ధ వైష్ణవ స్త్రీ కనిపించింది."
+    narration_ids: [N07-007]
+    duration_s: 4.5
+    style: c
+    characters: [old-vaishnava-woman]
+    location: sirkazhi
+    lighting: morning
+    camera: "WS, 50mm (compressed), eye level, locked"
+    action: "Start: far down the street a small, bent old woman steps out of a cottage doorway, a cloth bundle held to her chest in both hands. End: she starts toward camera, slow and steady, through the bands of shadow."
+    composition: "She is small and centred deep in the street, framed by the near pillars."
+    emotion: "A quiet hope approaching."
+    colour: "ochre and maroon in white-gold light"
+    gen: video
+    status: draft
+
+  - id: S07-090
+    beat: "She brings Thadalan and shows Him"
+    narration: "ఆమె తాను పూజించే తాడాళన్ అనే వామన మూర్తిని తెచ్చి చూపింది."
+    narration_ids: [N07-008]
+    duration_s: 5.5
+    style: c
+    characters: [old-vaishnava-woman, thirumangai-alvar:B, "thadalan:A"]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MS two-shot, 35mm, eye level (her height), locked"
+    action: "Start: the old woman stands before the tall Alvar (her head at his chest) unwrapping the pale cloth bundle in her palms. End: the cloth falls open and she lifts the small bronze Vamana up toward him in both hands."
+    composition: "Alvar frame left facing right, she frame right facing left; the image at the centre at the height of his heart."
+    emotion: "A poor woman's treasure, given freely."
+    colour: "worn bronze glowing in cool shade"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S07-100
+    beat: "At the darshan, the flood begins"
+    narration: "ఆ దర్శనంతోనే, ఆళ్వార్ నోటి నుంచి, పాశురాల ప్రవాహం వెలువడింది."
+    narration_ids: [N07-009]
+    duration_s: 5.5
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "CU, 85mm, eye level, slow push-in"
+    action: "Start: the Alvar looks down to screen right at the image, stunned still. End: his eyes fill and shine, his face opens into joy and his lips part to sing."
+    composition: "Face right of centre, looking down-right."
+    emotion: "The floodgate opening."
+    colour: "warm bronze bounce on his face from below"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S07-110
+    beat: "Thadalan, small and holy, in her hands"
+    pasuram: "పెరియ తిరుమొళి 3.4.1: ఒరు కుఱళాయ్ ఇరు నిలం మూవడి మణ్ వేండి … కాళిచ్చీరామ విణ్ణగరే (shot 1 of 5)"
+    pasuram_before: N07-010
+    narration: null
+    narration_ids: []
+    duration_s: 9
+    style: c
+    characters: ["thadalan:A", old-vaishnava-woman]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "CU, 85mm macro, slightly low, frontal, slow push-in"
+    action: "The small worn bronze Vamana with umbrella and water pot, frontal and still in the old woman's cupped hands; light moves on the bronze as her fingers tremble; a tulasi leaf at His feet."
+    composition: "Dead-centre, symmetrical; her fingers frame the pedestal at frame bottom."
+    emotion: "Holiness in something small."
+    colour: "dark warm bronze, one gold highlight, tulasi green"
+    gen: video
+    status: draft
+
+  - id: S07-120
+    beat: "The Alvar sings"
+    pasuram: "పెరియ తిరుమొళి 3.4.1 (shot 2 of 5)"
+    pasuram_before: N07-010
+    narration: null
+    narration_ids: []
+    duration_s: 9
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MS, 50mm, eye level, locked"
+    action: "Start: he sings with joined hands, eyes on the image (screen right). End: he lifts his joined hands higher toward it, swaying a little with the song."
+    composition: "Left third, facing right; pillars soft behind."
+    emotion: "Joy pouring out."
+    colour: "cool shade, warm face"
+    gen: video
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S07-130
+    beat: "Sambandar listens, delighted"
+    pasuram: "పెరియ తిరుమొళి 3.4.1 (shot 3 of 5)"
+    pasuram_before: N07-010
+    narration: null
+    narration_ids: []
+    duration_s: 8
+    style: c
+    characters: [thirugnanasambandar]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MCU, 85mm, eye level, locked"
+    action: "Start: Sambandar listens, cymbals still in his lap, facing screen left. End: a slow smile of delight spreads and he keeps time with a soft touch of the cymbals."
+    composition: "Right third facing left."
+    emotion: "Generous admiration."
+    colour: "ash white, gold cymbals, cool shade"
+    gen: video
+    status: draft
+
+  - id: S07-140
+    beat: "The old woman's tears"
+    pasuram: "పెరియ తిరుమొళి 3.4.1 (shot 4 of 5)"
+    pasuram_before: N07-010
+    narration: null
+    narration_ids: []
+    duration_s: 6
+    style: c
+    characters: [old-vaishnava-woman]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MCU, 85mm, slightly high (his height), locked"
+    action: "Start: she holds the image up, looking up at the Alvar (screen left, up). End: tears run down her cheeks and she smiles."
+    composition: "Right third looking up-left; the image's umbrella edge soft at frame bottom."
+    emotion: "Her hidden Lord honoured at last."
+    colour: "ochre and maroon, wet eyes catching light"
+    gen: video
+    status: draft
+
+  - id: S07-150
+    beat: "The whole gathering in the hall's shade"
+    pasuram: "పెరియ తిరుమొళి 3.4.1 (shot 5 of 5)"
+    pasuram_before: N07-010
+    narration: null
+    narration_ids: []
+    duration_s: 8
+    style: c
+    characters: [thirumangai-alvar:B, old-vaishnava-woman, thirugnanasambandar, "sambandar-disciples:A", "sambandar-disciples:B", neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "WS, 28mm, eye level from behind the hall pillars, slow pull-out"
+    action: "The Alvar singing at left, the old woman before him holding up the image, Sambandar now standing at right with his disciples, the four sishyas behind; the pull-out frames them between dark pillars against the bright street."
+    composition: "Pillars as foreground frame; the group a warm cluster in the middle ground; screen positions held."
+    emotion: "A community made by one song."
+    colour: "dark pillars, glowing group, white street"
+    gen: still
+    needs: "look B without the vel"
+    status: draft
+
+  - id: S07-160
+    beat: "One to seven in a single verse: Sambandar counts"
+    narration: "ఒకటి నుంచి ఏడు వరకు సంఖ్యలు, ఒకే పాశురంలో వచ్చేలా, అద్భుతంగా పాడారు."
+    narration_ids: [N07-010]
+    duration_s: 6.2
+    style: c
+    characters: [thirugnanasambandar]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MCU, 85mm, eye level, locked"
+    action: "Start: Sambandar, cymbals set down, raises one finger, eyes bright, counting the numbers as they come in the song. End: both hands open to seven fingers and he laughs softly in amazement."
+    composition: "Hands rise into frame below his face; right third facing left."
+    emotion: "Delighted astonishment at the craft."
+    colour: "as S07-130"
+    gen: video
+    notes: ["Risk: finger counts. Fallback: seven soft cymbal touches, one per number."]
+    status: draft
+
+  - id: S07-170
+    beat: "Sambandar honours him with his vel"
+    narration: "ఆ కవితా సామర్థ్యానికి, సంబంధర్ ఆళ్వార్ ను ఎంతో గౌరవించారు."
+    narration_ids: [N07-011]
+    duration_s: 5.5
+    style: c
+    characters: [thirugnanasambandar, thirumangai-alvar:B]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MS two-shot, 35mm, eye level, locked"
+    action: "Start: Sambandar, standing at frame right, holds his vel upright in both hands and offers it toward the Alvar. End: the Alvar receives it in both hands and bows his head; the vel now stands in his hands."
+    composition: "Alvar left facing right, Sambandar right facing left; the vel a vertical line at the centre between them."
+    emotion: "Honour between saints of two traditions: warmth, no rivalry."
+    colour: "gold-lit faces in cool shade; the vel's blade a bright point"
+    gen: video
+    notes: ["From here the Alvar carries the vel (look B complete)."]
+    status: draft
+
+  - id: S07-180
+    beat: "The four kinds of poetry: the saint's full image for the first time"
+    narration: "ఆశు కవిత, మధుర కవిత, విస్తర కవిత, చిత్ర కవిత."
+    narration_ids: [N07-012]
+    duration_s: 5.4
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "MS frontal, 50mm, eye level, symmetrical, slow push-in"
+    action: "Start: the Alvar stands frontal between two hall pillars, the vel resting against his left shoulder, hands in anjali, eyes closed. End: the push reaches MCU as he opens his eyes, calm and glowing."
+    composition: "Symmetrical; the tall vel line rising past his left shoulder (frame right)."
+    emotion: "Completion: the saint as the temple will remember him."
+    colour: "warm face, white cloth, the teal border, cool pillars"
+    gen: video
+    status: draft
+
+  - id: S07-190
+    beat: "The title Nalukavi Perumal: the parasol of honour"
+    narration: "ఈ నాలుగు విధాలలోనూ నిపుణులు కాబట్టి, ఆళ్వార్ కు నాలుకవి పెరుమాళ్ అనే బిరుదు వచ్చింది."
+    narration_ids: [N07-013]
+    duration_s: 7.2
+    style: c
+    characters: [thirumangai-alvar:B, "sambandar-disciples:A", thirugnanasambandar]
+    location: sirkazhi
+    lighting: hall-midday
+    camera: "WS, 28mm, eye level, slow pull-out"
+    action: "Start: Sambandar's elder disciple opens the pearl-fringed white parasol of honour and raises it over the Alvar. End: the pull-out shows the gathering bowing their heads, Sambandar beaming at his side, the bright street beyond."
+    composition: "The parasol a white disc at the top centre; the Alvar under it at the centre."
+    emotion: "Public honour, gladly given."
+    colour: "pearl white parasol, warm faces, white-gold street"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------- S07b Thiruninravur
+  - id: S07-200
+    beat: "Thiruninravur: the temple is closed"
+    narration: "తిరునిండ్రవూర్ దివ్యదేశానికి ఆళ్వార్ వచ్చినప్పుడు, ఏదో కారణంగా ఆలయం మూసి ఉంది."
+    narration_ids: [N07-014]
+    duration_s: 6.0
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: thiruninravur
+    lighting: evening-closed
+    camera: "EWS, 24mm, eye level, locked"
+    action: "Start: the striped wall and tall gopuram glow copper-rose in the low sun, the gateway doors shut. End: the Alvar and his sishyas, small, walk up the bund path toward the shut gate (screen right and into depth)."
+    composition: "As the approved v5 plate: path from lower left to the gate, lake left, paddy right."
+    emotion: "Hope, about to be refused."
+    colour: "copper-rose, laterite red, lake copper"
+    gen: video
+    status: draft
+
+  - id: S07-210
+    beat: "The shut door (no darshan)"
+    narration: "దర్శనం లభించలేదు."
+    narration_ids: [N07-015]
+    duration_s: 3.9
+    breath_s: 1.5
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruninravur
+    lighting: evening-closed
+    camera: "WS, 35mm, eye level, symmetrical, locked"
+    action: "Start and end: the great shut doors dead-centre; the Alvar small before them, back to camera, in anjali, still; the gopuram's evening shadow over him."
+    composition: "Dead-centre symmetry; the doors twice his height."
+    emotion: "Disappointment held in silence."
+    colour: "warm stone, dark wood"
+    gen: still
+    status: draft
+
+  - id: S07-220
+    beat: "He walks on in silence"
+    narration: "ఆళ్వార్ మౌనంగా ముందుకు సాగిపోయారు."
+    narration_ids: [N07-016]
+    duration_s: 3.8
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, thaladhuvan:S]
+    location: thiruninravur
+    lighting: evening-closed
+    camera: "MWS, 50mm, profile, slow lateral truck right"
+    action: "Start: the Alvar walks screen right along the bund in profile, the vel on his shoulder, two sishyas behind. End: they walk on out of frame right; the lake keeps the copper sky."
+    composition: "Figures on the upper third against the lake; temple behind at frame left."
+    emotion: "Acceptance without complaint."
+    colour: "copper water, darkening rose sky"
+    gen: video
+    status: draft
+
+  - id: S07-230
+    beat: "The Thayar there: one lamp rises over the wall"
+    narration: "అక్కడి అమ్మవారు, ఎన్నై పెట్ర తాయార్."
+    narration_ids: [N07-017]
+    duration_s: 3.2
+    style: c
+    characters: []
+    location: thiruninravur
+    lighting: dusk-lamp
+    camera: "WS, 28mm, eye level, locked; post: slow push"
+    action: "The temple at violet dusk, the bund empty where he walked; one warm lamp glow rises above the wall from the sanctum. No people."
+    composition: "Gopuram right of centre; the glow over the wall at left of it."
+    emotion: "Someone inside has noticed."
+    colour: "violet dusk, one lamp gold"
+    gen: still
+    needs: "thiruninravur dusk-lamp state"
+    status: draft
+
+  - id: S07-240
+    beat: "'The mother who bore me'"
+    narration: "అంటే, నన్ను కన్న తల్లి."
+    narration_ids: [N07-018]
+    duration_s: 4.1
+    breath_s: 1.5
+    style: c
+    characters: ["thayar:C"]
+    location: "thiruninravur (Thayar's shrine)"
+    lighting: "dusk-lamp (interior)"
+    camera: "MS, 50mm, slightly low, frontal, symmetrical, slow push-in"
+    action: "Ennai Petra Thayar sits frontal and still in padmasana on her lotus in her lamp-lit shrine, four arms (lotuses above, abhaya and varada below), her face soft with a mother's tenderness; only the lamplight moves."
+    composition: "Centred; lamps low at both sides."
+    emotion: "A mother's love: she will not let her child go unheard."
+    colour: "lotus red and gold in deep shrine dark"
+    gen: video
+    needs: "thiruninravur Thayar shrine interior (lamp-lit)"
+    status: draft
+
+  - id: S07-250
+    beat: "She speaks to the Lord"
+    narration: "ఆమె స్వామితో అన్నారు. వారి మంగళాశాసనం లేకపోతే, మీ దివ్యదేశానికి కీర్తి ఉండదు."
+    narration_ids: [N07-019, N07-020]
+    duration_s: 7.0
+    style: c
+    characters: ["thayar:C"]
+    location: "thiruninravur (Thayar's shrine)"
+    lighting: "dusk-lamp (interior)"
+    camera: "MCU, 85mm, slightly low, locked"
+    action: "Start: the Thayar faces front. End: she turns her face toward frame right (toward the Lord's shrine) and speaks, earnest and gentle."
+    composition: "Left third, turning into the space at frame right."
+    emotion: "Purushakara: the Mother pleading for the child."
+    colour: "as S07-240"
+    gen: video
+    needs: "thiruninravur Thayar shrine interior (lamp-lit)"
+    status: draft
+
+  - id: S07-260
+    beat: "'Go and get his pasuram': the Lord assents"
+    narration: "వెళ్ళి వారి పాశురం పొంది రండి."
+    narration_ids: [N07-021]
+    duration_s: 4.1
+    breath_s: 1.5
+    style: c
+    characters: [thiruninravur-bhaktavatsala]
+    location: "thiruninravur (the Lord's sanctum)"
+    lighting: "dusk-lamp (interior)"
+    camera: "MS, 50mm, slightly low, frontal, symmetrical, locked"
+    action: "Start: Bhaktavatsala Perumal stands frontal and still on His lotus in the lamp-lit sanctum. End: His eyes turn toward frame left (to her), a tender smile comes, and He inclines His head."
+    composition: "Centred; the four arms and the Thayar on His chest fully readable."
+    emotion: "The Lord who cannot refuse His devotee's Mother."
+    colour: "rain-cloud blue, yellow silk, gold in lamp dark"
+    gen: video
+    needs: "thiruninravur sanctum interior (lamp-lit)"
+    status: draft
+
+  - id: S07-270
+    beat: "Bhaktavatsala steps off His lotus to follow the Alvar (feet)"
+    narration: "భక్తవత్సల స్వామి, ఆళ్వార్ వెంటే వెళ్ళి,"
+    narration_ids: [N07-022]
+    duration_s: 4.0
+    style: c
+    characters: [thiruninravur-bhaktavatsala]
+    location: "thiruninravur (the Lord's sanctum)"
+    lighting: "dusk-lamp (interior)"
+    camera: "CU, 85mm, pedestal height, locked"
+    action: "Start: the Lord's feet with golden anklets rest on the lotus pedestal. End: the left foot steps forward off the lotus onto the stone floor (the approved stepping pose), the yellow silk hem swinging."
+    composition: "Feet centred low; the lotus petals across the frame bottom."
+    emotion: "God leaves His temple for His devotee."
+    colour: "gold anklets, yellow silk, lamp gold on stone"
+    gen: video
+    needs: "thiruninravur sanctum interior (lamp-lit)"
+    status: draft
+
+  # ---------------------------------------------- S07c Thirukkadalmallai
+  - id: S07-280
+    beat: "Thirukkadalmallai at dawn: a call from behind"
+    narration: "(cont.) తిరుక్కడల్మల్లైలో దర్శనమిచ్చారు."
+    narration_ids: [N07-022]
+    duration_s: 4.9
+    breath_s: 2.5
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thirukkadalmallai
+    lighting: dawn-darshan
+    camera: "WS, 28mm, eye level, locked"
+    action: "Start: the Alvar walks screen right along the wet sand below the shore shrine, the sun just risen out of the sea at frame left. End: he stops, as if called, and turns back toward frame left."
+    composition: "Sea and sun frame left, the lion-pillared shrine frame right; he crosses the lower third."
+    emotion: "Grace comes from behind him."
+    colour: "rose, saffron and pale violet; granite rimmed gold"
+    gen: video
+    status: draft
+
+  - id: S07-290
+    beat: "The Lord on the sea shore"
+    pasuram: "నీణ్డవత్తైక్ కరుముకిలై … కణ్డదు నాన్ కడల్మల్లైత్ తలశయనత్తే (shot 1 of 4)"
+    pasuram_before: N07-023
+    narration: null
+    narration_ids: []
+    duration_s: 10
+    style: c
+    characters: [thiruninravur-bhaktavatsala]
+    location: thirukkadalmallai
+    lighting: dawn-darshan
+    camera: "MWS, 50mm, slightly low, frontal, symmetrical, slow push-in"
+    action: "Bhaktavatsala Perumal stands on the shore before the shrine steps, frontal and still, the sun rising out of a calm sea directly behind Him so its gold rims His crown and shoulders. He looks at the Alvar (just off lens) with a tender smile."
+    composition: "Centred; horizon at His waist; the shrine edge at frame right, its reclining image dim inside and never blended with Him."
+    emotion: "Darshan: the Lord who came all this way."
+    colour: "rain-cloud blue and yellow silk against saffron sunrise"
+    gen: video
+    status: draft
+
+  - id: S07-300
+    beat: "The Alvar sings, tears in the sunrise"
+    pasuram: "నీణ్డవత్తైక్ కరుముకిలై … (shot 2 of 4)"
+    pasuram_before: N07-023
+    narration: null
+    narration_ids: []
+    duration_s: 10
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thirukkadalmallai
+    lighting: dawn-darshan
+    camera: "MCU, 85mm, eye level, locked"
+    action: "Start: facing frame left into the sunrise, singing, tears on his cheeks, hands open at his sides in wonder. End: the hands rise and join in anjali above his head, the vel held in the crook of his arm."
+    composition: "Right third, looking left; the shrine pillars soft behind."
+    emotion: "Overwhelmed love."
+    colour: "full saffron-gold key on his face"
+    gen: video
+    status: draft
+
+  - id: S07-310
+    beat: "The two of them, small, in a sea of gold"
+    pasuram: "నీణ్డవత్తైక్ కరుముకిలై … (shot 3 of 4)"
+    pasuram_before: N07-023
+    narration: null
+    narration_ids: []
+    duration_s: 10
+    style: c
+    characters: [thiruninravur-bhaktavatsala, thirumangai-alvar:B]
+    location: thirukkadalmallai
+    lighting: dawn-darshan
+    camera: "EWS, 24mm, high, slow pull-out"
+    action: "The Lord at left and the Alvar kneeling at right, small, both mirrored in the wet sand; the calm sea gold to the horizon, the shrine at right, three distant ships."
+    composition: "Horizon high; the reflections doubling them; positions as S07-280."
+    emotion: "The whole sea is a temple now."
+    colour: "gold sea, violet sky, warm granite"
+    gen: still
+    status: draft
+
+  - id: S07-320
+    beat: "At the Lord's feet (feet, water)"
+    pasuram: "నీణ్డవత్తైక్ కరుముకిలై … (shot 4 of 4)"
+    pasuram_before: N07-023
+    narration: null
+    narration_ids: []
+    duration_s: 10
+    style: c
+    characters: [thiruninravur-bhaktavatsala, thirumangai-alvar:B]
+    location: thirukkadalmallai
+    lighting: dawn-darshan
+    camera: "CU, 50mm, sand level, locked"
+    action: "Start: the Lord's feet with golden anklets on the wet sand at the top of frame, a thin film of gold water sliding around them. End: the Alvar's joined hands and forehead come down into frame and rest on the sand before His feet."
+    composition: "The feet top centre; the Alvar enters from frame bottom."
+    emotion: "Surrender."
+    colour: "gold water, dark sand, brown hands, white marks"
+    gen: video
+    status: draft
+
+  - id: S07-330
+    beat: "'Only one pasuram?': the Mother teases"
+    narration: "ఒక్క పాశురమేనా, అని అమ్మవారు అంటే,"
+    narration_ids: [N07-023]
+    duration_s: 3.0
+    style: c
+    characters: ["thayar:C"]
+    location: "thiruninravur (Thayar's shrine)"
+    lighting: "dusk-lamp (interior)"
+    camera: "MCU, 85mm, slightly low, locked"
+    action: "Start: Ennai Petra Thayar in her lamp-lit shrine, facing front. End: an affectionate, teasing smile and a small lift of the brows as she turns her face toward frame right (to the Lord)."
+    composition: "As S07-250 (the same set-up, for the rhyme)."
+    emotion: "Playful love: a mother who wants more for her child."
+    colour: "as S07-240"
+    gen: video
+    needs: "thiruninravur Thayar shrine interior (lamp-lit)"
+    status: draft
+
+  - id: S07-340
+    beat: "He goes ahead again: Thirukkannamangai, the Lord waiting"
+    narration: "(cont.) స్వామి మళ్ళీ తిరుక్కణ్ణమంగైలో కనిపించి, ఇంకొక పాశురం పొందారని చెబుతారు."
+    narration_ids: [N07-023]
+    duration_s: 5.6
+    style: c
+    characters: [thiruninravur-bhaktavatsala]
+    location: thirukkannamangai
+    lighting: morning
+    camera: "EWS, 24mm, water level, locked; post: slow push"
+    action: "The temple across the Darshana Pushkarini in early mist, perfect reflections; in the four-pillared pavilion at the head of the steps the Lord stands small, golden-lit, waiting. The Alvar is not yet here."
+    composition: "As the approved v5 plate; the pavilion's reflection on the centre line."
+    emotion: "Anticipation: He has gone ahead and waits."
+    colour: "mist white, morning gold, pastel stucco"
+    gen: still
+    status: draft
+
+  # ---------------------------------------------- S07d Thiruvindalur
+  - id: S07-350
+    beat: "Thiruvindalur: he arrives late"
+    narration: "తిరువిందళూరులో, ఆళ్వార్ ఆలస్యంగా చేరుకున్నారు."
+    narration_ids: [N07-024]
+    duration_s: 3.7
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruvindalur
+    lighting: dusk-doors-shut
+    camera: "WS, 28mm, eye level, slow pan right"
+    action: "Start: the Alvar climbs the river steps from the Kaveri at frame left in the violet dusk, walking fast. End: the pan follows him screen right across the open ground toward the gopuram."
+    composition: "River and steps frame left; gopuram enters at frame right."
+    emotion: "Urgency: late."
+    colour: "violet and indigo, saffron afterglow on the water"
+    gen: video
+    status: draft
+
+  - id: S07-360
+    beat: "The doors close"
+    narration: "దర్శన సమయం అయిపోయిందని, ద్వారాలు మూసేశారు."
+    narration_ids: [N07-025]
+    duration_s: 4.2
+    style: c
+    characters: []
+    location: thiruvindalur
+    lighting: dusk-doors-shut
+    camera: "MS frontal, 35mm, eye level, symmetrical, locked"
+    action: "Start: the great studded doors stand a little ajar, lamplight pouring through the gap. End: the two leaves swing shut (no one seen) and the light narrows to a thin gold line down the centre seam."
+    composition: "Dead-centre; the seam on the vertical axis."
+    emotion: "Exclusion."
+    colour: "dark studded wood, one gold line"
+    gen: video
+    status: draft
+
+  - id: S07-370
+    beat: "Loving anger: he faces the shut doors"
+    narration: "ఆళ్వార్ ప్రేమతో కూడిన కోపంతో, స్వామితో మాట్లాడారు."
+    narration_ids: [N07-026]
+    duration_s: 5.1
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruvindalur
+    lighting: dusk-doors-shut
+    camera: "WS, 28mm, low, symmetrical, locked"
+    action: "Start: the Alvar stands small before the shut doors, dead-centre, back to camera, the vel on his shoulder. End: he raises his open right hand toward the doors and holds it there."
+    composition: "Dead-centre; gopuram tiers rising out of frame."
+    emotion: "Loving anger rising."
+    colour: "indigo stone, gold seam"
+    gen: video
+    status: draft
+
+  - id: S07-380
+    beat: "'Like Sita, like Nammalvar ... did You think I could bear it?'"
+    narration: "సీతమ్మలాగా, నమ్మాళ్వార్ లాగా, మీ వియోగాన్ని ఓర్చుకోగలనని అనుకున్నారా."
+    narration_ids: [N07-027]
+    duration_s: 5.7
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruvindalur
+    lighting: dusk-doors-shut
+    camera: "MCU, 85mm, eye level (camera at the door), locked"
+    action: "Start: his face toward camera, the lamplight from the seam drawing a gold line down it. End: his brow knits with hurt and his lips tremble into a reproachful half-smile as he speaks."
+    composition: "Centred; the dusk sky behind him."
+    emotion: "A lover's reproach."
+    colour: "gold line on brown skin, violet behind"
+    gen: video
+    status: draft
+
+  - id: S07-390
+    beat: "'I cannot live without Your darshan'"
+    narration: "మీ దర్శనం లేకుండా నేను ఉండలేను."
+    narration_ids: [N07-028]
+    duration_s: 3.2
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruvindalur
+    lighting: dusk-doors-shut
+    camera: "CU, 85mm, profile, locked"
+    action: "Start: in profile facing screen right, close to the door. End: he leans his forehead against the studded wood and closes his eyes."
+    composition: "Face left of centre, the door filling the right."
+    emotion: "Longing."
+    colour: "dark wood, warm skin, the thin lamp line"
+    gen: video
+    status: draft
+
+  - id: S07-400
+    beat: "'Then live on happily, You alone': the sulk"
+    narration: "దర్శనం ఇవ్వకపోతే, మీరే సుఖంగా ఉండండి, అని పాడారు."
+    narration_ids: [N07-029]
+    duration_s: 4.8
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruvindalur
+    lighting: dusk-doors-shut
+    camera: "MS, 50mm, eye level, locked"
+    action: "Start: the Alvar stands with his back against the shut doors, facing camera, the vel in the crook of his arm. End: he slides down to sit on the threshold step, chin lifted, a hurt and playful smile."
+    composition: "Centred against the doors; the seam above his head."
+    emotion: "Anger made of love."
+    colour: "as S07-370"
+    gen: video
+    status: draft
+
+  - id: S07-410
+    beat: "He sings with his back to the door"
+    pasuram: "పెరియ తిరుమొళి 4.9: … వాళ్ందే పోం నీరే (shot 1 of 4)"
+    pasuram_before: N07-030
+    narration: null
+    narration_ids: []
+    duration_s: 10
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruvindalur
+    lighting: dusk-doors-shut
+    camera: "MCU, 50mm, seated eye level, locked"
+    action: "The Alvar sits on the threshold, back against the doors, singing out to the dusk (just off lens), the lamplight seam glowing above his head; his free hand marks the beat on his knee."
+    composition: "Centred; doors fill the frame behind."
+    emotion: "Song as argument."
+    colour: "indigo, a gold seam"
+    gen: video
+    status: draft
+
+  - id: S07-420
+    beat: "The bell stirs (the Lord listening, only hinted)"
+    pasuram: "పెరియ తిరుమొళి 4.9 (shot 2 of 4)"
+    pasuram_before: N07-030
+    narration: null
+    narration_ids: []
+    duration_s: 8
+    style: c
+    characters: []
+    location: thiruvindalur
+    lighting: dusk-doors-shut
+    camera: "Insert CU, 85mm, locked"
+    action: "The bronze bell on its stone frame beside the gate stirs in the evening wind and sways slowly."
+    composition: "Bell centred against the violet sky."
+    emotion: "Someone is listening."
+    colour: "bronze glint on violet"
+    gen: video
+    status: draft
+
+  - id: S07-430
+    beat: "The gopuram, the river and one small singer"
+    pasuram: "పెరియ తిరుమొళి 4.9 (shot 3 of 4)"
+    pasuram_before: N07-030
+    narration: null
+    narration_ids: []
+    duration_s: 12
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruvindalur
+    lighting: "dusk-doors-shut, turning to night"
+    camera: "WS, 28mm, eye level, from the river side, locked; post: slow push"
+    action: "The gopuram against the violet sky, the tiny Alvar seated at its shut door singing; on the left the Kaveri holds the last saffron band of afterglow; coracles at the steps; the first stars."
+    composition: "Gopuram centre; the river's saffron band frame left; deep sky as negative space."
+    emotion: "Love that will wait all night."
+    colour: "indigo, saffron band, star white"
+    gen: still
+    status: draft
+
+  - id: S07-440
+    beat: "'Vazhndhe pom neere': a smile through tears"
+    pasuram: "పెరియ తిరుమొళి 4.9 (shot 4 of 4)"
+    pasuram_before: N07-030
+    narration: null
+    narration_ids: []
+    duration_s: 10
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thiruvindalur
+    lighting: "night (lamp seam)"
+    camera: "CU, 85mm, eye level, slow push-in"
+    action: "Start: his face sings the last line, eyes wet. End: the hurt melts into a tender smile; he closes his eyes and rests his head back against the door."
+    composition: "Centred; the gold seam a line behind his head."
+    emotion: "The quarrel is love."
+    colour: "warm face in indigo night"
+    gen: video
+    needs: "thiruvindalur night state"
+    status: draft
+
+  # ---------------------------------------------- S07e Thirukkannamangai
+  - id: S07-450
+    beat: "Thirukkannamangai: the Lord delighted"
+    narration: "తిరుక్కణ్ణమంగైలో, ఆళ్వార్ పాశురాలు విని, స్వామి ఎంతో సంతోషించాడు."
+    narration_ids: [N07-030]
+    duration_s: 5.9
+    style: c
+    characters: [thiruninravur-bhaktavatsala, thirumangai-alvar:B]
+    location: thirukkannamangai
+    lighting: morning
+    camera: "MWS over-the-shoulder, 50mm, low (from the tank steps), locked"
+    action: "Start: past the Alvar's soft shoulder and vel (lower left foreground, singing), the Lord stands frontal in the four-pillared pavilion at the head of the steps. End: His face blooms into a delighted smile."
+    composition: "Lord centred in the pavilion; the Alvar's shoulder a soft mass lower left."
+    emotion: "The Lord's joy in His devotee's song."
+    colour: "morning gold, mist white"
+    gen: video
+    status: draft
+
+  - id: S07-460
+    beat: "'If You like, You may learn it from me'"
+    narration: "అప్పుడు ఆళ్వార్ అన్నారు. కావాలంటే, ఈ కవితా రహస్యాన్ని, నా దగ్గర నేర్చుకోవచ్చు."
+    narration_ids: [N07-031, N07-032]
+    duration_s: 6.6
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thirukkannamangai
+    lighting: morning
+    camera: "MCU, 85mm, slightly high (the Lord's eyeline from the pavilion), locked"
+    action: "Start: the Alvar on the steps looks up (just off lens), still glowing from the song. End: a playful, affectionate smile; he opens his right hand toward the Lord as a teacher invites a pupil."
+    composition: "Centred, looking up; the tank's shine behind."
+    emotion: "Play: intimacy so deep it can tease God."
+    colour: "gold face, silver water"
+    gen: video
+    status: draft
+
+  - id: S07-470
+    beat: "The bees settle to listen (the devas of Kannamangai)"
+    pasuram: "పెరియ తిరుమొళి 7.10.10: … కఱ్కలాం కవియిన్ పొరుళ్ తానే (shot 1 of 4)"
+    pasuram_before: N07-033
+    narration: null
+    narration_ids: []
+    duration_s: 8
+    style: c
+    characters: []
+    location: thirukkannamangai
+    lighting: morning
+    camera: "Insert, 85mm macro, low, locked"
+    action: "Under the gopuram's base cornice the honeycomb hangs gold in the morning light; bees gather and settle on it, still, as if listening."
+    composition: "Comb centred under the dark cornice line."
+    emotion: "Heaven listening."
+    colour: "honey gold on grey granite"
+    gen: video
+    status: draft
+
+  - id: S07-480
+    beat: "The Lord accepts, smiling"
+    pasuram: "పెరియ తిరుమొళి 7.10.10 (shot 2 of 4)"
+    pasuram_before: N07-033
+    narration: null
+    narration_ids: []
+    duration_s: 10
+    style: c
+    characters: [thiruninravur-bhaktavatsala]
+    location: thirukkannamangai
+    lighting: morning
+    camera: "MS, 50mm, slightly low, frontal, symmetrical, slow push-in"
+    action: "The Lord in the pavilion, frontal; He listens with a deep, delighted smile and slowly inclines His head."
+    composition: "Centred between two pavilion pillars."
+    emotion: "Divine delight, dignified."
+    colour: "rain-cloud blue, yellow silk, morning gold"
+    gen: video
+    status: draft
+
+  - id: S07-490
+    beat: "The Alvar sings with joy"
+    pasuram: "పెరియ తిరుమొళి 7.10.10 (shot 3 of 4)"
+    pasuram_before: N07-033
+    narration: null
+    narration_ids: []
+    duration_s: 10
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thirukkannamangai
+    lighting: morning
+    camera: "MWS, 35mm, eye level, locked"
+    action: "Start: the Alvar stands on the tank steps singing, the vel on his shoulder. End: his free hand opens outward with the phrase; mist lifts off the water behind him."
+    composition: "Left third; the tank and its reflections behind."
+    emotion: "Joy."
+    colour: "white mist, gold light, silver tank"
+    gen: video
+    status: draft
+
+  - id: S07-500
+    beat: "Everything mirrored in the still tank"
+    pasuram: "పెరియ తిరుమొళి 7.10.10 (shot 4 of 4)"
+    pasuram_before: N07-033
+    narration: null
+    narration_ids: []
+    duration_s: 12
+    style: c
+    characters: [thiruninravur-bhaktavatsala, thirumangai-alvar:B]
+    location: thirukkannamangai
+    lighting: morning
+    camera: "EWS, 24mm, water level, slow pull-out"
+    action: "The temple, the pavilion with the small golden Lord and the Alvar on the steps, all mirrored in the still tank; the mist lifts."
+    composition: "Symmetrical reflection; horizon on the centre line."
+    emotion: "Perfect accord between the Lord and His poet."
+    colour: "pastel stucco, gold, white mist"
+    gen: still
+    status: draft
+
+  # ---------------------------------------------- the later acharyas (narration only: never shown)
+  - id: S07-510
+    beat: "Time passes: the same tank at evening, empty"
+    narration: "ఆ మాట, తర్వాతి కాలంలో నెరవేరిందని పెద్దలు చెబుతారు."
+    narration_ids: [N07-033]
+    duration_s: 5.0
+    style: c
+    characters: []
+    location: thirukkannamangai
+    lighting: evening
+    camera: "EWS, 24mm, water level, locked (the S07-500 frame); dissolve in"
+    action: "The same view, now in warm amber evening, no figures; a lamp burns in the gateway."
+    composition: "As S07-500."
+    emotion: "Centuries in one dissolve."
+    colour: "amber, lamp gold"
+    gen: still
+    needs: "thirukkannamangai evening state"
+    status: draft
+
+  - id: S07-520
+    beat: "Nampillai: one flame lights another"
+    narration: "ఆళ్వార్ అంశగా నంబిళ్ళై అవతరించారు."
+    narration_ids: [N07-034]
+    duration_s: 3.5
+    style: c
+    characters: []
+    location: thirukkannamangai
+    lighting: evening
+    camera: "Insert CU, 85mm, locked"
+    action: "Start: a lit clay lamp and an unlit one side by side on the pavilion step. End: the flame leans and the second wick catches; two flames burn as one. No hands, no people."
+    composition: "Two lamps centred, dark stone behind."
+    emotion: "The same light in a new lamp."
+    colour: "two gold flames in amber dark"
+    gen: video
+    needs: "thirukkannamangai evening state"
+    status: draft
+
+  - id: S07-530
+    beat: "Periyavachan Pillai: the Lord as the pupil (empty seats)"
+    narration: "కృష్ణుని అంశగా పెరియవాచ్చాన్ పిళ్ళై వారి శిష్యులయ్యారు."
+    narration_ids: [N07-035]
+    duration_s: 4.9
+    style: c
+    characters: []
+    location: thirukkannamangai
+    lighting: evening
+    camera: "WS insert, 35mm, seated height, locked"
+    action: "Inside the pavilion at evening: a teacher's low seat with an open palm-leaf manuscript on a stand and, facing it, a pupil's mat with a single peacock feather laid on it; the two lamps burn between them. No people."
+    composition: "Seats left and right in profile to each other; lamps on the centre line."
+    emotion: "The playful promise kept: Krishna sits as the pupil."
+    colour: "amber, lamp gold, one peacock blue-green"
+    gen: still
+    needs: "props: palm-leaf manuscript on a stand, peacock feather"
+    status: draft
+
+  - id: S07-540
+    beat: "The first commentary"
+    narration: "దివ్య ప్రబంధాలన్నిటికీ మొట్టమొదట వ్యాఖ్యానం రచించినది, ఆ పెరియవాచ్చాన్ పిళ్ళైయే."
+    narration_ids: [N07-036]
+    duration_s: 8.0
+    style: c
+    characters: []
+    location: thirukkannamangai
+    lighting: evening
+    camera: "Insert, 50mm, slow lateral truck right"
+    action: "A long row of bound palm-leaf volumes on a low wooden shelf in lamplight, ever thicker; the truck ends on one leaf lying open, dense with illegible incised strokes, an iron stylus resting on it."
+    composition: "Volumes on the lower half; lamp from frame left."
+    emotion: "A tradition written down for all time."
+    colour: "honey leaves, dark wood, lamp gold"
+    gen: still
+    needs: "props: as S06-270"
+    status: draft
+
+  # ============================================================ §8 SRIRANGAM KAINKARYAM
+  # ---------------------------------------------- S08a Srirangam arrival
+  - id: S08-010
+    beat: "Srirangam, the Srivaishnava capital, at dawn"
+    narration: "యాత్రలో ఆళ్వార్, శ్రీవైష్ణవ రాజధాని అయిన శ్రీరంగం చేరుకున్నారు."
+    narration_ids: [N08-001]
+    duration_s: 5.5
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: "srirangam (island + before)"
+    lighting: dawn-mist
+    camera: "EWS, 24mm, river level, locked"
+    action: "Start: mist on the Kaveri; across the water the island temple, low within its three walls, the golden vimana catching the first light. End: the Alvar and his sishyas, small, step onto the near bank at frame left and stop, looking across."
+    composition: "Temple centre-right, the vimana the brightest point; figures lower left; wide water between."
+    emotion: "Arrival at the heart of the faith."
+    colour: "pink-gold mist, gold vimana"
+    gen: video
+    status: draft
+
+  - id: S08-020
+    beat: "Ranganatha: the One for whom all will be built (a glimpse)"
+    narration: "రంగనాథ స్వామి ఆలయాన్ని,"
+    narration_ids: [N08-002]
+    duration_s: 2.6
+    style: c
+    characters: [ranganatha]
+    location: "srirangam (sanctum)"
+    lighting: "lamp-lit sanctum"
+    camera: "WS, 35mm, slightly low, frontal, locked"
+    action: "In the dark sanctum Ranganatha reclines on Adisesha, head at frame left under the five hoods, golden feet at right; only the gold of crown, hands, feet and the Lakshmi pendant catches the ghee lamps. Still."
+    composition: "One long horizontal form across the centre; lamps low at both edges."
+    emotion: "Stillness and scale."
+    colour: "near-black, gold accents, yellow silk edge"
+    gen: still
+    needs: "srirangam sanctum interior (lamp-lit)"
+    status: draft
+
+  - id: S08-030
+    beat: "The resolve to build"
+    narration: "(cont.) గోపురాలతో, ప్రాకారాలతో, మండపాలతో, వైభవంగా నిర్మించాలని సంకల్పించారు."
+    narration_ids: [N08-002]
+    duration_s: 6.5
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: "srirangam (river bank)"
+    lighting: dawn-mist
+    camera: "CU, 85mm, eye level, slow push-in"
+    action: "Start: the Alvar on the bank looks across to frame right, the golden vimana a small glint in his eyes. End: his gaze widens across the island as if measuring it, and his jaw sets: a decision."
+    composition: "Face on the left third, lead room to frame right."
+    emotion: "Resolve: a warrior's ambition turned to service."
+    colour: "dawn gold key from frame right, mist blue behind"
+    gen: video
+    status: draft
+
+  - id: S08-040
+    beat: "It needs immense wealth (PLAN camera: before)"
+    narration: "దానికి అపారమైన ధనం కావాలి."
+    narration_ids: [N08-003]
+    duration_s: 3.5
+    style: c
+    characters: []
+    location: "srirangam (island + before)"
+    lighting: dawn-mist
+    camera: "EWS, 24mm, PLAN camera (high aerial, same set-up as S08-220 and S08-300), locked"
+    action: "From high above: the small temple inside its three walls at the centre, and around it the vast empty sand, groves and village between the walls and the river."
+    composition: "Temple small in the centre; the empty ground fills the frame (negative space)."
+    emotion: "The size of the dream is the size of the need."
+    colour: "pale dawn, mist, one gold point"
+    gen: still
+    status: draft
+
+  # ---------------------------------------------- S08b The vihara and the island
+  - id: S08-050
+    beat: "The companions tell of a golden image"
+    narration: "నాగపట్టణంలోని ఒక బౌద్ధ విహారంలో, బంగారు విగ్రహం ఉంది, అని సహచరులు చెప్పారు."
+    narration_ids: [N08-004]
+    duration_s: 7.7
+    style: c
+    characters: [neermel-nadappan:S, thirumangai-alvar:B]
+    location: "srirangam (river bank)"
+    lighting: dawn-mist
+    camera: "MS two-shot, 35mm, eye level, locked"
+    action: "Start: Neermel Nadappan, leaning on his bamboo staff beside the Alvar, speaks low and points east (screen right). End: the Alvar turns his head to follow the point, listening."
+    composition: "Both facing screen right; Neermel nearer camera on the left."
+    emotion: "Intrigue: a hidden treasure."
+    colour: "dawn gold, mist blue"
+    gen: video
+    status: draft
+
+  - id: S08-060
+    beat: "Hidden where, no one knows: the chained door"
+    narration: "అది ఎక్కడ, ఎలా దాచారో, ఎవరికీ తెలియదు."
+    narration_ids: [N08-005]
+    duration_s: 3.8
+    style: c
+    characters: []
+    location: nagapattinam-vihara
+    lighting: night
+    camera: "WS, 28mm, eye level, symmetrical, slow push-in"
+    action: "The vihara courtyard by moonlight: stupa and peepal at left, the image hall's door shut dead-centre at the top of its steps, the chain glinting across it. No people."
+    composition: "As the approved night plate; the door on the vertical axis."
+    emotion: "A locked secret."
+    colour: "moon blue-black, one steel glint"
+    gen: still
+    status: draft
+
+  - id: S08-070
+    beat: "Only the sculptor knows"
+    narration: "దానిని నిర్మించిన శిల్పి మాత్రమే, ఆ రహస్యం తెలిసినవాడు."
+    narration_ids: [N08-006]
+    duration_s: 4.7
+    style: c
+    characters: [sculptor-shilpi]
+    location: sculptor-island
+    lighting: afternoon-haze
+    camera: "MS, 50mm, eye level, locked"
+    action: "Start: under the thatch of his open workshop the old sculptor taps a chisel into a stone block with his mallet, the furnace glowing behind, the silver water beyond. End: he pauses and blows the dust off the stone."
+    composition: "Sculptor on the right third; water bright through the open side at left."
+    emotion: "The keeper of the secret, unaware."
+    colour: "pearly haze, orange furnace glow"
+    gen: video
+    status: draft
+
+  - id: S08-080
+    beat: "The crossing to the island"
+    narration: "ఆ శిల్పి దూరంగా ఒక ద్వీపంలో ఉంటున్నాడని తెలిసి, ఆళ్వార్ అక్కడికి వెళ్ళారు."
+    narration_ids: [N08-007]
+    duration_s: 6.6
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: sculptor-island
+    lighting: afternoon-haze
+    camera: "EWS, 24mm, water level, slow lateral truck right"
+    action: "A long dugout crosses the wide silver river screen right toward the small island, Neermel Nadappan standing at the stern poling with his bamboo pole, the Alvar seated at the bow, two sishyas between."
+    composition: "Island on the right third; the boat small on the water's middle band."
+    emotion: "A quiet caper begins."
+    colour: "silver water, pearly sky, smoke grey"
+    gen: video
+    status: draft
+
+  - id: S08-090
+    beat: "Talk meant to be overheard"
+    narration: "శిల్పి వినేలా, ఆ విహారంలో విగ్రహం దొంగిలించబడిందట, అని శిష్యులతో మాట్లాడారు."
+    narration_ids: [N08-008]
+    duration_s: 6.9
+    style: c
+    characters: [sculptor-shilpi, thirumangai-alvar:B, tholavazhakkan:S, thaladhuvan:S]
+    location: sculptor-island
+    lighting: afternoon-haze
+    camera: "MWS, 35mm, eye level, deep focus, locked"
+    action: "Start: the sculptor works in the foreground at frame right, back half-turned; in the background by the moored boat the Alvar talks with Tholavazhakkan and Thaladhuvan, as if telling news. End: the sculptor's mallet stops in mid-air; he freezes, listening."
+    composition: "Foreground sculptor large at right; the group small at left in sharp focus too."
+    emotion: "A gentle trap (a caper, never mocking)."
+    colour: "haze, furnace orange in the foreground"
+    gen: video
+    status: draft
+
+  - id: S08-100
+    beat: "The sculptor blurts it out"
+    narration: "అదెలా సాధ్యం, ఆ గొలుసు లాగకుండా తలుపు తెరుచుకోదే,"
+    narration_ids: [N08-009]
+    duration_s: 4.0
+    style: c
+    characters: [sculptor-shilpi]
+    location: sculptor-island
+    lighting: afternoon-haze
+    camera: "MCU, 85mm, eye level, locked"
+    action: "Start: the sculptor, frozen with the mallet raised. End: he turns sharply toward them (screen left) and blurts out, his free hand miming a pull on a chain."
+    composition: "Right third turning left."
+    emotion: "Pride beats caution (a light, kind beat)."
+    colour: "warm furnace side light"
+    gen: video
+    status: draft
+
+  - id: S08-110
+    beat: "The secret: the chain through the wall"
+    narration: "(cont.) అని శిల్పి కంగారులో రహస్యమంతా చెప్పేశాడు."
+    narration_ids: [N08-009]
+    duration_s: 4.1
+    style: c
+    characters: []
+    location: "nagapattinam-vihara (chain-door close view)"
+    lighting: night
+    camera: "Insert, 50mm, eye level, slow push-in toward the hole"
+    action: "The shut door at night: the iron ring at the centre seam and the chain running through two loops into the square hole in the wall beside it; the push follows the chain to the hole. No people."
+    composition: "As the approved chain-door plate."
+    emotion: "The secret revealed."
+    colour: "moon blue, iron glint"
+    gen: still
+    status: draft
+
+  - id: S08-120
+    beat: "Knowing the secret: the chain is pulled, gold light spills"
+    narration: "ఆ రహస్యం తెలిసి,"
+    narration_ids: [N08-010]
+    duration_s: 3.5
+    breath_s: 2.0
+    style: c
+    characters: [thaladhuvan:S]
+    location: "nagapattinam-vihara (chain-door close view)"
+    lighting: night
+    camera: "CU, 50mm, door height, locked"
+    action: "Start: a long, slender hand (Thaladhuvan's) reaches into the square hole beside the door. End: it pulls; the chain draws taut, the inner bar slides and the door cracks open a hand's width; a soft gold glow spills out (the image itself never seen)."
+    composition: "Door seam centre, hole at right; the gold sliver on the axis."
+    emotion: "Suspense, then wonder."
+    colour: "moon blue, then a gold sliver"
+    gen: video
+    status: draft
+
+  - id: S08-130
+    beat: "The image carried away (overhead)"
+    narration: "(cont.) ఆళ్వార్ ఆ విగ్రహాన్ని శ్రీరంగానికి తెచ్చారు."
+    narration_ids: [N08-010]
+    duration_s: 3.3
+    style: c
+    characters: [thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S]
+    location: nagapattinam-vihara
+    lighting: night
+    camera: "Top-down, 28mm, very high, locked"
+    action: "From straight above the moonlit courtyard: small figures carry a long, cloth-wrapped bundle slung from a bamboo pole out of the image hall and across the courtyard toward the gate (screen right), the Alvar leading; the stupa top and the peepal crown at frame left."
+    composition: "Graphic plan view: round stupa, square court, a moving line of figures."
+    emotion: "Quick, quiet purpose."
+    colour: "blue-black, moon-silver, one gold glint at a fold"
+    gen: video
+    needs: "props: the wrapped image bundle"
+    status: draft
+
+  # ---------------------------------------------- S08c The farmer's field
+  - id: S08-140
+    beat: "The farmer's claim"
+    narration: "దారిలో ఒక పొలంలో దాచిన విగ్రహం గురించి, ఒక రైతుతో వాదన వచ్చింది."
+    narration_ids: [N08-011]
+    duration_s: 6.2
+    style: c
+    characters: [farmer, thirumangai-alvar:B]
+    location: farmer-field-night
+    lighting: night-moon
+    camera: "MWS, 35mm, eye level, locked"
+    action: "Start: on a patch of freshly turned earth in the moonlit stubble the farmer stands at frame right with his hoe and a raised clay lamp, facing the Alvar at frame left. End: the farmer stamps on the turned earth and jabs a finger at it, arguing."
+    composition: "Two figures in profile across the frame; the watch-hut lamp between them in the distance."
+    emotion: "A tense standoff, kept dignified."
+    colour: "cold blue moon, one warm lamp"
+    gen: video
+    status: draft
+
+  - id: S08-150
+    beat: "'Let us talk tomorrow, with the deeds'"
+    narration: "రేపు పత్రాలతో మాట్లాడదాం అని చెప్పి,"
+    narration_ids: [N08-012]
+    duration_s: 3.2
+    breath_s: 1.0
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: farmer-field-night
+    lighting: night-moon
+    camera: "MCU, 85mm, eye level, locked"
+    action: "Start: the Alvar listens calmly, moonlit, warm lamplight on his face from frame right. End: he raises both palms in a placating gesture and nods with a gentle smile."
+    composition: "Left third facing right."
+    emotion: "Calm cleverness."
+    colour: "blue moon rim, warm lamp key"
+    gen: video
+    status: draft
+
+  - id: S08-160
+    beat: "That same night they slip away"
+    narration: "(cont.) ఆ రాత్రే ముందుకు సాగిపోయారు."
+    narration_ids: [N08-012]
+    duration_s: 3.3
+    style: c
+    characters: [farmer, thirumangai-alvar:B, neermel-nadappan:S, nizhalil-odhunguvan:S, thaladhuvan:S, tholavazhakkan:S]
+    location: farmer-field-night
+    lighting: night-moon
+    camera: "EWS, 24mm, low, locked"
+    action: "Start: the watch-hut in the foreground at frame left, its lamp glowing, the farmer asleep on its platform. End: far behind, along a moonlit bund, a line of small silhouettes slips away screen right carrying the long bundle on a pole."
+    composition: "Hut and lamp foreground left; the bund a thin line on the upper third; the moon high right."
+    emotion: "A quiet escape under the moon."
+    colour: "blue-silver, one lamp, black palms"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------- S08d Uthamar Koil: the promissory note
+  - id: S08-170
+    beat: "The vihara's people catch up at Uthamar Koil"
+    narration: "విహారానికి చెందినవారు వెంటాడి వచ్చి, ఉత్తమర్ కోయిల్ దగ్గర ఆళ్వార్ ను అడిగారు."
+    narration_ids: [N08-013]
+    duration_s: 6.0
+    style: c
+    characters: ["vihara-monks:A", "vihara-monks:B", thirumangai-alvar:B]
+    location: uthamar-koil
+    lighting: afternoon-dust
+    camera: "WS, 28mm, eye level, locked"
+    action: "Start: the Alvar stands before the small gopuram of Uthamar Koil at frame right; the two vihara monks hurry in from frame left along the dusty track. End: they stop before him, the elder holding out an open hand, demanding."
+    composition: "Monks left, the Alvar right; Srirangam hazy across the river in the right distance."
+    emotion: "Confrontation in daylight."
+    colour: "hot pale gold sand, hazy blue-green island"
+    gen: video
+    status: draft
+
+  - id: S08-180
+    beat: "The promise written (act V hands close-up)"
+    narration: "వచ్చే ఫాల్గుణ రోహిణి నాడు, వేలు తగ్గకుండా తిరిగి ఇస్తాను,"
+    narration_ids: [N08-014]
+    duration_s: 3.8
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: uthamar-koil
+    lighting: afternoon-dust
+    camera: "Insert CU, 85mm macro, knee height, locked"
+    action: "Start: the Alvar's left hand holds a thin palm leaf on his knee; his right hand sets an iron stylus at its edge. End: the stylus incises a line of illegible script-like strokes along the leaf."
+    composition: "Leaf a horizontal band across the centre; the teal border soft below."
+    emotion: "A promise with a hidden smile in it."
+    colour: "palm-leaf honey, warm skin, dust gold"
+    gen: video
+    status: draft
+
+  - id: S08-190
+    beat: "The note handed over"
+    narration: "(cont.) అని ఆళ్వార్ రాసి ఇచ్చారు."
+    narration_ids: [N08-014]
+    duration_s: 3.2
+    style: c
+    characters: [thirumangai-alvar:B, "vihara-monks:A"]
+    location: uthamar-koil
+    lighting: afternoon-dust
+    camera: "MS two-shot, 35mm, eye level, locked"
+    action: "Start: the Alvar at frame right holds out the rolled, tied leaf. End: the elder monk at frame left takes it in both hands and studies it, satisfied but wary."
+    composition: "Profiles facing each other; the note at the centre."
+    emotion: "A bargain sealed."
+    colour: "as S08-170"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------- S08e The building
+  - id: S08-200
+    beat: "With that gold (match cut, part 1: gold in the dark)"
+    narration: "ఆ బంగారంతో,"
+    narration_ids: [N08-015]
+    duration_s: 3
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "insert (a dark store room)"
+    lighting: "one lamp"
+    camera: "Insert CU, 85mm, locked"
+    action: "A fold of coarse cloth is drawn back in lamplight to show only a curve of polished gold surface, glowing. No face, no recognisable form."
+    composition: "The gold shape centred, matching the vimana's position in S08-210."
+    emotion: "Gold as possibility."
+    colour: "deep brown dark, one gold curve"
+    gen: video
+    status: draft
+
+  - id: S08-210
+    beat: "Match cut, part 2: the golden Ranga vimana"
+    narration: "(cont.) శ్రీరంగంలో గోపురాలు,"
+    narration_ids: [N08-015]
+    duration_s: 3
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "srirangam (island + during)"
+    lighting: noon-dust
+    camera: "MCU of the vimana, 85mm, low, locked"
+    action: "The golden Ranga vimana at noon, its front gable window and row of pot finials blazing against the dusty sky; scaffolding poles at the frame edges."
+    composition: "Vimana centred in the same place as the gold in S08-200."
+    emotion: "The gold reborn as offering."
+    colour: "gold on dust white"
+    gen: still
+    status: draft
+
+  - id: S08-220
+    beat: "The walls rise (PLAN camera: during)"
+    narration: "(cont.) ప్రాకారాలు,"
+    narration_ids: [N08-015]
+    duration_s: 4
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: []
+    location: "srirangam (island + during)"
+    lighting: noon-dust
+    camera: "EWS, 24mm, PLAN camera (as S08-040), locked; post: slow push"
+    action: "From high above at noon: the fourth wall rising around the old three in bamboo scaffolding, gopuram bases on the south axis, kilns smoking, elephants and carts as specks."
+    composition: "Identical framing to S08-040."
+    emotion: "Scale and energy."
+    colour: "noon dust gold, lime white, brick red, smoke"
+    gen: still
+    status: draft
+
+  - id: S08-230
+    beat: "The work: an elephant hauls granite (breathing beat, music)"
+    narration: null
+    narration_ids: []
+    duration_s: 5
+    style: c
+    characters: ["srirangam-builders:E", "srirangam-builders:C"]
+    location: "srirangam (island + during)"
+    lighting: noon-dust
+    camera: "WS, 28mm, low, locked"
+    action: "Start: a work elephant, its mahout on its neck, leans into its harness at the foot of an earthen ramp, dust rising. End: the granite block on its log rollers creeps up the ramp, labourers pushing at the sides."
+    composition: "Ramp a diagonal from lower left to upper right; the wall in scaffolding behind."
+    emotion: "Effort and joy of building."
+    colour: "dust gold, grey granite"
+    gen: video
+    status: draft
+
+  - id: S08-240
+    beat: "The Alvar and the master builder on the new wall"
+    narration: "(cont.) మండపాలు నిర్మించారు."
+    narration_ids: [N08-015]
+    duration_s: 4
+    timing: "montage: design length; the line is split at its commas and staggered over the plates (never sped up)"
+    style: c
+    characters: [thirumangai-alvar:B, "srirangam-builders:A"]
+    location: "srirangam (island + during)"
+    lighting: noon-dust
+    camera: "MS two-shot, 35mm, low, locked"
+    action: "Start: on top of the half-built wall the master builder unrolls a palm-leaf plan beside the Alvar. End: the Alvar points out along the line of the new wall; the builder nods."
+    composition: "Both against the dusty sky; the wall line runs out of frame right."
+    emotion: "The Alvar as builder: vision in service."
+    colour: "noon gold, dust white sky"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------- S08f The due day and the court
+  - id: S08-250
+    beat: "The due day: the monks at the new gateway"
+    narration: "గడువు రోజున వారు వస్తే,"
+    narration_ids: [N08-016]
+    duration_s: 3.4
+    breath_s: 1.5
+    style: c
+    characters: ["vihara-monks:A", "vihara-monks:B"]
+    location: "srirangam (island + after, ground level at the new south gateway of the fourth wall)"
+    lighting: golden-evening
+    camera: "WS, 28mm, low, symmetrical, locked"
+    action: "Start: the new south gateway of the fourth wall stands finished in golden evening light. End: the two monks walk in from frame left and stop before it, looking up at walls their gold has built."
+    composition: "Gateway dead-centre; monks small at its foot, left of centre."
+    emotion: "Irony, gently."
+    colour: "golden evening, long blue shadows"
+    gen: video
+    needs: "ground-level view of the new fourth-wall south gateway (from the srirangam after block)"
+    status: draft
+
+  - id: S08-260
+    beat: "The finger given"
+    narration: "(cont.) ఆళ్వార్ ఆ విగ్రహం యొక్క ఒక వేలి భాగాన్ని ఇచ్చారు."
+    narration_ids: [N08-016]
+    duration_s: 4.6
+    style: c
+    characters: [thirumangai-alvar:B, "vihara-monks:A"]
+    location: "srirangam (new south gateway)"
+    lighting: golden-evening
+    camera: "Insert CU, 85mm macro, locked"
+    action: "Start: the Alvar's hands hold a folded cloth. End: they open it and lay the single gold finger, on its cloth, into the elder monk's waiting palms."
+    composition: "Hands enter from right (the Alvar) and left (the monk); the finger at the centre."
+    emotion: "The joke lands softly."
+    colour: "gold finger, saffron cloth, warm evening skin"
+    gen: video
+    status: draft
+
+  - id: S08-270
+    beat: "'Not a finger less, as I promised'"
+    narration: "వేలు తగ్గకుండా ఇస్తానన్నాను కదా, అన్నారు."
+    narration_ids: [N08-017]
+    duration_s: 3.7
+    style: c
+    characters: ["vihara-monks:A", thirumangai-alvar:B]
+    location: "srirangam (new south gateway)"
+    lighting: golden-evening
+    camera: "MS two-shot, 35mm, eye level, locked"
+    action: "Start: the elder monk stares down at the gold finger in his palms. End: he looks up, dumbfounded, at the Alvar, who smiles gently, the vel on his shoulder."
+    composition: "Monk left, the Alvar right (the line held from Uthamar Koil)."
+    emotion: "Mischief, never mockery."
+    colour: "golden evening"
+    gen: video
+    status: draft
+
+  - id: S08-280
+    beat: "To the assembly"
+    narration: "విషయం న్యాయస్థానానికి వెళ్ళింది."
+    narration_ids: [N08-018]
+    duration_s: 3.7
+    breath_s: 1.0
+    style: c
+    characters: ["sabha-elders:A", "sabha-elders:B", "sabha-elders:C", "vihara-monks:A", "vihara-monks:B", thirumangai-alvar:B, tholavazhakkan:S]
+    location: court-of-justice
+    lighting: day
+    camera: "WS, 24mm, eye level, symmetrical, locked"
+    action: "Start and end: the three elders seated on the raised platform at the back, centred; the vihara monks on the floor at frame left, the Alvar and Tholavazhakkan at frame right; hard bars of sunlight between the pillars. A held stillness before the case."
+    composition: "Symmetry of justice; the two parties balanced left and right."
+    emotion: "Gravity and fairness."
+    colour: "cool stone shade, hard sun shapes"
+    gen: still
+    status: draft
+
+  - id: S08-290
+    beat: "Tholavazhakkan wins the case"
+    narration: "తోలావళక్కన్ వాదనతో, ఆళ్వార్ పక్షమే గెలిచింది."
+    narration_ids: [N08-019]
+    duration_s: 4.7
+    style: c
+    characters: [tholavazhakkan:S, "sabha-elders:A"]
+    location: court-of-justice
+    lighting: day
+    camera: "MS, 50mm, low, locked"
+    action: "Start: Tholavazhakkan stands chest out before the elders, the palm-leaf note held high in his left hand. End: his right index finger rises for the final point; behind him, soft, the presiding elder nods."
+    composition: "Tholavazhakkan on the right third facing left toward the platform; the elder soft upper left."
+    emotion: "The pleader who never loses; justice with a smile."
+    colour: "sun bar across his chest, cool shade behind"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------- S08g Praise and the pause ("do not imitate")
+  - id: S08-300
+    beat: "Bhattar's praise (PLAN camera: after; Bhattar is never shown)"
+    narration: "పరాశర భట్టర్, శ్రీరంగరాజ స్తవంలో, ఈ కైంకర్యాన్ని కీర్తించారు."
+    narration_ids: [N08-020]
+    duration_s: 5.3
+    style: c
+    characters: []
+    location: "srirangam (island + after)"
+    lighting: golden-evening
+    camera: "EWS, 24mm, PLAN camera (as S08-040), locked; post: slow push"
+    action: "From high above in golden evening: the finished fourth wall with one small gopuram centred on each side around the old three walls, the golden vimana at the centre, the village and the gold river beyond."
+    composition: "Identical framing to S08-040 and S08-220: before, during, after."
+    emotion: "Accomplishment, praised for centuries."
+    colour: "golden evening, long blue shadows, gold river"
+    gen: still
+    status: draft
+
+  - id: S08-310
+    beat: "'Salutations to Parakala Kavi': the Alvar at the new gateway"
+    narration: "ఇతర మతాల ప్రతిమలను కూడా, రంగనాథుని సేవకు మళ్ళించిన పరకాల కవికి నమస్కారం, అని."
+    narration_ids: [N08-021]
+    duration_s: 7.4
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: "srirangam (new south gateway)"
+    lighting: golden-evening
+    camera: "WS, 28mm, eye level, symmetrical, slow push-in"
+    action: "Start: the Alvar stands small in the new south gateway, back to camera, in anjali, looking in along the axis through the inner gopurams to the golden vimana. End: he bows his head."
+    composition: "Gateways nested on the axis; the gold vimana at the vanishing point."
+    emotion: "Everything given to Ranganatha."
+    colour: "evening gold, nested shadows"
+    gen: video
+    needs: "ground-level view of the new south gateway (as S08-250)"
+    status: draft
+
+  - id: S08-320
+    beat: "Pause 1: the still Kaveri"
+    narration: "మళ్ళీ ఒకసారి గుర్తుచేసుకుందాం. ఆళ్వార్ ప్రతి పనీ, భగవంతుని కోసమే, నిస్వార్థంగా చేశారు."
+    narration_ids: [N08-022, N08-023]
+    duration_s: 8.0
+    style: c
+    characters: []
+    location: "srirangam (island + after, the Kaveri)"
+    lighting: golden-evening
+    camera: "WS, 35mm, water level, locked"
+    action: "The Kaveri mirror-still at dusk, the golden vimana far off reflected in it; nothing moves but one slow ripple."
+    composition: "Horizon on the centre line; reflection below."
+    emotion: "A held, quiet pause."
+    colour: "dusk gold on still water"
+    gen: still
+    status: draft
+
+  - id: S08-330
+    beat: "Pause 2: one steady lamp"
+    narration: "మత్ నిమిత్తం కృతం పాపం అపి పుణ్యాయ కల్పతే, అని భగవంతుడే చెప్పాడు. నా కోసం చేసినది, పుణ్యమే అవుతుంది."
+    narration_ids: [N08-024, N08-025]
+    duration_s: 9.2
+    style: c
+    characters: []
+    location: "srirangam (the new wall coping)"
+    lighting: golden-evening
+    camera: "CU, 85mm, coping height, slow push-in"
+    action: "A single clay lamp on the new wall's coping at dusk, its flame steady; the golden vimana soft and far behind."
+    composition: "Lamp on the left third; vimana a soft gold shape on the right."
+    emotion: "Stillness: what is done for Him."
+    colour: "lamp gold, violet dusk"
+    gen: still
+    status: draft
+
+  - id: S08-340
+    beat: "Pause 3: follow only their devotion"
+    narration: "కానీ ఆ నిస్వార్థత మనకు లేనంత వరకు, మనం వారి చర్యలను అనుకరించకూడదు. వారి భక్తిని మాత్రమే అనుసరించాలి."
+    narration_ids: [N08-026, N08-027]
+    duration_s: 10.2
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: "srirangam (river steps)"
+    lighting: golden-evening
+    camera: "MS from behind three-quarter, 50mm, seated eye level, slow push-in"
+    action: "The Alvar sits still on the river steps at dusk in anjali, facing the island temple across the water; the push ends on his joined hands against the far gold of the vimana."
+    composition: "His shoulder and hands left of centre; vimana soft right."
+    emotion: "Devotion is what we may follow."
+    colour: "dusk gold, his white cloth"
+    gen: video
+    status: draft
+
+  # ============================================================ §9 MANGALAM, PARAMAPADA PRAPTI
+  - id: S09-010
+    beat: "A whole life of service: he still feeds the devotees"
+    narration: "ఇలా జీవితమంతా, భగవంతునికి, భక్తులకు, కైంకర్యం చేస్తూ గడిపారు తిరుమంగై ఆళ్వార్."
+    narration_ids: [N09-001]
+    duration_s: 7.1
+    style: c
+    characters: [thirumangai-alvar:B, "srivaishnava-devotees:A", "srivaishnava-devotees:D", "srivaishnava-devotees:E"]
+    location: mangai-madam
+    lighting: evening
+    camera: "WS, 28mm, seated eye level, slow lateral truck right"
+    action: "Start: in the evening hall devotees sit in long rows before banana leaves, lamps lit. End: the Alvar moves down the row (screen right), ladling rice from a brass vessel onto each leaf, bowing a little to each."
+    composition: "The row a diagonal into depth; the Alvar standing tall among the seated."
+    emotion: "The feeding vow, kept for a lifetime."
+    colour: "blue dusk, cauldron orange, lamp gold, banana green"
+    gen: video
+    status: draft
+
+  - id: S09-020
+    beat: "Thirukkurungudi: the last stillness"
+    narration: "చివరకు, తిరుక్కురుంగుడి దివ్యదేశంలో, ఆళ్వార్ పరమపదం చేరుకున్నారని చెబుతారు."
+    narration_ids: [N09-002]
+    duration_s: 6.4
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: thirukkurungudi
+    lighting: dawn-stillness
+    camera: "WS, 28mm, eye level, locked"
+    action: "Start and end: the Alvar sits on a boulder beside the mirror-calm river pool in anjali, facing the small temple across the paddy, the vel resting against the rock; mountains in mist behind; utterly still."
+    composition: "As the approved v2b plate; the figure on a foreground boulder, left of centre."
+    emotion: "Peace."
+    colour: "pale gold, cool blue mist, mirror pools"
+    gen: still
+    status: draft
+
+  - id: S09-030
+    beat: "Paramapadam, gently: the empty rock (breathing beat, slow dissolve)"
+    narration: null
+    narration_ids: []
+    duration_s: 6
+    style: c
+    characters: []
+    location: thirukkurungudi
+    lighting: dawn-stillness
+    camera: "WS, 28mm, the S09-020 frame, locked; slow dissolve from S09-020"
+    action: "The same frame: the boulder is empty but for his tulasi mala; the first sun touches the vimana and the pool turns gold. No people."
+    composition: "As S09-020."
+    emotion: "He has gone home."
+    colour: "the pool turning gold"
+    gen: still
+    notes: ["Least sure (see notes). Alternative: hold on him as the sunlight covers him in gold, fading to white."]
+    status: draft
+
+  - id: S09-040
+    beat: "Thiruvali-Thirunagari: his image consecrated"
+    narration: "ఆళ్వార్ కాలంలోనే, వారి దివ్య మంగళ విగ్రహం, తిరువాలి తిరునగరిలో ప్రతిష్ఠించబడింది."
+    narration_ids: [N09-003]
+    duration_s: 6.8
+    style: c
+    characters: []
+    location: "thiruvali-thirunagari (block A)"
+    lighting: evening-lamps
+    camera: "EWS, 24mm, eye level, slow push-in toward the open doorway"
+    action: "The Thirunagari temple at golden evening turning to dusk, rows of clay lamps along the copings and on the gateway, warm glow from the open doorway. No people."
+    composition: "As the approved v5 plate; the doorway on the push's axis."
+    emotion: "Permanence begins."
+    colour: "golden evening to violet, lamp gold"
+    gen: still
+    status: draft
+
+  - id: S09-050
+    beat: "The two of them, to this day"
+    narration: "కుముదవల్లి నాచియార్ తో కలిసి, దంపతులుగా, ఈనాటికీ అక్కడ దర్శనమిస్తున్నారు."
+    narration_ids: [N09-004]
+    duration_s: 6.4
+    style: c
+    characters: ["thirumangai-alvar-archa:A+DRESS"]
+    location: "thiruvali-thirunagari (sanctum)"
+    lighting: "lamp-lit sanctum"
+    camera: "MWS, 50mm, slightly low, frontal, symmetrical, locked"
+    action: "The two dressed bronze images on the gilded altar: the Alvar larger at right with anjali and the vel, Kumudavalli smaller at left; garlands, silk drapes, a small bell-lamp burning in front. Only the flame moves."
+    composition: "Symmetrical pair; the lamp on the centre line."
+    emotion: "Together, to this day."
+    colour: "dark bronze, jasmine white, royal blue and green silk, lamp gold"
+    gen: still
+    needs: "thiruvali-thirunagari sanctum interior (gilded altar), unless the approved restyle v3 already serves"
+    status: draft
+
+  - id: S09-060
+    beat: "The beauty of the image"
+    narration: "ఆ దివ్య మంగళ విగ్రహం ఎంత అందంగా ఉంటుందంటే,"
+    narration_ids: [N09-005]
+    duration_s: 4.7
+    breath_s: 1.5
+    style: c
+    characters: ["thirumangai-alvar-archa:A+DRESS"]
+    location: "thiruvali-thirunagari (sanctum)"
+    lighting: "lamp-lit sanctum"
+    camera: "MCU, 85mm, slightly low, slow push-in"
+    action: "The Alvar image's bronze face under the white parivattam headcloth, the namam, the jasmine; the lamplight moves slowly on the dark bronze."
+    composition: "Face centred, frontal."
+    emotion: "A face that holds you."
+    colour: "dark bronze, white headcloth, lamp gold"
+    gen: still
+    status: draft
+
+  - id: S09-070
+    beat: "Those who see it once (Mamunigal is never shown)"
+    narration: "(cont.) ఒకసారి చూసినవారి మనసును ఎన్నటికీ వదలదు, అని మణవాళ మామునులు కీర్తించారు."
+    narration_ids: [N09-005]
+    duration_s: 4.5
+    style: c
+    characters: ["srivaishnava-devotees:A", "srivaishnava-devotees:D", "srivaishnava-devotees:E"]
+    location: "thiruvali-thirunagari (sanctum)"
+    lighting: "lamp-lit sanctum"
+    camera: "MS, 50mm, eye level, locked"
+    action: "Start: an elder, a woman and a child stand before the sanctum looking up (just off lens), lamp gold on their faces. End: the child's hands come together in anjali; the elder's eyes fill."
+    composition: "Three faces stepped in depth, the child lowest at frame right."
+    emotion: "The image never leaves the heart."
+    colour: "lamp gold on faces, dark sanctum"
+    gen: video
+    status: draft
+
+  - id: S09-080
+    beat: "Once, Neelan (low angle, the chieftain)"
+    narration: "ఒకప్పుడు నీలుడు."
+    narration_ids: [N09-006]
+    duration_s: 3.9
+    breath_s: 1.0
+    style: c
+    characters: [thirumangai-alvar:A]
+    location: kaveri-battlefield
+    lighting: dry-season-morning
+    camera: "MCU, 50mm, low angle, locked"
+    action: "Kaliyan the chieftain, proud, the sword resting on his shoulder, looks down past camera; a gust lifts the ends of his teal hair cloth."
+    composition: "Figure right of centre against an ochre dusty sky; framed for the dissolve into S09-090."
+    emotion: "Who he was."
+    colour: "dust ochre, gold, teal"
+    gen: video
+    status: draft
+
+  - id: S09-090
+    beat: "At last, the last of the Alvars (eye level, the saint)"
+    narration: "చివరకు, ఆళ్వార్లలో చిట్టచివరి దివ్యసూరి."
+    narration_ids: [N09-007]
+    duration_s: 3.8
+    breath_s: 2.0
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: "thiruvali-thirunagari (block A)"
+    lighting: evening-lamps
+    camera: "MCU, 50mm, eye level, the S09-080 framing, locked; dissolve from S09-080"
+    action: "The saint in the same framing, now at eye level: anjali, the vel against his shoulder, eyes closed in prayer, soft evening gold; the teal border at the frame's lower edge."
+    composition: "Matched to S09-080; lamps soft behind."
+    emotion: "The whole arc in one dissolve: from the saddle to the knees."
+    colour: "evening gold, white, teal"
+    gen: video
+    status: draft
+
+  - id: S09-100
+    beat: "Behind the change: Kumudavalli"
+    narration: "ఆ పరివర్తన వెనుక, కుముదవల్లి నాచియార్ ప్రేరణ."
+    narration_ids: [N09-008]
+    duration_s: 4.3
+    style: c
+    characters: [kumudavalli-nachiyar]
+    location: sweta-pushkarini
+    lighting: moonlight
+    camera: "MS, 50mm, eye level, slow push-in"
+    action: "Kumudavalli Nachiyar stands at the moonlit lily tank holding a white kumuda flower near her heart; she lifts her eyes and smiles softly."
+    composition: "Left third; open lilies and the moon's reflection at right."
+    emotion: "Gratitude to her."
+    colour: "lilac and silver, white lilies"
+    gen: video
+    status: draft
+
+  - id: S09-110
+    beat: "The Lord's boundless grace: the moon over Vayalali"
+    narration: "భగవంతుని అపార కృప."
+    narration_ids: [N09-009]
+    duration_s: 3.8
+    breath_s: 2.0
+    style: c
+    characters: []
+    location: vayalali
+    lighting: night-fullmoon
+    camera: "EWS, 24mm, low, locked; post: slow tilt up to the moon"
+    action: "The empty Vayalali road by full moon, the banyan dark, the channel holding the moon's reflection; the tilt rises to the moon. No people."
+    composition: "As the approved plate; the moon enters at frame top."
+    emotion: "Grace from above."
+    colour: "silver-blue"
+    gen: still
+    status: draft
+
+  - id: S09-120
+    beat: "Mangalam: the sanctum, lamps lit"
+    narration: "శ్రీమదాలి శ్రీనగరీనాథాయ కలివైరిణే, చతుష్కవి ప్రధానాయ పరకాలాయ మంగళం."
+    narration_ids: [N09-010]
+    duration_s: 11.2
+    style: c
+    characters: ["thirumangai-alvar-archa:A+DRESS"]
+    location: "thiruvali-thirunagari (sanctum)"
+    lighting: "lamp-lit sanctum"
+    camera: "WS, 35mm, slightly low, frontal, symmetrical, slow push-in"
+    action: "The sanctum doorway frames the two dressed images on their altar, rows of lamps lit at both sides; the push moves slowly toward them."
+    composition: "Doorway as a frame within the frame; images centred."
+    emotion: "Blessing and celebration."
+    colour: "lamp gold, bronze, silk"
+    gen: still
+    status: draft
+
+  - id: S09-130
+    beat: "Thiruvadigale saranam: from the anjali to the feet (last shot)"
+    narration: "తిరుమంగై ఆళ్వార్ తిరువడిగళే శరణం."
+    narration_ids: [N09-011]
+    duration_s: 8.9
+    style: c
+    characters: ["thirumangai-alvar-archa:A+DRESS"]
+    location: "thiruvali-thirunagari (sanctum)"
+    lighting: "lamp-lit sanctum"
+    camera: "CU, 85mm, slow tilt down"
+    action: "Start: the image's bronze hands joined in anjali, the vel in the crook of the arms. End: the tilt descends along the garlands to his bronze feet on the golden pedestal, jasmine and red flowers and a small lamp at the feet; hold; fade to black."
+    composition: "Centred; the lamp at the feet bottom centre at the end."
+    emotion: "Surrender at his feet."
+    colour: "warm bronze, jasmine white, lamp gold"
+    gen: still
+    notes: ["Ends 6 s after the last word (hold and fade)."]
+    status: draft

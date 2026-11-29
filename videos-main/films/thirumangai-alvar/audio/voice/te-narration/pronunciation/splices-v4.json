@@ -1,0 +1,527 @@
+{
+ "made": "2026-11-24",
+ "what": "narration v4 = v1 + the director's pronunciation recordings, final notes of 2026-11-24: కుముదవల్లి నాచ్చియార్ (N01-026, N02-038, N03-016, N09-004, N09-008) from 'Kumudavalli Part 02 SnipSound.mp3'; N01-005 కార్తి- from 'Karthika Part 02 SnipSound.mp3' + v1's own -క and boundary into మాసంలో; N02-005 అప్సరస, N02-019 కుముద పుష్పం (with v1's కుముద|పుష్పం pause restored), N08-024 sloka line as in v3; N02-008 and N03-002 = v1 (reverted, bit-identical)",
+ "gap_rule": "project speech rule (tools/narration_onsets.py, 5 ms frames voiced when peak > -35 dBFS, 16 kHz): before = word onset - previous voice end, after = next onset - word voice end; built by aligning onsets and voice ends",
+ "inputs": {
+  "v1": "ed8f1f275abc9e400238847078a4dc186b43273e",
+  "recordings": {
+   "Apsarasa-2-10.mp3": "4f150a83d881a113970126aceedf95af7d1334a4",
+   "Karthika Part 02 SnipSound.mp3": "e840b7a77b3139c1d697920656ed2f3c7ac699f8",
+   "Kumudavalli Part 02 SnipSound.mp3": "c7b36a4cd8c7b72327efe6aea24922da1453aa0e",
+   "Manimittam.mp3": "5eb2147b258da0aafe729d4c50cc016c26002b1f",
+   "kartika.mp3": "e23948026a3c96ea9f68ef702dbc0e5cf5ba5b15",
+   "kumuda pushpam.mp3": "ddbd992850567baa12029527469335163ed578ac",
+   "nacchiar.mp3": "1569e26ae1060b73e03b2cdfe5f56e257d33fe05",
+   "pancha sam.mp3": "c551be49c41a438eeb2eb66adc70f6716b3d21ee"
+  },
+  "unused": {
+   "nacchiar.mp3": "replaced by 'Kumudavalli Part 02 SnipSound.mp3'",
+   "kartika.mp3": "replaced by 'Karthika Part 02 SnipSound.mp3'",
+   "pancha sam.mp3": "N03-002 reverted",
+   "kumuda pushpam.mp3": "used for N02-019 only (N02-008 reverted)"
+  }
+ },
+ "output": {
+  "file": "incoming/tirumangai-alwar-narration-v4.wav",
+  "sha1": "6f748b60bea9c26bfbf257ca1246f723bb38211f",
+  "format": "48 kHz mono PCM 24-bit",
+  "timing": "narration-timing-v6.json",
+  "length_change_s": 0.4819
+ },
+ "gaps_ms": [
+  {
+   "id": "N01-005",
+   "before_v1": 1210,
+   "before_new": 1210,
+   "after_v1": 5,
+   "after_new": 5
+  },
+  {
+   "id": "N01-026",
+   "before_v1": 430,
+   "before_new": 430,
+   "after_v1": 2215,
+   "after_new": 2215
+  },
+  {
+   "id": "N02-005",
+   "before_v1": 10,
+   "before_new": 10,
+   "after_v1": 460,
+   "after_new": 455
+  },
+  {
+   "id": "N02-019",
+   "before_v1": 1350,
+   "before_new": 1365,
+   "after_v1": 5,
+   "after_new": 5
+  },
+  {
+   "id": "N02-038",
+   "before_v1": 1375,
+   "before_new": 1375,
+   "after_v1": 5,
+   "after_new": 5
+  },
+  {
+   "id": "N03-016",
+   "before_v1": 1215,
+   "before_new": 1220,
+   "after_v1": 55,
+   "after_new": 55
+  },
+  {
+   "id": "N08-024a",
+   "before_v1": 1545,
+   "before_new": 1550,
+   "after_v1": 265,
+   "after_new": 270
+  },
+  {
+   "id": "N08-024b",
+   "before_v1": 265,
+   "before_new": 270,
+   "after_v1": 345,
+   "after_new": 320
+  },
+  {
+   "id": "N09-004",
+   "before_v1": 1270,
+   "before_new": 1275,
+   "after_v1": 5,
+   "after_new": 5
+  },
+  {
+   "id": "N09-008",
+   "before_v1": 415,
+   "before_new": 415,
+   "after_v1": 80,
+   "after_new": 75
+  }
+ ],
+ "splices": [
+  {
+   "id": "N01-005",
+   "sid": "N01-005",
+   "word": "karthika2",
+   "label": "కార్తి- of కార్తీక (the director's second recording; v1's own final -క and its boundary into మాసంలో kept)",
+   "file": "Karthika Part 02 SnipSound.mp3",
+   "text": "కార్తీక మాసంలో, కృత్తికా నక్షత్రాన, వీరు అవతరించారు.",
+   "A": 19.49358276643991,
+   "B": 19.88798185941043,
+   "a": 0.23346938775510204,
+   "b": 0.5871655328798185,
+   "A_out": 19.49358276643991,
+   "B_out": 19.847278911564626,
+   "xf_in": 0.008,
+   "xf_out": 0.008,
+   "start_kind": "onsets aligned: v1 19.495, take 0.235 (the take enters at 0.2335, inside its 5 ms dropout after a 14 ms hum)",
+   "end_kind": "inside the క closure on both sides: take 0.577-0.587 + v1 19.889-19.899 = v1's 20 ms closure; from there v1's own -క and మాసంలో",
+   "gain_db": -1.89,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v4": 0.35369614512471653,
+   "qa": {
+    "id": "N01-005",
+    "in_step": 0.05,
+    "in_hf": -10.4,
+    "out_step": 0.02,
+    "out_hf": -17.2,
+    "L_diff": 0.0
+   }
+  },
+  {
+   "id": "N01-026",
+   "sid": "N01-026",
+   "word": "kumudavalli2",
+   "label": "కుముదవల్లి నాచ్చియార్ (the director's second recording)",
+   "file": "Kumudavalli Part 02 SnipSound.mp3",
+   "text": "ఆమే, కుముదవల్లి నాచియార్.",
+   "A": 106.23503401360544,
+   "B": 107.59049886621315,
+   "a": 0.21002267573696146,
+   "b": 1.5449886621315192,
+   "A_out": 106.19433106575964,
+   "B_out": 107.52929705215419,
+   "xf_in": 0.015,
+   "xf_out": 0.015,
+   "start_kind": "onsets aligned: v1 106.250 (previous voice end 105.820), take 0.225, -15 ms each",
+   "end_kind": "voice ends aligned: v1 107.580, take 1.535, +10 ms each; v1's next word at 109.795 -> gap 2215 ms as in v1",
+   "gain_db": -2.29,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v4": 1.3349659863945578,
+   "qa": {
+    "id": "N01-026",
+    "in_step": 0.02,
+    "in_hf": -31.0,
+    "out_step": 0.18,
+    "out_hf": -4.3,
+    "L_diff": -0.0
+   }
+  },
+  {
+   "id": "N02-005",
+   "sid": "N02-005",
+   "word": "Apsarasa-2-10",
+   "label": "అప్సరస",
+   "file": "Apsarasa-2-10.mp3",
+   "text": "వారిలో ఒక అప్సరస, పువ్వులు కోయడానికి కొంచెం దూరం వెళ్ళింది.",
+   "A": 129.46408163265306,
+   "B": 130.24519274376416,
+   "a": 0.2953061224489796,
+   "b": 1.1733333333333333,
+   "A_out": 129.4028798185941,
+   "B_out": 130.28090702947847,
+   "xf_in": 0.01,
+   "xf_out": 0.02,
+   "start_kind": "v1 closure/dip minimum 129.465 (-47.1 dB); new onset 0.301",
+   "end_kind": "pause after the word (v1 voice end 130.225, new voice end 1.167)",
+   "gain_db": -2.98,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v4": 0.8780272108843538,
+   "qa": {
+    "id": "N02-005",
+    "in_step": 0.01,
+    "in_hf": -37.4,
+    "out_step": 0.14,
+    "out_hf": -17.5,
+    "L_diff": -0.01
+   }
+  },
+  {
+   "id": "N02-019",
+   "sid": "N02-019",
+   "word": "kumuda_pushpam",
+   "label": "కుముద పుష్పం (v1's own -తో kept)",
+   "file": "kumuda pushpam.mp3",
+   "text": "కుముద పుష్పంతో దొరికింది కాబట్టి, ఆమెకు కుముదవల్లి అని పేరు పెట్టారు.",
+   "A": 199.42866213151927,
+   "B": 200.3999546485261,
+   "a": 0.0927437641723356,
+   "b": 0.9505442176870749,
+   "A_out": 199.48138321995464,
+   "B_out": 200.5191836734694,
+   "xf_in": 0.015,
+   "xf_out": 0.01,
+   "start_kind": "pause before the word (v1 speech onset 199.444, new onset 0.108)",
+   "end_kind": "v1 /t/ closure minimum 200.400 (-38.8 dB); new /m/ from 0.870 kept 80 ms",
+   "gain_db": -0.39,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "inside కుముద|పుష్పం",
+     "ms": 90.0,
+     "in": "new take",
+     "copied_from_v1_s": 199.914
+    },
+    {
+     "where": "before",
+     "ms": 17.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 199.4152,
+     "copied_from_v1_s": 198.869
+    }
+   ],
+   "new_len_v4": 1.0378004535147392,
+   "qa": {
+    "id": "N02-019",
+    "in_step": 0.0,
+    "in_hf": -80.3,
+    "out_step": 0.04,
+    "out_hf": -11.0,
+    "L_diff": -0.02
+   }
+  },
+  {
+   "id": "N02-038",
+   "sid": "N02-038",
+   "word": "kumudavalli2",
+   "label": "కుముదవల్లి నాచ్చియార్ (the director's second recording)",
+   "file": "Kumudavalli Part 02 SnipSound.mp3",
+   "text": "కుముదవల్లి నాచియార్ అన్నారు.",
+   "A": 266.9050566893424,
+   "B": 268.17886621315193,
+   "a": 0.21002267573696146,
+   "b": 1.3927891156462584,
+   "A_out": 267.0242857142857,
+   "B_out": 268.207052154195,
+   "xf_in": 0.015,
+   "xf_out": 0.006,
+   "start_kind": "onsets aligned: v1 266.920 (previous voice end 265.545), take 0.225, -15 ms each",
+   "end_kind": "/r/ tap to tap (v1 268.179 <-> take 1.393): v1 has no gap before అన్నారు",
+   "gain_db": -1.37,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v4": 1.182766439909297,
+   "qa": {
+    "id": "N02-038",
+    "in_step": 0.04,
+    "in_hf": -25.2,
+    "out_step": 0.38,
+    "out_hf": -2.9,
+    "L_diff": -0.0
+   }
+  },
+  {
+   "id": "N03-016",
+   "sid": "N03-016",
+   "word": "kumudavalli2",
+   "label": "కుముదవల్లి నాచ్చియార్ (the director's second recording)",
+   "file": "Kumudavalli Part 02 SnipSound.mp3",
+   "text": "కుముదవల్లి నాచియార్ అంగీకరించారు.",
+   "A": 338.88936507936506,
+   "B": 340.1143537414966,
+   "a": 0.21002267573696146,
+   "b": 1.5499773242630386,
+   "A_out": 338.91755102040815,
+   "B_out": 340.25750566893424,
+   "xf_in": 0.015,
+   "xf_out": 0.015,
+   "start_kind": "onsets aligned: v1 338.905 (previous voice end 337.690), take 0.225, -15 ms each",
+   "end_kind": "voice ends aligned: v1 340.105, take 1.540, +10 ms each; v1's next word at 340.160 -> gap 55 ms as in v1",
+   "gain_db": -0.94,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v4": 1.3399546485260772,
+   "qa": {
+    "id": "N03-016",
+    "in_step": 0.0,
+    "in_hf": -46.8,
+    "out_step": 0.06,
+    "out_hf": -16.2,
+    "L_diff": -0.0
+   }
+  },
+  {
+   "id": "N08-024a",
+   "sid": "N08-024",
+   "word": "Manimittam",
+   "label": "మత్ నిమిత్తం కృతం పాపం (first half of the sloka line)",
+   "file": "Manimittam.mp3",
+   "text": "మత్ నిమిత్తం కృతం పాపం అపి పుణ్యాయ కల్పతే, అని భగవంతుడే చెప్పాడు.",
+   "A": 1132.2922222222223,
+   "B": 1134.3804761904762,
+   "a": 0.13863945578231293,
+   "b": 2.1411337868480724,
+   "A_out": 1132.4353741496598,
+   "B_out": 1134.4378684807257,
+   "xf_in": 0.015,
+   "xf_out": 0.012,
+   "start_kind": "pause before the word (v1 speech onset 1132.307, new onset 0.154)",
+   "end_kind": "pause after the word (v1 voice end 1134.361, new voice end 2.141)",
+   "gain_db": -1.13,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "after",
+     "ms": 35.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 1134.3924,
+     "copied_from_v1_s": 1134.484
+    }
+   ],
+   "new_len_v4": 2.0024943310657597,
+   "qa": {
+    "id": "N08-024a",
+    "in_step": 0.0,
+    "in_hf": -34.6,
+    "out_step": 0.26,
+    "out_hf": -7.5,
+    "L_diff": -0.02
+   }
+  },
+  {
+   "id": "N08-024b",
+   "sid": "N08-024",
+   "word": "Manimittam",
+   "label": "అపి పుణ్యాయ కల్పతే (second half of the sloka line)",
+   "file": "Manimittam.mp3",
+   "text": "మత్ నిమిత్తం కృతం పాపం అపి పుణ్యాయ కల్పతే, అని భగవంతుడే చెప్పాడు.",
+   "A": 1134.5886621315192,
+   "B": 1136.1032653061225,
+   "a": 2.4730839002267575,
+   "b": 3.9765759637188207,
+   "A_out": 1134.6810657596372,
+   "B_out": 1136.1845578231294,
+   "xf_in": 0.015,
+   "xf_out": 0.02,
+   "start_kind": "pause before the word (v1 speech onset 1134.604, new onset 2.488)",
+   "end_kind": "pause after the word (v1 voice end 1136.083, new voice end 3.967)",
+   "gain_db": -0.16,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v4": 1.5034920634920634,
+   "qa": {
+    "id": "N08-024b",
+    "in_step": 0.01,
+    "in_hf": -32.0,
+    "out_step": 0.52,
+    "out_hf": -3.9,
+    "L_diff": -0.01
+   }
+  },
+  {
+   "id": "N09-004",
+   "sid": "N09-004",
+   "word": "kumudavalli2",
+   "label": "కుముదవల్లి నాచ్చియార్ (the director's second recording)",
+   "file": "Kumudavalli Part 02 SnipSound.mp3",
+   "text": "కుముదవల్లి నాచియార్ తో కలిసి, దంపతులుగా, ఈనాటికీ అక్కడ దర్శనమిస్తున్నారు.",
+   "A": 1172.1309523809523,
+   "B": 1173.288253968254,
+   "a": 0.21002267573696146,
+   "b": 1.5434013605442176,
+   "A_out": 1172.2122448979592,
+   "B_out": 1173.5456235827664,
+   "xf_in": 0.015,
+   "xf_out": 0.004,
+   "start_kind": "onsets aligned: v1 1172.145 (previous voice end 1170.875), take 0.225, -15 ms each",
+   "end_kind": "voice ends aligned: v1 1173.285, take 1.540, +3 ms each; v1's next word at 1173.295 -> gap 10 ms as in v1",
+   "gain_db": -0.04,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v4": 1.3333786848072562,
+   "qa": {
+    "id": "N09-004",
+    "in_step": 0.0,
+    "in_hf": -40.2,
+    "out_step": 0.06,
+    "out_hf": -11.3,
+    "L_diff": -0.03
+   }
+  },
+  {
+   "id": "N09-008",
+   "sid": "N09-008",
+   "word": "kumudavalli2",
+   "label": "కుముదవల్లి నాచ్చియార్ (the director's second recording)",
+   "file": "Kumudavalli Part 02 SnipSound.mp3",
+   "text": "ఆ పరివర్తన వెనుక, కుముదవల్లి నాచియార్ ప్రేరణ.",
+   "A": 1197.0397505668934,
+   "B": 1198.1501587301586,
+   "a": 0.21002267573696146,
+   "b": 1.5449886621315192,
+   "A_out": 1197.297120181406,
+   "B_out": 1198.6320861678005,
+   "xf_in": 0.015,
+   "xf_out": 0.015,
+   "start_kind": "onsets aligned: v1 1197.055 (previous voice end 1196.640), take 0.225, -15 ms each",
+   "end_kind": "voice ends aligned: v1 1198.140, take 1.535, +10 ms each; v1's next word at 1198.220 -> gap 80 ms as in v1",
+   "gain_db": -2.51,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v4": 1.3349659863945578,
+   "qa": {
+    "id": "N09-008",
+    "in_step": 0.02,
+    "in_hf": -24.7,
+    "out_step": 0.03,
+    "out_hf": -10.6,
+    "L_diff": 0.0
+   }
+  }
+ ]
+}

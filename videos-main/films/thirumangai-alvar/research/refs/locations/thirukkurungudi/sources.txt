@@ -1,0 +1,49 @@
+ROADSIDE_VIEW_OF_KALAKAD_HILLS.jpg
+  page: https://commons.wikimedia.org/wiki/File:ROADSIDE_VIEW_OF_KALAKAD_HILLS.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/3/34/ROADSIDE_VIEW_OF_KALAKAD_HILLS.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: SIVA ANANTHA KRISHNAN V
+  use: LANDSCAPE green paddy against steep, cloud-capped forested mountains of the Kalakad range, next to Thirukkurungudi: the exact look for the end scene. IGNORE the date stamp, compound wall and barbed wire
+  note: WESTERN GHATS
+
+Nanguneri_Setruthamarai_Kulam_JEG1772.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nanguneri_Setruthamarai_Kulam_JEG1772.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/1a/Nanguneri_Setruthamarai_Kulam_JEG1772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: PJeganathan
+  use: LANDSCAPE a tank at Nanguneri (about 10 km from Thirukkurungudi) after rain, with the hills on the horizon: still water, grey light, stillness
+  note: Nanguneri Setruthamarai Kulam soon after the rain
+
+Habitat_for_tahr_reintroduction_in_the_upper_reaches_of_Thirukurungudi_Range_AJT.jpg
+  page: https://commons.wikimedia.org/wiki/File:Habitat_for_tahr_reintroduction_in_the_upper_reaches_of_Thirukurungudi_Range_AJTJ_DSCN4562.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/e/e2/Habitat_for_tahr_reintroduction_in_the_upper_reaches_of_Thirukurungudi_Range_AJTJ_DSCN4562.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: A. J. T. Johnsingh, WWF-India and NCF
+  use: LANDSCAPE upper Thirukkurungudi range (Mahendragiri massif, the tail of the Western Ghats): golden grass slopes and shola strips; the high hills where the Thirumalai Nambi hill shrine is
+  note: Vast habitat is available for tahr reintroduction in the upper reaches of Thirukurungudi Range
+
+A_view_from_Kottangathatti_Kalakad_hills_April_1983_AJT_Johnsingh.jpg
+  page: https://commons.wikimedia.org/wiki/File:A_view_from_Kottangathatti,_Kalakad_hills,_April_1983_AJT_Johnsingh.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/40/A_view_from_Kottangathatti%2C_Kalakad_hills%2C_April_1983_AJT_Johnsingh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: A. J. T. Johnsingh, WWF-India and NCF
+  use: LANDSCAPE 1983 view in the Kalakad hills: dense evergreen forest below bare blue peaks; the forested mountain wall above Thirukkurungudi, with no turbines or roads
+  note: A view from Kottangathatti, Kalakad hills, April 1983, AJT Johnsingh
+
+Vaishnava_Nambi_and_Thirukurungudivalli_Nachiar_temple.jpg
+  page: https://commons.wikimedia.org/wiki/File:Vaishnava_Nambi_and_Thirukurungudivalli_Nachiar_temple.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/6/6d/Vaishnava_Nambi_and_Thirukurungudivalli_Nachiar_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Balurbala
+  use: NOW / AVOID-EXAMPLE the Thirukkurungudi temple's tall painted gopuram and long enclosure wall among coconut palms; the gopuram (later) must not appear; the palms and red earth path are usable
+  note: Vaishnava Nambi and Thirukurungudivalli Nachiar temple tower at Thirukurungudi.
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+thirukkurungudi-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Rajagopuram_of_Azhagiya_Nambi_Rayar_Temple,_Thirukurungudi.jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Rajagopuram_of_Azhagiya_Nambi_Rayar_Temple%2C_Thirukurungudi.jpg/1920px-Rajagopuram_of_Azhagiya_Nambi_Rayar_Temple%2C_Thirukurungudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Niranjan Ramamurthy
+  use: NOW: the Thirukkurungudi rajagopuram's granite base storey and doorway seen close (2023 3D-scanning photo): moulded plinth, pilasters, niches, door guardians, the stepped door frame; colours and lights modern; the 34 m tower is later than the Alvar
+  note: 3D scanning the main gopuram (tower) of Azhagiya Nambi Rayar Temple.

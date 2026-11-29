@@ -1,0 +1,16 @@
+# Sources for refs/characters/chola-ministers/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-vaikunta-perumal-kanchi-court-panel-8c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Vaikuntha_Perumal_Temple,_Kanchipuram,_dedicated_to_Vishnu,_Pallava_period,_8th_century_(20).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Vaikunta Perumal temple cloister panel (8th c.): a crowned figure with attendants and a figure bowing at his feet. Court posture, attendants' dress and headgear.
+
+02-vaikunta-perumal-kanchi-history-panels-8c-1956.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Sculptures_on_the_panel_depicting_commemoration_scenes_of_outstanding_events_in_the_reign_of_the_Pallava_kings,_Tiru_Parameswara_Vinnagaram_temple_2_1956.jpg
+  licence: Public domain
+  author:  Photo Division, Government of India
+  shows:   Vaikunta Perumal temple history panels, wider view (1956 photo): rows of standing courtiers and crowned figures, 8th c.

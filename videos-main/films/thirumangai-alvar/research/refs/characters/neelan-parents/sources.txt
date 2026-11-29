@@ -1,0 +1,16 @@
+# Sources for refs/characters/neelan-parents/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-govardhana-panel-elder-in-headcloth-and-commoners-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Krishna_Mandapam,_Pallava_period,_7th_century,_Mahabalipuram_(8)_(36764892544).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Krishna Mandapam (Govardhana panel), Mamallapuram, 7th c.: herdsman with a cloth band across the chest, an older bearded man in a wrapped head-cloth, a woman. The best period image of ordinary village people. Women are bare-chested in the sculpture: adapt, never copy.
+
+02-govardhana-panel-women-with-pots-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Krishna_Mandapam,_Pallava_period,_7th_century,_Mahabalipuram_(6)_(37216467120).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Krishna Mandapam (Govardhana panel), 7th c.: village women carrying pots on their heads, hair in buns. Ornament level of ordinary women; drape must be adapted to the studio's modest old-Tamil saree.

@@ -1,0 +1,12 @@
+{
+  "_doc": "seq_clean.py regions for S02-090 (pixels of key-v1.png, 1672x941).",
+  "speak": {"ellipse": [1213, 405, 32, 24], "person": true},
+  "lamp": {"ellipse": [857, 790, 38, 62]},
+  "water": [{"rect": [990, 410, 1150, 590]}],
+  "leaves": [{"rect": [0, 0, 420, 130]}, {"rect": [420, 0, 640, 75]}, {"rect": [640, 0, 880, 110]}],
+  "protect": [{"ellipse": [560, 230, 140, 150]}, {"ellipse": [1230, 360, 70, 90]}],
+  "tear": {"ellipse": [1268, 395, 22, 42], "person": true},
+  "blink": {"ellipse": [1238, 340, 48, 22], "person": true},
+  "vaidya_head": {"ellipse": [575, 235, 150, 160], "person": true},
+  "eyes": {"ellipse": [1232, 340, 64, 36], "feather": 12, "person": true}
+}

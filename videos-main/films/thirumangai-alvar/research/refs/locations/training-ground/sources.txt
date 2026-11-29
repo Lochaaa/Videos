@@ -1,0 +1,32 @@
+Kalaripayattu_mock_combat_in_rural_Kerala.jpg
+  page: https://commons.wikimedia.org/wiki/File:Kalaripayattu_mock_combat_in_rural_Kerala.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/fe/Kalaripayattu_mock_combat_in_rural_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  author: Ginu Plathottam
+  use: LANDSCAPE/ACTION open-air sword-and-shield practice on beaten earth (modern practitioners; take the action and ground, not costume)
+  note: Two Kalaripayattu swordsmen demonstrating sword against sword mock combat in open air in rural Kerala, their shields can be seen left on the ground.
+
+Kilravanthavadi_Hero_stones.jpg
+  page: https://commons.wikimedia.org/wiki/File:Kilravanthavadi_Hero_stones.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/44/Kilravanthavadi_Hero_stones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Balu 606902
+  use: ANCHOR Pallava-period hero stones (vattezhuthu inscriptions): warrior with sword/bow and shield as the period itself carved him
+  note: Pallava period herostones at Kilravanthavadi with vattezhuthu inscription
+
+Pulickal_Kalari.jpg
+  page: https://commons.wikimedia.org/wiki/File:Pulickal_Kalari.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/8/8e/Pulickal_Kalari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Girishcdit
+  use: NOW traditional Kerala kalari (sunken practice pit). Avoid: its tiled roof and Kerala form are later and regional; use only the idea of a dug, walled training floor
+  note: This is a Photo of pulickal Kalari in thumpamon, which was the traditional gymnasium of Kerala where the kalaripayattu was performing
+
+Hero_Stone-Govt_Museum-egmore-chennai-India.jpg
+  page: https://commons.wikimedia.org/wiki/File:Hero_Stone-Govt_Museum-egmore-chennai-India.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/3/33/Hero_Stone-Govt_Museum-egmore-chennai-India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+  author: Yercaud-elango
+  use: ANCHOR Tamil hero stone (museum): sword, round shield, warrior hair-knot and waist cloth as the period carved them
+  note: Hero Stone
+

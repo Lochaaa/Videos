@@ -1,0 +1,746 @@
+{
+ "made": "2026-11-24",
+ "what": "narration v3 = v1 with the director's pronunciation recordings (as v2) except: N03-002 reverted to v1 (director), N01-005 from his second recording 'Karthika Part 02 SnipSound.mp3' (whole word కార్తీక), and every word gap that v2 had shortened by >= 10 ms restored to v1's length with v1's own pause/closure audio (director on N02-019: 'there is no gap after new word comes, next word comes immediately')",
+ "inputs": {
+  "v1": "ed8f1f275abc9e400238847078a4dc186b43273e",
+  "recordings": {
+   "Apsarasa-2-10.mp3": "4f150a83d881a113970126aceedf95af7d1334a4",
+   "Karthika Part 02 SnipSound.mp3": "e840b7a77b3139c1d697920656ed2f3c7ac699f8",
+   "Manimittam.mp3": "5eb2147b258da0aafe729d4c50cc016c26002b1f",
+   "kartika.mp3": "e23948026a3c96ea9f68ef702dbc0e5cf5ba5b15",
+   "kumuda pushpam.mp3": "ddbd992850567baa12029527469335163ed578ac",
+   "nacchiar.mp3": "1569e26ae1060b73e03b2cdfe5f56e257d33fe05",
+   "pancha sam.mp3": "c551be49c41a438eeb2eb66adc70f6716b3d21ee"
+  },
+  "unused": {
+   "pancha sam.mp3": "reverted by the director 2026-11-24 (N03-002 keeps v1)",
+   "kartika.mp3": "replaced by 'Karthika Part 02 SnipSound.mp3' (director 2026-11-24)"
+  }
+ },
+ "output": {
+  "file": "incoming/tirumangai-alwar-narration-v3.wav",
+  "sha1": "a460703c2f1ccd59c16e4298932a0f2a67863e92",
+  "format": "48 kHz mono PCM 24-bit",
+  "length_change_s": 1.1629,
+  "timing": "narration-timing-v5.json"
+ },
+ "gap_rule": "a gap = the run of 2.5 ms frames below -30 dBFS touching the word boundary (pause, stop closure or tap); restored when v2 was >= 10 ms shorter than v1",
+ "gaps": [
+  {
+   "id": "N01-005",
+   "where": "before",
+   "v1_ms": 1352,
+   "v2_ms": 1354,
+   "v3_ms": 1352
+  },
+  {
+   "id": "N01-005",
+   "where": "after",
+   "v1_ms": null,
+   "v2_ms": 25,
+   "v3_ms": null
+  },
+  {
+   "id": "N01-026",
+   "where": "before",
+   "v1_ms": 549,
+   "v2_ms": 546,
+   "v3_ms": 546
+  },
+  {
+   "id": "N01-026",
+   "where": "after",
+   "v1_ms": 2345,
+   "v2_ms": 2357,
+   "v3_ms": 2357
+  },
+  {
+   "id": "N02-005",
+   "where": "before",
+   "v1_ms": 37,
+   "v2_ms": 47,
+   "v3_ms": 47
+  },
+  {
+   "id": "N02-005",
+   "where": "after",
+   "v1_ms": 479,
+   "v2_ms": 516,
+   "v3_ms": 516
+  },
+  {
+   "id": "N02-008",
+   "where": "before",
+   "v1_ms": 55,
+   "v2_ms": 35,
+   "v3_ms": 55
+  },
+  {
+   "id": "N02-008",
+   "where": "after",
+   "v1_ms": 30,
+   "v2_ms": 27,
+   "v3_ms": 27
+  },
+  {
+   "id": "N02-008",
+   "where": "inside కుముద|పుష్పం",
+   "v1_ms": 35,
+   "v2_ms": 27,
+   "v3_ms": 27
+  },
+  {
+   "id": "N02-019",
+   "where": "before",
+   "v1_ms": 1444,
+   "v2_ms": 1427,
+   "v3_ms": 1444
+  },
+  {
+   "id": "N02-019",
+   "where": "after",
+   "v1_ms": 20,
+   "v2_ms": 12,
+   "v3_ms": 12
+  },
+  {
+   "id": "N02-019",
+   "where": "inside కుముద|పుష్పం",
+   "v1_ms": 97,
+   "v2_ms": 7,
+   "v3_ms": 95
+  },
+  {
+   "id": "N02-038",
+   "where": "before",
+   "v1_ms": 1422,
+   "v2_ms": 1409,
+   "v3_ms": 1422
+  },
+  {
+   "id": "N02-038",
+   "where": "after",
+   "v1_ms": 2,
+   "v2_ms": 17,
+   "v3_ms": 17
+  },
+  {
+   "id": "N03-016",
+   "where": "before",
+   "v1_ms": 1250,
+   "v2_ms": 1242,
+   "v3_ms": 1242
+  },
+  {
+   "id": "N03-016",
+   "where": "after",
+   "v1_ms": 90,
+   "v2_ms": 180,
+   "v3_ms": 180
+  },
+  {
+   "id": "N08-024a",
+   "where": "before",
+   "v1_ms": 1564,
+   "v2_ms": 1571,
+   "v3_ms": 1571
+  },
+  {
+   "id": "N08-024a",
+   "where": "after",
+   "v1_ms": 279,
+   "v2_ms": 252,
+   "v3_ms": 287
+  },
+  {
+   "id": "N08-024b",
+   "where": "before",
+   "v1_ms": 284,
+   "v2_ms": 249,
+   "v3_ms": 284
+  },
+  {
+   "id": "N08-024b",
+   "where": "after",
+   "v1_ms": 474,
+   "v2_ms": 474,
+   "v3_ms": 474
+  },
+  {
+   "id": "N09-004",
+   "where": "before",
+   "v1_ms": 1387,
+   "v2_ms": 1362,
+   "v3_ms": 1387
+  },
+  {
+   "id": "N09-004",
+   "where": "after",
+   "v1_ms": 47,
+   "v2_ms": 35,
+   "v3_ms": 47
+  },
+  {
+   "id": "N09-008",
+   "where": "before",
+   "v1_ms": 434,
+   "v2_ms": 424,
+   "v3_ms": 434
+  },
+  {
+   "id": "N09-008",
+   "where": "after",
+   "v1_ms": 107,
+   "v2_ms": 100,
+   "v3_ms": 100
+  }
+ ],
+ "splices": [
+  {
+   "id": "N01-005",
+   "sid": "N01-005",
+   "word": "karthika2",
+   "label": "కార్తీక (whole word; the director's second recording)",
+   "file": "Karthika Part 02 SnipSound.mp3",
+   "text": "కార్తీక మాసంలో, కృత్తికా నక్షత్రాన, వీరు అవతరించారు.",
+   "A": 19.46201814058957,
+   "B": 19.983990929705215,
+   "a": 0.23346938775510204,
+   "b": 0.7281179138321996,
+   "A_out": 19.487006802721087,
+   "B_out": 19.981655328798187,
+   "xf_in": 0.008,
+   "xf_out": 0.01,
+   "start_kind": "pause before the word (v1 speech onset 19.478); the take from 0.2335, inside its 5 ms dropout after a 14 ms hum (edit artefact), real onset 0.235",
+   "end_kind": "v1 /m/ onset of మాసంలో 19.984 (no gap in v1) <- the take's final vowel end 0.728 (before its breathy release)",
+   "gain_db": -0.89,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "before",
+     "ms": 25.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 19.452,
+     "copied_from_v1_s": 18.467
+    }
+   ],
+   "new_len_v3": 0.49464852607709753,
+   "qa": {
+    "id": "N01-005",
+    "in_step": 0.0,
+    "in_hf": -50.4,
+    "out_step": 0.24,
+    "out_hf": -5.7,
+    "L_old": -13.69,
+    "L_new": -13.7,
+    "L_diff": -0.0
+   }
+  },
+  {
+   "id": "N01-026",
+   "sid": "N01-026",
+   "word": "nacchiar",
+   "label": "కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్)",
+   "file": "nacchiar.mp3",
+   "text": "ఆమే, కుముదవల్లి నాచియార్.",
+   "A": 106.23240362811791,
+   "B": 107.62124716553288,
+   "a": 0.0827437641723356,
+   "b": 1.612358276643991,
+   "A_out": 106.23006802721089,
+   "B_out": 107.75968253968254,
+   "xf_in": 0.015,
+   "xf_out": 0.02,
+   "start_kind": "pause before the word (v1 speech onset 106.247, new onset 0.098)",
+   "end_kind": "pause after the word (v1 voice end 107.601, new voice end 1.602)",
+   "gain_db": -0.01,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v3": 1.5296145124716554,
+   "qa": {
+    "id": "N01-026",
+    "in_step": 0.02,
+    "in_hf": -32.5,
+    "out_step": 0.33,
+    "out_hf": -6.1,
+    "L_old": -15.62,
+    "L_new": -15.66,
+    "L_diff": -0.04
+   }
+  },
+  {
+   "id": "N02-005",
+   "sid": "N02-005",
+   "word": "Apsarasa-2-10",
+   "label": "అప్సరస",
+   "file": "Apsarasa-2-10.mp3",
+   "text": "వారిలో ఒక అప్సరస, పువ్వులు కోయడానికి కొంచెం దూరం వెళ్ళింది.",
+   "A": 129.46408163265306,
+   "B": 130.24519274376416,
+   "a": 0.2953061224489796,
+   "b": 1.1733333333333333,
+   "A_out": 129.6025170068027,
+   "B_out": 130.48054421768708,
+   "xf_in": 0.01,
+   "xf_out": 0.02,
+   "start_kind": "v1 closure/dip minimum 129.465 (-47.1 dB); new onset 0.301",
+   "end_kind": "pause after the word (v1 voice end 130.225, new voice end 1.167)",
+   "gain_db": -2.98,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v3": 0.8780272108843538,
+   "qa": {
+    "id": "N02-005",
+    "in_step": 0.01,
+    "in_hf": -37.4,
+    "out_step": 0.14,
+    "out_hf": -17.5,
+    "L_old": -17.66,
+    "L_new": -17.66,
+    "L_diff": -0.01
+   }
+  },
+  {
+   "id": "N02-008",
+   "sid": "N02-008",
+   "word": "kumuda_pushpam",
+   "label": "కుముద పుష్పం (v1's own -తో kept)",
+   "file": "kumuda pushpam.mp3",
+   "text": "చేతిలో ఒక కుముద పుష్పంతో, అక్కడే నిలబడి ఏడుస్తోంది.",
+   "A": 144.04133786848072,
+   "B": 144.78895691609978,
+   "a": 0.1017233560090703,
+   "b": 0.9505442176870749,
+   "A_out": 144.29668934240362,
+   "B_out": 145.14551020408163,
+   "xf_in": 0.01,
+   "xf_out": 0.012,
+   "start_kind": "v1 closure/dip minimum 144.042 (-45.9 dB); new onset 0.108",
+   "end_kind": "v1 /t/ closure minimum 144.789 (-37.8 dB); new /m/ from 0.870 kept 80 ms",
+   "gain_db": -2.25,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "before",
+     "ms": 20.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 144.03,
+     "copied_from_v1_s": 144.04
+    }
+   ],
+   "new_len_v3": 0.8488208616780045,
+   "qa": {
+    "id": "N02-008",
+    "in_step": 0.02,
+    "in_hf": -19.1,
+    "out_step": 0.04,
+    "out_hf": -12.0,
+    "L_old": -16.27,
+    "L_new": -16.28,
+    "L_diff": -0.01
+   }
+  },
+  {
+   "id": "N02-019",
+   "sid": "N02-019",
+   "word": "kumuda_pushpam",
+   "label": "కుముద పుష్పం (v1's own -తో kept)",
+   "file": "kumuda pushpam.mp3",
+   "text": "కుముద పుష్పంతో దొరికింది కాబట్టి, ఆమెకు కుముదవల్లి అని పేరు పెట్టారు.",
+   "A": 199.42866213151927,
+   "B": 200.3999546485261,
+   "a": 0.0927437641723356,
+   "b": 0.9505442176870749,
+   "A_out": 199.8022222222222,
+   "B_out": 200.75002267573697,
+   "xf_in": 0.015,
+   "xf_out": 0.01,
+   "start_kind": "pause before the word (v1 speech onset 199.444, new onset 0.108)",
+   "end_kind": "v1 /t/ closure minimum 200.400 (-38.8 dB); new /m/ from 0.870 kept 80 ms",
+   "gain_db": -0.39,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "inside కుముద|పుష్పం",
+     "ms": 90.0,
+     "in": "new take",
+     "at_take_s": 0.465,
+     "copied_from_v1_s": 199.914
+    },
+    {
+     "where": "before",
+     "ms": 17.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 199.415,
+     "copied_from_v1_s": 198.869
+    }
+   ],
+   "new_len_v3": 0.9478004535147392,
+   "qa": {
+    "id": "N02-019",
+    "in_step": 0.0,
+    "in_hf": -80.3,
+    "out_step": 0.04,
+    "out_hf": -9.8,
+    "L_old": -14.4,
+    "L_new": -14.36,
+    "L_diff": 0.04
+   }
+  },
+  {
+   "id": "N02-038",
+   "sid": "N02-038",
+   "word": "nacchiar",
+   "label": "కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్)",
+   "file": "nacchiar.mp3",
+   "text": "కుముదవల్లి నాచియార్ అన్నారు.",
+   "A": 266.8915646258503,
+   "B": 268.17886621315193,
+   "a": 0.0827437641723356,
+   "b": 1.430952380952381,
+   "A_out": 267.2546258503401,
+   "B_out": 268.6028344671202,
+   "xf_in": 0.015,
+   "xf_out": 0.01,
+   "start_kind": "pause before the word (v1 speech onset 266.906, new onset 0.098)",
+   "end_kind": "v1 minimum 268.179 (-32.0 dB) <-> new minimum 1.431 (-43.9 dB)",
+   "gain_db": 1.06,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "before",
+     "ms": 13.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 266.878,
+     "copied_from_v1_s": 266.318
+    }
+   ],
+   "new_len_v3": 1.3482086167800453,
+   "qa": {
+    "id": "N02-038",
+    "in_step": 0.0,
+    "in_hf": -39.4,
+    "out_step": 0.5,
+    "out_hf": -0.5,
+    "L_old": -14.48,
+    "L_new": -14.62,
+    "L_diff": -0.14
+   }
+  },
+  {
+   "id": "N03-016",
+   "sid": "N03-016",
+   "word": "nacchiar",
+   "label": "కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్)",
+   "file": "nacchiar.mp3",
+   "text": "కుముదవల్లి నాచియార్ అంగీకరించారు.",
+   "A": 338.88936507936506,
+   "B": 340.1480272108844,
+   "a": 0.0827437641723356,
+   "b": 1.6073242630385487,
+   "A_out": 339.31333333333333,
+   "B_out": 340.83791383219955,
+   "xf_in": 0.015,
+   "xf_out": 0.02,
+   "start_kind": "pause before the word (v1 speech onset 338.904, new onset 0.098)",
+   "end_kind": "v1 gap minimum 340.148 (-53.8 dB); new voice end 1.602",
+   "gain_db": 1.41,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v3": 1.524580498866213,
+   "qa": {
+    "id": "N03-016",
+    "in_step": 0.0,
+    "in_hf": -48.3,
+    "out_step": 0.04,
+    "out_hf": -20.8,
+    "L_old": -14.2,
+    "L_new": -14.41,
+    "L_diff": -0.22
+   }
+  },
+  {
+   "id": "N08-024a",
+   "sid": "N08-024",
+   "word": "Manimittam",
+   "label": "మత్ నిమిత్తం కృతం పాపం (first half of the sloka line)",
+   "file": "Manimittam.mp3",
+   "text": "మత్ నిమిత్తం కృతం పాపం అపి పుణ్యాయ కల్పతే, అని భగవంతుడే చెప్పాడు.",
+   "A": 1132.2922222222223,
+   "B": 1134.3804761904762,
+   "a": 0.13863945578231293,
+   "b": 2.1411337868480724,
+   "A_out": 1132.9821088435374,
+   "B_out": 1134.984603174603,
+   "xf_in": 0.015,
+   "xf_out": 0.012,
+   "start_kind": "pause before the word (v1 speech onset 1132.307, new onset 0.154)",
+   "end_kind": "pause after the word (v1 voice end 1134.361, new voice end 2.141)",
+   "gain_db": -1.13,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "after",
+     "ms": 35.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 1134.392,
+     "copied_from_v1_s": 1134.484
+    }
+   ],
+   "new_len_v3": 2.0024943310657597,
+   "qa": {
+    "id": "N08-024a",
+    "in_step": 0.0,
+    "in_hf": -34.6,
+    "out_step": 0.26,
+    "out_hf": -7.7,
+    "L_old": -15.65,
+    "L_new": -15.67,
+    "L_diff": -0.02
+   }
+  },
+  {
+   "id": "N08-024b",
+   "sid": "N08-024",
+   "word": "Manimittam",
+   "label": "అపి పుణ్యాయ కల్పతే (second half of the sloka line)",
+   "file": "Manimittam.mp3",
+   "text": "మత్ నిమిత్తం కృతం పాపం అపి పుణ్యాయ కల్పతే, అని భగవంతుడే చెప్పాడు.",
+   "A": 1134.5886621315192,
+   "B": 1136.1032653061225,
+   "a": 2.4730839002267575,
+   "b": 3.9765759637188207,
+   "A_out": 1135.2278004535146,
+   "B_out": 1136.7312925170068,
+   "xf_in": 0.015,
+   "xf_out": 0.02,
+   "start_kind": "pause before the word (v1 speech onset 1134.604, new onset 2.488)",
+   "end_kind": "pause after the word (v1 voice end 1136.083, new voice end 3.967)",
+   "gain_db": -0.16,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [],
+   "new_len_v3": 1.5034920634920634,
+   "qa": {
+    "id": "N08-024b",
+    "in_step": 0.01,
+    "in_hf": -32.0,
+    "out_step": 0.52,
+    "out_hf": -3.9,
+    "L_old": -16.32,
+    "L_new": -16.32,
+    "L_diff": -0.01
+   }
+  },
+  {
+   "id": "N09-004",
+   "sid": "N09-004",
+   "word": "nacchiar",
+   "label": "కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్)",
+   "file": "nacchiar.mp3",
+   "text": "కుముదవల్లి నాచియార్ తో కలిసి, దంపతులుగా, ఈనాటికీ అక్కడ దర్శనమిస్తున్నారు.",
+   "A": 1172.1126077097506,
+   "B": 1173.287074829932,
+   "a": 0.0827437641723356,
+   "b": 1.4859410430839002,
+   "A_out": 1172.7656235827665,
+   "B_out": 1174.1808163265307,
+   "xf_in": 0.015,
+   "xf_out": 0.015,
+   "start_kind": "pause before the word (v1 speech onset 1172.128, new onset 0.098)",
+   "end_kind": "v1 closure minimum 1173.287 (-44.4 dB) before the next word; new /r/ tap 1.431 + 0.055 s of its release",
+   "gain_db": 2.31,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "after",
+     "ms": 12.0,
+     "in": "new take (release)",
+     "at_take_s": 1.472,
+     "copied_from_v1_s": 1173.274
+    },
+    {
+     "where": "before",
+     "ms": 25.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 1172.099,
+     "copied_from_v1_s": 1171.552
+    }
+   ],
+   "new_len_v3": 1.4151927437641723,
+   "qa": {
+    "id": "N09-004",
+    "in_step": 0.0,
+    "in_hf": -76.5,
+    "out_step": 0.08,
+    "out_hf": -12.0,
+    "L_old": -13.3,
+    "L_new": -13.8,
+    "L_diff": -0.51
+   }
+  },
+  {
+   "id": "N09-008",
+   "sid": "N09-008",
+   "word": "nacchiar",
+   "label": "కుముదవల్లి నాచ్చియార్ (v1 said కుముదవల్లి నాచియార్)",
+   "file": "nacchiar.mp3",
+   "text": "ఆ పరివర్తన వెనుక, కుముదవల్లి నాచియార్ ప్రేరణ.",
+   "A": 1197.0287301587302,
+   "B": 1198.1875963718821,
+   "a": 0.0827437641723356,
+   "b": 1.5007709750566893,
+   "A_out": 1197.9324716553288,
+   "B_out": 1199.3504988662132,
+   "xf_in": 0.015,
+   "xf_out": 0.02,
+   "start_kind": "pause before the word (v1 speech onset 1197.044, new onset 0.098)",
+   "end_kind": "v1 closure minimum 1198.187 (-56.9 dB) before the next word; new /r/ tap 1.431 + 0.070 s of its release",
+   "gain_db": -0.16,
+   "eq_db": {
+    "63": -2.3,
+    "125": -0.0,
+    "250": 0.2,
+    "500": 0.5,
+    "1000": 0.0,
+    "2000": 0.1,
+    "4000": -1.2,
+    "8000": -0.7,
+    "12000": -0.8
+   },
+   "restored": [
+    {
+     "where": "before",
+     "ms": 10.0,
+     "in": "v1 pause/closure",
+     "at_v1_s": 1197.015,
+     "copied_from_v1_s": 1196.877
+    }
+   ],
+   "new_len_v3": 1.4180272108843537,
+   "qa": {
+    "id": "N09-008",
+    "in_step": 0.01,
+    "in_hf": -32.3,
+    "out_step": 0.06,
+    "out_hf": -20.3,
+    "L_old": -15.77,
+    "L_new": -15.81,
+    "L_diff": -0.04
+   }
+  }
+ ],
+ "not_changed": [
+  {
+   "id": "N03-002",
+   "why": "splice reverted by the director (v1's own audio, bit-identical)"
+  },
+  {
+   "id": "N03-011",
+   "why": "bare నాచియార్; no separable recording"
+  },
+  {
+   "id": "N02-004",
+   "why": "అప్సరసలు (plural); the recording is the bare form for 2:10"
+  }
+ ]
+}

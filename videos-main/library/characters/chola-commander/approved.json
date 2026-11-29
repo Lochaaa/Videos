@@ -1,0 +1,20 @@
+{
+ "character": "chola-commander",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1b",
+ "approved_by": "director, review app event 20261122-141702-9f4b (\"Looks good\" on card q-20261121-215102-025)",
+ "identity_refs": {
+  "c": [
+   "explorations/chola-commander-explore-v1b.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/chola-commander-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/chola-commander-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-150008-13d7 (\"Looks good\" on card q-20261122-143929-088, which covered the commander and Thaladhuvan sheets together)"
+}

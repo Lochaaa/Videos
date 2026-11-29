@@ -1,0 +1,21 @@
+{
+ "character": "kumudavalli-nachiyar",
+ "note": "Higgsfield reference elements per style (current = use these). Embed as <<<element_id>>> in generate_image/generate_video prompts.",
+ "styles": {
+  "c": {
+   "element_id": "b6407219-38ba-4a4f-888c-ad18ba49f3e7",
+   "name": "kumudavalli-nachiyar-c-v1",
+   "media_ids": [
+    "6dd2355e-30df-461f-b39d-33cdf1ccc34b",
+    "eac7ffa4-9e16-48f6-98e5-f2669a29b334"
+   ],
+   "created": "2026-11-20",
+   "status": "current",
+   "film_style": true,
+   "source_images": [
+    "sheet/style-c/kumudavalli-nachiyar-element-front-c1.png (front crop of kumudavalli-nachiyar-turnaround-c1-codex.png)",
+    "sheet/style-c/kumudavalli-nachiyar-element-face-c1.png (calm-face crop of kumudavalli-nachiyar-expressions-c1-codex.png)"
+   ]
+  }
+ }
+}

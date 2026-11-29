@@ -1,0 +1,497 @@
+{
+ "items": [
+  {
+   "id": "q-20261119-092450-000",
+   "kind": "motion",
+   "title": "S05-010 (1:36): the unseen presence jostles them apart",
+   "look_for": "New take with your darkness-shifting idea. They stand calm, get squeezed together, then are pushed apart against the doors and niche wall, puzzled, eyes searching the empty middle. Check: does the jostle read? Is the stirring darkness between them visible but not distracting? (It never touches faces or bodies, and no shape forms.) Is the room dark enough? The clip shows the whole huddle 1:23-1:49.",
+   "target": {
+    "type": "shot",
+    "id": "S05-010"
+   },
+   "media": [
+    "renders/S05-010/S05-010-take-04-cut92-dark-shift-post-v4.mp4",
+    "dailies/v020-huddle-1m23-1m49.mp4"
+   ],
+   "since": "2026-11-19T09:24:50",
+   "state": "closed",
+   "closed": "2026-11-19T10:04:13",
+   "closed_note": "replaced by the silhouette version (note 708d)"
+  },
+  {
+   "id": "q-20261119-092450-001",
+   "kind": "motion",
+   "title": "S03-020 (0:49): Poigai wakes and sits up, thread fixed",
+   "look_for": "Sacred thread on his LEFT shoulder the whole time. One patch per arm (the model doubled the arm patch mid-turn; the extra one was painted out, frames 42-71). Side view at the end: one belly mark, two neck marks. The cloth stays spread under him; the malas stay consistent.",
+   "target": {
+    "type": "shot",
+    "id": "S03-020"
+   },
+   "media": [
+    "renders/S03-020/S03-020-take-04-armfix2-post-v4.mp4"
+   ],
+   "since": "2026-11-19T09:24:50",
+   "state": "closed",
+   "closed": "2026-11-19T09:44:31",
+   "closed_note": "approved (event 20261119-094319-f49b)"
+  },
+  {
+   "id": "q-20261119-092450-002",
+   "kind": "motion",
+   "title": "S02-060 (0:38): kneels and lies down, thread fixed",
+   "look_for": "At 0:40 the thread had moved to his right shoulder. Now it stays on his LEFT shoulder kneeling and lying (left shoulder to right hip). One patch per arm, two malas consistent.",
+   "target": {
+    "type": "shot",
+    "id": "S02-060"
+   },
+   "media": [
+    "renders/S02-060/S02-060-take-02-post-v4.mp4"
+   ],
+   "since": "2026-11-19T09:24:50",
+   "state": "closed",
+   "closed": "2026-11-19T09:44:31",
+   "closed_note": "approved (event 20261119-094319-dcee)"
+  },
+  {
+   "id": "q-20261119-092450-003",
+   "kind": "look",
+   "title": "Darker huddle: S04-060 and the three eye close-ups (1:32-1:44)",
+   "look_for": "Darkened so the unseen presence can be felt: S04-060 (talking in the huddle) and the eye close-ups S05-022/024/026, faces in shadow, eyes still catching light. Too dark, not dark enough, or right?",
+   "target": {
+    "type": "cut",
+    "version": "v020",
+    "t": 92.0
+   },
+   "media": [
+    "dailies/v020-huddle-1m23-1m49.mp4"
+   ],
+   "since": "2026-11-19T09:24:50",
+   "state": "closed",
+   "closed": "2026-11-19T10:04:13",
+   "closed_note": "huddle darkened; S04-050 door flash dimmed (note 3260)"
+  },
+  {
+   "id": "q-20261119-092450-004",
+   "kind": "look",
+   "title": "Post fixes since v013 you have not confirmed yet",
+   "look_for": "1) S03-050 (1:03) darkened: no warm light before the presence.\n2) S04-050 (1:27) darkened.\n3) Namam red line now stops above the white base: Bhoothathalvar S05-024 (1:42) and Perumal S08-070/080/110/120 (3:30-4:06); S08-030 left as is (his face is ~25 px there).\nImages: before/after sheets.",
+   "target": {
+    "type": "cut",
+    "version": "v020",
+    "t": 63.0
+   },
+   "media": [
+    "dailies/s03050-dark-compare.png",
+    "dailies/namam-fix-compare.png",
+    "dailies/darken-s04050-s05010-compare.png"
+   ],
+   "since": "2026-11-19T09:24:50",
+   "state": "closed",
+   "closed": "2026-11-19T09:44:31",
+   "closed_note": "accepted (event 20261119-094319-f5be)"
+  },
+  {
+   "id": "q-20261119-092450-005",
+   "kind": "script",
+   "title": "Telugu script draft (v1)",
+   "look_for": "Translation of every cue on the v019 timings. Check wording and names; check the verse spellings in Telugu letters against the singer; cues 3, 4 and 15 may be long for their time on screen. Subtitles: cut/v019-te.srt (pick it in the Cuts tab for v019).",
+   "target": {
+    "type": "script",
+    "file": "script-te.md"
+   },
+   "media": [],
+   "since": "2026-11-19T09:24:50",
+   "state": "closed",
+   "closed": "2026-11-19T12:01:59",
+   "closed_note": "approved (event 20261119-120149-55df)"
+  },
+  {
+   "id": "q-20261119-092450-006",
+   "kind": "decision",
+   "title": "Music key: do the pitched-up cues sound natural?",
+   "look_for": "Both music cues (presence from 1:44, darshan from 3:16) were pitch-shifted up (x1.23 / x1.31) to match your new verse recordings. If they sound unnatural, fresh cues in the right key cost about 11-22 credits. Reply: keep, or regenerate.",
+   "target": {
+    "type": "cut",
+    "version": "v020",
+    "t": 104.0
+   },
+   "media": [
+    "cut/v020-review.mp4"
+   ],
+   "since": "2026-11-19T09:24:50",
+   "state": "open"
+  },
+  {
+   "id": "q-20261119-092450-007",
+   "kind": "decision",
+   "title": "S05-030 (1:44): move the glow to chest height? (18 credits)",
+   "look_for": "Blind critic: in the overhead shot the presence glow starts at groin height between them. I recommend a retake with the glow at chest height in the middle of the circle (one take, 18 credits). Reply: yes, or keep as is.",
+   "target": {
+    "type": "shot",
+    "id": "S05-030"
+   },
+   "media": [
+    "renders/S05-030/S05-030-take-01-post-v4.mp4"
+   ],
+   "since": "2026-11-19T09:24:50",
+   "state": "closed",
+   "closed": "2026-11-19T11:46:49",
+   "closed_note": "moot: S05-030 removed by the director (event 20261119-113948-afdb)"
+  },
+  {
+   "id": "q-20261119-092450-008",
+   "kind": "decision",
+   "title": "1080p: which upscale route?",
+   "look_for": "(a) Quick resize of the finished cut: minutes, free, slightly soft.\n(b) Recommended: a 3-shot test (S05-010, S05-024, S08-080) upscaling the clean sources before the look, free Real-ESRGAN vs Higgsfield/Topaz (quoted before any spend), then the look redrawn at 1080p.\nReply a or b.",
+   "target": {
+    "type": "general"
+   },
+   "media": [],
+   "since": "2026-11-19T09:24:50",
+   "state": "closed",
+   "closed": "2026-11-20T06:42:15",
+   "closed_note": "Superseded by the 2026-11-20 upscale experiment (Topaz, ByteDance, Seedance 2.5): see the new 1080p decision item."
+  },
+  {
+   "id": "q-20261119-100413-009",
+   "kind": "motion",
+   "title": "S05-010 (1:36): the faint silhouette among them",
+   "look_for": "Your note: a faint figure that touches them, and they should not go so far back. Now a featureless outline (thin rim of cold door light only; no face, hands, crown or glow) forms between them from about 1 s; they lean away half a step, hands lifted, puzzled. Check: is the silhouette faint enough yet readable? Does it feel like it is pressing among them? The clip is the whole huddle 1:23-1:49 (door flash at 1:27 also dimmed).",
+   "target": {
+    "type": "shot",
+    "id": "S05-010"
+   },
+   "media": [
+    "renders/S05-010/S05-010-take-05-dark-post-v4.mp4",
+    "dailies/v021-huddle-1m23-1m49.mp4"
+   ],
+   "since": "2026-11-19T10:04:13",
+   "state": "closed",
+   "closed": "2026-11-19T11:14:49",
+   "closed_note": "replaced by the Perumal-silhouette version (note f2fa)"
+  },
+  {
+   "id": "q-20261119-111449-010",
+   "kind": "motion",
+   "title": "S05-010 (1:36): Perumal's silhouette in front of Bhoothathalvar",
+   "look_for": "Your note: Perumal's silhouette, in front of Bhoothathalvar; first uncomfortable jostling, then taken aback. Now: calm, squeezed together (shoulders bumping), then from ~2.7 s his faint outline forms (tall crown, four arms with discus and conch, blessing hand; cold rim light only, no face) and the three draw back. Check: does it read as Perumal? Long enough? If you'd rather have a longer jostle and a shorter reveal, say 'use the alternative take'.",
+   "target": {
+    "type": "shot",
+    "id": "S05-010"
+   },
+   "media": [
+    "renders/S05-010/S05-010-take-07-dark-post-v4.mp4",
+    "dailies/v022-huddle-1m23-1m49.mp4",
+    "renders/S05-010/S05-010-take-08-dark-post-v4.mp4"
+   ],
+   "since": "2026-11-19T11:14:49",
+   "state": "closed",
+   "closed": "2026-11-19T11:31:50",
+   "closed_note": "approved (event 20261119-113133-0d3f)"
+  },
+  {
+   "id": "q-20261119-120012-011",
+   "kind": "motion",
+   "title": "S03-030 (0:53): Bhoothathalvar enters, leaner, neck visible",
+   "look_for": "Your note: a bit thinner, he looked neckless. Now he ducks in, walks forward upright and reaches up to the rafter, head held up so his neck and its three marks show, leaner but still broad-shouldered (his gita: sturdy, broad-shouldered, fit, not fat). Is the build right now?",
+   "target": {
+    "type": "shot",
+    "id": "S03-030"
+   },
+   "media": [
+    "renders/S03-030/S03-030-take-04-dark-post-v4.mp4",
+    "dailies/v023-0m50-1m50.mp4"
+   ],
+   "since": "2026-11-19T12:00:12",
+   "state": "closed",
+   "closed": "2026-11-19T12:01:31",
+   "closed_note": "approved (event 20261119-120120-94cb)"
+  },
+  {
+   "id": "q-20261119-120012-012",
+   "kind": "look",
+   "title": "S04-020 darker; S05-030 removed (cut v023)",
+   "look_for": "S04-020 (1:15) is darkened and cooled to match the hut. S05-030 is gone: the eye close-ups (1:40) now cut straight to S05-040, already warm-lit; the presence music was re-timed so it still fades where the first verse begins. Watch 1:35-1:55: does the jump from the dark eyes to the warm shot feel right?",
+   "target": {
+    "type": "cut",
+    "version": "v023",
+    "t": 75.0
+   },
+   "media": [
+    "dailies/v023-0m50-1m50.mp4"
+   ],
+   "since": "2026-11-19T12:00:12",
+   "state": "closed",
+   "closed": "2026-11-19T12:37:35",
+   "closed_note": "answered by note 510b; indoor grade in v024"
+  },
+  {
+   "id": "q-20261119-123735-013",
+   "kind": "look",
+   "title": "Indoor lighting before the presence (0:34-1:44, cut v024)",
+   "look_for": "All indoor shots before Perumal manifests now have no warm light on the Alvars: only the cold blue door light and the lightning on them; faces still readable, cloth colours kept but dark. Check: dark enough? Too dark anywhere? The clip runs 0:34-1:44 (it includes the two outdoor knocking shots, still warm).",
+   "target": {
+    "type": "cut",
+    "version": "v024",
+    "t": 34.0
+   },
+   "media": [
+    "dailies/v024-indoor-0m34-1m44.mp4"
+   ],
+   "since": "2026-11-19T12:37:35",
+   "state": "closed",
+   "closed": "2026-11-19T13:22:17",
+   "closed_note": "rejected (event 21d3); reverted in v025"
+  },
+  {
+   "id": "q-20261119-123735-014",
+   "kind": "decision",
+   "title": "Outdoor knocking shots: same cold treatment? (0:45, 1:11)",
+   "look_for": "S03-010 (Bhoothathalvar knocks, 0:45) and S04-010 (Peyalvar arrives, 1:11) are outside in the storm, lit by lightning, but their skin still glows warm orange. Same reasoning as indoors (no warm light before the presence) suggests cooling them too, keeping the lightning. Free. Reply: yes cool them, or keep.",
+   "target": {
+    "type": "cut",
+    "version": "v024",
+    "t": 45.0
+   },
+   "media": [
+    "dailies/v024-indoor-0m34-1m44.mp4"
+   ],
+   "since": "2026-11-19T12:37:35",
+   "state": "closed",
+   "closed": "2026-11-19T13:22:17",
+   "closed_note": "not approved (event 5803); outdoor shots unchanged"
+  },
+  {
+   "id": "q-20261119-132217-015",
+   "kind": "decision",
+   "title": "Indoor light: cool the colour only, keep all detail?",
+   "look_for": "The darkening is undone (it lost detail). Alternative, in the third column of the sheet: no darkening at all, the brightness and every detail stay exactly as now; only the warm orange cast on their skin turns to a cool moonlit tone (the saffron and pink cloth keep their colour). It removes the 'lit by a lamp' feeling before the presence without making features blobby. Subtle. Reply: apply it, or keep as now.",
+   "target": {
+    "type": "cut",
+    "version": "v025",
+    "t": 34.0
+   },
+   "media": [
+    "dailies/indoor-colour-only-test.jpg"
+   ],
+   "since": "2026-11-19T13:22:17",
+   "state": "closed",
+   "closed": "2026-11-19T14:16:51",
+   "closed_note": "accepted (event e5d0); applied in v026"
+  },
+  {
+   "id": "q-20261120-064215-016",
+   "kind": "decision",
+   "title": "1080p upscale test: pick a route (Seedance 2.5 included)",
+   "look_for": "Watch upscale-test-compare-v1.mp4 FULL SCREEN (13 s; 3 shots, 6 versions each, every tile at true 1080p size). A = today. C = Topaz on the original, then the film look at 1080p: crisp, faithful, ~190 credits for the whole film (my recommendation). D = ByteDance: sharpest, ~55 credits, but slightly redraws eyes/lips. E = Seedance 2.5 (S08-040 only): 81 credits per shot (~5,100 for the film), redraws Perumal's eyes and pushes the namam red line into the white base; see S08-040-perumal-face-zoom.jpg. F/G = upscale the finished 720p shot: no rework but the paper grain and colour fringes turn crunchy. Answer: C / D / plain resize / other. Full notes: dailies/upscale-test/notes.md",
+   "target": {
+    "type": "general"
+   },
+   "media": [
+    "dailies/upscale-test/upscale-test-compare-v1.mp4",
+    "dailies/upscale-test/S08-040-perumal-face-zoom.jpg",
+    "dailies/upscale-test/S05-060-face-zoom.jpg",
+    "dailies/upscale-test/S08-040-finished-route-zoom.jpg",
+    "dailies/upscale-test/S08-040-seedance25-vs-original-full.jpg",
+    "dailies/upscale-test/notes.md"
+   ],
+   "since": "2026-11-20T06:42:15",
+   "state": "closed",
+   "closed": "2026-11-20T08:43:32",
+   "closed_note": "Parked by the director 2026-11-20 (\"dont upscale to 1080p yet. we ll do that later\"). Results kept in dailies/upscale-test/notes.md; raise again when the director wants to pick a route."
+  },
+  {
+   "id": "q-20261120-081249-017",
+   "kind": "motion",
+   "title": "S05-010 new take-09 (cut v027 ~1:31): fainter silhouette first, then unease, no recoil",
+   "look_for": "Perumal's outline fades in during the first second and stays faint (dimmed in post, fainter than take-07); then the three grow uneasy in place, no recoil. Check: outline faint enough but still reads as Perumal; faces and marks. Take-07 stays approved until you approve this.",
+   "target": {
+    "type": "shot",
+    "id": "S05-010"
+   },
+   "media": [
+    "renders/S05-010/S05-010-take-09-faint4-dark-post-v4.mp4",
+    "renders/S05-010/S05-010-take-07-dark-post-v4.mp4",
+    "cut/v027-review.mp4"
+   ],
+   "since": "2026-11-20T08:12:49",
+   "state": "closed",
+   "closed": "2026-11-20T08:40:49",
+   "closed_note": "Approved by the director (event 20261120-083959-c7b7); S05-010 motion_ok on take-09-faint4."
+  },
+  {
+   "id": "q-20261120-090051-018",
+   "kind": "motion",
+   "title": "NEW S05-015 (cut v028 1:40-1:44): faint silhouette gently jostles them",
+   "look_for": "Follows S05-010 with no jump. Perumal's faint outline presses in: around 1:42 its hands gently touch Peyalvar's and Poigai's shoulders and they ease half a step apart, puzzled; no recoil, outline stays faint, no face. Check: is the jostle readable but not exaggerated? Is the faint hand touch OK? Clip 1:30-1:50 with sound.",
+   "target": {
+    "type": "shot",
+    "id": "S05-015"
+   },
+   "media": [
+    "dailies/v028-s05-jostle-1m30-1m50.mp4",
+    "renders/S05-015/S05-015-take-04-dark-post-v4.mp4",
+    "cut/v028-review.mp4"
+   ],
+   "since": "2026-11-20T09:00:51",
+   "state": "closed",
+   "closed": "2026-11-20T09:58:41",
+   "closed_note": "Director note 20261120-093231-40db: take-04 pushed with hands; replaced by the shoulder-brush sway take in cut v029 (new review item)."
+  },
+  {
+   "id": "q-20261120-095841-019",
+   "kind": "motion",
+   "title": "S05-015 redo (cut v029 1:40-1:44): shoulders brush, they sway lightly",
+   "look_for": "No hands now. The faint outline (as faint as the end of S05-010) drifts toward Peyalvar as he sways lightly (~1:40.5), then toward Poigai as he sways (~1:41.3); both steady in place, puzzled. Check: does the light sway read as being brushed by an unseen shoulder? Is the outline faint enough? Clip 1:30-1:50 with sound.",
+   "target": {
+    "type": "shot",
+    "id": "S05-015"
+   },
+   "media": [
+    "dailies/v029-s05-jostle-1m30-1m50.mp4",
+    "renders/S05-015/S05-015-take-07-outline-dark-post-v4.mp4",
+    "cut/v029-review.mp4"
+   ],
+   "since": "2026-11-20T09:58:41",
+   "state": "closed",
+   "closed": "2026-11-20T10:00:27",
+   "closed_note": "Approved by the director (event 20261120-100014-22b6)."
+  },
+  {
+   "id": "q-20261120-103312-020",
+   "kind": "look",
+   "title": "Cut v030: the 1080p master (4:27.6)",
+   "look_for": "Whole film at 1920x1080: Topaz on every shot's original take, film look and fixes re-done at 1080p; same edit, timing and sound as v029. Check full screen: sharpness, faces and marks unchanged, paper grain and colour as before. Sample clip 3:15-3:35 is full 1080p; the master is cut/v030.mp4.",
+   "target": {
+    "type": "cut",
+    "version": "v030",
+    "t": 195.0
+   },
+   "media": [
+    "dailies/v030-1080p-sample-3m15-3m35.mp4",
+    "cut/v030-review.mp4"
+   ],
+   "since": "2026-11-20T10:33:12",
+   "state": "open"
+  },
+  {
+   "id": "q-20261121-090644-021",
+   "kind": "look",
+   "title": "Cut v031: SWA verse renderings (verses 2:01-3:32)",
+   "look_for": "Your SWA recordings replace the take2 verses. They are much faster (V1 19.4 s, V2 15.6 s, V3 17.2 s vs 24.7/25.1/29.2), so the verse shots are re-cut to the same words with cuts in the singer's pauses; film now 4:00.8. Same melody; V1 is 30 cents sharper, so its drone was raised to match. Check: the new renderings in place; the short V3 shots (S08-075 is under 1 s); subtitles timing. Clip covers all three verses.",
+   "target": {
+    "type": "cut",
+    "version": "v031",
+    "t": 120.9
+   },
+   "media": [
+    "dailies/v031-swa-verses-1m58-3m33.mp4",
+    "cut/v031-review.mp4"
+   ],
+   "since": "2026-11-21T09:06:44",
+   "state": "open"
+  },
+  {
+   "id": "q-20261121-144933-022",
+   "kind": "look",
+   "title": "Cut v031-te1: Telugu narration on the film (4:00.8)",
+   "look_for": "All 4 narration files placed, length unchanged, nothing sped up. File 1 0:00.5, file 2 0:39.1 (ends 1:10.3, before Peyalvar), file 3 1:11.3, file 4 split at its 3 spoken placeholders: 1:44.4 (before V1), 2:22.0 (V1-V2), 2:52.0 (V2-V3, ends before the reveal), 3:40.3 (closing). Check: are the file-4 pieces in the right gaps? Narration level vs verses (narration ~1 dB louder now)? Telugu dialogue captions still show under the narration: keep or drop?",
+   "target": {
+    "type": "cut",
+    "version": "v031-te1",
+    "t": 0.0
+   },
+   "media": [
+    "cut/v031-te1-review.mp4"
+   ],
+   "since": "2026-11-21T14:49:33",
+   "state": "closed",
+   "closed": "2026-11-21T15:13:58",
+   "closed_note": "Superseded by cut v031-te3 (1:36 insert added; everything else unchanged)."
+  },
+  {
+   "id": "q-20261121-151358-023",
+   "kind": "look",
+   "title": "Cut v031-te3: narration with the 1:36 insert",
+   "look_for": "New audio at 1:36.6-1:40.4. File 3 stops at its pause (1:36.3) and continues 1:40.7-1:47.0 over the eye shots; file 4's first part follows 1:47.3-2:01.9 and ends 0.8 s before the V1 singing (2:02.7). Nothing sped up; length 4:00.83 unchanged; rest as v031-te1.",
+   "target": {
+    "type": "cut",
+    "version": "v031-te3",
+    "t": 94.0
+   },
+   "media": [
+    "cut/v031-te3-review.mp4"
+   ],
+   "since": "2026-11-21T15:13:58",
+   "state": "closed",
+   "closed": "2026-11-21T15:30:02",
+   "closed_note": "Superseded by cut v031-te4 (new closing narration at 3:29.5; everything before 3:29 unchanged)."
+  },
+  {
+   "id": "q-20261121-153002-024",
+   "kind": "look",
+   "title": "Cut v031-te4: new closing narration at 3:29.5",
+   "look_for": "File (6) plays 3:29.5-3:56.7, 2 s after V3's singing ends. Its first sentence is the same text as file 4's old closing piece (3:40.3), so it replaces that piece. Nothing sped up; length 4:00.83 unchanged; everything before 3:29 as v031-te3 (incl. the 1:36 insert). Check: the narration's end overlaps the title card's first 1.9 s.",
+   "target": {
+    "type": "cut",
+    "version": "v031-te4",
+    "t": 207.0
+   },
+   "media": [
+    "cut/v031-te4-review.mp4"
+   ],
+   "since": "2026-11-21T15:30:02",
+   "state": "open"
+  },
+  {
+   "id": "q-20261121-154348-025",
+   "kind": "look",
+   "title": "Cut v031-te4-clean: no subtitles or text on screen",
+   "look_for": "Same picture and sound as v031-te4 (Telugu narration, SWA verses), with no subtitles, no Telugu script and no title text burned in. 4:00.83.",
+   "target": {
+    "type": "cut",
+    "version": "v031-te4-clean",
+    "t": 0.0
+   },
+   "media": [
+    "cut/v031-te4-clean-review.mp4"
+   ],
+   "since": "2026-11-21T15:43:48",
+   "state": "open"
+  },
+  {
+   "id": "q-20261121-160228-026",
+   "kind": "look",
+   "title": "Cut v031-te4 in 1080p: with subtitles and clean",
+   "look_for": "1080p masters of v031-te4: cut/v031-te4-1080.mp4 (Telugu subtitles) and cut/v031-te4-clean-1080.mp4 (no text), 537 MB each, 4:00.83. Same sound as v031-te4. The app's review copy is the small 540p one; open the .mp4 for full 1080p.",
+   "target": {
+    "type": "cut",
+    "version": "v031-te4-1080",
+    "t": 0.0
+   },
+   "media": [
+    "cut/v031-te4-1080-review.mp4",
+    "cut/v031-te4-clean-1080-review.mp4"
+   ],
+   "since": "2026-11-21T16:02:28",
+   "state": "open"
+  },
+  {
+   "id": "q-20261123-092450-027",
+   "kind": "look",
+   "title": "Cut v031-te5: new narration voice (1080p, with subtitles and clean)",
+   "look_for": "Your Mudhal Alwar.mp3 narration replaces the old voice for the whole film, at exactly the same timing. Each line is matched to the old loudness. Music, verses, ambience and picture are unchanged from te4. Check that the voice sits well over the bed and that the start of each line lines up with the picture.",
+   "target": {
+    "type": "cut",
+    "version": "v031-te5-1080",
+    "t": 0.0
+   },
+   "media": [
+    "cut/v031-te5-1080.mp4",
+    "cut/v031-te5-clean-1080.mp4"
+   ],
+   "since": "2026-11-23T09:24:50",
+   "state": "open"
+  }
+ ]
+}

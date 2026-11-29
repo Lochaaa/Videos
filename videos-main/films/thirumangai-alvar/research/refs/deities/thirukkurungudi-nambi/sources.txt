@@ -1,0 +1,38 @@
+# Reference images: thirukkurungudi-nambi
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: commons-utsavar-Thirukurungudi_Nambi.jpg
+  shows: Nambi utsavar with consorts, in white vastram.
+  source page: https://commons.wikimedia.org/wiki/File:Thirukurungudi_Nambi.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Thirukurungudi_Nambi.jpg/960px-Thirukurungudi_Nambi.jpg
+  licence: CC BY-SA 3.0
+  author / credit: Sudharsan2020 (Wikimedia Commons)
+
+file: commons-nindra-nambi-shrine.jpg
+  shows: Mandapam in front of the Nindra Nambi shrine (architecture and light).
+  source page: https://commons.wikimedia.org/wiki/File:Nindra_Nambi_shrine,_Vaishnava_Nambi_Temple,_Thirukkurungudi.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Nindra_Nambi_shrine%2C_Vaishnava_Nambi_Temple%2C_Thirukkurungudi.jpg/1280px-Nindra_Nambi_shrine%2C_Vaishnava_Nambi_Temple%2C_Thirukkurungudi.jpg
+  licence: CC BY-SA 4.0
+  author / credit: Niranjan Ramamurthy (Wikimedia Commons)
+
+file: commons-azhwar-thiruvarasu.jpg
+  shows: A small shrine labelled "Azhwar Thiruvarasu"; same uploader as the Thirukkurungudi files, so probably Thirumangai Alvar's Thiruvarasu there (not confirmed on the file page).
+  source page: https://commons.wikimedia.org/wiki/File:Azhwar_Thiruvarasu.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/7/72/Azhwar_Thiruvarasu.jpg
+  licence: Public domain (uploader's release)
+  author / credit: Sudharsan2020 (Wikimedia Commons)
+
+file: dinamalar-stucco-azhagiya-nambi.jpg
+  shows: Painted stucco of standing Nambi with consorts and attendants.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=194
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L1_194.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Azhagiya Nambirayar" (painted stucco)
+
+file: koyil-nambi-utsavar.jpg
+  shows: Nambi utsavar with Sridevi and Bhudevi.
+  source page: https://koyil.org/index.php/thirukkurungudi/
+  image URL: https://koyil.org/wp-content/uploads/2021/02/03.-nambi-1.jpg
+  licence: No licence stated (koyil.org). Internal look-only reference.
+  author / credit: koyil.org temple page

@@ -1,0 +1,44 @@
+{
+ "character": "tholavazhakkan",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v2b",
+ "approved_by": "director, review app event 20261122-143030-b0c8: \"b  and yes\" (card q-20261121-215816-040)",
+ "identity_refs": {
+  "c": [
+   "explorations/tholavazhakkan-explore-v2b.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/tholavazhakkan-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/tholavazhakkan-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-742e (\"Looks good\" on card q-20261122-151214-109, covering the three companions)",
+ "looks": {
+  "S": {
+   "name": "Tholavazhakkan as the Alvar's sishya",
+   "block": "gita.md::S",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, review app event 20261122-153651-c353 (accept on card q-20261122-153058-118: lineup films/thirumangai-alvar/characters/_lineups/companions-sishyas-explore-v1.png); decisions: event 20261122-150008-8f21 (\"yes his companions become his sishyas\") and event 20261122-143030-b0c8 (\"yes\": the Thenkalai tiruman after the Vedupari)",
+   "identity_refs": {
+    "c": [
+     "../../../films/thirumangai-alvar/characters/_lineups/companions-sishyas-tholavazhakkan-crop.png"
+    ]
+   },
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/tholavazhakkan-S-turnaround-c1-codex.png"
+    }
+   },
+   "cast_rules": null,
+   "tiruman_diagram_last": true,
+   "note_2026_11_22": "palm-leaf bundle and stylus dropped (absent in the lineup); left upper-arm mark hidden under the mantle; belly marks sit slightly to his right of the kundika in c1",
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, review app event 20261122-160327-34f8 (\"Looks good\" on card q-20261122-155628-136)"
+  }
+ }
+}

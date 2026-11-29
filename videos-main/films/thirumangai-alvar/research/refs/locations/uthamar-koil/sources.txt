@@ -1,0 +1,49 @@
+Uthamarkovil_4_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Uthamarkovil_(4).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/42/Uthamarkovil_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Uthamar Koil (Bhikshandar Koil) entrance: old dressed-stone base and doorway under later lime-washed upper walls. Take the stone base and low entrance; IGNORE signboards, painted stucco panels, tube-lights
+  note: Uthamar Kovil
+
+Uthamarkoil1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Uthamarkoil1.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/3/3e/Uthamarkoil1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Mohan Krishnan (talk)
+  use: AVOID-EXAMPLE Uthamar Koil's painted stucco gopuram (later); the banana plants in front are fine. Not for the Alvar's time
+  note: A photo showing the Gopurams of Uthamar Kovil in Tiruchirapalli
+
+Kollidam_River.jpg
+  page: https://commons.wikimedia.org/wiki/File:Kollidam_River.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/6/66/Kollidam_River.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Arivazhakan
+  use: LANDSCAPE the Kollidam (Coleroon), the river on whose north bank Uthamar Koil stands: broad pale sand bed with a thin channel. Check for and paint out any modern structures
+  note: Vadargam Kollidam River
+
+Palm-leaf_Manuscript-1-auroville-villupuram-India.jpg
+  page: https://commons.wikimedia.org/wiki/File:Palm-leaf_Manuscript-1-auroville-villupuram-India.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/2/26/Palm-leaf_Manuscript-1-auroville-villupuram-India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+  author: Yercaud-elango
+  use: PROP palm-leaf manuscripts with iron styluses (ezhuthani), museum display: the Alvar's note to the vihara's people is scratched on such a leaf with such a stylus. IGNORE the glass case and labels
+  note: Palm-leaf Manuscript and Stylus,ஓலைச்சுவடி மற்றும் எழுத்தாணிகள்.
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+uthamar-koil-entrance-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Uthamarkovil_(2).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Uthamarkovil_%282%29.jpg/1920px-Uthamarkovil_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: Uthamar Koil's street entrance: a flat-topped painted entrance block with no tower (later facade). Under the new rule our film gives it a small 2-storey gopuram instead; take only the modest scale
+  note: Uthamar Kovil
+
+uthamar-koil-vimana-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Uthamarkoil3.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/6/66/Uthamarkoil3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0
+  author: Mohan Krishnan (talk)
+  use: NOW: Uthamar Koil vimana, painted (colours modern): the OBLONG WAGON-ROOFED vimana type, with big horseshoe gables carrying lion-face (kirtimukha) masks at its ends and a row of finials on the ridge (said to be five: the Udyoga vimanam). The model for an oblong vimana
+  note: 

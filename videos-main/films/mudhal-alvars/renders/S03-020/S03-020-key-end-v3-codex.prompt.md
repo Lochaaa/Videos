@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-18): S03-020-key-end-v2-codex tone-matched to the approved S03-020-key-end-v1-codex (per-channel mean/std) so it keeps the approved frame's darkness and colour (Codex edits brighten). Painting prompt: see S03-020-key-end-v2-codex.prompt.md.

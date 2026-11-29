@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+His upper right hand raised: the golden Sudarshana chakra, wreathed in small flames, balanced on the tip of His index finger alone, the other fingers softly curled; the discus turns slowly.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. The light level and colour stay exactly as in the first frame for the whole shot: nothing brightens, flares or spreads; shadows stay where they are. Perumal stays frontal and serene, His hand, fingers, conch, namam, Periya Piratti and the Kaustubha unchanged; only the discus turns slowly on His fingertip, with a gentle breath and the light around Him. No morphing, no smooth floaty motion, no new people, no text or lettering.

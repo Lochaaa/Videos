@@ -1,0 +1,7 @@
+{
+ "approved": "director 2026-11-18: 'if we correct that, we can go ahead with the new one' + 'You have my approval to use credits to generate the scene.' (frames key-v6 / key-end-v7; two takes, 36 credits)",
+ "credits": 36,
+ "jobs": {"S03-020": {"model": "seedance_2_0", "dur": 4, "count": 2, "start_media": "b7a85cad-76f4-4f7c-9597-b4c904800994", "end_media": "e8d1b87f-3f34-468a-8481-6f03f6592cc3",
+   "jobs": ["70dcbf7a-7916-4530-8441-e33a0c77b922", "76611c2e-7b54-4b79-9d2e-bd1bb10e3869"], "prompt": "prompts/S03-020-motion-v4.md",
+   "out": ["renders/S03-020/S03-020-take-03-seedance-raw.mp4", "renders/S03-020/S03-020-take-04-seedance-raw.mp4"]}}
+}

@@ -1,0 +1,20 @@
+{
+ "character": "chola-king",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v3a",
+ "approved_by": "director, review app event 20261122-152917-8ed1 (\"3a\" on card q-20261122-150644-099)",
+ "identity_refs": {
+  "c": [
+   "explorations/chola-king-explore-v3a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/chola-king-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/chola-king-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-162102-d77e (\"Looks good\" on card q-20261122-161221-137)"
+}

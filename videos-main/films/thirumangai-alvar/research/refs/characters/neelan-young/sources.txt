@@ -1,0 +1,16 @@
+# Sources for refs/characters/neelan-young/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-tamil-sword-and-shield-vaal-kedayam-modern.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Tamil_Martial_Art_Vaal_%26_Kedaiyam.jpg
+  licence: CC BY-SA 4.0
+  author:  Naga nachiyar
+  shows:   Modern Tamil martial-art demonstration of vaal and kedayam (sword and small round shield). For the guard and stance of youth training only; costume is modern.
+
+02-silambam-staff-training-modern.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Silambam_in_tamilnadu.jpg
+  licence: CC0
+  author:  SAHAYA RAJAN S
+  shows:   Modern silambam (staff) class in Tamil Nadu. Staff work as a training-ground activity; costume is modern.

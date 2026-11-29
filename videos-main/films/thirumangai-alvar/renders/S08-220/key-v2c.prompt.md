@@ -1,0 +1,1 @@
+Pixel fix of renders/S08-220/key-v2.png (no generation): the white outline of the lime-carrying woman's U-shaped mark (box 603,334-630,362) inpainted to skin with OpenCV TELEA, the red line kept, and a small white horizontal bar (6x2 px) painted just below the red line: the women's mark per the cast rules. Codex edit key-v2b left the U in place, so it was not used.

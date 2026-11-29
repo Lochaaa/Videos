@@ -1,0 +1,32 @@
+Nallamalla_forests_at_Ahobilam_01.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nallamalla_forests_at_Ahobilam_01.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/b/b3/Nallamalla_forests_at_Ahobilam_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: RameshSharma1
+  use: LANDSCAPE: Nallamala forest-covered hills of the Eastern Ghats at Ahobilam
+  note: Nallamalla forests view at Ahobilam, Kurnool district, Eastern Ghats.
+
+Trek_to_Ugra_stambham_at_Ahobilam.jpg
+  page: https://commons.wikimedia.org/wiki/File:Trek_to_Ugra_stambham_at_Ahobilam.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/13/Trek_to_Ugra_stambham_at_Ahobilam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: Gopal Venkatesan
+  use: LANDSCAPE: rocky ravine and scrub forest on the way up; texture of the Nallamala rock
+  note: Trek to Ugra stambham at Ahobilam, Kurnool district
+
+Ugra_stambham_rock_at_Ahobilam_01.jpg
+  page: https://commons.wikimedia.org/wiki/File:Ugra_stambham_rock_at_Ahobilam_01.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/40/Ugra_stambham_rock_at_Ahobilam_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: Gopal Venkatesan
+  use: LANDSCAPE / ICON: the Ugra Stambham rock pillar, the iconic natural landmark of Ahobilam
+  note: Ugra stambham rock formation — near Ahobilam, Nallamala Hills of the Eastern Ghats, Kurnool district of Andhra Pradesh.
+
+Upper_Ahobilam_temple_Gopuram_view_from_entrance.jpg
+  page: https://commons.wikimedia.org/wiki/File:Upper_Ahobilam_temple_Gopuram_view_from_entrance.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/d/dd/Upper_Ahobilam_temple_Gopuram_view_from_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+  author: Batthini Vinay Kumar Goud
+  use: NOW view (AVOID-EXAMPLE): the present Upper Ahobilam gopuram is Vijayanagara-era or later; do not show it in the Alvar's time
+  note: Upper Ahobilam temple Gopuram view from entrance
+

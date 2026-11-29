@@ -1,0 +1,39 @@
+Nagarjunakonda_ei01-27.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nagarjunakonda_ei01-27.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/49/Nagarjunakonda_ei01-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Michael Gunther
+  use: ANCHOR excavated brick Buddhist monastery at Nagarjunakonda (3rd-4th c., Andhra): rows of monks' cells round a court with a small stupa; the South Indian brick vihara plan (Kaveripattinam's excavated vihara is called similar). Rebuilt foundations on a modern site
+  note: Simha Vihara (Vihara 4), Nagarjunakonda The east wing of the monastery is seen here from the south.
+
+Nagarjunakonda_ei01-19.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nagarjunakonda_ei01-19.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/9/94/Nagarjunakonda_ei01-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Michael Gunther
+  use: ANCHOR remains of a pillared hall at Nagarjunakonda (stone pillar shafts on a brick plinth): the image/assembly hall of an early South Indian vihara. Ruin: reconstruct roof and plaster
+  note: Simha Vihara (Vihara 4), Nagarjunakonda. The pillared hall was used for a variety of purposes including assemblies, ceremonies, sermons, discussions, and lectures.
+
+Buddha_da_kanchipuram_V_secolo_dc_ca.jpg
+  page: https://commons.wikimedia.org/wiki/File:Buddha,_da_kanchipuram,_V_secolo_dc_ca.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/b/bd/Buddha%2C_da_kanchipuram%2C_V_secolo_dc_ca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  author: Sailko
+  use: ANCHOR stone Buddha from Kanchipuram (c. 5th c., Government Museum Chennai): Tamil-country Buddhist sculpture from before the Alvar's time. Sacred image of another tradition: reference for dignity and form only, show with respect
+  note: Sculptures in the Main Building, Government Museum, Chennai
+
+Buddha_Shakyamuni_India_Tamil_Nadu_Nagapattinam_late_1000s_AD_bronze_-_Norton_Si.jpg
+  page: https://commons.wikimedia.org/wiki/File:Buddha_Shakyamuni,_India,_Tamil_Nadu,_Nagapattinam,_late_1000s_AD,_bronze_-_Norton_Simon_Museum_-_Pasadena,_CA_-_DSC03750.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/1f/Buddha_Shakyamuni%2C_India%2C_Tamil_Nadu%2C_Nagapattinam%2C_late_1000s_AD%2C_bronze_-_Norton_Simon_Museum_-_Pasadena%2C_CA_-_DSC03750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain
+  author: Daderot
+  use: LATER (late 11th c.) Nagapattinam bronze Buddha, Norton Simon Museum: the famous Nagapattinam bronze style; about three centuries after the Alvar, so style reference only, not an 8th-c. object. Sacred image: show with respect
+  note: Exhibit in the Norton Simon Museum - Pasadena, California, USA.
+
+Negapatnam_van_Choromandel.jpg
+  page: https://commons.wikimedia.org/wiki/File:Negapatnam_van_Choromandel.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/4/41/Negapatnam_van_Choromandel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain
+  author: Unknown engraver after Johannes Kip (1653-1722)
+  use: LATER 18th-c. Dutch engraving after Kip (c. 1680) of Nagapattinam port: the coastal town, shore and shipping that surround the vihara. Colonial fort and European ships are much later: take only the flat shore and port setting
+  note: 'Negapatnam van Choromandel', 18th century Dutch engraving of Nagapattinam after original engraving by Johannes Kip c. 1680

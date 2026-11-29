@@ -1,0 +1,20 @@
+{
+ "character": "vaidya",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1a",
+ "approved_by": "director, review app events 20261122-143030-372e (accept) and 20261122-143030-1149: \"a leaner one\" (card q-20261121-215740-027)",
+ "identity_refs": {
+  "c": [
+   "explorations/vaidya-explore-v1a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/vaidya-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/vaidya-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-94f1 (\"Looks good\" on card q-20261122-151214-108, covering the physician and his wife)"
+}

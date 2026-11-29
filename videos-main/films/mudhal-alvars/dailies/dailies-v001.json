@@ -1,0 +1,131 @@
+{
+ "date": "17 Nov 2026",
+ "status_line": "All 63 shots are animated and approved (63 of 63 motion OK).",
+ "todo": [
+  "Confirm the English verse subtitles (Scenes 6–8) or give corrections.",
+  "Subtitles over Perumal's darshan close-ups: move them to the top, or into a band below the picture?",
+  "Shift three verse cuts (S06-040/050, S07-040/050, S08-060/070) onto the singer's breath? Free."
+ ],
+ "critic": {
+  "overall": 5,
+  "verdict": "Story followable, colour arc strong; character drift, hut lighting and a repetitive back half hold it at rough-cut level.",
+  "scores": [
+   [
+    "Story clarity",
+    7
+   ],
+   [
+    "Emotional arc",
+    6
+   ],
+   [
+    "Visual style & craft",
+    5
+   ],
+   [
+    "Character consistency",
+    5
+   ],
+   [
+    "Animation quality",
+    5
+   ],
+   [
+    "Lighting & colour continuity",
+    5
+   ],
+   [
+    "Pacing & editing",
+    5
+   ]
+  ],
+  "strongest": "Strongest: the glow kindling between the three (<a href=\"#S05-030\">S05-030</a>), the niche lamp lighting (<a href=\"#S06-040\">S06-040</a>), Bhoothathalvar's tear (<a href=\"#S07-040\">S07-040</a>).",
+  "note": "Some notes reflect your own choices (calm faces, narration after each verse); those stay unless you say otherwise.",
+  "flags": {
+   "S01-010": [
+    "issue",
+    "Lightning bolt frozen on screen ~2.5 s at the open."
+   ],
+   "S01-030": [
+    "issue",
+    "Hut glows sunset-orange right after 'every lamp had gone out'."
+   ],
+   "S02-030": [
+    "issue",
+    "Hut glows orange; brightest thing in a night frame."
+   ],
+   "S02-060": [
+    "issue",
+    "Kneeling dhoti reads as baggy trousers."
+   ],
+   "S02-070": [
+    "issue",
+    "Sleeping close-up: the namam turns with the face and reads as a cross."
+   ],
+   "S03-010": [
+    "issue",
+    "Hut wall glows orange in the night storm."
+   ],
+   "S03-020": [
+    "issue",
+    "Seated dhoti reads as baggy trousers."
+   ],
+   "S04-010": [
+    "issue",
+    "Hut wall glows orange in the night storm."
+   ],
+   "S04-040": [
+    "strong",
+    "Best character animation in the film: the sit-to-stand."
+   ],
+   "S04-060": [
+    "issue",
+    "Flicker: shawl strobes orange/yellow, skin tones jump; bodybuilder physiques. (Verified: 11 large frame jumps.)"
+   ],
+   "S05-020": [
+    "issue",
+    "Overhead: the three slide to the walls without visible steps."
+   ],
+   "S05-022": [
+    "issue",
+    "One blown-out white frame on Poigai's face."
+   ],
+   "S05-030": [
+    "strong",
+    "The glow kindling between the three in the blue dark: the clearest image of the fourth presence."
+   ],
+   "S06-040": [
+    "strong",
+    "The niche lamp lighting: clean setup (S01-040) and payoff."
+   ],
+   "S06-070": [
+    "issue",
+    "Narration restates the verse just sung."
+   ],
+   "S07-040": [
+    "strong",
+    "Bhoothathalvar's tear: the strongest performance."
+   ],
+   "S07-060": [
+    "issue",
+    "Narration restates the verse just sung."
+   ],
+   "S08-030": [
+    "issue",
+    "Muddy, greenish double-exposure dissolve into the Lord (the showrunner's edit)."
+   ],
+   "S08-080": [
+    "issue",
+    "The hut becomes a red-plaster corridor mid-song."
+   ],
+   "S08-100": [
+    "issue",
+    "The hut becomes a red-plaster corridor mid-song."
+   ],
+   "S09-010": [
+    "issue",
+    "Narration restates the verse just sung."
+   ]
+  }
+ }
+}

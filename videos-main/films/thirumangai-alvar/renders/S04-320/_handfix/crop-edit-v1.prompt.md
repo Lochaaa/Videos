@@ -1,0 +1,5 @@
+Edit image 1. It is a crop from a hand-painted ink-and-watercolour animation frame: a man's RIGHT arm reaches in from the lower left of the frame (from his right shoulder, nearer to us) and his hand lies flat, palm DOWN, on the bare wooden bottom of an empty chest, fingers pointing to the upper right.
+
+The hand is drawn wrong: it has the thumb on the lower (near) side, which is a LEFT hand. Redraw ONLY the hand as a correct RIGHT hand seen from above, palm down: the THUMB on the UPPER (far) side of the hand, toward the top of the image, lying relaxed along the wood; then the index, middle, ring fingers, and the little finger on the LOWER (near) side. Five fingers, natural knuckles and nails, the back of the hand toward us, the wrist joining the existing forearm smoothly.
+
+Keep EVERYTHING else exactly as it is: the forearm, the wood grain, the chest's edges, the lamplight, the colours, the line weight and the watercolour texture, the framing and the size of the image. Same dark warm-brown skin and the same ink contour style. No text.

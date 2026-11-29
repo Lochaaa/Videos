@@ -1,0 +1,10 @@
+TASK: CAREFUL EDIT of image 1, an expression sheet of six head-and-shoulders portraits of the saint Peyalvar.
+
+KEEP EVERYTHING in image 1 exactly as it is: the art style, colours, light, background, layout, every pose and expression, the face, hair, beard, body build, costume and malas. Keep the FOREHEAD NAMAM exactly as it is: a squared U (two separate white arms with skin showing between them, a flat white base with sharp corners, a short white stem onto the bridge of the nose, and a thin red line between the two arms). Keep the shape, size and placement of the neck, chest, belly and back marks.
+
+CHANGE ONLY these details of the tiruman (white clay marks), following image 2 (a TIRUMAN DIAGRAM with face, front, back and side panels; copy only the marks, not its flat drawing style):
+1. ARM MARKS: Where the shoulders and upper arms are visible, the upper-arm marks sit on the OUTER SIDE of the upper arm (seen at the outer edge of the shoulder), never on the front of the arm facing the camera.
+2. RED LINES on every body mark (neck, chest, upper arms, belly, back): one thin, straight line in the centre of the mark that STARTS about 20% of the mark's height ABOVE its BOTTOM edge (the bottom fifth of the white mark has no red) and runs up, extending slightly past the TOP edge onto the skin; it never goes below the bottom of the mark. Paint it by hand: thin, slightly soft-edged, a muted earthy red-orange painted into the clay, not a bright crisp digital line.
+3. BLENDING: every mark must look like real white clay on real skin, rendered in the same loose painterly brushwork, texture and warm light as the rest of the image: lit by the same light as the surrounding skin (warmer where light falls, darker on the shadow side), never pure flat white, slightly worn, with soft edges absorbed into the skin. Never a sticker or an overlay added afterwards.
+
+AVOID: any change to faces, poses, builds, costume, colours or layout; changing the forehead namam's shape; marks on the back of the arms; a red line that reaches the bottom of a body mark; bright crisp red lines; flat pure-white sticker-like marks; any text, labels or numbers.

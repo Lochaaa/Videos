@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S05-012-key-end-v3-codex.png tone-matched to the start frame S05-012-key-v3-codex.png (per-channel mean/std transfer) so the end is as DARK as the start (director: dark before the Lord appears). Painting prompt: see S05-012-key-end-v3-codex.prompt.md.

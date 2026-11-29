@@ -1,0 +1,75 @@
+9th_Century_Cave_art_in_Chithannavaasal_-_panoramio.jpg
+  page: https://commons.wikimedia.org/wiki/File:9th_Century_Cave_art_in_Chithannavaasal_-_panoramio.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/b/b7/9th_Century_Cave_art_in_Chithannavaasal_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: rajusamy
+  use: ANCHOR Sittanavasal 9th c. ceiling, the painted lotus pond with lilies, fish, birds, elephants and buffaloes: the era's own image of a sacred pond, palette and line
+  note: 9th Century Cave art in Chithannavaasal
+
+Ambal_white.jpg
+  page: https://commons.wikimedia.org/wiki/File:Ambal_white.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/a/a1/Ambal_white.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Sivahari
+  use: PLANT white ambal (Tamil name of the kumuda water-lily, Nymphaea): the flower Kumudavalli holds; open star-shaped white flower floating on the water, not a raised lotus
+  note: A flower from kerala
+
+Annan_Perumal_Kovil1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Annan_Perumal_Kovil1.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/d/df/Annan_Perumal_Kovil1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW view (2015) of a tank at 'Annan Perumal Kovil' (Commons title only; verify it is the Sweta Pushkarini of Thiruvellakkulam): surface covered in water-lily pads with small white flowers, a low stone platform in the middle, stone-faced banks, trees all round; AVOID the blue concrete house, tiled roofs and metal railing
+  note: Annan Perumal Kovil
+
+Hoa_s_ng_Nymphaeaceae_tr_ng.jpg
+  page: https://commons.wikimedia.org/wiki/File:Hoa_s%C3%BAng_(Nymphaeaceae)_tr%E1%BA%AFng.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/f/f6/Hoa_s%C3%BAng_%28Nymphaeaceae%29_tr%E1%BA%AFng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Bùi Thụy Đào Nguyên
+  use: PLANT white water-lily close-up: petal shape and pad notch for the kumuda flower prop
+  note: Hoa súng trắng ở miền Nam Việt Nam.
+
+Lotus_pool_in_Satpura_Reserve._Nymphaea_pubescens_Nymphaeaceae.._-_Flickr_-_gail.jpg
+  page: https://commons.wikimedia.org/wiki/File:Lotus_pool_in_Satpura_Reserve._Nymphaea_pubescens_Nymphaeaceae.._-_Flickr_-_gailhampshire.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/6/6d/Lotus_pool_in_Satpura_Reserve._Nymphaea_pubescens_Nymphaeaceae.._-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: gailhampshire from Cradley, Malvern, U.K
+  use: PLANT pond covered in Nymphaea pubescens pads and flowers: how a lily tank looks from the bank, flat round pads on the surface
+  note: Lily pool in Satpura Reserve. Nymphaea pubescens Nymphaeaceae..
+
+Mamallapuram-kalyani.jpg
+  page: https://commons.wikimedia.org/wiki/File:Mamallapuram-kalyani.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/a/a9/Mamallapuram-kalyani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: McKay Savage from London, UK
+  use: NOW view of a square stepped tank (kalyani) at Mamallapuram: plain granite steps descending to the water; scale and stone courses of an old tank
+  note: A typical square water pond in India, called a tank.
+These tanks were the old water sources connected to temples, towns and villages. Partially replaced by modern well, overhead tanks and water system
+
+Water_tank_or_reservoir.jpg
+  page: https://commons.wikimedia.org/wiki/File:Water_tank_or_reservoir.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/59/Water_tank_or_reservoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain 
+  author: Charles Gold
+  use: LATER but pre-modern: 1799 aquatint (C. Gold) of the stepped tank at Sriperumbudur: granite steps on all sides, a small pavilion, open sky and palms; the right pre-modern texture for a temple tank (no concrete, no railings)
+  note: Water tank or reservoir. Water tank, Srīperumbūdur, India, by C. Gold, ca. 1799, after himself. {https://wellcomecollection.org/works/u82a9exd reference]
+
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+sweta-pushkarini-vimana-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Annan_Perumal_Kovil2.jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Annan_Perumal_Kovil2.jpg/1280px-Annan_Perumal_Kovil2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: Annan Koil (Thiruvellakkulam) vimana: plastered square sanctum with pilasters, a storey with its pavilion parapet, figures at the neck and a round ribbed cupola with ONE finial; the right village-temple vimana shape (paint modern)
+  note: Annan Perumal Kovil
+
+sweta-pushkarini-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Annan_Perumal_Kovil3.jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Annan_Perumal_Kovil3.jpg/1280px-Annan_Perumal_Kovil3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: Annan Koil's 3-storey gopuram wrapped in renovation scaffolding (2015): shows the modest height of a 3-storey village gopuram against the street; form is hidden, use for scale only
+  note: Annan Perumal Kovil

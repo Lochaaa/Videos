@@ -1,0 +1,47 @@
+# Characters this film uses from the studio library (library/characters/). Managed by tools/cast.py;
+# films/<slug>/characters/<id> are symlinks into the library, so edits there are shared with every film.
+characters:
+- adal-ma
+- apsaras
+- chola-army
+- chola-commander
+- chola-king
+- chola-messengers
+- chola-ministers
+- farmer
+- garuda
+- kanchi-varadaraja
+- kapila-disciples
+- kapila-maharshi
+- kumudavalli-nachiyar
+- neelan-army
+- neelan-parents
+- neermel-nadappan
+- nizhalil-odhunguvan
+- old-vaishnava-woman
+- perumal
+- perumal-padma-gada
+- ranganatha
+- rich-travellers
+- sabha-elders
+- sambandar-disciples
+- sculptor-shilpi
+- srirangam-builders
+- srivaishnava-devotees
+- thadalan
+- thaladhuvan
+- thayar
+- thirugnanasambandar
+- thirumangai-alvar
+- thirumangai-alvar-archa
+- thirumangai-sishyas
+- thirunaraiyur-nambi
+- thiruninravur-bhaktavatsala
+- tholavazhakkan
+- vaidya
+- vaidya-wife
+- vedupari-bride
+- vedupari-groom
+- vedupari-party
+- vihara-monks
+rules: thirumangai-cast-rules

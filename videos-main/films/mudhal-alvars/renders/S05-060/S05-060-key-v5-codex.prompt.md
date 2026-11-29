@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S05-060-key-v4 (even light, no hot spot on the hands) with luminance-only gamma 1.33 to the step-1 glow level of v3 (mean luma 53). Painting prompt: see S05-060-key-v4-codex.prompt.md.

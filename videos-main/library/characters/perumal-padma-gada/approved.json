@@ -1,0 +1,20 @@
+{
+ "character": "perumal-padma-gada",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v5 (round 4, pointed gada tip)",
+ "approved_by": "director, review app event 20261122-143030-be6d (\"accept\" on card q-20261121-134044-017)",
+ "identity_refs": {
+  "c": [
+   "explorations/perumal-padma-gada-explore-v5.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/perumal-padma-gada-turnaround-c1-codex.png",
+   "expressions": "sheet/style-c/perumal-padma-gada-expressions-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-988e (\"Looks good\" on card q-20261122-151051-102, covering padma-gada and Kanchi Varadaraja)"
+}

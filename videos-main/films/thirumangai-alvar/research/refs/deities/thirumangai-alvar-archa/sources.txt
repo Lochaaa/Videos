@@ -1,0 +1,59 @@
+# Reference images: thirumangai-alvar-archa
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: guruparamparai-thiruvali-kaliyan-with-kumudavalli.jpg
+  shows: Utsavars of Thirumangai Alvar (turban, hands in anjali, long spear resting on the shoulder) and Kumudavalli (crowned, on his right).
+  source page: https://guruparamparai.koyil.org/2013/01/23/thirumangai-azhwar-english/
+  image URL: https://guruparamparai.koyil.org/wp-content/uploads/thiruvali_kaliyan.jpg
+  licence: No licence stated (koyil.org). Internal look-only reference.
+  author / credit: guruparamparai.koyil.org (file named thiruvali_kaliyan)
+
+file: guruparamparai-alvar-with-kumudavalli.jpg
+  shows: Close photo of the same type: anjali, spear on the shoulder, turban, twelve-namam forehead mark; Kumudavalli beside him.
+  source page: https://guruparamparai.koyil.org/2013/01/23/thirumangai-azhwar-english/
+  image URL: https://guruparamparai.koyil.org/wp-content/uploads/thirumangai-azhwar.jpg
+  licence: No licence stated (koyil.org). Internal look-only reference.
+  author / credit: guruparamparai.koyil.org (temple not named)
+
+file: commons-thirunagari-utsavar-festival-flickr.jpg
+  shows: Thirunangur Garuda Sevai festival: the Thirunagari utsavar on the Hamsa vahanam with Kumudavalli, crowned and jewelled for the festival.
+  source page: https://commons.wikimedia.org/wiki/File:Thirumangai_Alvar.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/e/ec/Thirumangai_Alvar.jpg
+  licence: CC BY 2.0
+  author / credit: gupthasp (Flickr, "Thirumangai Azhwar vaibhogame")
+
+file: commons-alvar-kumudavalli-manimadam.jpg
+  shows: The Alvar and Kumudavalli Nachiyar during the Thai mangalasasanam, in front of Manimada Koil (Thirunangur).
+  source page: https://commons.wikimedia.org/wiki/File:Azhwar_along_with_Kumudhavalli_Naachiyar_during_Mangalasasanam_to_11_Emperumans_infront_of_Manimaada_Koil.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/5/59/Azhwar_along_with_Kumudhavalli_Naachiyar_during_Mangalasasanam_to_11_Emperumans_infront_of_Manimaada_Koil.jpg
+  licence: CC BY-SA 3.0
+  author / credit: Vishwajith33 (Wikimedia Commons)
+
+file: dinamalar-thirunagari-alvar-shrine.jpg
+  shows: The Alvar's own shrine at Thirunagari: stone image behind, utsavar in front.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=654
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L5_654.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Thirumangai Alwar in separate temple"
+
+file: dinamalar-sirkazhi-alvar-with-vel.jpg
+  shows: Alvar's image at Sirkazhi: anjali with the vel said to be Sambandar's gift.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=268
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L9_268.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Thirumangai Alwar" (Sirkazhi Thadalan temple)
+
+file: commons-velachery-stone-anjali-spear.jpg
+  shows: Stone relief, Yoga Narasimhar Temple, Velachery: the same canon (anjali, spear on shoulder, warrior's lower garment).
+  source page: https://commons.wikimedia.org/wiki/File:Tirumangai_Alvar.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/b/be/Tirumangai_Alvar.jpg
+  licence: CC0
+  author / credit: Chronikhiles (Wikimedia Commons)
+
+file: commons-bronze-18c-sword-shield.jpg
+  shows: 18th-century bronze "standing in dwibhanga holding sword and shield": the OTHER common canon (warrior Kaliyan). Not the Thirunagari image.
+  source page: https://commons.wikimedia.org/wiki/File:Tirumangai_aalwar.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Tirumangai_aalwar.jpg/960px-Tirumangai_aalwar.jpg
+  licence: CC BY-SA 4.0
+  author / credit: Pavan santhosh.s (Wikimedia Commons); location not stated

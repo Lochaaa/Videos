@@ -1,0 +1,39 @@
+A_hut_2_.jpg
+  page: https://commons.wikimedia.org/wiki/File:A_hut_(2).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/7/74/A_hut_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Jayaprakash
+  use: MATERIAL Tamil village house: thick palm/paddy-straw thatch over low mud walls, beaten-earth yard, coconut palms. The bright green wall paint is modern: use lime-wash or bare mud instead. Humble-family house for the birth
+  note: ஏரிக்கோரையால் ஆன குடிசை வீடு.
+
+A_hut.jpg
+  page: https://commons.wikimedia.org/wiki/File:A_hut.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/3/35/A_hut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Jayaprakash
+  use: MATERIAL Tamil thatched hut (lake-reed thatch per caption): low mud walls under a deep, rounded thatch hood, dark doorway; the humblest form of house in the hamlet. Ignore the overhead wire
+  note: தமிழர்களின் குடிசை
+
+Karthigai_Deepam.jpg
+  page: https://commons.wikimedia.org/wiki/File:Karthigai_Deepam.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/b/b2/Karthigai_Deepam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: Public domain
+  author: SriniG
+  use: PROP/LIGHT Karthigai Deepam: clay agal oil lamps lit on a rice-flour kolam at night. The Alvar was born in Karthigai; rows of these lamps on thinnais and walls are the birth-night motif
+  note: Agal vilakku (oil lamps) lit up during Karthigai Deepam, a festival of lights in Tamil Nadu, India.
+
+Mud_lamps_Agal_Vilakku_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Mud_lamps_(Agal_Vilakku).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/a/a3/Mud_lamps_%28Agal_Vilakku%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Thamizhpparithi Maari
+  use: PROP hand-made clay agal lamps (Salem): the exact shape and terracotta colour of the oil lamps for the birth room and the festival rows
+  note: மண்ணால் செப்பபெற்ற அகல்விளக்குகள். சேலம், தமிழ் நாடு, இந்திய ஒன்றியம்.
+
+Paddy_Field_Mayiladuthurai.jpg
+  page: https://commons.wikimedia.org/wiki/File:Paddy_Field_Mayiladuthurai.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/51/Paddy_Field_Mayiladuthurai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: En.saravanan
+  use: LANDSCAPE flooded green paddy at Mayiladuthurai, the same delta district as Thiruvali/Kuraiyalur, with coconut and palm edges. IGNORE the papaya tree at right (a New World plant)
+  note: Paddy Field Mayiladuthurai

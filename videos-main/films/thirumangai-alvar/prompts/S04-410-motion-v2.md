@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+It begins exactly as the first frame: the frame is almost all black shadow under a leaning boulder whose rough edge catches warm last light at the upper left, with dry grass at lower left; just right of centre a young man's hooded face is already half lit by a sliver of warm light, his watchful eyes open and turned toward frame left, the hood's edge a thin bright rim. He stays almost completely still, watching: his eyes shift slowly, he blinks once, and the faint light trembles on his cheek while the grass stirs. It ends: half his face lit, still, watching.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. No morphing, no smooth floaty motion, no new people, no text or lettering.

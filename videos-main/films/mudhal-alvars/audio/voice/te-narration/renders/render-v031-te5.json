@@ -1,0 +1,86 @@
+{
+ "version": "v031-te5",
+ "base_render": "v031-te4",
+ "base_cut": "v031",
+ "track": "te-narration",
+ "new_audio": "audio/voice/te-narration/incoming/20261123-Mudhal_Alwar.mp3",
+ "method": "same-timing voice swap (tools/swap_voice_stem.py): new file at t=0, per-line gain to base loudness, base bed-me-v031-te4.wav, mix peak 0.870 after limit (6 samples were over 0.89)",
+ "verse_subs": "audio/verse-subtitles-v3.yaml",
+ "lines": [
+  {
+   "line": "L01",
+   "start": 0.5,
+   "end": 38.848,
+   "base_lufs": -15.2,
+   "new_lufs": -16.9,
+   "gain_db": 1.7
+  },
+  {
+   "line": "L05",
+   "start": 39.1,
+   "end": 70.342,
+   "base_lufs": -15.1,
+   "new_lufs": -16.6,
+   "gain_db": 1.5
+  },
+  {
+   "line": "L12",
+   "start": 71.3,
+   "end": 96.48,
+   "base_lufs": -15.4,
+   "new_lufs": -16.3,
+   "gain_db": 0.9
+  },
+  {
+   "line": "L04",
+   "start": 96.6,
+   "end": 100.649,
+   "base_lufs": -15.0,
+   "new_lufs": -15.7,
+   "gain_db": 0.7
+  },
+  {
+   "line": "L11",
+   "start": 100.58,
+   "end": 106.956,
+   "base_lufs": -15.8,
+   "new_lufs": -16.8,
+   "gain_db": 1.0
+  },
+  {
+   "line": "L15",
+   "start": 107.26,
+   "end": 121.98,
+   "base_lufs": -15.4,
+   "new_lufs": -15.6,
+   "gain_db": 0.2
+  },
+  {
+   "line": "L02",
+   "start": 142.0,
+   "end": 146.17,
+   "base_lufs": -15.0,
+   "new_lufs": -15.2,
+   "gain_db": 0.2
+  },
+  {
+   "line": "L03",
+   "start": 172.0,
+   "end": 180.53,
+   "base_lufs": -15.5,
+   "new_lufs": -16.7,
+   "gain_db": 1.2
+  },
+  {
+   "line": "L16",
+   "start": 209.44,
+   "end": 236.764,
+   "base_lufs": -15.3,
+   "new_lufs": -17.0,
+   "gain_db": 1.7
+  }
+ ],
+ "bed": "audio/voice/te-narration/renders/bed-v031-te5.wav",
+ "stem": "audio/voice/te-narration/renders/voice-stem-v031-te5.wav",
+ "subs": "audio/voice/te-narration/renders/subs-v031-te5.srt"
+}

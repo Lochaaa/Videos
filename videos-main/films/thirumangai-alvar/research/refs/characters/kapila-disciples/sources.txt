@@ -1,0 +1,22 @@
+# Sources for refs/characters/kapila-disciples/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-descent-of-ganges-shrine-with-seated-sages-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Descent_of_the_Ganges,_Pallava_period,_7th_century,_Mahabalipuram_(5)_(36764029974).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Descent of the Ganges, 7th c.: small Vishnu shrine with ascetics around it (seated sage, figures at the river). Sages' matted hair, beards, thin bodies.
+
+02-descent-of-ganges-ascetic-with-yogapatta-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Mahabalipuram_Caves_(detail_of_yogi_using_strap_in_yogapattasana).JPG
+  licence: CC BY-SA 3.0
+  author:  Manishmjoshi
+  shows:   Descent of the Ganges, 7th c.: seated ascetic with a yogapatta (meditation strap) round his knees.
+
+03-descent-of-ganges-ascetic-in-penance-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Bhagiratha_Yoga_Arjuna_Penance_Mahabalipuram_Sep22_A7C_02492.jpg
+  licence: CC BY-SA 4.0
+  author:  This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email t
+  shows:   Descent of the Ganges, 7th c.: emaciated ascetic standing on one leg, arms raised (Arjuna or Bhagiratha). An ascetic's body done with dignity, not grotesque.

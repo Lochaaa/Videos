@@ -1,0 +1,40 @@
+# Reference photos: Thirukkannapuram (S06-320 / S06-330 archa research, 2026-11-23)
+# LOOK ONLY. None of these files was attached to Codex or any other generator (studio rule in research/deities.md:
+# rights-reserved / unlicensed pictures are never pasted into a generator and never published). They were used only
+# to write renders/S06-320/archa-spec.md. Marks are never copied from photos (Thenkalai spec only).
+
+file: harekrsna-moolavar-neelamegha-1.jpg
+  shows: the moolavar Neelamegha Perumal (old photo): tall dark stone standing Lord, tall crown, upper hands with discus
+         (His right) and conch (His left) at the shoulders, lower right hand open with a gold hand-cover, two dark stone
+         consorts in red sarees on either side, small utsavar bronzes in front.
+  source page: https://harekrsna.com/sun/features/01-14/features3067.htm
+  image URL: https://harekrsna.com/sun/features/01-14/svayam61.jpg
+  caption on page: "Neela Mega Perumal (Lord Sourirajan) at Thirukkannapuram"
+  licence: none stated. Internal look-only reference.
+
+file: harekrsna-moolavar-neelamegha-2.jpg
+  shows: the same moolavar closer: tall plain crown, white U namam with red centre, large makara kundalas on the
+         shoulders, round gold pendant, gold hand-cover on the lower right palm at waist height, white veshti, red-and-
+         yellow bordered angavastram over both shoulders, two consorts with tall conical crowns wrapped in yellow cloth.
+  source page: https://harekrsna.com/sun/features/01-14/features3067.htm
+  image URL: https://harekrsna.com/sun/features/01-14/svayam62.jpg
+  caption on page: "Neela Mega Perumal with Laksmi devi (Kannapura Naayaki). Photo courtesy G. Manavaalan @ Picasa"
+  licence: none stated. Internal look-only reference.
+
+file: harekrsna-utsavar-sowriraja-four-consorts.jpg
+  shows: the utsavar Sowriraja with four consorts (Tamil labels on the print, left to right as seen: Padmini, Sridevi,
+         Sowriraja Perumal, Bhudevi, Andal); the Lord's head dressed with a flower-decked hair crown.
+  source page: https://harekrsna.com/sun/features/01-14/features3067.htm
+  image URL: https://harekrsna.com/sun/features/01-14/svayam67.jpg
+  caption on page: "Utsavar deities"
+  licence: none stated. Internal look-only reference.
+
+file: harekrsna-utsavar-sowriraja-procession.jpg
+  shows: the utsavar in procession, purple silk, head dressed with a round white-flower hair bun (the sowri).
+  source page: https://harekrsna.com/sun/features/01-14/features3067.htm
+  image URL: https://harekrsna.com/sun/features/01-14/svayam66.jpg
+  caption on page: "Sri Sowri Perumal on Processional"
+  licence: none stated. Internal look-only reference.
+
+Also looked at (already in the studio, look-only): research/refs/deities/thirukkannapuram-sowriraja/
+  dinamalar-stucco-sowriraja.jpg (painted stucco of the standing four-armed Lord with consorts, temple wall art).

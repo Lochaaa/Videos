@@ -1,0 +1,193 @@
+{
+ "index_to_shot": {
+  "60": "S03-010",
+  "61": "S03-030",
+  "62": "S03-050",
+  "63": "S03-060",
+  "64": "S04-020",
+  "65": "S04-040",
+  "66": "S04-050",
+  "67": "S04-060",
+  "70": "S02-020"
+ },
+ "requests": [
+  {
+   "index": 60,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nBhoothathalvar, soaked to the skin, his saffron angavastram dark with rain, stands under the dripping eaves at frame left-centre facing screen right toward the shut door (frame right edge). He knocks twice on the heavy door frame; a lightning flash lights his broad, smiling face as he asks.\n\nHe speaks his line softly: the lips move gently and simply, a few small mouth shapes, no exaggerated jaw motion.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, even in a lightning flash; it never turns into horizontal lines. Faces stay calm and serene; heads stay level, chins never lifted or tipped back. Bhoothathalvar keeps a simple, gentle smile, lips closed or barely parted: never a wide open grin or laugh. Storm: rain falls and lightning flickers; every lamp in the hut stays dark. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 4,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "d020b501-9dae-4cb7-b2bd-ed9e0366c7b3"
+     }
+    ]
+   }
+  },
+  {
+   "index": 61,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nThe front door (frame left, background) swings open on blue storm light; Bhoothathalvar ducks in under the low lintel, stooping beneath the rafters, and comes toward camera moving screen right, smiling, water dripping from his beard. Poigai is off frame right.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, even in a lightning flash; it never turns into horizontal lines. Faces stay calm and serene; heads stay level, chins never lifted or tipped back. Bhoothathalvar keeps a simple, gentle smile, lips closed or barely parted: never a wide open grin or laugh. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 4,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "feee237e-b94f-49a4-8774-6dd6f0e86252"
+     }
+    ]
+   }
+  },
+  {
+   "index": 62,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nBhoothathalvar lowers himself to sit in the front-door half, facing Poigai. It ends: the two sit facing each other along the passage, Bhoothathalvar at frame left facing right, Poigai at frame right facing left, knees drawn up and almost touching in the middle, the passage full; the unlit niche in the wall behind them, above and between their heads. Rain loud outside.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, even in a lightning flash; it never turns into horizontal lines. Faces stay calm and serene; heads stay level, chins never lifted or tipped back. Bhoothathalvar keeps a simple, gentle smile, lips closed or barely parted: never a wide open grin or laugh. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 4,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "7ce86d89-893e-4156-a763-2c00529af143"
+     },
+     {
+      "role": "end_image",
+      "value": "a71621e2-2a32-4ccb-9f06-2e8dbf7e3f44"
+     }
+    ]
+   }
+  },
+  {
+   "index": 63,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nLeaning in a little toward each other, the two talk softly and smile: two strangers, one devotion. There are no scripted words and their mouths move gently, so no lip sync is needed. A lightning flicker edges both profiles.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, even in a lightning flash; it never turns into horizontal lines. Faces stay calm and serene; heads stay level, chins never lifted or tipped back. Bhoothathalvar keeps a simple, gentle smile, lips closed or barely parted: never a wide open grin or laugh. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 4,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "5e3d6bc2-7b1a-47ac-ba8a-ab8466883e5b"
+     }
+    ]
+   }
+  },
+  {
+   "index": 64,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nIt begins: seated in profile facing screen right, Bhoothathalvar smiles broadly at Poigai (off frame right). He turns his head toward the front door (screen left), his face three-quarter to camera, and calls out warmly. It ends: looking screen left, smiling.\n\nHe speaks his line softly: the lips move gently and simply, a few small mouth shapes, no exaggerated jaw motion.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, even in a lightning flash; it never turns into horizontal lines. Faces stay calm and serene; heads stay level, chins never lifted or tipped back. Bhoothathalvar keeps a simple, gentle smile, lips closed or barely parted: never a wide open grin or laugh. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 5,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "bfaba8a5-7559-4845-8c57-ab13b13ae96f"
+     }
+    ]
+   }
+  },
+  {
+   "index": 65,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. Camera: rises slowly with them, from seated height to standing head height, keeping them in frame; no other camera movement, no shake, no zoom pulsing.\n\nIt begins: the profile two-shot, seated facing each other. They rise naturally, not together: Poigai rises first in one smooth movement; a beat later Bhoothathalvar follows, pushing himself up with a hand on his knee. Heads just under the rafters. Poigai steps toward the inner-door side (frame right) and Bhoothathalvar back against the niche wall in the middle, leaving room by the front door (frame left). It ends: two standing, turned toward the middle of the passage.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, even in a lightning flash; it never turns into horizontal lines. Faces stay calm and serene; heads stay level, chins never lifted or tipped back. Bhoothathalvar keeps a simple, gentle smile, lips closed or barely parted: never a wide open grin or laugh. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 4,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "714efcc0-e789-40db-bbf8-f26e2072d5d0"
+     },
+     {
+      "role": "end_image",
+      "value": "9c4156f9-b1dd-4d00-9d14-e1e199b39c81"
+     }
+    ]
+   }
+  },
+  {
+   "index": 66,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nThe front door at frame left opens on blue storm light; Peyalvar ducks in and the door closes behind him. The three draw together into a small, tight circle in the middle of the passage, facing one another, calm and serene, heads level, speaking gently together. It ends: Peyalvar at frame left and Poigai at frame right, each turned three-quarter toward the centre; Bhoothathalvar at the back against the niche wall, facing camera; shoulders almost touching, heads just under the rafters, the centre of the ring empty and dark.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, even in a lightning flash; it never turns into horizontal lines. Faces stay calm and serene; heads stay level, chins never lifted or tipped back. Bhoothathalvar keeps a simple, gentle smile, lips closed or barely parted: never a wide open grin or laugh. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 5,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "36e20b5e-ff2b-42c6-9716-9379aaa9295c"
+     },
+     {
+      "role": "end_image",
+      "value": "42a8ca34-32e7-49ee-976a-ffd4a378ea02"
+     }
+    ]
+   }
+  },
+  {
+   "index": 67,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nThe three stand huddled in their small circle, faces lit only by flickers of lightning from frame left; calm and serene, heads level, they look at one another across the ring with gentle smiles and speak softly together.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, even in a lightning flash; it never turns into horizontal lines. Faces stay calm and serene; heads stay level, chins never lifted or tipped back. Bhoothathalvar keeps a simple, gentle smile, lips closed or barely parted: never a wide open grin or laugh. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 4,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "ab81efbf-a000-4d5a-9b32-ae066c220981"
+     }
+    ]
+   }
+  },
+  {
+   "index": 70,
+   "params": {
+    "model": "seedance_2_0",
+    "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nIt begins: walking, head slightly bowed against the rain. A lightning flash lights his calm face cold blue-white (forehead namam and neck marks clear); he lifts his eyes and looks screen right. It ends: gaze held screen right, rain streaming down his face.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The forehead namam is always the vertical white squared U with the red line in its centre and the short stem onto the nose, exactly as in the first frame, even in the lightning flash; it never turns into horizontal lines. Storm: rain falls and lightning flickers; every lamp in the hut stays dark. No morphing, no smooth floaty motion, no new people, no text or lettering.",
+    "duration": 4,
+    "resolution": "720p",
+    "mode": "std",
+    "generate_audio": false,
+    "aspect_ratio": "16:9",
+    "medias": [
+     {
+      "role": "start_image",
+      "value": "df747314-7060-4828-ab85-ee6948fc19dc"
+     },
+     {
+      "role": "end_image",
+      "value": "52a747b1-0951-4c23-9bd7-f49fc6abadfb"
+     }
+    ]
+   }
+  }
+ ]
+}

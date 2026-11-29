@@ -1,0 +1,955 @@
+{
+ "mode": "timed",
+ "fit": true,
+ "pause_cap": 1.0,
+ "fill": {
+  "max_stretch": 1.25,
+  "hold_push": 0.0,
+  "look": [
+   "--twos",
+   "--boil",
+   "1",
+   "--texture",
+   "0.22",
+   "--offset",
+   "1"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S09-010",
+   "src": "renders/S09-010/S09-010-seq-v1-post.mp4",
+   "kind": "take",
+   "src_len": 7.416667,
+   "planned_len": 7.083333333333333,
+   "len": 7.166667,
+   "ext": 0.083333,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-001"
+   ],
+   "start": 0.0
+  },
+  {
+   "id": "S09-020",
+   "src": "renders/S09-020/S09-020-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.666667,
+   "planned_len": 6.208333333333333,
+   "len": 6.208333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-002"
+   ],
+   "start": 7.1667
+  },
+  {
+   "id": "S09-030",
+   "src": "renders/S09-030/S09-030-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 6.0,
+   "len": 6.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 13.375
+  },
+  {
+   "id": "S09-040",
+   "src": "renders/S09-040/S09-040-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 7.083333,
+   "planned_len": 6.5,
+   "len": 6.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-003"
+   ],
+   "start": 19.375
+  },
+  {
+   "id": "S09-050",
+   "src": "renders/S09-050/S09-050-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.5,
+   "planned_len": 5.958333333333333,
+   "len": 6.166667,
+   "ext": 0.208333,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-004"
+   ],
+   "start": 25.875
+  },
+  {
+   "id": "S09-060",
+   "src": "renders/S09-060/S09-060-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.291667,
+   "planned_len": 4.708333333333333,
+   "len": 4.708333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-005"
+   ],
+   "start": 32.0417
+  },
+  {
+   "id": "S09-070",
+   "src": "renders/S09-070/S09-070-seq-v1-post.mp4",
+   "kind": "take",
+   "src_len": 4.791667,
+   "planned_len": 4.5,
+   "len": 5.625,
+   "ext": 1.125,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-005"
+   ],
+   "start": 36.75,
+   "fill": {
+    "how": "retime",
+    "base": "raw",
+    "raw": "renders/S09-070/S09-070-seq-v1.mp4",
+    "grade": "none",
+    "stretch": 1.174,
+    "hold": 0.0,
+    "frames": 135,
+    "motion_frames": 135,
+    "push": 0.0
+   },
+   "src_len_before_fill": 4.791667
+  },
+  {
+   "id": "S09-080",
+   "src": "renders/S09-080/S09-080-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 2.5,
+   "len": 2.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-006"
+   ],
+   "start": 42.375
+  },
+  {
+   "id": "S09-090",
+   "src": "renders/S09-090/S09-090-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 4.291666666666667,
+   "len": 4.291666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-007"
+   ],
+   "start": 44.875,
+   "fill": {
+    "how": "retime",
+    "base": "raw",
+    "raw": "renders/S09-090/S09-090-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.073,
+    "hold": 0.0,
+    "frames": 103,
+    "motion_frames": 103,
+    "push": 0.0
+   },
+   "src_len_before_fill": 4.0
+  },
+  {
+   "id": "S09-100",
+   "src": "renders/S09-100/S09-100-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.291666666666667,
+   "len": 4.291666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-008"
+   ],
+   "start": 49.1667
+  },
+  {
+   "id": "S09-110",
+   "src": "renders/S09-110/S09-110-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.083333,
+   "planned_len": 3.0,
+   "len": 3.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-009"
+   ],
+   "start": 53.4583
+  },
+  {
+   "id": "S09-120",
+   "src": "renders/S09-120/S09-120-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 11.5,
+   "planned_len": 13.791666666666666,
+   "len": 13.791666666666666,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-010"
+   ],
+   "start": 56.4583,
+   "fill": {
+    "how": "retime",
+    "base": "post",
+    "raw": null,
+    "grade": null,
+    "stretch": 1.199,
+    "hold": 0.0,
+    "frames": 331,
+    "motion_frames": 331,
+    "push": 0.0
+   },
+   "src_len_before_fill": 11.5
+  },
+  {
+   "id": "S09-130",
+   "src": "renders/S09-130/S09-130-still-move-v2.mp4",
+   "kind": "take",
+   "src_len": 9.166667,
+   "planned_len": 8.916666666666666,
+   "len": 8.916666666666666,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-011"
+   ],
+   "start": 70.25
+  }
+ ],
+ "narration": [
+  {
+   "a0": 1151.891,
+   "end": 1158.281,
+   "shot": "S09-010",
+   "shots": [
+    "S09-010"
+   ],
+   "ids": [
+    "N09-001"
+   ],
+   "pause": 0.7400000000000091,
+   "need": 7.129999999999882,
+   "a1": 1159.021,
+   "pre": 0.0,
+   "onset_rec": 1151.885,
+   "pic": 0.0,
+   "at": 0.0,
+   "onset_out": 0.0,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 1159.021,
+   "end": 1164.201,
+   "shot": "S09-020",
+   "shots": [
+    "S09-020"
+   ],
+   "ids": [
+    "N09-002"
+   ],
+   "pause": 1.0,
+   "need": 6.180000000000064,
+   "a1": 1165.201,
+   "pre": 0.05,
+   "onset_rec": 1159.02,
+   "pic": 7.1667,
+   "at": 7.1667,
+   "onset_out": 7.165,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 1165.461,
+   "end": 1170.951,
+   "shot": "S09-040",
+   "shots": [
+    "S09-040"
+   ],
+   "ids": [
+    "N09-003"
+   ],
+   "pause": 1.0,
+   "need": 6.490000000000009,
+   "a1": 1171.951,
+   "pre": 0.05,
+   "onset_rec": 1165.455,
+   "pic": 19.375,
+   "at": 19.375,
+   "onset_out": 19.37,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 1172.23,
+   "end": 1177.357,
+   "shot": "S09-050",
+   "shots": [
+    "S09-050"
+   ],
+   "ids": [
+    "N09-004"
+   ],
+   "pause": 1.0,
+   "need": 6.126999999999953,
+   "a1": 1178.357,
+   "pre": 0.05,
+   "onset_rec": 1172.23,
+   "pic": 25.875,
+   "at": 25.875,
+   "onset_out": 25.875,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 1178.817,
+   "end": 1188.147,
+   "shot": "S09-060",
+   "shots": [
+    "S09-060",
+    "S09-070"
+   ],
+   "ids": [
+    "N09-005"
+   ],
+   "pause": 1.0,
+   "need": 10.329999999999927,
+   "a1": 1189.147,
+   "pre": 0.05,
+   "onset_rec": 1178.82,
+   "pic": 32.0417,
+   "at": 32.0417,
+   "onset_out": 32.045,
+   "sync_err": 0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 1189.367,
+   "end": 1190.677,
+   "shot": "S09-080",
+   "shots": [
+    "S09-080"
+   ],
+   "ids": [
+    "N09-006"
+   ],
+   "pause": 0.5300000000002001,
+   "need": 1.8400000000001455,
+   "a1": 1191.207,
+   "pre": 0.05,
+   "onset_rec": 1189.365,
+   "pic": 42.375,
+   "at": 42.375,
+   "onset_out": 42.37,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 1191.207,
+   "end": 1194.467,
+   "shot": "S09-090",
+   "shots": [
+    "S09-090"
+   ],
+   "ids": [
+    "N09-007"
+   ],
+   "pause": 1.0,
+   "need": 4.259999999999991,
+   "a1": 1195.467,
+   "pre": 0.05,
+   "onset_rec": 1191.2,
+   "pic": 44.875,
+   "at": 44.875,
+   "onset_out": 44.87,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 1195.557,
+   "end": 1199.192,
+   "shot": "S09-100",
+   "shots": [
+    "S09-100"
+   ],
+   "ids": [
+    "N09-008"
+   ],
+   "pause": 0.650000000000091,
+   "need": 4.285000000000082,
+   "a1": 1199.842,
+   "pre": 0.05,
+   "onset_rec": 1195.55,
+   "pic": 49.1667,
+   "at": 49.1667,
+   "onset_out": 49.16,
+   "sync_err": -0.007,
+   "gaps_out": []
+  },
+  {
+   "a0": 1199.842,
+   "end": 1201.542,
+   "shot": "S09-110",
+   "shots": [
+    "S09-110"
+   ],
+   "ids": [
+    "N09-009"
+   ],
+   "pause": 0.2400000000000091,
+   "need": 1.9399999999998272,
+   "a1": 1201.782,
+   "pre": 0.05,
+   "onset_rec": 1199.84,
+   "pic": 53.4583,
+   "at": 53.4583,
+   "onset_out": 53.445,
+   "sync_err": -0.013,
+   "gaps_out": []
+  },
+  {
+   "a0": 1201.782,
+   "end": 1208.782,
+   "shot": "S09-120",
+   "shots": [
+    "S09-120"
+   ],
+   "ids": [
+    "N09-010"
+   ],
+   "placeholder": true,
+   "pause": 0.0,
+   "need": 7.0,
+   "a1": 1208.782,
+   "pre": 0.05,
+   "pic": 56.4583,
+   "at": 56.4583
+  },
+  {
+   "a0": 1208.782,
+   "end": 1211.722,
+   "shot": "S09-130",
+   "shots": [
+    "S09-130"
+   ],
+   "ids": [
+    "N09-011"
+   ],
+   "pause": 1.0,
+   "need": 3.9400000000000546,
+   "a1": 1212.722,
+   "pre": 0.05,
+   "onset_rec": 1208.785,
+   "pic": 70.25,
+   "at": 70.25,
+   "onset_out": 70.25,
+   "sync_err": 0.0,
+   "gaps_out": []
+  }
+ ],
+ "sync": [
+  {
+   "shot": "S09-010",
+   "slot_start": 0.0,
+   "len": 7.1667,
+   "ids": [
+    "N09-001"
+   ],
+   "line_start": 0.0,
+   "offset": 0.0,
+   "a0": 1151.891,
+   "piece": false
+  },
+  {
+   "shot": "S09-020",
+   "slot_start": 7.1667,
+   "len": 6.2083,
+   "ids": [
+    "N09-002"
+   ],
+   "line_start": 7.1667,
+   "offset": 0.0,
+   "a0": 1159.021,
+   "piece": false
+  },
+  {
+   "shot": "S09-030",
+   "slot_start": 13.375,
+   "len": 6.0,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S09-040",
+   "slot_start": 19.375,
+   "len": 6.5,
+   "ids": [
+    "N09-003"
+   ],
+   "line_start": 19.375,
+   "offset": 0.0,
+   "a0": 1165.461,
+   "piece": false
+  },
+  {
+   "shot": "S09-050",
+   "slot_start": 25.875,
+   "len": 6.1667,
+   "ids": [
+    "N09-004"
+   ],
+   "line_start": 25.875,
+   "offset": 0.0,
+   "a0": 1172.23,
+   "piece": false
+  },
+  {
+   "shot": "S09-060",
+   "slot_start": 32.0417,
+   "len": 4.7083,
+   "ids": [
+    "N09-005"
+   ],
+   "line_start": 32.0417,
+   "offset": 0.0,
+   "a0": 1178.817,
+   "piece": false
+  },
+  {
+   "shot": "S09-070",
+   "slot_start": 36.75,
+   "len": 5.625,
+   "ids": [
+    "N09-005"
+   ],
+   "line_start": null,
+   "offset": null,
+   "continues": "S09-060"
+  },
+  {
+   "shot": "S09-080",
+   "slot_start": 42.375,
+   "len": 2.5,
+   "ids": [
+    "N09-006"
+   ],
+   "line_start": 42.375,
+   "offset": 0.0,
+   "a0": 1189.367,
+   "piece": false
+  },
+  {
+   "shot": "S09-090",
+   "slot_start": 44.875,
+   "len": 4.2917,
+   "ids": [
+    "N09-007"
+   ],
+   "line_start": 44.875,
+   "offset": 0.0,
+   "a0": 1191.207,
+   "piece": false
+  },
+  {
+   "shot": "S09-100",
+   "slot_start": 49.1667,
+   "len": 4.2917,
+   "ids": [
+    "N09-008"
+   ],
+   "line_start": 49.1667,
+   "offset": 0.0,
+   "a0": 1195.557,
+   "piece": false
+  },
+  {
+   "shot": "S09-110",
+   "slot_start": 53.4583,
+   "len": 3.0,
+   "ids": [
+    "N09-009"
+   ],
+   "line_start": 53.4583,
+   "offset": 0.0,
+   "a0": 1199.842,
+   "piece": false
+  },
+  {
+   "shot": "S09-120",
+   "slot_start": 56.4583,
+   "len": 13.7917,
+   "ids": [
+    "N09-010"
+   ],
+   "line_start": 56.4583,
+   "offset": 0.0,
+   "a0": 1201.782,
+   "piece": false
+  },
+  {
+   "shot": "S09-130",
+   "slot_start": 70.25,
+   "len": 8.9167,
+   "ids": [
+    "N09-011"
+   ],
+   "line_start": 70.25,
+   "offset": 0.0,
+   "a0": 1208.782,
+   "piece": false
+  }
+ ],
+ "verses": [
+  {
+   "shot": "S09-120",
+   "file": "audio/verses/files/S09-120-mangalam-v2.wav",
+   "at": 0.0,
+   "start": 56.4583,
+   "len": 12.89,
+   "end": 69.3483,
+   "gain_db": 0.0,
+   "voice_on": 56.578,
+   "voice_off": 69.003,
+   "lead_in": 1.42,
+   "prev_line": "S09-110",
+   "tail": 1.247,
+   "next_line": "S09-130",
+   "overlap": [],
+   "measured": {
+    "onset": 56.575,
+    "onset_err": -0.003,
+    "voice_end": 69.0,
+    "end_err": -0.003,
+    "narration_inside_s": 0.0,
+    "peak_dbfs": -4.52
+   }
+  }
+ ],
+ "total": 79.16666733333334,
+ "notes": [
+  "S09-120: its line N09-010 is a placeholder in the timing file (not spoken in the recording): silent for 7.00s",
+  "S09-120: the verse is sung in the place of its placeholder line N09-010",
+  "S09-120: still move S09-120-still-move-v1.mp4 is shorter than its slot and no longer version exists (tools/still_move.py, same move, --dur 13.792); retimed from the file itself",
+  "S09-010: slot 7.08 -> 7.17s (+0.08s so its line fits; 0.08s more of its own frames)",
+  "S09-050: slot 5.96 -> 6.17s (+0.21s so its line fits; 0.21s more of its own frames)",
+  "S09-070: slot 4.50 -> 5.62s (+1.12s so its line fits; 0.29s more of its own frames; take retimed x1.17 on twos from its raw)",
+  "S09-090: source 4.00s shorter than slot 4.29s; take retimed x1.07 on twos from its raw",
+  "S09-120: source 11.50s shorter than slot 13.79s; take retimed x1.20 on twos from its post file",
+  "S09-120: picture runs on 6.79s after its line ends (the sung verse on S09-120 plays 56.58-69.00s)",
+  "S09-130: picture runs on 5.98s after its line ends",
+  "measured: mix sample peak -4.52 dBFS, 0 samples at full scale"
+ ],
+ "sfx": {
+  "source_cut": "S09-v008",
+  "plan": "films/thirumangai-alvar/audio/sfx/sfx-plan.yaml",
+  "plan_sha1": "47660c6a67f5",
+  "seed": 7,
+  "defaults": {
+   "bed_hp": 100,
+   "xfade": 1.0,
+   "duck_bed_db": 4,
+   "duck_spot_db": 6,
+   "clear_db": 12,
+   "verse_bed_max_db": -40,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "width": 0.6,
+   "speech_db": -42.0,
+   "bed_crest_db": 12,
+   "master_db": -6
+  },
+  "stem": "audio/sfx/stems/S09-v009-sfx.flac",
+  "beds": {
+   "amb-dawn-countryside": {
+    "file": "audio/sfx/library/amb-dawn-countryside.mp3",
+    "source_rms_db": -29.6
+   },
+   "amb-dry-wind": {
+    "file": "audio/sfx/library/amb-dry-wind.mp3",
+    "source_rms_db": -20.8
+   },
+   "amb-kitchen-fires": {
+    "file": "audio/sfx/library/amb-kitchen-fires.mp3",
+    "source_rms_db": -25.1
+   },
+   "amb-lily-tank-night": {
+    "file": "audio/sfx/library/amb-lily-tank-night.mp3",
+    "source_rms_db": -25.5
+   },
+   "amb-night-fields": {
+    "file": "audio/sfx/library/amb-night-fields.mp3",
+    "source_rms_db": -17.3
+   },
+   "amb-sanctum": {
+    "file": "audio/sfx/library/amb-sanctum.mp3",
+    "source_rms_db": -29.3
+   },
+   "amb-temple-dusk": {
+    "file": "audio/sfx/library/amb-temple-dusk.mp3",
+    "source_rms_db": -19.7
+   }
+  },
+  "shots": [
+   {
+    "id": "S09-010",
+    "bed": {
+     "amb-night-fields": -35.0,
+     "amb-kitchen-fires": -38.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-020",
+    "bed": {
+     "amb-dawn-countryside": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-030",
+    "bed": {
+     "amb-dawn-countryside": -31.0
+    },
+    "bed_end": {
+     "amb-dawn-countryside": -40.0
+    },
+    "verse": false
+   },
+   {
+    "id": "S09-040",
+    "bed": {
+     "amb-temple-dusk": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-050",
+    "bed": {
+     "amb-sanctum": -33.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-060",
+    "bed": {
+     "amb-sanctum": -33.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-070",
+    "bed": {
+     "amb-sanctum": -33.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-080",
+    "bed": {
+     "amb-dry-wind": -32.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-090",
+    "bed": {
+     "amb-temple-dusk": -32.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-100",
+    "bed": {
+     "amb-lily-tank-night": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-110",
+    "bed": {
+     "amb-night-fields": -31.0
+    },
+    "bed_end": {},
+    "verse": false
+   },
+   {
+    "id": "S09-120",
+    "bed": {
+     "amb-sanctum": -42.0
+    },
+    "bed_end": {},
+    "verse": true
+   },
+   {
+    "id": "S09-130",
+    "bed": {
+     "amb-sanctum": -33.0
+    },
+    "bed_end": {},
+    "verse": false
+   }
+  ],
+  "cues": [
+   {
+    "shot": "S09-050",
+    "sound": "bell-hand-arati",
+    "t": 30.875,
+    "at": 5.0,
+    "gain_db": -20.0,
+    "speech_first_s": 0.11,
+    "source": "audio/sfx/library/bell-hand-arati.mp3"
+   },
+   {
+    "shot": "S09-080",
+    "sound": "wind-gust",
+    "t": 42.375,
+    "at": 0.0,
+    "gain_db": -20.0,
+    "speech_first_s": 0.94,
+    "source": "audio/sfx/library/wind-gust.mp3"
+   },
+   {
+    "shot": "S09-130",
+    "sound": "bell-temple-single",
+    "t": 73.45,
+    "at": 3.2,
+    "gain_db": -16.0,
+    "speech_first_s": 0.0,
+    "source": "audio/sfx/library/bell-temple-single.mp3"
+   }
+  ],
+  "notes": [],
+  "qa": {
+   "lines": [
+    {
+     "shot": "S09-010",
+     "t": 0.0,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 0.0,
+     "onset_new": 0.0,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S09-020",
+     "t": 7.17,
+     "level_diff_db": 0.01,
+     "lag_samples": 0,
+     "onset_src": 7.165,
+     "onset_new": 7.165,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S09-040",
+     "t": 19.38,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 19.37,
+     "onset_new": 19.37,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S09-050",
+     "t": 25.88,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 25.875,
+     "onset_new": 25.875,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S09-060",
+     "t": 32.04,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 32.045,
+     "onset_new": 32.045,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S09-080",
+     "t": 42.38,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 42.37,
+     "onset_new": 42.37,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S09-090",
+     "t": 44.88,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 44.87,
+     "onset_new": 44.87,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S09-100",
+     "t": 49.17,
+     "level_diff_db": 0.0,
+     "lag_samples": 0,
+     "onset_src": 49.16,
+     "onset_new": 49.16,
+     "onset_diff": 0.0
+    },
+    {
+     "shot": "S09-110",
+     "t": 53.46,
+     "level_diff_db": 0.02,
+     "lag_samples": 0,
+     "onset_src": 53.445,
+     "onset_new": 53.455,
+     "onset_diff": 0.01
+    },
+    {
+     "shot": "S09-130",
+     "t": 70.25,
+     "level_diff_db": -0.0,
+     "lag_samples": 0,
+     "onset_src": 70.25,
+     "onset_new": 70.25,
+     "onset_diff": 0.0
+    }
+   ],
+   "sfx_mean_db_speech": -43.1,
+   "sfx_mean_db_no_speech": -40.3,
+   "sfx_p95_db_no_speech": -36.2,
+   "no_speech_s": 10.6,
+   "margin_db_p5": 21.0,
+   "margin_db_min": 11.9,
+   "peak_dbfs": -4.42,
+   "clipped": 0,
+   "lufs_src": -16.3,
+   "lufs_new": -16.4
+  }
+ }
+}

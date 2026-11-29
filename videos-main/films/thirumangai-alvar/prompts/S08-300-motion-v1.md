@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+Still: the finished fourth wall at golden evening with its new south gateway (gopuram) dead centre, clay lamps lit along the wall coping and on the gateway; the finished wall runs away on both sides; a few small devotees pass in through the open doors toward the lamplit inner gateways beyond. No vimana in frame.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Any divine presence is formless light in empty air only: no figure, face, hands or silhouette ever appears in it, and the light never starts on, inside or behind a body. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. No morphing, no smooth floaty motion, no new people, no text or lettering.

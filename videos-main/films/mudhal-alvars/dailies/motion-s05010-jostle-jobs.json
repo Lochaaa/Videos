@@ -1,0 +1,7 @@
+{
+ "approved": "director 2026-11-18: darkness shifting ('Let's try that') + 'generate the takes - credits approved.' (end frame key-end-v1; two takes, 36 credits)",
+ "credits": 36,
+ "jobs": {"S05-010": {"model": "seedance_2_0", "dur": 4, "count": 2, "start_media": "c8981489-30c2-4e62-bd4c-2815ed0fabc9", "end_media": "1a6fa959-d409-4ad8-af7b-b875d4d34e80",
+   "jobs": ["d6275fa6-307c-4009-bbb5-952732ca0f3c", "15ec0f0c-9947-4cf5-8dcc-e728c3b9ba68"], "prompt": "prompts/S05-010-motion-v4.md (adjusted before sending: puzzled faces)",
+   "out": ["renders/S05-010/S05-010-take-03-seedance-raw.mp4", "renders/S05-010/S05-010-take-04-seedance-raw.mp4"]}}
+}

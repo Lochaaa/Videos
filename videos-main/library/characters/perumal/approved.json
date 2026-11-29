@@ -1,0 +1,32 @@
+{
+ "character": "perumal",
+ "status": "locked",
+ "approved": "2026-11-17",
+ "design_version": "v4",
+ "identity_refs": {
+  "a": [
+   "sheet/style-a/perumal-closeup-ref-v4.png",
+   "sheet/style-a/perumal-identity-ref-v4.png"
+  ],
+  "b": [
+   "sheet/style-b/perumal-closeup-ref-v4.png",
+   "sheet/style-b/perumal-identity-ref-v4.png"
+  ],
+  "c": [
+   "sheet/style-c/perumal-turnaround-c1-codex.png",
+   "sheet/style-c/perumal-expressions-c1-codex.png"
+  ]
+ },
+ "higgsfield_elements": {
+  "a": "203bc7ff-4cf1-4049-8739-f6d6c07e5a9f",
+  "b": "1b4f36c0-2e4c-429c-a091-b9663907dc9c",
+  "c": "22bb1fa8-5ab3-4468-a9ef-037b8746f86b"
+ },
+ "final_sheets": {
+  "c": [
+   "sheet/style-c/perumal-turnaround-c1-codex.png",
+   "sheet/style-c/perumal-expressions-c1-codex.png"
+  ],
+  "c_approved": "2026-11-17 (director; film style; Perumal's lotus pedestal kept by director)"
+ }
+}

@@ -1,0 +1,621 @@
+{
+ "mode": "timed",
+ "fit": true,
+ "pause_cap": 1.0,
+ "fill": {
+  "max_stretch": 1.25,
+  "hold_push": 0.0,
+  "look": [
+   "--twos",
+   "--boil",
+   "1",
+   "--texture",
+   "0.22",
+   "--offset",
+   "1"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S09-010",
+   "src": "renders/S09-010/S09-010-seq-v1-post.mp4",
+   "kind": "take",
+   "src_len": 7.416667,
+   "planned_len": 7.083333333333333,
+   "len": 7.166667,
+   "ext": 0.083333,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-001"
+   ],
+   "start": 0.0
+  },
+  {
+   "id": "S09-020",
+   "src": "renders/S09-020/S09-020-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.666667,
+   "planned_len": 6.416666666666667,
+   "len": 6.416666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-002"
+   ],
+   "start": 7.1667
+  },
+  {
+   "id": "S09-030",
+   "src": "renders/S09-030/S09-030-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.0,
+   "planned_len": 6.0,
+   "len": 6.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 13.5833
+  },
+  {
+   "id": "S09-040",
+   "src": "renders/S09-040/S09-040-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 7.083333,
+   "planned_len": 6.791666666666667,
+   "len": 6.791666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-003"
+   ],
+   "start": 19.5833
+  },
+  {
+   "id": "S09-050",
+   "src": "renders/S09-050/S09-050-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.5,
+   "planned_len": 6.416666666666667,
+   "len": 6.416666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-004"
+   ],
+   "start": 26.375
+  },
+  {
+   "id": "S09-060",
+   "src": "renders/S09-060/S09-060-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.291667,
+   "planned_len": 6.208333333333333,
+   "len": 6.208333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-005"
+   ],
+   "start": 32.7917
+  },
+  {
+   "id": "S09-070",
+   "src": "renders/S09-070/S09-070-seq-v1-post.mp4",
+   "kind": "take",
+   "src_len": 4.791667,
+   "planned_len": 4.5,
+   "len": 4.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-005"
+   ],
+   "start": 39.0
+  },
+  {
+   "id": "S09-080",
+   "src": "renders/S09-080/S09-080-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 4.916666666666667,
+   "len": 4.916666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-006"
+   ],
+   "start": 43.5,
+   "fill": {
+    "how": "retime",
+    "base": "raw",
+    "raw": "renders/S09-080/S09-080-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.229,
+    "hold": 0.0,
+    "frames": 118,
+    "motion_frames": 118,
+    "push": 0.0
+   },
+   "src_len_before_fill": 4.0
+  },
+  {
+   "id": "S09-090",
+   "src": "renders/S09-090/S09-090-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 5.791666666666667,
+   "len": 5.791666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-007"
+   ],
+   "start": 48.4167,
+   "fill": {
+    "how": "retime + living hold",
+    "base": "raw",
+    "raw": "renders/S09-090/S09-090-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.25,
+    "hold": 0.7917,
+    "frames": 139,
+    "motion_frames": 120,
+    "push": 0.0
+   },
+   "src_len_before_fill": 4.0
+  },
+  {
+   "id": "S09-100",
+   "src": "renders/S09-100/S09-100-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.0,
+   "planned_len": 4.291666666666667,
+   "len": 4.291666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-008"
+   ],
+   "start": 54.2083
+  },
+  {
+   "id": "S09-110",
+   "src": "renders/S09-110/S09-110-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 6.083333,
+   "planned_len": 5.791666666666667,
+   "len": 5.791666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-009"
+   ],
+   "start": 58.5
+  },
+  {
+   "id": "S09-120",
+   "src": "renders/S09-120/S09-120-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 11.5,
+   "planned_len": 11.208333333333334,
+   "len": 11.208333333333334,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-010"
+   ],
+   "start": 64.2917
+  },
+  {
+   "id": "S09-130",
+   "src": "renders/S09-130/S09-130-still-move-v2.mp4",
+   "kind": "take",
+   "src_len": 9.166667,
+   "planned_len": 8.916666666666666,
+   "len": 8.916666666666666,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N09-011"
+   ],
+   "start": 75.5
+  }
+ ],
+ "narration": [
+  {
+   "a0": 1151.81,
+   "end": 1158.2,
+   "shot": "S09-010",
+   "shots": [
+    "S09-010"
+   ],
+   "ids": [
+    "N09-001"
+   ],
+   "pause": 0.7400000000000091,
+   "need": 7.130000000000109,
+   "a1": 1158.94,
+   "pre": 0.0,
+   "onset_rec": 1151.805,
+   "pic": 0.0,
+   "at": 0.0,
+   "onset_out": 0.0,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 1158.94,
+   "end": 1164.12,
+   "shot": "S09-020",
+   "shots": [
+    "S09-020"
+   ],
+   "ids": [
+    "N09-002"
+   ],
+   "pause": 1.0,
+   "need": 6.179999999999836,
+   "a1": 1165.12,
+   "pre": 0.05,
+   "onset_rec": 1158.935,
+   "pic": 7.1667,
+   "at": 7.1667,
+   "onset_out": 7.165,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 1165.38,
+   "end": 1170.87,
+   "shot": "S09-040",
+   "shots": [
+    "S09-040"
+   ],
+   "ids": [
+    "N09-003"
+   ],
+   "pause": 1.0,
+   "need": 6.489999999999782,
+   "a1": 1171.87,
+   "pre": 0.05,
+   "onset_rec": 1165.375,
+   "pic": 19.5833,
+   "at": 19.5833,
+   "onset_out": 19.58,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 1172.15,
+   "end": 1177.1,
+   "shot": "S09-050",
+   "shots": [
+    "S09-050"
+   ],
+   "ids": [
+    "N09-004"
+   ],
+   "pause": 1.0,
+   "need": 5.949999999999818,
+   "a1": 1178.1,
+   "pre": 0.05,
+   "onset_rec": 1172.145,
+   "pic": 26.375,
+   "at": 26.375,
+   "onset_out": 26.37,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 1178.56,
+   "end": 1187.89,
+   "shot": "S09-060",
+   "shots": [
+    "S09-060",
+    "S09-070"
+   ],
+   "ids": [
+    "N09-005"
+   ],
+   "pause": 1.0,
+   "need": 10.330000000000155,
+   "a1": 1188.89,
+   "pre": 0.05,
+   "onset_rec": 1178.56,
+   "pic": 32.7917,
+   "at": 32.7917,
+   "onset_out": 32.795,
+   "sync_err": 0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 1189.11,
+   "end": 1190.42,
+   "shot": "S09-080",
+   "shots": [
+    "S09-080"
+   ],
+   "ids": [
+    "N09-006"
+   ],
+   "pause": 0.5299999999999727,
+   "need": 1.8400000000001455,
+   "a1": 1190.95,
+   "pre": 0.05,
+   "onset_rec": 1189.105,
+   "pic": 43.5,
+   "at": 43.5,
+   "onset_out": 43.495,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 1190.95,
+   "end": 1194.21,
+   "shot": "S09-090",
+   "shots": [
+    "S09-090"
+   ],
+   "ids": [
+    "N09-007"
+   ],
+   "pause": 1.0,
+   "need": 4.259999999999991,
+   "a1": 1195.21,
+   "pre": 0.05,
+   "onset_rec": 1190.945,
+   "pic": 48.4167,
+   "at": 48.4167,
+   "onset_out": 48.41,
+   "sync_err": -0.007,
+   "gaps_out": []
+  },
+  {
+   "a0": 1195.3,
+   "end": 1198.71,
+   "shot": "S09-100",
+   "shots": [
+    "S09-100"
+   ],
+   "ids": [
+    "N09-008"
+   ],
+   "pause": 0.6499999999998636,
+   "need": 4.059999999999945,
+   "a1": 1199.36,
+   "pre": 0.05,
+   "onset_rec": 1195.29,
+   "pic": 54.2083,
+   "at": 54.2083,
+   "onset_out": 54.2,
+   "sync_err": -0.008,
+   "gaps_out": []
+  },
+  {
+   "a0": 1199.36,
+   "end": 1201.06,
+   "shot": "S09-110",
+   "shots": [
+    "S09-110"
+   ],
+   "ids": [
+    "N09-009"
+   ],
+   "pause": 0.2400000000000091,
+   "need": 1.9400000000000546,
+   "a1": 1201.3,
+   "pre": 0.05,
+   "onset_rec": 1199.36,
+   "pic": 58.5,
+   "at": 58.5,
+   "onset_out": 58.5,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 1201.3,
+   "end": 1208.3,
+   "shot": "S09-120",
+   "shots": [
+    "S09-120"
+   ],
+   "ids": [
+    "N09-010"
+   ],
+   "placeholder": true,
+   "pause": 0.0,
+   "need": 7.0,
+   "a1": 1208.3,
+   "pre": 0.05,
+   "pic": 64.2917,
+   "at": 64.2917
+  },
+  {
+   "a0": 1208.3,
+   "end": 1211.24,
+   "shot": "S09-130",
+   "shots": [
+    "S09-130"
+   ],
+   "ids": [
+    "N09-011"
+   ],
+   "pause": 1.0,
+   "need": 3.9400000000000546,
+   "a1": 1212.24,
+   "pre": 0.05,
+   "onset_rec": 1208.3,
+   "pic": 75.5,
+   "at": 75.5,
+   "onset_out": 75.5,
+   "sync_err": 0.0,
+   "gaps_out": []
+  }
+ ],
+ "sync": [
+  {
+   "shot": "S09-010",
+   "slot_start": 0.0,
+   "len": 7.1667,
+   "ids": [
+    "N09-001"
+   ],
+   "line_start": 0.0,
+   "offset": 0.0,
+   "a0": 1151.81,
+   "piece": false
+  },
+  {
+   "shot": "S09-020",
+   "slot_start": 7.1667,
+   "len": 6.4167,
+   "ids": [
+    "N09-002"
+   ],
+   "line_start": 7.1667,
+   "offset": 0.0,
+   "a0": 1158.94,
+   "piece": false
+  },
+  {
+   "shot": "S09-030",
+   "slot_start": 13.5833,
+   "len": 6.0,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S09-040",
+   "slot_start": 19.5833,
+   "len": 6.7917,
+   "ids": [
+    "N09-003"
+   ],
+   "line_start": 19.5833,
+   "offset": 0.0,
+   "a0": 1165.38,
+   "piece": false
+  },
+  {
+   "shot": "S09-050",
+   "slot_start": 26.375,
+   "len": 6.4167,
+   "ids": [
+    "N09-004"
+   ],
+   "line_start": 26.375,
+   "offset": 0.0,
+   "a0": 1172.15,
+   "piece": false
+  },
+  {
+   "shot": "S09-060",
+   "slot_start": 32.7917,
+   "len": 6.2083,
+   "ids": [
+    "N09-005"
+   ],
+   "line_start": 32.7917,
+   "offset": 0.0,
+   "a0": 1178.56,
+   "piece": false
+  },
+  {
+   "shot": "S09-070",
+   "slot_start": 39.0,
+   "len": 4.5,
+   "ids": [
+    "N09-005"
+   ],
+   "line_start": null,
+   "offset": null,
+   "continues": "S09-060"
+  },
+  {
+   "shot": "S09-080",
+   "slot_start": 43.5,
+   "len": 4.9167,
+   "ids": [
+    "N09-006"
+   ],
+   "line_start": 43.5,
+   "offset": 0.0,
+   "a0": 1189.11,
+   "piece": false
+  },
+  {
+   "shot": "S09-090",
+   "slot_start": 48.4167,
+   "len": 5.7917,
+   "ids": [
+    "N09-007"
+   ],
+   "line_start": 48.4167,
+   "offset": 0.0,
+   "a0": 1190.95,
+   "piece": false
+  },
+  {
+   "shot": "S09-100",
+   "slot_start": 54.2083,
+   "len": 4.2917,
+   "ids": [
+    "N09-008"
+   ],
+   "line_start": 54.2083,
+   "offset": 0.0,
+   "a0": 1195.3,
+   "piece": false
+  },
+  {
+   "shot": "S09-110",
+   "slot_start": 58.5,
+   "len": 5.7917,
+   "ids": [
+    "N09-009"
+   ],
+   "line_start": 58.5,
+   "offset": 0.0,
+   "a0": 1199.36,
+   "piece": false
+  },
+  {
+   "shot": "S09-120",
+   "slot_start": 64.2917,
+   "len": 11.2083,
+   "ids": [
+    "N09-010"
+   ],
+   "line_start": 64.2917,
+   "offset": 0.0,
+   "a0": 1201.3,
+   "piece": false
+  },
+  {
+   "shot": "S09-130",
+   "slot_start": 75.5,
+   "len": 8.9167,
+   "ids": [
+    "N09-011"
+   ],
+   "line_start": 75.5,
+   "offset": 0.0,
+   "a0": 1208.3,
+   "piece": false
+  }
+ ],
+ "total": 84.416667,
+ "notes": [
+  "S09-120: its line N09-010 is a placeholder in the timing file (not spoken in the recording): silent for 7.00s",
+  "S09-010: slot 7.08 -> 7.17s (+0.08s so its line fits; 0.08s more of its own frames)",
+  "S09-080: source 4.00s shorter than slot 4.92s; take retimed x1.23 on twos from its raw",
+  "S09-090: source 4.00s shorter than slot 5.79s; take retimed x1.25 on twos from its raw, then its last drawing held 0.79s alive (boil + grain)",
+  "S09-090: wants a longer take: 4.6s (retimed x1.25) or 5.8s at natural speed would remove the 0.79s living hold (take now 4.00s)",
+  "S09-080: picture runs on 3.61s after its line ends",
+  "S09-110: picture runs on 4.09s after its line ends",
+  "S09-120: picture runs on 4.21s after its line ends",
+  "S09-130: picture runs on 5.98s after its line ends"
+ ]
+}

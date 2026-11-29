@@ -1,0 +1,9 @@
+{
+  "_doc": "seq_clean.py regions for S04-460 (pixels of key-v1.png, 1672x941).",
+  "lamps": [{"rect": [1015, 160, 1115, 215]}, {"rect": [645, 225, 720, 278]}, {"rect": [455, 268, 505, 305]}, {"rect": [255, 315, 330, 355]}, {"rect": [110, 340, 158, 402]}, {"rect": [945, 328, 990, 378]}],
+  "steam": [{"rect": [1320, 280, 1612, 385]}, {"rect": [1345, 385, 1612, 428]}],
+  "leaves": [{"rect": [1240, 0, 1672, 105]}],
+  "boy": {"ellipse": [1300, 492, 62, 42], "person": true},
+  "protect": [{"ellipse": [1272, 470, 95, 90]}],
+  "boy_eyes": [{"ellipse": [1288, 458, 28, 17], "feather": 8, "person": true}, {"ellipse": [1340, 446, 24, 15], "feather": 8, "person": true}]
+}

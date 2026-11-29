@@ -1,0 +1,14 @@
+{
+  "location": "vision-heart-lamp",
+  "status": "approved",
+  "set_plates": {
+    "vision": {
+      "c": "sheet/style-c/vision-heart-lamp-vision-c1-codex.png"
+    }
+  },
+  "higgsfield_elements": {
+    "c": null
+  },
+  "style_c_approved": "2026-11-17 (director: all Style C plates approved; dark-storm = near-black c1b for moments before anything happens, c1 indigo where the room must read)",
+  "lighting_states_pending": []
+}

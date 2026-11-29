@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S05-060-key-v6 (director's face notes) tone-matched to S05-060-key-v5 (per-channel mean/std) so the darkness and colour stay as approved. Painting prompt: see S05-060-key-v6-codex.prompt.md.

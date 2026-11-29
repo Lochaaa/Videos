@@ -1,0 +1,16 @@
+# Sources for refs/characters/chola-commander/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-vaikunta-perumal-kanchi-battle-fort-panel-8c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Vaikuntha_Perumal_Temple,_Kanchipuram,_dedicated_to_Vishnu,_Pallava_period,_8th_century_(21).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Vaikunta Perumal temple cloister panel (8th c.): warrior with raised sword, a fortified building, ranks of soldiers. Period battle staging.
+
+02-hero-stone-swordsman-nellore-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Stele_eroica_con_guerriero_con_la_spada_e_iscrizioni,_dal_distretto_di_nellore,_VII_secolo.jpg
+  licence: CC BY 3.0
+  author:  Sailko
+  shows:   Hero stone with a warrior and inscription, Nellore district, 7th c. (Government Museum, Chennai; date from the museum label as photographed). Warrior with weapon raised over the shoulder, hair in a knot, short lower garment, bare torso.

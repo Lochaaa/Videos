@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+Match cut from the sun-flame: the small clay lamp in the arched niche, its wick dry. As the verse rises, a tiny amber flame catches on the wick by itself, drawing on the golden radiance among them (glowing in from frame left), and steadies. No flint, no hand, no figure. The saints' shoulders are kept out of frame.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. The light changes only as described, gradually, from the first frame's level to the last frame's level. Any divine presence is formless light in empty air only: no figure, face, hands or silhouette ever appears in it, and the light never starts on, inside or behind a body. No morphing, no smooth floaty motion, no new people, no text or lettering.

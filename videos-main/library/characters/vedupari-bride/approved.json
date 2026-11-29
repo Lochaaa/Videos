@@ -1,0 +1,24 @@
+{
+ "character": "vedupari-bride",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v2a (variant a, newest retry)",
+ "approved_by": "director, review app event 20261122-143030-d7e1 (\"a\" on card q-20261121-220222-053)",
+ "identity_refs": {
+  "c": [
+   "explorations/vedupari-bride-explore-v2a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/vedupari-bride-turnaround-c1b-codex.png",
+   "expressions": "sheet/style-c/vedupari-bride-expressions-c1c-codex.png"
+  }
+ },
+ "sheets_note": "Turnaround c1b has the right mark (red line + tiny horizontal white dash). Expressions c1 and c1b still show a small white V under the red line: NOT fixed; needs another pass before review.",
+ "notes": [
+  "2026-11-22 showrunner: expressions c1c (turnaround c1b + mark diagram as refs) fixes the white V that c1/c1b kept."
+ ],
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-44fb (\"Looks good\" on card q-20261122-151305-111)"
+}

@@ -1,0 +1,9 @@
+TASK: RESTYLE EDIT of image 1, a head-and-shoulders portrait of the saint Peyalvar looking upward in awe.
+
+KEEP EXACTLY: the framing, the upward gaze and the expression of awe; each saint's identity (face shape, hair, beard or stubble, build), costume colours (crimson, turmeric-yellow and pink angavastrams, white veshtis), tulasi and thamarai malas, and every white clay tiruman mark in its place: the forehead namam is a squared U with a short stem onto the nose and a red line between its arms; the neck, chest and upper-arm marks are SOLID filled white patches (never hollow U shapes) with a thin red line starting a little above the bottom edge and running just past the top; the belly marks are long narrow flat-bottomed U shapes. Image 2 is a TIRUMAN DIAGRAM: copy only the marks' shapes and placements.
+
+CHANGE ONLY THE RENDERING STYLE to this: Stylised 2D animated feature frame. Characters drawn in an Indian folk-illustration manner: elegant elongated figures, almond eyes, confident fine-to-bold brown-black ink contour lines, flat colour fills with one hard-edged shadow plane and one hard-edged warm light plane, small decorative pattern only on textile borders. The world behind them is loose watercolour and gouache washes that bleed, drip and dissolve into paper toward the frame edges, in mood colours: deep indigo and violet for darkness, saffron and gold where light falls. Visible paper grain and dry-brush texture, subtle halftone in the shadows. Hand-made and slightly imperfect; no gradients on skin, no gloss, no photo detail, not 3D, not anime.
+
+The white clay marks are drawn in the same technique as the skin, so they belong to the image.
+
+AVOID: changing who they are or the composition; photoreal or waxy skin, airbrushed gradients, glossy bloom, 3D render look, anime look; any text, lettering or signature.

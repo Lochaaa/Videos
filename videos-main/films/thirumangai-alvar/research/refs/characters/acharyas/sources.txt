@@ -1,0 +1,28 @@
+# Sources for refs/characters/acharyas/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-manavala-mamunigal-under-adisesha-stucco.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Manavala_mamunigal_02.jpg
+  licence: CC BY-SA 4.0
+  author:  Ssriram mt
+  shows:   Modern temple stucco of a seated Srivaishnava acharya under a serpent hood, used as the infobox image of the Wikipedia article on Manavala Mamunigal (who is revered as an incarnation of Adisesha). The Commons page itself says only 'Vaishnavite saints': identification not verified.
+
+02-manavala-mamunigal-murti-srirangam-tridandam.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Manavala_Mamunigal_Divine_Idol_in_Burial_Location.jpg
+  licence: CC BY-SA 4.0
+  author:  Raghavan Srirangam
+  shows:   Manavala Mamunigal's murti at the shrine by his resting place, Srirangam: seated, hands joined in anjali, Thenkalai namam, dressed in saffron-yellow cloth, the tridandam (triple staff with its cloth) behind him.
+
+03-acharya-frieze-gopuram.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Manavala_mamunigal_01.jpg
+  licence: CC BY-SA 4.0
+  author:  Ssriram mt
+  shows:   Modern temple frieze of Srivaishnava acharyas seated in niches, a central enthroned figure. Commons describes it only as 'Vaishnavite saints'.
+
+04-thiruvaymozhi-palm-leaf-manuscript.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Thiruvaymoli_palm_manuscript.jpg
+  licence: CC0
+  author:  Tamil Virtual Academy and Ṭākṭar u.Vē.Cā. Nūlakam , ceṉṉai
+  shows:   Palm-leaf manuscript of Nammalvar's Thiruvaymozhi (U. V. Swaminatha Iyer Library), the text Nampillai and Periyavachan Pillai commented on. Prop reference for the acharyas.

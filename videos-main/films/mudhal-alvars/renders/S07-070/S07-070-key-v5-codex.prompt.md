@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S07-070-key-v4 (director's face notes applied to Scenes 6-9) tone-matched to the approved S07-070-key-v3 so the light-ramp level is kept. Painting prompt: see S07-070-key-v4-codex.prompt.md.

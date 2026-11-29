@@ -1,0 +1,20 @@
+{
+  "style-a-forest.png": "3de8424c-4471-4a8b-a71b-2f0c9d4db9d9",
+  "style-b-01-flagstaff.jpg": {
+    "media_id": "559e6368-c703-4cf5-a54c-8df3d2a4bbdb",
+    "status": "nsfw (rejected by Higgsfield moderation 2026-11-17, false positive; use via Codex only)"
+  },
+  "style-b-02-procession.jpg": {
+    "media_id": "4b84049f-da01-41ee-8c2b-85156a77fd58",
+    "status": "nsfw (rejected by Higgsfield moderation 2026-11-17, false positive; use via Codex only)"
+  },
+  "style-b-03-garuda-night.jpg": {
+    "media_id": "fe88d3a1-3d32-4ad3-871d-491a9221e43b",
+    "status": "nsfw (rejected by Higgsfield moderation 2026-11-17, false positive; use via Codex only)"
+  },
+  "style-b-04-perumal-andal.jpg": "75a14f8a-52bf-4d77-bfae-2ae324905890",
+  "films/mudhal-alvars/characters/_lineups/cast-lineup-v4-gptimage26.png": "df27d656-b1e6-4d1d-b555-20ccf9ee821b",
+  "films/mudhal-alvars/characters/poigai-alvar/explorations/poigai-alvar-explore-v4-gptimage26.png": "cfde200a-1151-4e84-b4aa-c1e79b503ddf",
+  "films/mudhal-alvars/characters/bhoothathalvar/explorations/bhoothathalvar-explore-v4-gptimage26.png": "783311b6-66e3-4aee-8d08-f8913eea7738",
+  "films/mudhal-alvars/characters/peyalvar/explorations/peyalvar-explore-v4-gptimage26.png": "5b1916b8-5166-4bee-8a80-d30c551c03cf"
+}

@@ -1,0 +1,24 @@
+# Reference images: kapila-maharshi
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: commons-kapila-company-school-british-museum.jpg
+  shows: Kapila seated cross-legged on a platform by water, dhoti, bare chest, Vaishnava namam, water pot, hand in a rosary bag.
+  source page: https://commons.wikimedia.org/wiki/File:Kapila.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Kapila.jpg/1280px-Kapila.jpg
+  licence: Public domain
+  author / credit: Company School, early 19th c. (British Museum 1880,0.2068)
+
+file: commons-kapila-muni-watercolour.jpg
+  shows: Crop of the same Company painting.
+  source page: https://commons.wikimedia.org/wiki/File:Kapila_muni.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/0/09/Kapila_muni.jpg
+  licence: Public domain
+  author / credit: Unknown (derived from File:Kapila.jpg)
+
+file: commons-freer-ramayana-sagara-kapila.jpg
+  shows: Kapila (as Vasudeva) in meditation as Sagara's sons find the horse: a North Indian Mughal reading, for contrast only.
+  source page: https://commons.wikimedia.org/wiki/File:The_sons_of_Sagara_discover_the_stolen_sacrificial_horse_grazing_near_Vasudeva,_who_had_assumed_the_form_of_Kapila.jpg
+  image URL: https://upload.wikimedia.org/wikipedia/commons/c/c5/The_sons_of_Sagara_discover_the_stolen_sacrificial_horse_grazing_near_Vasudeva%2C_who_had_assumed_the_form_of_Kapila.jpg
+  licence: Public domain
+  author / credit: Fazi, Mughal, 1597-1605 (Freer Gallery F1907.271.45)

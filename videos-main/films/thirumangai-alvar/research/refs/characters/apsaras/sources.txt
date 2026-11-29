@@ -1,0 +1,22 @@
+# Sources for refs/characters/apsaras/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-descent-of-ganges-flying-celestial-couples-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Descent_of_the_Ganges,_Pallava_period,_7th_century,_Mahabalipuram_(9)_(37215588250).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Descent of the Ganges (Arjuna's Penance), Mamallapuram, 7th c.: flying celestial couples (gandharvas and apsaras). Flight pose: bent legs trailing, one arm raised. Women are bare-chested in the sculpture: take pose and ornaments, never the undress.
+
+02-descent-of-ganges-flying-celestials-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Descent_of_the_Ganges,_Pallava_period,_7th_century,_Mahabalipuram_(10)_(37425705926).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Descent of the Ganges, 7th c.: flying celestials, close view of crowns, ear ornaments and flowing sashes.
+
+03-descent-of-ganges-celestials-upper-register-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Descent_of_the_Ganges,_Pallava_period,_7th_century,_Mahabalipuram_(4)_(36803784283).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Descent of the Ganges, 7th c.: upper register of celestials converging on the river.

@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.
+
+It begins exactly as the first frame: the apsara kneels bowed before Kapila's rock, forehead to the ground, hands joined; Kapila sits on his rock at right under the deodar. Her scarf settles slowly onto the grass; she stays bowed; Kapila sits unmoving; a thread of smoke rises from the fire altar. It ends: the scarf at rest on the grass.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. Every woman keeps exactly the same face, hair, jewellery, saree and forehead mark as in the first frame; no new marks appear. No morphing, no smooth floaty motion, no new people, no text or lettering.

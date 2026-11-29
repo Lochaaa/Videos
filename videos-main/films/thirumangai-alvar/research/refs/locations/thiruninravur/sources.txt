@@ -1,0 +1,51 @@
+Thirunindravur_1_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirunindravur_(1).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/0/06/Thirunindravur_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Bhaktavatsala Perumal temple, Thiruninravur, exterior. Avoid later gopuram and stucco
+  note: Bhaktavatsala Perumal Temple, Thirunindravur
+
+Thirunindravur_2_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirunindravur_(2).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/8/8d/Thirunindravur_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Bhaktavatsala Perumal temple, Thiruninravur, second view
+  note: Bhaktavatsala Perumal Temple, Thirunindravur
+
+Tirunindravur2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Tirunindravur2.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/7/7b/Tirunindravur2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Ssriram mt
+  use: NOW temple chariot of Thiruninravur: AVOID-EXAMPLE of a modern festival car; for period use only a simple wooden car if any
+  note: Temple chariot of Tirunindravur
+
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+thiruninravur-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirunindravur_(2).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Thirunindravur_%282%29.jpg/1920px-Thirunindravur_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: the present cream-painted rajagopuram (Wikipedia says 4 storeys; photo reads 5: UNSURE) with a four-pillared pavilion in front (later); form reference, draw ours at 2 storeys
+  note: Bhaktavatsala Perumal Temple, Thirunindravur
+
+thiruninravur-gopuram-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirunindravur_(3).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Thirunindravur_%283%29.jpg/1920px-Thirunindravur_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: second view of the Thiruninravur gopuram and enclosure wall; pavilion, railings and painting are modern
+  note: Bhaktavatsala Perumal Temple, Thirunindravur
+
+# --- added 2026-11-22 by location art department, batch temples-d (location brief v3 + rules v4)
+
+thiruninravur-gopuram-3.jpg
+  page: https://commons.wikimedia.org/wiki/File:%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%A8%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AE%B5%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D_1.jpg
+  file: 960 px Commons thumbnail of "திருநின்றவூர் பெருமாள் கோவில் 1.jpg"
+  licence: CC BY-SA 4.0
+  author: Rahuljeswin
+  use: ARCH-REF for thiruninravur v4: the present Bhaktavatsala Perumal gopuram (cream stucco tiers over a blue-grey base storey) with the lime-washed enclosure wall, striped plinth and namam, no people in frame; IGNORE wires, poles, signboard

@@ -1,0 +1,9 @@
+STYLE: Stylised 2D animated feature frame painted in ink and watercolour (Style C): confident brush-ink contour lines, flat transparent watercolour washes, visible paper grain; match image 1's painting exactly.
+
+SCENE: TASK: EDIT image 1, an enlarged detail of a temple compound seen from above (the centre of the Srirangam temple). Keep the EXACT framing, scale, camera angle and everything around the centre (the walls, the red-and-white striped walls, the halls with terracotta roofs, the gopuram in front, the courtyards, the colours and light) EXACTLY as in image 1. ONE CHANGE, only at the centre: the large golden dome sitting on a flat roof is WRONG. Replace it with a SMALLER traditional Tamil temple sanctum, like the shrine in image 3: a square sanctum of dark dressed granite on a deeply moulded base with pilasters, one storey high, with a small pillared hall (mandapa) joined in front of it facing the viewer; and on top of the sanctum, a SMALL golden oblong vimana shaped like image 2 (an elongated golden cupola with fish-scale cladding, a decorated gable on its front face and a short row of golden pot finials along its ridge). The golden vimana is about half the width of the old dome, clearly sitting ON the granite sanctum. The whole shrine stays within the same central courtyard.
+
+COMPOSITION: Same frame as image 1. No text.
+
+REFERENCE IMAGES: Image 1 is the detail to edit (keep its framing). Image 2 is a PHOTO of the real golden Ranga vimana: copy only its shape. Image 3 is the director's PHOTO of a traditional Tamil sanctum shrine: copy only its architecture (granite sanctum, moulded base, pilasters). Image 4 is the STYLE ANCHOR: technique only.
+
+AVOID: a large dome, a dome on a flat roof, a round or onion dome; changing the framing, the walls, the gopuram or the halls; text; photorealism; 3D render

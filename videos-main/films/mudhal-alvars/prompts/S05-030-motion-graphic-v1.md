@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot in a graphic, hand-inked painted style: bold uneven ink outlines, flat colour planes, hard-edged cel shadows, halftone dots and paper grain stay exactly as drawn. LOCKED CAMERA, no camera movement at all.
+
+Night inside a tiny dark hut during a storm. Three saints stand close in a circle in deep indigo darkness. From the EMPTY space in the very centre between them, a warm golden light slowly appears and grows, spreading onto their faces, chests and white clay marks as hard-edged graphic shapes of gold; a few painted golden light strokes drift in the air. Their expressions change slowly and simply from uncertainty to gentle wonder: a blink, a small turn of the head toward the centre, a soft breath. Minimal, deliberate, economical acting with held poses. One flicker of cold blue lightning at the door on the far left.
+
+No figure, face or silhouette ever appears in the centre: light only. The saints keep exactly the same faces, outlines, hair, costumes, malas and white clay marks throughout. No morphing, no smooth floaty motion, no camera drift, no new people, no text.

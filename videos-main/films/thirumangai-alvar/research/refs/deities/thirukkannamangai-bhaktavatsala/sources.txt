@@ -1,0 +1,31 @@
+# Reference images: thirukkannamangai-bhaktavatsala
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: dinamalar-moolavar-bhaktavatsala.jpg
+  shows: Tall standing moolavar, lower right hand in abhaya (silver hand), utsavars in front.
+  source page: https://or-temple.dinamalar.com/en/new_en.php?id=335
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L4_335.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Moolavar Bhaktavatsala Perumal"
+
+file: dinamalar-thayar-shrine.jpg
+  shows: Abhisheka Valli (Kannamangai Nayaki) in her shrine.
+  source page: https://or-temple.dinamalar.com/en/new_en.php?id=335
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L8_335.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Thayar Kannamangai Nayaki"
+
+file: koyil-utsavar-perumal-thayar.jpg
+  shows: Utsavar Perumal and Thayar side by side.
+  source page: https://koyil.org/index.php/thirukkannamangai/
+  image URL: https://koyil.org/wp-content/uploads/2021/02/image2-2.jpg
+  licence: No licence stated (koyil.org). Internal look-only reference.
+  author / credit: koyil.org temple page
+
+file: commons-temple-Thirukannamangai1.jpg
+  shows: Temple exterior (location context).
+  source page: https://commons.wikimedia.org/wiki/File:Thirukannamangai1.JPG
+  image URL: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Thirukannamangai1.JPG/1280px-Thirukannamangai1.JPG
+  licence: CC BY-SA 4.0
+  author / credit: Ssriram mt (Wikimedia Commons)

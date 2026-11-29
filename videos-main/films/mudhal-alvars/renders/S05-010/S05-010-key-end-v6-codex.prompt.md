@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-20): S05-010-key-end-v5-codex resized to 1672x941 and tone-matched to the approved start frame S05-010-key-v4-codex (per-channel mean/std). Painting prompt: see S05-010-key-end-v5-codex.prompt.md (prompts/S05-010-key-end-v5.md). Director note 20261120-064957-7e24: fainter Perumal outline; the three stay in place, uneasy, no recoil.

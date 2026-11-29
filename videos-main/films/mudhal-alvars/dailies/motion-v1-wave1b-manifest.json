@@ -1,0 +1,20 @@
+[
+ {
+  "id": "S03-050",
+  "start": "renders/S03-050/S03-050-key-v3-codex.png",
+  "end": "renders/S03-050/S03-050-key-end-v1-codex.png",
+  "duration": 4,
+  "gen_duration": 4,
+  "prompt_file": "prompts/S03-050-motion-v1.md",
+  "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nBhoothathalvar lowers himself to sit in the front-door half, facing Poigai. It ends: the two sit facing each other along the passage, Bhoothathalvar at frame left facing right, Poigai at frame right facing left, knees drawn up and almost touching in the middle, the passage full; the unlit niche in the wall behind them, above and between their heads. Rain loud outside.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.\n"
+ },
+ {
+  "id": "S04-050",
+  "start": "renders/S04-050/S04-050-key-v3-codex.png",
+  "end": "renders/S04-050/S04-050-key-end-v1-codex.png",
+  "duration": 5,
+  "gen_duration": 5,
+  "prompt_file": "prompts/S04-050-motion-v1.md",
+  "prompt": "Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. LOCKED CAMERA, no camera movement at all.\n\nThe front door at frame left opens on blue storm light; Peyalvar ducks in and the door closes behind him. The three draw together into a small, tight circle in the middle of the passage, facing one another. It ends: Peyalvar at frame left and Poigai at frame right, each turned three-quarter toward the centre; Bhoothathalvar at the back against the niche wall, facing camera; shoulders almost touching, heads just under the rafters, the centre of the ring empty and dark.\n\nMinimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Every saint keeps exactly the same face, outline, hair, build, costume, malas and white clay tiruman marks throughout; the marks stay fixed on the skin and never slide, fade or change shape. The room stays very DARK: near-black indigo walls; only cold blue storm light from the front door, no warm light. The small clay lamp in the niche stays unlit. No morphing, no smooth floaty motion, no new people, no text or lettering.\n"
+ }
+]

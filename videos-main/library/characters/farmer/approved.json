@@ -1,0 +1,23 @@
+{
+ "character": "farmer",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1",
+ "approved_by": "director, review app event 20261122-143030-63f8: \"accept\" (no note) on card q-20261121-215816-044 \"The farmer\"",
+ "identity_refs": {
+  "c": [
+   "explorations/farmer-explore-v1.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/farmer-turnaround-c1b-codex.png"
+  },
+  "c_superseded": {
+   "file": "sheet/style-c/farmer-turnaround-c1-codex.png",
+   "why": "c1 drew defined pectorals, ab lines and back muscle grooves (studio lean-body rule); c1b redrawn with smooth bodies, everything else unchanged"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152917-375f (\"Looks good\" on card q-20261122-150644-098, covering the six one-scene sheets)"
+}

@@ -1,0 +1,103 @@
+{
+ "approved": "director 2026-11-19 standing approval (<=100 credits, balance >= 200); note 20261120-083959-c7b7 (new shot: silhouette jostles them, not exaggerated); two takes, 36 credits",
+ "credits": 144,
+ "jobs": {
+  "S05-015": {
+   "model": "seedance_2_0",
+   "dur": 4,
+   "count": 2,
+   "start_media": "16fbe968-cfce-4623-b5d6-bb88d65d39e1",
+   "start": "renders/S05-015/S05-015-key-v1-from-S05-010.png",
+   "end_media": null,
+   "jobs": [
+    "b6f65f54-1aa2-471f-8ed4-2f74ef8caddf",
+    "ebd2ad22-7616-436e-8173-be71760f5aa5"
+   ],
+   "prompt": "prompts/S05-015-motion-v1.md (sent verbatim)",
+   "out": [
+    "renders/S05-015/S05-015-take-01-seedance-raw.mp4",
+    "renders/S05-015/S05-015-take-02-seedance-raw.mp4"
+   ],
+   "result": "takes 01-02 rejected: no end frame -> the silhouette brightened (take-02 drew a FACE, against the respect rule), builds turned muscular, take-01 lit the niche lamp"
+  }
+ },
+ "retake": {
+  "approved": "standing approval; same note 20261120-083959-c7b7; two takes, 36 credits",
+  "credits": 36,
+  "start_media": "16fbe968-cfce-4623-b5d6-bb88d65d39e1",
+  "end_media": "856d8b28-a539-422a-8744-6b5f55182602",
+  "end": "renders/S05-015/S05-015-key-end-v2-codex.png",
+  "jobs": [
+   "19ad3022-77b1-40fd-901e-f5fc58f4deb6",
+   "5943e138-bdda-491c-9d15-d044d2b62a70"
+  ],
+  "prompt": "prompts/S05-015-motion-v2.md (sent verbatim)",
+  "out": [
+   "renders/S05-015/S05-015-take-03-seedance-raw.mp4",
+   "renders/S05-015/S05-015-take-04-seedance-raw.mp4"
+  ]
+ },
+ "retake2": {
+  "approved": "standing approval; director note 20261120-093231-40db (shoulders brush, light sway, no hands); two takes, 36 credits",
+  "credits": 36,
+  "start_media": "16fbe968-cfce-4623-b5d6-bb88d65d39e1",
+  "end_media": "dd1587bd-ccc1-4523-af7c-05fdb0df333c",
+  "end": "renders/S05-015/S05-015-key-end-v4-codex.png",
+  "jobs": [
+   "2f38ab01-8e52-4cad-b438-1901b950f4a3",
+   "c8a3fda6-2849-4d62-8c0e-14a38905f652"
+  ],
+  "prompt": "prompts/S05-015-motion-v3.md (sent verbatim)",
+  "out": [
+   "renders/S05-015/S05-015-take-05-seedance-raw.mp4",
+   "renders/S05-015/S05-015-take-06-seedance-raw.mp4"
+  ],
+  "first_attempt": {
+   "jobs": [
+    "7b2885bf-8a1b-4b62-a861-ccf5ef7d76b9",
+    "af8c0c40-d4f9-45b1-85ea-97bf69ba4b37"
+   ],
+   "result": "both failed at once (\"Something went wrong\"), 36 credits refunded"
+  },
+  "result": "takes 05-06: both drew the outline bright and laid its HANDS on the saints' shoulders (06 also a face); rejected"
+ },
+ "composite_route": {
+  "why": "the model brightens the outline and uses hands whenever asked to animate it; animate the saints only and composite the approved faint outline in post",
+  "approved": "standing approval; same note 20261120-093231-40db; two takes, 36 credits",
+  "credits": 36,
+  "start": "renders/S05-015/S05-015-key-v3-codex.png (clean start: outline painted out of key-v1, tone-matched)",
+  "start_media": "10bbae88-c49e-4605-8021-5bd27d0f16ae",
+  "end": "renders/S05-015/S05-015-key-end-v6-codex.png (clean end: outline painted out of key-end-v4, tone-matched)",
+  "end_media": "ba31d715-435c-4dde-a4c9-c5c361ca27e8",
+  "jobs": [],
+  "prompt": "prompts/S05-015-motion-v4.md (sent verbatim)",
+  "out": [
+   "renders/S05-015/S05-015-take-07-seedance-raw.mp4",
+   "renders/S05-015/S05-015-take-08-seedance-raw.mp4"
+  ],
+  "first_attempt": {
+   "jobs": [
+    "e4c30587-a52a-44bd-ae85-4e84289f0b78",
+    "3009d963-6313-47c2-a12a-1d3d99015ec7"
+   ],
+   "result": "both failed at once (\"Something went wrong\"), refunded; same pattern as before: the first job after a fresh upload fails, the identical retry runs"
+  },
+  "second_attempt": {
+   "jobs": [
+    "20f43534-85b8-4d09-a0ce-9413f0e2478f",
+    "fe7cbe43-bdb9-4958-aca1-5a492297e968"
+   ],
+   "result": "failed again at once, refunded: not transient"
+  },
+  "diagnostic": {
+   "jobs": [
+    "07e02a64-fb83-42b6-8386-8051d3c37b3b"
+   ],
+   "count": 1,
+   "credits": 18,
+   "medias": "start_image only (clean start key-v3)",
+   "prompt": "prompts/S05-015-motion-v4.md with the last presence sentence replaced by \"Nothing else appears in the room: no other people or shapes.\" and \"It ends exactly on the last frame\" -> \"It ends with\" (no end frame); sent as S05-015-motion-v4b",
+   "out": "renders/S05-015/S05-015-take-07-seedance-raw.mp4"
+  }
+ }
+}

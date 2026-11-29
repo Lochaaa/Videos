@@ -1,0 +1,3 @@
+# srirangam-during-noon-dust-v8: local centre fix (showrunner 2026-11-22)
+
+Base: srirangam-during-noon-dust-v6.png (prakarams, flagstaff, side gopurams, ground to the river as approved in shape). Director note 20261122-213315-38b4: 'nope we lost the prakarams. The vimana should be smaller, and a traditional temple like in the images should be shown.' Only the centre box (800, 222, 950, 312) was edited: enlarged crop -> Codex edit (_vimanafix/during-noon-dust-fix.md; refs: the real Ranga vimana photo and the director's shrine photo) -> pasted back with a feathered elliptical mask. Everything else is v6 pixel for pixel.

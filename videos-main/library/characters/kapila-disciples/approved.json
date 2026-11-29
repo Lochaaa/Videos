@@ -1,0 +1,26 @@
+{
+ "character": "kapila-disciples",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "lineup v1b",
+ "approved_by": "director, review app event 20261122-142219-73a0 (\"Looks good\" on card q-20261121-215816-042)",
+ "identity_refs": {
+  "c": [
+   "explorations/kapila-disciples-lineup-explore-v1b.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "A-turnaround": "sheet/style-c/kapila-disciples-A-turnaround-c1b-codex.png",
+   "B-turnaround": "sheet/style-c/kapila-disciples-B-turnaround-c1-codex.png",
+   "C-turnaround": "sheet/style-c/kapila-disciples-C-turnaround-c1b-codex.png",
+   "C-expressions": "sheet/style-c/kapila-disciples-C-expressions-c1-codex.png",
+   "superseded": [
+    "sheet/style-c/kapila-disciples-A-turnaround-c1-codex.png (pot read as a kettle)",
+    "sheet/style-c/kapila-disciples-C-turnaround-c1-codex.png (back not bent enough)"
+   ]
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152917-9ffe (\"Looks good\" on card q-20261122-144114-089)"
+}

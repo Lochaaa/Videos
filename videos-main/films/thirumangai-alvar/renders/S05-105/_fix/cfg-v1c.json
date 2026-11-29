@@ -1,0 +1,10 @@
+{
+ "key": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/key-v1b.png",
+ "out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/key-v1c.png",
+ "diff_out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/diff-v1c-vs-key-v1b.png",
+ "fixes": [
+  {"name": "toe2", "box_file": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/toe2-box.txt", "edit": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/toe2-crop-edit-v1.png", "mask_out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/toe2-paste-mask-v1.png",
+   "polys": [[[78,30],[150,28],[178,38],[190,55],[185,75],[160,85],[152,110],[150,140],[142,174],[100,178],[60,176],[52,150],[58,120],[68,95],[74,70],[70,48]]],
+   "feather": 4, "border": 10}
+ ]
+}

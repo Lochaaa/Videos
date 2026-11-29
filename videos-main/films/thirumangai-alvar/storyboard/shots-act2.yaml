@@ -1,0 +1,1517 @@
+# Thirumangai Alvar: shot list, ACT II part = sections 4-5 (storyboard-dp, draft v1, 2026-11-22)
+# Brief: storyboard/brief-v1.md. Governs: cinematography-v1.md (format = its section 8). Text only: no keyframes, no prompts.
+# Source: script-final-v1-te.md (narration verbatim, sentence by sentence). Follows shots-act1.yaml (ends S03-160).
+#
+# TIMING: audio/voice/te-narration/narration-timing-v2.json (the director's TTS narration), same rules as act1:
+#   narration_ids = the sentences a shot covers; audio_in = start of its first sentence (or the split point) in the file;
+#   duration_s = audio_in -> audio_in of the next narrated shot (+ breath_s, silence added ON TOP of the narration
+#   timeline). A sentence split over two shots carries the same id in both (second marked (cont.), its audio_in = the
+#   split point). The last shot of each section runs to the next section's first sentence (holds through the pause).
+#   v2 boundaries used as given (no re-estimates). Section spans: §4 356.48-564.96 (to 567.15), §5 567.15-680.84 (to 683.2).
+#   Totals: §4 48 shots 212.7 s (1 silent) | §5 30 shots 142.1 s (4 silent) | 78 shots, 354.7 s.
+#
+# COLOUR SCRIPT (sequence: palette | mood)
+#   S04-010..S04-040 Wealth runs out .. noon white, smoke grey-gold, bell-metal; the treasury at night in one-lamp amber | strain
+#   S04-050..S04-070 Tax messengers ... hard white sun on pale sand, dust in the shafts; madder red against his teal | defiance
+#   S04-080..S04-120 The battles ...... dust ochre and steel, madder and tiger ochre vs teal; battle drained to sienna-grey | pride at its peak
+#   S04-130..S04-160 Truce, the trick . red-violet dusk, camp lamps; the ministers in shadow with a thin gold edge | trust, betrayal
+#   S04-170..S04-210 Captivity ........ bruised indigo, cold moon rim, ONE clay-lamp amber; the dream gold pours from above | humiliation, prayer, grace
+#   S04-220..S04-240 Varadaraja, Kanchi saffron gold on indigo-violet; then clear morning, red earth, white lime, blue-green tank | awe, hope
+#   S04-250..S04-280 The Vegavati ..... pale dawn: pearl sand, long blue shadows, low gold sun; gold coins, golden paddy | wonder
+#   S04-290..S04-300 Court ............ formal daylight bands, madder and gold | the enemy's heart turns
+#   S04-310..S04-340 Vow vs wealth .... noon steam, then the hall's night amber and brass | resolve, foreboding
+#   S04-350..S04-430 Robberies ........ blood-orange late sun, red laterite, black silhouettes; the companions in violet dusk | his fall, the band
+#   S04-440..S04-480 The caution ...... blue dusk, one shrine lamp, still water | reflection
+#   S05-010..S05-040 The Lord comes ... full-moon silver-blue, black banyan; the party's torches lantern-gold; the bride's madder red | hush, serenity
+#   S05-050..S05-210 The thriller ..... moon steel on the blade and the silver ring, torch gold on skin; tighter and colder | suspense, tenderness
+#   S05-220..S05-250 The mantra ....... the blue fills with soft gold light shapes; Garuda: saffron gold on indigo, crimson wings | stillness, awe
+#   S05-260..S05-300 Surrender ........ indigo filled with gold from above; teal on pale dust; the saint's face lit from within | surrender, rebirth
+#
+# BLOCKING AND SCREEN DIRECTION
+#   Neelan's side is SCREEN LEFT facing right in every confrontation; every Chola force (messengers, commander, army, king,
+#   ministers) is screen RIGHT facing or moving LEFT. Neelan travels screen right (charges, the walk to Kanchi, the ride).
+#   Vayalali: the Lord's party travels screen LEFT (against him); Neelan rides screen right; in every two-shot Neelan is
+#   left facing right, the groom right facing left. Facing right, Neelan's RIGHT ear is on the camera side: the whisper
+#   frame (S05-050 = S05-210) has the other face at frame right at his right ear, his face turned three-quarter to camera.
+#   Captivity: the shut inner doors are the axis; behind him (S04-190) is a straight reverse of his frontal prayer (S04-200).
+#   Looks: Neelan A2 throughout (no sword or shield in captivity and Kanchi; teal hair cloth gone from S05-280 on); B only
+#   in S05-300 (the match cut). Companions look A. Vedupari party A-D until S05-080; block R (revealed) from S05-260.
+#   Deities: frontal, symmetrical, still, slightly low, warm light, never cut at awkward points; the groom framed with
+#   dignity even in disguise; the sword never touches Him.
+#
+# style: c on every shot; status: draft on every shot.
+
+film: thirumangai-alvar
+part: act2 (sections 4-5)
+fps: 24
+aspect: "16:9"
+
+shots:
+  # ================================================================ §4 నీలుని పరీక్ష (Neelan's trial)
+
+  # ---------------------------------------------------------------- The wealth runs out (Mangai Madam, Neelan's hall)
+  - id: S04-010
+    beat: "A meal for a thousand, every day: the kitchen never rests"
+    narration: "ప్రతిరోజూ వెయ్యి మందికి భోజనం. ఎంత పెద్ద సంపదైనా, ఎన్నాళ్ళు నిలుస్తుంది."
+    narration_ids: [N04-001, N04-002]
+    audio_in: 356.48
+    duration_s: 6.19
+    style: c
+    characters: ["srivaishnava-devotees:B (cooks and porters, crowd)"]
+    location: mangai-madam
+    lighting: midday (the kitchen yard)
+    camera: "EWS, 24mm, top-down overhead, static"
+    action: "Seen straight down from high above: the long trench hearth with its row of huge bell-metal and copper cauldrons over wood fires, steam and smoke rising toward camera; cooks stir with long paddles. At the near end a porter tips a big basket of rice into a cauldron until the basket is empty. End: the empty basket lowered; the stirring goes on."
+    composition: "A graphic pattern: the cauldrons a row of dark circles marching diagonally across the frame like entries in a ledger; the one emptying basket at lower right is the point of the shot. A new angle on the madam after S03-160's one-point hall."
+    emotion: "The scale of the vow, and its cost: the narrator's question (how long can it last?) is in the empty basket."
+    colour: "noon white, smoke grey-gold, bell-metal and copper, rice white"
+    gen: video
+    status: draft
+
+  - id: S04-020
+    beat: "In a short time all his wealth melts away"
+    narration: "కొద్ది కాలంలోనే, నీలుని సంపదంతా కరిగిపోయింది."
+    narration_ids: [N04-003]
+    audio_in: 362.67
+    duration_s: 3.97
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: neelan-hall
+    lighting: night
+    camera: "MS, 35mm, slightly high, static"
+    action: "Start: in his dark hall, Neelan kneels before his open treasure chest by the light of one bronze standing lamp, sword laid on the floor beside him. He scoops up the last handful of coins from the bottom; they slip through his fingers back into the near-empty chest. End: his open hand hangs over the chest, bare wood showing."
+    composition: "Neelan left of centre, the chest in the lower foreground; a second, closed chest with a clay seal waits at frame right in the lamplight (the king's tax, planted for the next shot); black hall behind."
+    emotion: "The vow has eaten the treasury: worry, not yet doubt."
+    colour: "single-lamp amber on dark timber and dark skin, blue-black hall"
+    props: "Neelan's treasure chest; the king's sealed tax chest"
+    needs: "the two chests (prop: reuse the props-sheet carved chest with brass corners); neelan-hall night state (written, not drawn)"
+    gen: video
+    status: draft
+
+  - id: S04-030
+    beat: "Even the king's tax money goes to the feeding: he breaks the seal"
+    narration: "చోళ రాజుకు కట్టవలసిన పన్ను డబ్బును కూడా, తదీయారాధనకే వాడారు."
+    narration_ids: [N04-004]
+    audio_in: 366.64
+    duration_s: 5.93
+    style: c
+    characters: ["thirumangai-alvar:A2 (hands)"]
+    location: neelan-hall
+    lighting: night
+    camera: "CU insert, 50mm, high angle looking down into the chests, static"
+    action: "Start: by lamplight, his own chest stands open and nearly empty at frame left; his dark hands rest on the second, closed chest at frame right, its lid sealed with a round reddish-brown clay seal stamped with a small seated tiger (the Chola king's tax). His thumbs press down; the clay seal cracks and falls away. End: he lifts the lid a finger's width and gold glints inside. One action: breaking the seal."
+    composition: "Two chests side by side fill the frame, the empty one left, the king's one right (the Chola side is screen right all act); his hands enter from the bottom of frame."
+    emotion: "A quiet transgression for a good cause: the first step over a line. ACT II HANDS: the sword hand turned to need."
+    colour: "single-lamp amber on dark timber, the madder-brown tiger seal, blue-black edges"
+    props: "the tiger clay seal as on the messengers' order (chola-messengers block A)"
+    needs: "as S04-020"
+    gen: video
+    status: draft
+
+  - id: S04-040
+    beat: "The feeding never stops for a single day: the seasons turn"
+    narration: "కానీ తదీయారాధన మాత్రం, ఒక్క రోజు కూడా ఆపలేదు."
+    narration_ids: [N04-005]
+    audio_in: 372.57
+    duration_s: 5.13
+    style: c
+    characters: ["srivaishnava-devotees (tiny, distant)"]
+    location: mangai-madam
+    lighting: the year passing (green, gold, stubble)
+    camera: "WS, 28mm, eye level from the tank side, static (painted plates, two quick dissolves)"
+    action: "The well sweep (etram) in the foreground; the long thatched hall across the middle with kitchen smoke rising behind it; paddy fields beyond. The fields dissolve from green to gold to harvested stubble while the kitchen smoke rises unbroken through every season; tiny figures come and go on the bunds."
+    composition: "A locked frame so only the seasons change; the smoke column a steady vertical right of centre (the vow that does not stop)."
+    emotion: "Endurance: the vow outlasts the wealth."
+    colour: "green, then gold, then pale stubble; white smoke throughout"
+    needs: "mangai-madam 'year passing' states: three plates of one frame (written, not drawn)"
+    gen: still
+    status: draft
+
+  # ---------------------------------------------------------------- The tax messengers (Neelan's hall, day)
+  - id: S04-050
+    beat: "The king's men come for the tax"
+    narration: "పన్ను రాలేదని, చోళ రాజు తన మనుషులను పంపాడు."
+    narration_ids: [N04-006]
+    audio_in: 377.7
+    duration_s: 4.31
+    style: c
+    characters: [chola-messengers:A, chola-messengers:B]
+    location: neelan-hall
+    lighting: day (dry-season dust in the air)
+    camera: "WS, 28mm, low angle from the hall steps, static"
+    action: "Start: the heavy timber gateway at frame right stands open on the white glare; the two messengers step through it. They walk screen left across the pale sand yard toward camera, the first holding out the palm-leaf order with its tiger seal, the second planting his tall brass-capped staff at each step. End: they stop at the foot of the steps, low in frame, looking up."
+    composition: "From Neelan's side of the line (the hall is behind camera): the messengers enter from screen right and move left, as every Chola force will this act; the tulasi madam at left of centre, the neem beyond; long hard shadows."
+    emotion: "The world's claim arrives: polite, formal, but the clock has started."
+    colour: "hard white sun, pale sand, madder-red head-cloths and sashes, dust"
+    gen: video
+    status: draft
+
+  - id: S04-060
+    beat: "'Come tomorrow, come this evening': he sends them away"
+    narration: "రేపు రండి, సాయంత్రం రండి, అంటూ నీలుడు వారిని తిప్పి పంపాడు."
+    narration_ids: [N04-007]
+    audio_in: 382.01
+    duration_s: 5.69
+    style: c
+    characters: [thirumangai-alvar:A2, chola-messengers:A, chola-messengers:B]
+    location: neelan-hall
+    lighting: day (interior)
+    camera: "MS over-the-shoulder, 35mm, low angle past the messengers up to the dais, static"
+    action: "Start: Neelan sits at ease on the low cushioned seat on the dais, sword across his knees; the messengers' backs and red head-cloths are soft in the foreground at frame right. He lifts his right hand, palm out, waves them off with an easy smile and turns his face away. End: hand lowered, gazing aside."
+    composition: "Neelan left of centre and high in frame (low camera: still the chieftain); the messengers' shoulders frame right; sun shafts from the side lattices cut between them; the weapons rack behind him."
+    emotion: "Proud, unhurried defiance."
+    colour: "cool shade cut by white sun shafts; teal and gold on him, madder red in the foreground"
+    gen: video
+    status: draft
+
+  - id: S04-070
+    beat: "Words grow heated"
+    narration: "మాటా మాటా పెరిగింది."
+    narration_ids: [N04-008]
+    audio_in: 387.7
+    duration_s: 2.6
+    style: c
+    characters: [thirumangai-alvar:A2, chola-messengers:B]
+    location: neelan-hall
+    lighting: day (interior)
+    camera: "MCU, 35mm, very low angle over the staff-bearer's shoulder, static"
+    action: "Start: in the foreground at frame right, the stocky staff-bearer's shoulder, grey moustache in profile and the brass-capped staff; beyond him Neelan, seated. Neelan rises to his full height, chin up, his hand settling on the sword hilt, and looks down at the messenger. End: standing, towering, fierce."
+    composition: "The staff's vertical and Neelan's rising figure make a tense diagonal; he grows until his topknot nearly leaves the top of frame. Line held: Neelan left looking right, the Chola man right looking left."
+    emotion: "The argument becomes a confrontation; pride rising."
+    colour: "shade and white shafts, dust motes; teal against madder red"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The commander routed; the king's war (Kaveri battlefield)
+  - id: S04-080
+    beat: "The commander marches with an army"
+    narration: "రాజు తన సేనాధిపతిని, సైన్యంతో పంపాడు."
+    narration_ids: [N04-009]
+    audio_in: 390.3
+    duration_s: 4.35
+    style: c
+    characters: [chola-commander:A, chola-army:A]
+    location: kaveri-battlefield
+    lighting: dry-season-morning
+    camera: "WS, 28mm, ground-level low angle, static"
+    action: "Start: the commander strides at the head of a column of Chola spearmen with tall tiger-ochre shields, the leaping-tiger banner carried behind him. The column marches screen left along a field bund through hanging dust. End: the commander passes close to camera at frame left; the column stretches back to the war camp."
+    composition: "A strong diagonal of spears and shields from right background to left foreground; the low sun behind them throws long shadows toward camera."
+    emotion: "Weight and threat: a real army against a small chieftain."
+    colour: "dust ochre and steel; madder red and tiger ochre"
+    gen: video
+    status: draft
+
+  - id: S04-090
+    beat: "With his small band he drives the big army off"
+    narration: "తన చిన్న సైన్యంతోనే, నీలుడు ఆ పెద్ద సైన్యాన్ని తరిమికొట్టాడు."
+    narration_ids: [N04-010]
+    audio_in: 394.65
+    duration_s: 5.83
+    style: c
+    characters: [thirumangai-alvar:A2, adal-ma, neelan-army:C]
+    location: kaveri-battlefield
+    lighting: dry-season-morning
+    camera: "MWS, 28mm, low angle, slow pan right"
+    action: "Start: Neelan on Adal Ma bursts out of the dust at frame left at the head of three horsemen, sword raised high, Adal Ma's forelegs lifting high in its dancing gait. They gallop screen right past camera. End: the riders drive into the dust at frame right, where the wall of Chola spears wavers and falls back."
+    composition: "The raised sword in silhouette against the low sun; travel screen right (his direction); the few riders read small against the wall of spears in the far right background."
+    emotion: "Daring and exhilaration: a handful beats a host."
+    colour: "backlit gold dust, moon-white horse, teal sash and saddle cloth"
+    gen: video
+    status: draft
+
+  - id: S04-100
+    beat: "Then the king himself comes with his whole army"
+    narration: "అప్పుడు చోళ రాజే, తన సైన్యమంతటితో స్వయంగా వచ్చాడు."
+    narration_ids: [N04-011]
+    audio_in: 400.48
+    duration_s: 4.82
+    style: c
+    characters: [chola-army:A, chola-army:B, chola-army:C, "chola-king:A (tiny, under the parasol)"]
+    location: kaveri-battlefield
+    lighting: dry-season-morning
+    camera: "EWS, 24mm, high angle, static (painted plate, slow post push-in toward the parasol)"
+    action: "The whole Chola army drawn up in ranks across the dry field before its war camp: spearmen with tiger shields, archers, a line of cavalry, tiger banners on tall poles; at the centre, before the red-and-cream pavilion, the king himself stands small beneath his white parasol. Banners stir; nothing else moves."
+    composition: "The army fills the frame edge to edge in horizontal bands (Act II grows crowded); the white parasol the one bright point, dead centre."
+    emotion: "Overwhelming scale: this is no longer a quarrel."
+    colour: "dust ochre, bands of madder red and tiger ochre, the white parasol"
+    gen: still
+    status: draft
+
+  - id: S04-110
+    beat: "The battle rages (fragments, no violence)"
+    narration: "యుద్ధం భీకరంగా సాగింది."
+    narration_ids: [N04-012]
+    audio_in: 405.3
+    duration_s: 2.31
+    style: c
+    characters: [chola-army:A, neelan-army:A, neelan-army:C]
+    location: kaveri-battlefield
+    lighting: battle
+    camera: "WS, 35mm, eye level, static"
+    action: "In churned dust, the sun a pale disc: a shield wall of tall Chola shields at frame right; a horseman with raised sword crosses the frame left to right in silhouette; spear shafts tilt and dust rolls across. No blows land on screen, no wounds."
+    composition: "Layered silhouettes in three depths of dust (foreground spear shafts, the horseman in the middle, the shield wall behind); diagonals everywhere."
+    emotion: "Chaos and danger, told by shapes."
+    colour: "drained sienna and grey; the pale sun disc"
+    needs: "kaveri-battlefield battle state plate (written, not drawn)"
+    gen: video
+    status: draft
+
+  - id: S04-120
+    beat: "No one can stand against him"
+    narration: "నీలుని పరాక్రమానికి, ఎవరూ ఎదురు నిలవలేకపోయారు."
+    narration_ids: [N04-013]
+    audio_in: 407.61
+    duration_s: 4.52
+    style: c
+    characters: [thirumangai-alvar:A2, adal-ma]
+    location: kaveri-battlefield
+    lighting: battle
+    camera: "MCU, 50mm, very low angle, static"
+    action: "Start: Neelan on Adal Ma, sword raised, turns his head to look across the field, fierce and unafraid, as the dust parts around him. End: his gaze settles screen right, sword still high."
+    composition: "Against the pale sun disc, nearly a silhouette but with a warm key on his face (never menacing); face and sword in the upper frame, Adal Ma's arched neck and plume below."
+    emotion: "The peak of the chieftain's pride."
+    colour: "sienna dust, warm gold key on dark skin, teal cloth ends flying"
+    needs: "as S04-110"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- Truce and the ministers' trick (the war camp at dusk)
+  - id: S04-130
+    beat: "The king stops the war and calls a truce"
+    narration: "రాజు యుద్ధం ఆపి, సంధికి పిలిచాడు."
+    narration_ids: [N04-014]
+    audio_in: 412.13
+    duration_s: 3.47
+    style: c
+    characters: [chola-army:A]
+    location: kaveri-battlefield
+    lighting: truce-dusk
+    camera: "WS, 28mm, eye level, static"
+    action: "Start: a long line of Chola spearmen stands with spears raised against a red-violet sky as the dust settles. Along the line the spears lower to rest one after another. End: every spear lowered; lamps glow in the war camp beyond."
+    composition: "A horizontal line across the middle; the lowering spears run as a slow wave from right to left; the lone tamarind as landmark; the royal pavilion small behind with its parasol."
+    emotion: "The storm stops: relief, and a question."
+    colour: "red-violet sky, settling ochre dust, the first warm camp lamps"
+    needs: "kaveri-battlefield truce-dusk state plate (written, not drawn)"
+    gen: video
+    status: draft
+
+  - id: S04-140
+    beat: "'I forgive all that has happened. Only pay my tax.'"
+    narration: "ఇంతవరకు జరిగినదంతా క్షమిస్తాను. నా పన్ను మాత్రం కట్టండి, అన్నాడు."
+    narration_ids: [N04-015, N04-016]
+    audio_in: 415.6
+    duration_s: 5.86
+    style: c
+    characters: [chola-king:A, thirumangai-alvar:A2]
+    location: kaveri-battlefield
+    lighting: truce-dusk (before the royal pavilion)
+    camera: "MS over-the-shoulder, 35mm, eye level, static"
+    action: "Start: over Neelan's shoulder (frame left foreground, teal hair cloth soft), the king faces him beside the lit pavilion. The king opens his right hand, palm up, offering terms, and speaks calmly. End: hand extended, waiting."
+    composition: "The king frame right looking screen left; Neelan is a head taller, so the king looks slightly up; pavilion lamps warm behind the king."
+    emotion: "A fair offer from a proud old king; respect between enemies."
+    colour: "red-violet dusk, lamp gold on the crown and face"
+    needs: "as S04-130"
+    gen: video
+    status: draft
+
+  - id: S04-150
+    beat: "Neelan agrees"
+    narration: "నీలుడు అంగీకరించాడు."
+    narration_ids: [N04-017]
+    audio_in: 421.46
+    duration_s: 1.99
+    style: c
+    characters: [thirumangai-alvar:A2, chola-king:A]
+    location: kaveri-battlefield
+    lighting: truce-dusk (before the royal pavilion)
+    camera: "MCU reverse over-the-shoulder, 50mm, eye level, static"
+    action: "Start: over the king's crowned shoulder (frame right foreground, soft), Neelan looks down at him. He gives one slow, firm nod. End: chin level, eyes steady."
+    composition: "Reverse of S04-140: Neelan frame left looking screen right; warm lamp key on his face, cool violet sky rim behind (his darkness lit with warmth)."
+    emotion: "A man of his word: trust, about to be betrayed."
+    colour: "lamp-gold key, violet rim"
+    needs: "as S04-130"
+    gen: video
+    status: draft
+
+  - id: S04-160
+    beat: "But the ministers plot a trick"
+    narration: "కానీ రాజు మంత్రులు, ఉపాయంతో అతనిని బంధించి, ఒక ఆలయంలో ఉంచారు."
+    narration_ids: [N04-018]   # first part, to 426.45
+    audio_in: 423.45
+    duration_s: 3.0
+    style: c
+    characters: [chola-ministers:A, chola-ministers:B]
+    location: kaveri-battlefield
+    lighting: truce-dusk, night falling (beside the royal pavilion)
+    camera: "CU two-shot, 85mm, eye level, static"
+    action: "Start: in shadow at the pavilion's edge, the portly minister stands at frame right; the lean minister at frame left leans to his ear and murmurs, his eyes sliding toward Neelan off screen left. End: the portly minister gives a small, knowing nod."
+    composition: "Tight on the two faces, half of each in deep shadow, a single lamp edge-lighting them from behind; the pavilion's cloth wall fills the background. (A whisper of betrayal: the film's whispers go naming, betrayal, temptation, grace.)"
+    emotion: "Unease: a betrayal being born."
+    colour: "deep shadow, a thin lamp-gold edge, cold violet fill"
+    needs: "as S04-130"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- Captivity (the lonely temple, night)
+  - id: S04-170
+    beat: "Held in a lonely temple"
+    narration: "(cont.) కానీ రాజు మంత్రులు, ఉపాయంతో అతనిని బంధించి, ఒక ఆలయంలో ఉంచారు."
+    narration_ids: [N04-018]   # second part, from 426.45
+    audio_in: 426.45
+    duration_s: 4.26
+    style: c
+    characters: [thirumangai-alvar:A2, chola-army:A]
+    location: captivity-temple
+    lighting: night
+    camera: "EWS, 24mm, low angle across the rock pool, static (slow post push-in)"
+    action: "Start: the small stone temple on its bare granite rock under the moon, torches burning at the hall front. Two Chola spearmen walk Neelan, unarmed (no sword, no shield), up the rock toward the gopuram door. End: the three small figures reach the doorway and pass in."
+    composition: "Figures tiny in the lower third against the dark mass of rock and vimana; the moon top right; the rock pool with lilies in the foreground mirrors the torches. The captive small in big dark space."
+    emotion: "The trap closes; the chieftain made small."
+    colour: "bruised indigo, cold moonlight, orange torches"
+    gen: video
+    status: draft
+
+  - id: S04-180
+    beat: "Not a cowrie in his hand: how can he pay?"
+    narration: "చేతిలో చిల్లిగవ్వ లేదు. పన్ను ఎలా కట్టాలి."
+    narration_ids: [N04-019, N04-020]
+    audio_in: 430.71
+    duration_s: 3.61
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: captivity-temple
+    lighting: interior-night
+    camera: "MCU, 50mm, eye level, static"
+    action: "Start: Neelan sits on the stone floor beside a single clay lamp, his open right palm lifted in the lower foreground, empty, his eyes on it. He slowly closes the fingers on nothing and lifts his eyes into the dark. End: fist resting, eyes raised, troubled."
+    composition: "The empty palm large in the lower frame, his face above; warm lamp key from low frame left, cool moon rim from the doorway behind; black all around."
+    emotion: "Helplessness: the sword hand has nothing to hold."
+    colour: "amber lamp, indigo-black, cold blue rim"
+    needs: "captivity-temple interior-night plate (state written, not drawn)"
+    gen: video
+    status: draft
+
+  - id: S04-190
+    beat: "He will not touch food"
+    narration: "నీలుడు ఆహారం కూడా ముట్టలేదు."
+    narration_ids: [N04-021]
+    audio_in: 434.32
+    duration_s: 3.13
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: captivity-temple
+    lighting: interior-night
+    camera: "WS, 28mm, high angle from behind him, static"
+    action: "Neelan sits small on the floor of the dark pillared hall, back to camera, dead centre before the shut timber doors of the inner chamber; beside him a banana leaf of rice lies untouched next to the clay lamp. He does not move; only the lamp flame stirs."
+    composition: "Strict symmetry: the shut doors with bronze bosses dead centre, pillars marching in on both sides, a wide field of dark floor around the small figure (negative space). DOORS motif: the first shut door, and he is small before it."
+    emotion: "Loneliness and a silent fast."
+    colour: "indigo-black, one small amber pool, bronze bosses glinting"
+    needs: "as S04-180"
+    gen: video
+    status: draft
+
+  - id: S04-200
+    beat: "'Ranganatha, Devaraja, you are my refuge'"
+    narration: "రంగనాథా, దేవరాజా, మీరే దిక్కు, అని భగవంతుని శరణు వేడుకున్నాడు."
+    narration_ids: [N04-022]
+    audio_in: 437.45
+    duration_s: 6.76
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: captivity-temple
+    lighting: interior-night
+    camera: "MCU, 85mm, eye level, slow push-in"
+    action: "Start: Neelan seated, facing camera (the shut doors behind camera), eyes open and wet. He closes his eyes and joins his palms at his chest, lips moving in prayer. End: eyes closed, palms joined, head slightly bowed."
+    composition: "Centred; lamp key from low frame left, moon rim on the topknot; the namam and arm marks catch the lamp."
+    emotion: "The proud man asks for help for the first time."
+    colour: "amber and indigo"
+    needs: "as S04-180"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The Varadaraja dream; Kanchipuram
+  - id: S04-210
+    beat: "That night Varadaraja comes in his dream"
+    narration: "ఆ రాత్రి, కాంచీపురం వరదరాజ స్వామి, అతని కలలో కనిపించాడు."
+    narration_ids: [N04-023]
+    audio_in: 444.21
+    duration_s: 5.83
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: captivity-temple
+    lighting: interior-night, then the dream gold
+    camera: "WS, 35mm, floor-level side view, static"
+    action: "Start: Neelan lies asleep on his side on the stone floor, head near the clay lamp, the shut doors dark behind. A warm saffron-gold light descends from above and spreads over him and the floor; the doors stay dark. End: he sleeps bathed in gold."
+    composition: "The figure horizontal across the lower third, lamp at frame left; the light pours in from the top of frame: grace comes from above, never through the shut door."
+    emotion: "Grace arriving quietly while he sleeps."
+    colour: "indigo turning to saffron gold from the top"
+    needs: "as S04-180; the gold comes from ABOVE, not out of the inner chamber as the location's dream-glow state is written (doors motif)"
+    gen: video
+    status: draft
+
+  - id: S04-220
+    beat: "'Come to Kanchipuram. There I will give you the wealth you need.'"
+    narration: "కాంచీపురానికి రా. అక్కడ నీకు కావలసిన ధనం ఇస్తాను, అన్నాడు."
+    narration_ids: [N04-024, N04-025]
+    audio_in: 450.04
+    duration_s: 5.38
+    style: c
+    characters: [kanchi-varadaraja]
+    location: kanchipuram
+    lighting: dream
+    camera: "Full figure, 50mm, slightly low, frontal, static (painted plate, very slow post push-in)"
+    action: "Varadaraja stands in the warm gold dream light, frontal and still: chakra in the upper right hand, conch in the upper left, the lower right raised in abhaya, the lower left on the gada; Lakshmi on His chest; a gentle smile. Below and behind Him the dream city of Kanchi dissolves into indigo-violet wet watercolour. Only the light breathes; no lip movement (the narrator speaks His words)."
+    composition: "Dead centre, perfectly symmetrical, framed whole from the lotus up (never cut at an awkward point), the golden prabha behind; slightly low: we look up at God."
+    emotion: "Awe and comfort: the Lord answers."
+    colour: "saffron gold on deep indigo-violet; the Lord's rain-cloud blue"
+    gen: still
+    status: draft
+
+  - id: S04-230
+    beat: "With the ministers, he goes to Kanchipuram"
+    narration: "మంత్రులతో కలిసి, నీలుడు కాంచీపురానికి వెళ్ళాడు."
+    narration_ids: [N04-026]
+    audio_in: 455.42
+    duration_s: 4.52
+    style: c
+    characters: [thirumangai-alvar:A2, chola-ministers:A, chola-ministers:B]
+    location: kanchipuram
+    lighting: day-arrival (the Varadaraja temple tank, approved v6 view)
+    camera: "EWS, 24mm, eye level, slow lateral truck right"
+    action: "Start: the great tank of the Varadaraja temple in clear morning light, the white gopuram and the pavilion in the water mirrored on its still surface. Three small figures walk screen right along the granite steps of the near bank: Neelan in front, unarmed, the two ministers a step behind. End: they have crossed a third of the frame; the gopuram rises ahead of them."
+    composition: "Figures small at the lower edge; still water fills the middle (WATER marks grace); the gopuram at upper left; travel screen right."
+    emotion: "Hope: the first open, bright air since the battle."
+    colour: "clear morning, red earth, white lime, pastel gopuram, blue-green water"
+    gen: video
+    status: draft
+
+  - id: S04-240
+    beat: "Again in a dream, the Lord shows him where the wealth lies"
+    narration: "మళ్ళీ కలలో స్వామి, ధనం ఉన్న చోటును చెప్పాడు."
+    narration_ids: [N04-027]
+    audio_in: 459.94
+    duration_s: 4.05
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: kanchipuram
+    lighting: dream (night)
+    camera: "CU, 85mm, eye level, profile, static"
+    action: "Start: Neelan's sleeping face in profile in darkness. The same warm gold light passes slowly across his face from above; his eyes move under the lids and a faint smile comes. End: the gold rests on his face."
+    composition: "Profile facing screen right; black background; the gold rhymes with S04-210."
+    emotion: "Trust: the promise renewed."
+    colour: "indigo-black, saffron gold"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The Vegavati: treasure, tax, sand into paddy (dawn)
+  - id: S04-250
+    beat: "On the Vegavati bank, a great treasure"
+    narration: "వేగవతి నదీ తీరంలో, ఒక పెద్ద నిధి దొరికింది."
+    narration_ids: [N04-028]
+    audio_in: 463.99
+    duration_s: 4.47
+    style: c
+    characters: [thirumangai-alvar:A2, chola-ministers:A, chola-ministers:B]
+    location: vegavati-bank
+    lighting: dawn
+    camera: "WS, 28mm, low angle at sand level, static"
+    action: "Start: in the foreground, the rim of a cracked clay pot half-buried in pale sand; behind it Neelan kneels at the foot of a marutham tree sweeping sand off it with both hands, the ministers standing back at frame right. The last sand slides away and gold coins catch the low dawn sun. End: the pot's mouth open, gold glowing."
+    composition: "Deep staging in three layers: pot and gold in front, Neelan in the middle, the calm braided channel with herons and the low Kanchi tower behind (WATER: calm and reflective at grace)."
+    emotion: "Wonder: the promise kept."
+    colour: "pale dawn: pearl sand, long blue shadows, low gold sun, warm gold coins"
+    props: "the Vegavati treasure (props-sheet-b-v1b cell 3)"
+    gen: video
+    status: draft
+
+  - id: S04-260
+    beat: "He pays the tax"
+    narration: "ఆ ధనంతో పన్ను కట్టేశాడు."
+    narration_ids: [N04-029]
+    audio_in: 468.46
+    duration_s: 2.93
+    style: c
+    characters: [thirumangai-alvar:A2, chola-ministers:B]
+    location: vegavati-bank
+    lighting: dawn
+    camera: "MS, 35mm, eye level, static"
+    action: "Start: Neelan at frame left tips the clay pot; a stream of gold coins pours into an open wooden chest that the portly minister holds at frame right. End: the pot empty, the minister staring into the full chest."
+    composition: "Neelan left, the minister right (Chola side right); the pouring gold the bright centre; river and banks soft behind."
+    emotion: "The debt honoured."
+    colour: "dawn gold, pearl sand"
+    gen: video
+    status: draft
+
+  - id: S04-270
+    beat: "'Paddy is still owed': he scoops sand from the bank"
+    narration: "ఇంకా వడ్లు బాకీ ఉన్నాయని అడిగితే, నదీ తీరంలోని ఇసుకను చేతితో ఇచ్చాడు."
+    narration_ids: [N04-030]
+    audio_in: 471.39
+    duration_s: 5.64
+    style: c
+    characters: [thirumangai-alvar:A2, chola-ministers:A]
+    location: vegavati-bank
+    lighting: dawn
+    camera: "MS over-the-shoulder, 35mm, low angle past the minister, static"
+    action: "Start: the lean minister (frame right foreground, back three-quarter) holds out an empty wooden paddy measure with a thin smile; beyond him Neelan kneels on the bank. Neelan scoops river sand into his cupped hands and rises to offer it. End: cupped hands lifted toward the measure."
+    composition: "The empty measure and the minister's sly profile in the foreground; Neelan framed beyond; Chola side right."
+    emotion: "A last petty trap met with calm faith."
+    colour: "dawn"
+    props: "the paddy measure (marakkal), props-sheet-b-v1b cell 4"
+    gen: video
+    status: draft
+
+  - id: S04-280
+    beat: "The sand turns into paddy"
+    narration: "ఆ ఇసుకే వడ్లుగా మారింది, అని పెద్దలు చెబుతారు."
+    narration_ids: [N04-031]
+    audio_in: 477.03
+    duration_s: 4.46
+    style: c
+    characters: ["thirumangai-alvar:A2 (hands)"]
+    location: vegavati-bank
+    lighting: dawn
+    camera: "Macro CU insert, 100mm, eye level, static"
+    action: "Start: his dark cupped hands above the wooden measure; pale sand begins to pour from between his fingers. Falling through a shaft of low sun, the grains turn into golden paddy and fill the measure. End: the measure heaped with paddy, his hands open and empty above it."
+    composition: "Hands top centre, measure bottom centre, the falling stream the vertical axis; dark soft background. ACT II HANDS close-up: the hands that give."
+    emotion: "Quiet miracle; delight."
+    colour: "pearl sand turning to golden paddy in warm dawn light"
+    props: "props-sheet-b-v1b cell 4"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The king's change of heart (Chola court, day)
+  - id: S04-290
+    beat: "The king realises: no ordinary man, a great devotee"
+    narration: "ఈ అద్భుతాలన్నీ విన్న రాజు, ఇతను సామాన్యుడు కాదు, మహా భక్తుడు, అని గ్రహించాడు."
+    narration_ids: [N04-032]
+    audio_in: 481.49
+    duration_s: 7.32
+    style: c
+    characters: [chola-king:A]
+    location: chola-court
+    lighting: day
+    camera: "MCU, 85mm, slightly low, slow push-in"
+    action: "Start: the king on his lion throne under the white parasol holds a handful of the golden paddy, studying it. He lets the grains run through his fingers and his stern face softens into awe. End: eyes lifted, softened."
+    composition: "Centred; the parasol's rim at the top of frame; a band of daylight across him."
+    emotion: "The enemy's heart turns."
+    colour: "formal daylight, madder and gold, golden paddy"
+    gen: video
+    status: draft
+
+  - id: S04-300
+    beat: "He gives the treasure to good brahmins"
+    narration: "ఆ ధనాన్ని తాను తీసుకోకుండా, సద్బ్రాహ్మణులకు దానం చేసేశాడు."
+    narration_ids: [N04-033]
+    audio_in: 488.81
+    duration_s: 5.49
+    style: c
+    characters: [chola-king:A, "srivaishnava-devotees:C (the brahmins, a line)"]
+    location: chola-court
+    lighting: day
+    camera: "WS, 28mm, frontal symmetrical, eye level, static"
+    action: "Start: the king stands on the lowest step of the granite dais holding a brass plate heaped with the Vegavati gold; a line of brahmins waits along the hall's central axis. He places the plate in the hands of the first brahmin, who bows and receives it. End: the brahmin straightens with the plate; the king's hands open."
+    composition: "Axial and symmetrical, the throne and parasol at the vanishing point; bands of daylight across the floor; the line of brahmins recedes toward camera."
+    emotion: "Generosity: the wealth goes back to God's people."
+    colour: "daylight bands, white cotton, brass gold"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The vow outlasts the wealth (madam, Neelan's hall)
+  - id: S04-310
+    beat: "With what remains, the feeding goes on"
+    narration: "మిగిలిన ధనంతో, నీలుడు మళ్ళీ తదీయారాధన కొనసాగించాడు."
+    narration_ids: [N04-034]
+    audio_in: 494.3
+    duration_s: 4.55
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: mangai-madam
+    lighting: midday (the kitchen yard)
+    camera: "MS, 35mm, eye level, static"
+    action: "Start: in the open-air kitchen, Neelan, sword laid aside, grips the lid of a huge bell-metal cauldron over the trench fire. He lifts it away and a great cloud of rice steam billows up into the sunlight around him. End: he stands in the steam, smiling."
+    composition: "The row of cauldrons runs diagonally to the back (the S04-010 row, now from the ground); Neelan left of centre; steam lit by the sun from frame right."
+    emotion: "Renewed joy: the vow goes on."
+    colour: "noon white, smoke grey-gold, bell-metal, teal"
+    gen: video
+    status: draft
+
+  - id: S04-320
+    beat: "In time, that too runs out"
+    narration: "కొన్నాళ్ళకు అదీ అయిపోయింది."
+    narration_ids: [N04-035]
+    audio_in: 498.85
+    duration_s: 2.85
+    style: c
+    characters: ["thirumangai-alvar:A2 (hand)"]
+    location: neelan-hall
+    lighting: night
+    camera: "CU insert, 50mm, high angle, static (the S04-030 frame)"
+    action: "Start: the king's chest stands open and empty in the lamplight, its broken tiger seal beside it. His hand reaches in and sweeps slowly across the bare wooden bottom. End: the hand rests, still, on the empty wood."
+    composition: "An exact repeat of S04-030's framing (a rhyme): now both chests are empty."
+    emotion: "The floor falls away."
+    colour: "single-lamp amber, dark timber"
+    needs: "as S04-020"
+    gen: video
+    status: draft
+
+  - id: S04-330
+    beat: "The feeding must not stop: his resolve"
+    narration: "అయినా, తదీయారాధన ఆగకూడదు. ఇదే అతని పట్టుదల."
+    narration_ids: [N04-036, N04-037]
+    audio_in: 501.7
+    duration_s: 5.33
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: neelan-hall
+    lighting: night
+    camera: "MCU, 85mm, low angle, slow push-in"
+    action: "Start: Neelan kneels behind the empty chest, the lamp below him, looking down into it. He lifts his head; his jaw sets and his eyes harden with decision. End: eyes fixed on something off screen right (the weapons rack)."
+    composition: "Lamp key from low frame left, cool rim; the push-in ends tight on his eyes; eyeline screen right."
+    emotion: "Stubborn, devoted resolve, with danger in it."
+    colour: "amber key, blue-black"
+    needs: "neelan-hall night (as S04-020)"
+    gen: video
+    status: draft
+
+  - id: S04-340
+    beat: "He takes down the sword (no narration)"
+    narration: null
+    narration_ids: []
+    breath_s: 2.0
+    duration_s: 2.0
+    style: c
+    characters: ["thirumangai-alvar:A2 (hand)"]
+    location: neelan-hall
+    lighting: night
+    camera: "CU insert, 50mm, eye level, static"
+    action: "Start: the long straight sword hangs on the timber weapons rack in lamplight. His dark hand enters from frame left, closes around the brass hilt and lifts the sword off its pegs. End: the empty pegs."
+    composition: "The sword horizontal across the frame; the hand the only movement. HANDS: the sword grip that becomes the robber's grasp."
+    emotion: "A decision made in silence; foreboding."
+    colour: "amber on brass, black"
+    needs: "neelan-hall night (as S04-020)"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The robberies (forest highway, red late sun)
+  - id: S04-350
+    beat: "Then he took a road"
+    narration: "అప్పుడు, ఒక దారి తీసుకున్నాడు."
+    narration_ids: [N04-038]
+    audio_in: 507.03
+    duration_s: 2.61
+    style: c
+    characters: []
+    location: forest-highway
+    lighting: late-afternoon
+    camera: "WS, 24mm, eye level, static (painted plate, very slow post push-in along the track)"
+    action: "The empty red laterite cart track winds into the gap between the two great leaning boulder outcrops in hard, slanting late sun; long black shadows of bare branches lie across the ruts; dust hangs in the light. No people."
+    composition: "The track leads the eye into the dark gap between the boulders, dead centre; the frame holds its breath."
+    emotion: "Foreboding: the wrong road taken for the right reason."
+    colour: "blood-orange late sun, red laterite, black shadows"
+    gen: still
+    status: draft
+
+  - id: S04-360
+    beat: "He robs the rich on the forest roads"
+    narration: "అడవి దారుల్లో వెళ్ళే ధనవంతులను దోచుకుని, ఆ ధనంతో భక్తులకు అన్నం పెట్టాడు."
+    narration_ids: [N04-039]   # first part, to 512.64
+    audio_in: 509.64
+    duration_s: 3.0
+    style: c
+    characters: [thirumangai-alvar:A2, adal-ma, rich-travellers:D, rich-travellers:A]
+    location: forest-highway
+    lighting: late-afternoon (the sun low and red, in frame)
+    camera: "WS, 28mm, low angle, static"
+    action: "Start: at the boulder bend, against a blood-red low sun, a bullock cart has halted; Neelan on Adal Ma stands across the track before it, sword raised, both in black silhouette. The cart driver slowly raises his hands. End: a frozen standoff."
+    composition: "Pure silhouettes against the red sky (no heroics, no lit faces); Neelan left facing right, the cart right facing left; the boulders frame the scene."
+    emotion: "Gravity: this is his fall."
+    colour: "blood-orange sky, black silhouettes"
+    gen: video
+    status: draft
+
+  - id: S04-370
+    beat: "...and feeds the devotees with it"
+    narration: "(cont.) అడవి దారుల్లో వెళ్ళే ధనవంతులను దోచుకుని, ఆ ధనంతో భక్తులకు అన్నం పెట్టాడు."
+    narration_ids: [N04-039]   # second part, from 512.64
+    audio_in: 512.64
+    duration_s: 3.22
+    style: c
+    characters: ["srivaishnava-devotees:B (hand)"]
+    location: mangai-madam
+    lighting: midday
+    camera: "CU insert, 50mm, high angle, static"
+    action: "Start: a banana leaf on a palm mat. A ladle tips a mound of steaming white rice onto it and a devotee's hand reaches in. End: the rice served."
+    composition: "Leaf tip to the left; a graphic cut from red-and-black silhouettes to white rice on green: the robbed wealth becomes food."
+    emotion: "The paradox: stolen wealth turned into sacred service."
+    colour: "white rice, leaf green, noon light"
+    props: "banana-leaf serving (props-sheet-v1 cell 6)"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The four companions (forest highway, dusk)
+  - id: S04-380
+    beat: "Four trusted companions"
+    narration: "ఈ పనిలో, నలుగురు నమ్మకమైన సహచరులు ఉండేవారు."
+    narration_ids: [N04-040]
+    audio_in: 515.86
+    duration_s: 4.5
+    style: c
+    characters: [neermel-nadappan:A, nizhalil-odhunguvan:A, thaladhuvan:A, tholavazhakkan:A]
+    location: forest-highway
+    lighting: dusk
+    camera: "WS, 28mm, low angle, static"
+    action: "Start: against the violet dusk sky, four figures rise one after another out of the shadow on top of the boulders above the bend and stand in a line, looking down at the track. End: all four standing, a frieze of silhouettes with a rim of last light."
+    composition: "Four distinct outlines in a row along the boulder tops (tall heron-thin, small hooded crouch, short and round, broad orator in a mantle): each readable by silhouette alone."
+    emotion: "A loyal band, a little fearsome."
+    colour: "violet dusk, warm rim light, teal sashes catching the last light"
+    gen: video
+    status: draft
+
+  - id: S04-390
+    beat: "Neermel Nadappan"
+    narration: "నీర్మేల్ నడప్పాన్."
+    narration_ids: [N04-041]
+    audio_in: 520.36
+    duration_s: 1.99
+    style: c
+    characters: [neermel-nadappan:A]
+    location: forest-highway
+    lighting: dusk
+    camera: "MCU, 50mm, eye level, static"
+    action: "Start: the tall, heron-thin young man in profile, looking down the track. He turns his face to camera with a quick, boyish half-smile; the teal headband ends flutter. End: smiling at us."
+    composition: "Centred, long neck and narrow face; boulder and violet sky behind."
+    emotion: "Lightness, speed, cheek."
+    colour: "violet dusk, warm skin, river-grey cloth, teal"
+    gen: video
+    status: draft
+
+  - id: S04-400
+    beat: "He walks even on water; he can go anywhere"
+    narration: "నీటి మీద కూడా నడవగలవాడు. ఎక్కడికైనా వెళ్ళగలవాడు."
+    narration_ids: [N04-042, N04-043]
+    audio_in: 522.35
+    duration_s: 5.09
+    style: c
+    characters: [neermel-nadappan:A]
+    location: forest-highway
+    lighting: dusk (the stream bed beyond the bend)
+    camera: "WS, 28mm, low angle at water level, slow pan right"
+    action: "Start: a thin sheet of shallow water lies across the stream bed beyond the bend. Neermel Nadappan runs across it screen right on his long legs, so lightly that his feet barely break the surface, each footfall leaving only a small ring. End: he lands on the far bank and is gone up the track."
+    composition: "Water in the lower half mirroring the violet sky; his long silhouette crossing left to right; rings spreading behind him."
+    emotion: "Playful wonder."
+    colour: "violet and silver water, warm rim"
+    needs: "forest-highway variant: the stream bed beyond the bend holding a thin sheet of water (the approved plate shows it dry)"
+    gen: video
+    status: draft
+
+  - id: S04-410
+    beat: "Nizhalil Odhunguvan: one with the shade, seen by no one"
+    narration: "నిళలిల్ ఒదుంగువాన్. నీడలో కలిసిపోయి, ఎవరి కంటా పడనివాడు."
+    narration_ids: [N04-044, N04-045]
+    audio_in: 527.44
+    duration_s: 6.0
+    style: c
+    characters: [nizhalil-odhunguvan:A]
+    location: forest-highway
+    lighting: dusk (under the boulders)
+    camera: "MCU, 85mm, eye level, static"
+    action: "Start: deep black shadow under a leaning boulder; nothing visible. Two watchful eyes open in the dark, then his hooded face leans forward into a sliver of warm last light. End: half his face lit, still, watching."
+    composition: "The frame almost entirely black; the face emerges just right of centre; the hood's edge a thin rim."
+    emotion: "Eerie stillness."
+    colour: "black, indigo-charcoal, one warm sliver"
+    gen: video
+    status: draft
+
+  - id: S04-420
+    beat: "Thaladhuvan: any lock, open in an instant"
+    narration: "తాళూదువాన్. ఎంత పెద్ద తాళమైనా, క్షణంలో తెరవగలవాడు."
+    narration_ids: [N04-046, N04-047]
+    audio_in: 533.44
+    duration_s: 5.77
+    style: c
+    characters: [thaladhuvan:A]
+    location: forest-highway
+    lighting: dusk (beside a halted cart, lantern light)
+    camera: "CU, 50mm, eye level, static"
+    action: "Start: a heavy bronze padlock on the iron hasp of a merchant's wooden chest fills the lower frame; Thaladhuvan's round face leans in above it, lips pursed. His long, slender fingers turn a thin pick in the keyhole and he blows gently on the bolt; the lock springs open. End: he looks up with a crinkle-eyed grin."
+    composition: "Lock lower centre, face upper frame, fingers between; warm light from a cart lantern at frame right."
+    emotion: "Skill and mischief, never comic."
+    colour: "bronze, lantern gold, terracotta cloth"
+    props: "a merchant's chest and padlock (the props-sheet chest)"
+    gen: video
+    status: draft
+
+  - id: S04-430
+    beat: "Tholavazhakkan: never lost an argument"
+    narration: "తోలావళక్కన్. వాదనలో ఎన్నడూ ఓడిపోనివాడు."
+    narration_ids: [N04-048, N04-049]
+    audio_in: 539.21
+    duration_s: 5.11
+    style: c
+    characters: [tholavazhakkan:A]
+    location: forest-highway
+    lighting: dusk
+    camera: "MS, 35mm, slightly low, static"
+    action: "Start: the white-haired elder stands very straight, mantle over his left forearm, facing screen right toward an unseen merchant, and raises his right forefinger to make his point. He finishes it with a broad, satisfied smile and a small spread of the hand. End: smiling, the case won."
+    composition: "Chest-up, the madder-brown mantle a strong vertical; he faces screen right (Neelan's side of the line, toward the travellers)."
+    emotion: "Warmth and wit: a trusted elder voice."
+    colour: "dusk violet, madder brown, gold hoops, teal sash"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The narrator's caution (Mangai Madam, evening)
+  - id: S04-440
+    beat: "The narrator steps in: he carries the night's takings to the shrine"
+    narration: "ఇక్కడ మనం ఒక విషయం జాగ్రత్తగా గుర్తుంచుకోవాలి."
+    narration_ids: [N04-050]
+    audio_in: 544.32
+    duration_s: 4.09
+    style: c
+    characters: [thirumangai-alvar:A2, srivaishnava-devotees:A, "srivaishnava-devotees:D (seated rows)"]
+    location: mangai-madam
+    lighting: evening (the feast hall)
+    camera: "WS, 28mm, seated eye level, static"
+    action: "Start: the long hall in blue dusk, the seated rows of devotees eating by lamplight on both sides. Neelan walks away from camera up the central aisle toward the small lit shrine at the far end, a knotted cloth bundle in his arms. End: he reaches the shrine's three steps, small, the lamp beyond him."
+    composition: "One-point perspective to the shrine lamp, the S03-160 hall now at evening (a rhyme: the same place, the same service, its price now hidden in his arms); his back to us."
+    emotion: "A pause in the story: the narrator turns to us."
+    colour: "blue dusk, warm lamp pools down the pillars, leaf green"
+    props: "a knotted cloth bundle (props-sheet-v1 cell 4 design)"
+    needs: "mangai-madam evening state (written, not drawn)"
+    gen: video
+    status: draft
+
+  - id: S04-450
+    beat: "Not a coin for himself"
+    narration: "ఆళ్వార్ తనకోసం, ఒక్క పైసా కూడా ఉంచుకోలేదు."
+    narration_ids: [N04-051]
+    audio_in: 548.41
+    duration_s: 4.1
+    style: c
+    characters: ["thirumangai-alvar:A2 (hands)"]
+    location: mangai-madam
+    lighting: evening (the shrine at the hall's far end)
+    camera: "CU, 50mm, eye level, static"
+    action: "Start: on the shrine's top step, before the lit bronze lamp, his hands set down a knotted cloth bundle of gold and jewels. He opens his hands and draws them back, empty, palms up for a moment. End: the empty hands withdraw out of the bottom of frame; the bundle and the lamp remain."
+    composition: "Lamp flame top centre, bundle centre, hands from the bottom; rhymes with S04-180's empty palm (emptied then by force, now by choice)."
+    emotion: "Selflessness."
+    colour: "lamp gold against blue dusk"
+    props: "a knotted cloth bundle (props-sheet-v1 cell 4 design)"
+    needs: "mangai-madam evening state (written, not drawn)"
+    gen: video
+    status: draft
+
+  - id: S04-460
+    beat: "All of it for the devotees"
+    narration: "అంతా భక్తుల కోసమే."
+    narration_ids: [N04-052]
+    audio_in: 552.51
+    duration_s: 2.6
+    style: c
+    characters: [srivaishnava-devotees:A, srivaishnava-devotees:D, srivaishnava-devotees:E]
+    location: mangai-madam
+    lighting: evening (the feast hall)
+    camera: "MWS, 35mm, seated eye level, slow lateral truck left"
+    action: "Start: in the blue dusk of the hall, a row of devotees eats by lamplight. The camera drifts along the row past an elder and a woman devotee to a child, who looks up smiling from his leaf. End: the child's face."
+    composition: "The row across the frame, warm lamps along the pillars; the truck left is a quiet counter-movement for the narrator's aside."
+    emotion: "Warmth: whom it was all for."
+    colour: "blue dusk, warm lamp pools, leaf green"
+    needs: "as S04-450"
+    gen: video
+    status: draft
+
+  - id: S04-470
+    beat: "Learn the selflessness, not the deeds (pause shot)"
+    narration: "ఆ నిస్వార్థతను, భక్తిని మనం నేర్చుకోవాలి. వారి చర్యలను కాదు."
+    narration_ids: [N04-053, N04-054]
+    audio_in: 555.11
+    duration_s: 5.81
+    style: c
+    characters: []
+    location: mangai-madam
+    lighting: evening (the shrine)
+    camera: "CU, 85mm, eye level, static"
+    action: "A single bronze standing lamp's flame before the little shrine, burning steadily in the still evening air. Nothing else moves. No people."
+    composition: "The flame centred in the upper third; the dark doorway with its mango-leaf garland soft behind."
+    emotion: "Reflection: the narrator speaks to us directly."
+    colour: "lamp gold on blue-black"
+    needs: "as S04-450"
+    gen: video
+    status: draft
+
+  - id: S04-480
+    beat: "Walk only on the path the shastra shows (pause shot)"
+    narration: "మనం మాత్రం, శాస్త్రం చూపిన మార్గంలోనే నడవాలి."
+    narration_ids: [N04-055]
+    audio_in: 560.92
+    duration_s: 6.23
+    style: c
+    characters: []
+    location: mangai-madam
+    lighting: evening (the tank)
+    camera: "WS, 35mm, eye level, static"
+    action: "The square tank with its brick steps lies perfectly still at dusk; on the water, the reflections of the shrine lamp, the hall's lamps and the last violet sky. The steps lead down into the water like a path. Nothing moves; the act's first half ends in stillness. No people."
+    composition: "Symmetrical: the steps lead from centre-bottom into the water; the shrine lamp's reflection dead centre. Holds through the section pause."
+    emotion: "Calm and clarity before the night of grace."
+    colour: "violet dusk, gold lamp reflections, deep still water"
+    needs: "as S04-450"
+    gen: still
+    status: draft
+
+  # ================================================================ §5 తిరుమంత్ర ఉపదేశం (the Thirumantra)
+
+  # ---------------------------------------------------------------- The Lord comes (Vayalali, full moon)
+  - id: S05-010
+    beat: "The time has come for the Lord Himself to come"
+    narration: "ఇప్పుడు, భగవంతుడు స్వయంగా వచ్చే సమయం వచ్చింది."
+    narration_ids: [N05-001]
+    audio_in: 567.15
+    breath_s: 1.5   # the moon before the narrator speaks
+    duration_s: 5.61
+    style: c
+    characters: []
+    location: vayalali
+    lighting: night-fullmoon
+    camera: "EWS, 24mm, slow post tilt DOWN from the moon to the track (tall painted plate)"
+    action: "Start: the huge full moon in a deep blue sky with a few stars. The view tilts slowly down past the banyan's black crown to the pale raised track on the canal bund, the channel shining beside it. Far down the track a few tiny torch flames appear. End: the moonlit track, the banyan, the far torches. No people readable yet."
+    composition: "Tilt down: the Lord descending to earth; the track runs away into depth, the torches at its far end."
+    emotion: "Hush and expectation."
+    colour: "full-moon silver-blue, black banyan, tiny lantern-gold points"
+    gen: still
+    status: draft
+
+  - id: S05-020
+    beat: "At Vayalali the Lord takes the guise of a new bridegroom"
+    narration: "తిరువాలి దగ్గర, వయలాలి అనే చోట, భగవంతుడు ఒక కొత్త పెళ్ళికొడుకు వేషం ధరించాడు."
+    narration_ids: [N05-002]
+    audio_in: 571.26
+    duration_s: 7.22
+    style: c
+    characters: [vedupari-groom:A]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "MS, 50mm, slightly low, slow push-in"
+    action: "Start: out of the blue dark the bridegroom walks into warm torchlight, moving screen left, unhurried, his white-and-red wedding garland swaying. He turns his face toward camera with a gentle, calm smile. End: three-quarter to camera, smiling, walking slowly."
+    composition: "Framed with dignity: slightly low, waist-up with the garland whole; torch key from frame right, moon rim on his hair knot; dark banyan behind. Nothing of the Lord's outline (no crown). He travels screen LEFT: the Lord comes against Neelan's direction."
+    emotion: "Serenity with a secret: we see Perumal's face before Neelan does."
+    colour: "torch gold on warm dark-brown skin, cream silk and turmeric, jasmine white; moon blue behind"
+    gen: video
+    status: draft
+
+  - id: S05-030
+    beat: "Lakshmi comes as the new bride"
+    narration: "లక్ష్మీదేవి, కొత్త పెళ్ళికూతురుగా వచ్చింది."
+    narration_ids: [N05-003]
+    audio_in: 578.48
+    duration_s: 3.97
+    style: c
+    characters: [vedupari-bride:A]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "MCU, 85mm, eye level, static"
+    action: "Start: the bride walks screen left beside her husband (off screen), eyes modestly lowered. She raises her eyes for a moment with a serene, gentle smile. End: eyes lifted, serene."
+    composition: "Centred, torch key from frame right; the madder-red saree and gold catch the light against moon blue."
+    emotion: "Grace and gentleness."
+    colour: "madder red and gold in torchlight, moon blue"
+    gen: video
+    status: draft
+
+  - id: S05-040
+    beat: "The retinue, disguised as relatives, sets out with jewel boxes"
+    narration: "పరివారమంతా బంధువుల వేషాలలో, ఆభరణాల పెట్టెలతో, ఒక పెళ్ళి బృందంగా బయలుదేరారు."
+    narration_ids: [N05-004]
+    audio_in: 582.45
+    duration_s: 7.11
+    style: c
+    characters: [vedupari-party:A, vedupari-party:B, vedupari-party:C, vedupari-party:D]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "WS, 28mm, eye level, slow lateral truck left"
+    action: "Start: the wedding party walks screen left along the raised track: the attendant carries a carved chest on his shoulder, the aunt a round brass casket, the elder and the young relative hold torches. Figures and flames are mirrored in the still channel beside the track. End: they have moved a third of the frame, the banyan ahead."
+    composition: "A frieze along the track in the middle band, the channel's reflection in the lower band, the moon top right; travel screen left."
+    emotion: "A festive, innocent procession, a little too serene to be ordinary."
+    colour: "lantern gold on silks, silver-blue night, gold reflections in black water"
+    props: "jewel boxes (props-sheet-v1 cell 3)"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The ambush (Vayalali)
+  - id: S05-050
+    beat: "Word reaches Neelan: a rich party is coming (the temptation whisper)"
+    narration: "ఒక పెద్ద ధనవంతుల బృందం వస్తోంది, అని నీలునికి కబురు అందింది."
+    narration_ids: [N05-005]
+    audio_in: 589.56
+    duration_s: 5.46
+    style: c
+    characters: [thirumangai-alvar:A2, nizhalil-odhunguvan:A]
+    location: vayalali
+    lighting: night-fullmoon (in the banyan's shade)
+    camera: "CU two-shot, 85mm, eye level, static (THE WHISPER FRAME: repeated exactly in S05-210)"
+    action: "Start: Neelan waits in the black shade of the banyan's hanging roots, facing screen right, moonlight edging his profile. Nizhalil Odhunguvan's hooded face slides in out of the dark at frame right and leans to Neelan's right ear, whispering. Neelan turns his head a little toward camera to listen; his eyes narrow. End: Neelan's face three-quarter to camera, alert, the hood at his ear."
+    composition: "Neelan left of centre, his right ear to the hood at frame right; both faces readable; hanging roots as dark verticals; a warm sliver of distant torchlight on his cheek (never menacing), cool moon rim. Pays off S01's naming whisper into the same right ear."
+    emotion: "Temptation and suspense; we know whose party it is."
+    colour: "black-green shade, a silver moon edge, one warm sliver"
+    gen: video
+    status: draft
+
+  - id: S05-060
+    beat: "He rides out on Adal Ma with his companions"
+    narration: "తన గుర్రం ఆడల్మా పై ఎక్కి, సహచరులతో వేగంగా వచ్చి, ఆ బృందాన్ని చుట్టుముట్టాడు."
+    narration_ids: [N05-006]   # first part, to 598.52
+    audio_in: 595.02
+    duration_s: 3.5
+    style: c
+    characters: [thirumangai-alvar:A2, adal-ma, neermel-nadappan:A, thaladhuvan:A]
+    location: vayalali
+    lighting: night-fullmoon
+    camera: "WS, 35mm, low angle, slow pan right"
+    action: "Start: Adal Ma, Neelan in the saddle, bursts out of the banyan's shadow at frame left and gallops screen right along the moonlit bund in its high-stepping, dancing gait, two companions running behind. End: horse and riders silhouetted against the huge moon at frame right."
+    composition: "Low camera: Adal Ma's raised forelegs and Neelan's raised sword cut across the moon; travel screen right, against the Lord's screen-left approach."
+    emotion: "Speed and thrill (we know what he does not)."
+    colour: "silver-blue, moon-white horse, black silhouettes"
+    gen: video
+    status: draft
+
+  - id: S05-070
+    beat: "...and surrounds the party"
+    narration: "(cont.) తన గుర్రం ఆడల్మా పై ఎక్కి, సహచరులతో వేగంగా వచ్చి, ఆ బృందాన్ని చుట్టుముట్టాడు."
+    narration_ids: [N05-006]   # second part, from 598.52
+    audio_in: 598.52
+    duration_s: 3.42
+    style: c
+    characters: [thirumangai-alvar:A2, adal-ma, vedupari-groom:A, vedupari-bride:A, vedupari-party:A, vedupari-party:B, neermel-nadappan:A, nizhalil-odhunguvan:A, thaladhuvan:A, tholavazhakkan:A]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "High WS, 28mm, from the banyan's height looking down, static"
+    action: "Start: the wedding party halted on the track in a small pool of torchlight. The four companions step in from the dark on all sides and close a ring around it; Neelan on Adal Ma blocks the track at frame left. End: the ring closed, everyone still."
+    composition: "From above: a ring of small figures around the warm torch pool on the pale track, dark fields all round; Neelan left facing right, the groom at the ring's right side facing him. Figures small: no faces needed."
+    emotion: "The trap closes, but from up here it looks very small."
+    colour: "a warm torch pool in a cold blue field"
+    gen: video
+    status: draft
+
+  - id: S05-080
+    beat: "Frightened, they hand over all their jewels"
+    narration: "భయపడిన వారందరూ, తమ ఆభరణాలన్నీ తీసి ఇచ్చేశారు."
+    narration_ids: [N05-007]
+    audio_in: 601.94
+    duration_s: 4.79
+    style: c
+    characters: [vedupari-party:B, vedupari-party:A]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "MS, 35mm, eye level, static"
+    action: "Start: the aunt, afraid, slips off her gold bangles and drops them on a cloth spread on the track, while the elder beside her sets down the carved jewel chest, his eyes on the swords off screen left. End: jewels heaped on the cloth; both step back."
+    composition: "Both at frame right facing screen left (toward Neelan); the cloth and jewels in the lower frame; torchlight from the right. Remember these two faces: they return radiant in S05-260."
+    emotion: "Fear shown, never cruelty; and an odd calm in how they comply."
+    colour: "torch gold on gold jewels and silks, moon blue"
+    props: "jewel boxes and the bundle cloth (props-sheet-v1 cells 3-4)"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The toe ring; 'Nam Kaliyano'
+  - id: S05-090
+    beat: "One toe ring remains on the bridegroom's toe"
+    narration: "పెళ్ళికొడుకు కాలి వేలికి, ఒక మెట్టె మిగిలి ఉంది."
+    narration_ids: [N05-008]
+    audio_in: 606.73
+    duration_s: 3.44
+    style: c
+    characters: ["vedupari-groom:A (foot)"]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "ECU insert, 100mm macro, ground level, static"
+    action: "Start: the bridegroom's bare right foot on the pale dust; on its second toe one plain silver ring catches the torchlight with a small glint. Neelan's shadow slides across the foot from frame left. End: the foot in shadow, the ring still gleaming in a sliver of light."
+    composition: "The foot centre, the ring on a strong point; a wheel groove of the track behind. FEET motif: the first time we see the Lord's feet."
+    emotion: "Suspense focused on one tiny thing."
+    colour: "moon silver and torch gold on the ring, warm brown skin"
+    props: "the toe ring (props-sheet-v1 cells 1-2)"
+    gen: video
+    status: draft
+
+  - id: S05-100
+    beat: "By hand, it will not come off"
+    narration: "చేతితో తీస్తే, అది రాలేదు."
+    narration_ids: [N05-009]
+    audio_in: 610.17
+    duration_s: 3.12
+    style: c
+    characters: ["thirumangai-alvar:A2 (hand)", "vedupari-groom:A (foot)"]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "CU insert, 85mm, ground level, static"
+    action: "Start: Neelan, kneeling, grips the silver toe ring between his dark thumb and forefinger and pulls. It does not move; he twists and pulls harder, knuckles straining. End: the ring unmoved, his fingers still gripping."
+    composition: "His hand from frame left, the groom's still foot at right; the irony in frame: the robber already kneels at the Lord's feet. HANDS: the robber's grasp."
+    emotion: "Frustration, and a strange resistance."
+    colour: "torch gold, moon silver"
+    gen: video
+    status: draft
+
+  - id: S05-110
+    beat: "He bends and bites it off"
+    narration: "నీలుడు వంగి, తన పళ్ళతో దానిని కొరికి తీశాడు."
+    narration_ids: [N05-010]
+    audio_in: 613.29
+    breath_s: 1.0   # hold on the ring in his teeth before the laugh
+    duration_s: 5.61
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "ECU, 85mm, low angle, static"
+    action: "Start: moonlit dark at the groom's knee height. Neelan's face rises into frame from below (he has bent and bitten), the small silver ring held between his bared front teeth, eyes lifting to the groom above. He holds, then takes the ring from his teeth with two fingers. End: the ring between his fingers, eyes up."
+    composition: "The face fills the frame, eyes in the upper third, the ring a bright point at centre; warm torch key, cold moon rim; the bite itself stays off screen (restraint)."
+    emotion: "Shocking audacity and raw strength."
+    colour: "torch gold on dark skin, a silver glint"
+    gen: video
+    status: draft
+
+  - id: S05-120
+    beat: "The bridegroom laughs: 'Nam Kaliyano!'"
+    narration: "ఆ బలాన్ని చూసి, పెళ్ళికొడుకు నవ్వుతూ అన్నాడు. నం కలియనో."
+    narration_ids: [N05-011, N05-012]
+    audio_in: 617.9
+    duration_s: 4.92
+    style: c
+    characters: [vedupari-groom:A]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "MCU, 85mm, slightly low, static"
+    action: "Start: the bridegroom looks down toward Neelan (off screen, below frame left), surprised. He breaks into a warm, delighted laugh, his head tilting back a little, then looks down again with deep affection. End: a loving smile."
+    composition: "Slightly low (we look up at Him); torch key from frame right, moon rim; His gaze down-left; Perumal's face and namam clear."
+    emotion: "Astonishing tenderness: the victim delights in the robber."
+    colour: "warm gold, jasmine white, moon blue"
+    gen: video
+    status: draft
+
+  - id: S05-130
+    beat: "'Our strong one, isn't he': Neelan is thrown"
+    narration: "అంటే, మా బలశాలి కదా."
+    narration_ids: [N05-013]
+    audio_in: 622.82
+    duration_s: 3.12
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "MCU, 50mm, high angle from the groom's eyeline, static"
+    action: "Start: Neelan, still kneeling, looks up with the ring in his fingers, expecting fear. His fierce face falters into confusion at the affection. End: brows drawn, lips parted, searching the groom's face."
+    composition: "High angle from the groom's eyeline: the first time this act we look down on Neelan; his eyeline up and screen right."
+    emotion: "Disarmed: something cracks."
+    colour: "torch-gold key, moon rim"
+    gen: video
+    status: draft
+
+  - id: S05-140
+    beat: "The Lord who made all the worlds praises his strength"
+    narration: "లోకాలన్నీ సృష్టించిన భగవంతుడే, బలశాలి అని మెచ్చుకున్నాడు."
+    narration_ids: [N05-014]
+    audio_in: 625.94
+    duration_s: 4.98
+    style: c
+    characters: [vedupari-groom:A, thirumangai-alvar:A2, "vedupari-party (tiny)"]
+    location: vayalali
+    lighting: night-fullmoon
+    camera: "EWS, 24mm, very high sky view, static (painted plate, slow post pull-back)"
+    action: "The tiny group on the moonlit track: a pinpoint of torchlight on the endless pale fields, the banyan, the shining channel with the full moon reflected in it. Nothing moves but the torch flicker."
+    composition: "The figures a speck at the centre of an immense moonlit land: the creator of the worlds is that small point of light."
+    emotion: "Cosmic irony and awe."
+    colour: "silver-blue, black banyan, one gold point"
+    gen: still
+    status: draft
+
+  - id: S05-150
+    beat: "So he was named Kaliyan"
+    narration: "అలా వీరికి, కలియన్ అనే పేరు వచ్చింది."
+    narration_ids: [N05-015]
+    audio_in: 630.92
+    duration_s: 3.79
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "CU, 85mm, eye level, static"
+    action: "Start: Neelan looks down at the small silver ring in his open palm. A slow half-smile, proud and puzzled, comes onto his face. End: he closes his fingers over the ring."
+    composition: "Palm in the lower foreground, face above: rhymes with S04-180's empty palm; now it holds the Lord's ring."
+    emotion: "Pride touched by grace: a new name."
+    colour: "torch gold, silver"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- The bundle; the sword; the mantra
+  - id: S05-160
+    beat: "He ties up the jewels in a bundle"
+    narration: "ఇప్పుడు ఆ ఆభరణాల మూట కట్టి, ఎత్తబోయాడు."
+    narration_ids: [N05-016]
+    audio_in: 634.71
+    duration_s: 3.51
+    style: c
+    characters: ["thirumangai-alvar:A2 (hands)"]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "ECU insert, 85mm, high angle, static"
+    action: "Start: the heap of gold jewels on the spread cloth on the pale track. His dark hands gather the four corners and pull them into a tight knot over the gold. End: the knotted bundle, gold glinting through the gaps, his hands gripping the knot to lift."
+    composition: "Straight down on the bundle, centred; torch gold on the jewels, moon blue on the cloth. HANDS: the robber's grasp at its fullest."
+    emotion: "Greed's moment, quick and businesslike."
+    colour: "gold on cream cloth, moon blue, torch gold"
+    props: "the jewel bundle (props-sheet-v1 cell 4)"
+    gen: video
+    status: draft
+
+  - id: S05-170
+    beat: "However hard he tries, it will not move"
+    narration: "కానీ ఎంత ప్రయత్నించినా, అది కదలలేదు."
+    narration_ids: [N05-017]
+    audio_in: 638.22
+    breath_s: 1.0   # the strain held
+    duration_s: 5.04
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "MS, 24mm, ground-level low angle, static"
+    action: "Start: the knotted bundle sits huge in the foreground, Neelan crouched over it gripping the knot. He heaves; his whole body strains, but the bundle does not rise a finger's breadth. End: still straining over it, breath held."
+    composition: "The bundle large in the lower foreground, his straining figure filling the frame behind; the moon behind his head."
+    emotion: "Disbelief: the strongest man cannot lift a cloth."
+    colour: "gold glints at the knot, moon silver on his back, warm torch key"
+    props: "the bundle that will not lift (props-sheet-v1 cell 4)"
+    gen: video
+    status: draft
+
+  - id: S05-180
+    beat: "He draws his sword and holds it at the bridegroom's neck"
+    narration: "నీలుడు కత్తి తీసి, పెళ్ళికొడుకు మెడ మీద పెట్టాడు."
+    narration_ids: [N05-018]
+    audio_in: 642.26
+    duration_s: 4.2
+    style: c
+    characters: [thirumangai-alvar:A2, vedupari-groom:A]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "CU two-shot, 50mm, eye level, side-on, static"
+    action: "Start: Neelan (frame left, facing right) and the groom (frame right, facing left) face to face. Neelan's sword rises into frame and stops with its tip a hand's breadth from the groom's throat, never touching. The groom does not flinch. End: the blade steady, both faces still."
+    composition: "The blade a horizontal line across the middle; Neelan's fierce face left, the groom's calm, faintly smiling face right; moon rim on the steel."
+    emotion: "Peak suspense against a strange calm."
+    colour: "cold moon steel, warm torch faces"
+    gen: video
+    status: draft
+
+  - id: S05-190
+    beat: "'You have cast some spell. Tell me that mantra.'"
+    narration: "నువ్వు ఏదో మంత్రం వేశావు. ఆ మంత్రం ఏమిటో చెప్పు, అన్నాడు."
+    narration_ids: [N05-019, N05-020]
+    audio_in: 646.46
+    duration_s: 5.02
+    style: c
+    characters: [thirumangai-alvar:A2, "vedupari-groom:A (shoulder)"]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "MCU over-the-shoulder, 85mm, eye level, slow push-in"
+    action: "Start: over the groom's shoulder and jasmine-wound hair knot (frame right foreground, soft), Neelan holds the sword level and leans forward, demanding, eyes blazing. As he speaks the push-in brings us closer. End: his face large, eyes searching, the anger turning into need."
+    composition: "Neelan left looking screen right; the blade's edge at the bottom of frame; warm torch key, cool rim."
+    emotion: "A desperate demand; under it, the need to know."
+    colour: "torch gold, moon blue"
+    gen: video
+    status: draft
+
+  - id: S05-200
+    beat: "'Yes, there is a mantra. Come close, I will tell you.'"
+    narration: "అవును, ఒక మంత్రం ఉంది. దగ్గరకు రా, చెబుతాను, అన్నాడు భగవంతుడు."
+    narration_ids: [N05-021, N05-022]
+    audio_in: 651.48
+    duration_s: 5.77
+    style: c
+    characters: [vedupari-groom:A, "thirumangai-alvar:A2 (shoulder)"]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "MCU reverse over-the-shoulder, 85mm, slightly low, static"
+    action: "Start: over Neelan's shoulder and teal hair cloth (frame left foreground, soft), the groom looks at him with a gentle smile, the blade's tip below His chin. He nods slowly, then lifts His right hand and beckons him closer with two fingers. End: hand lowered, smiling, waiting."
+    composition: "The groom right looking screen left; slightly low (we look up at God even in disguise); torch key, moon rim."
+    emotion: "Unexpected kindness: the turn."
+    colour: "warm gold, jasmine white, moon blue"
+    gen: video
+    status: draft
+
+  - id: S05-210
+    beat: "Neelan brings his ear close"
+    narration: "నీలుడు చెవి దగ్గరకు తెచ్చాడు."
+    narration_ids: [N05-023]
+    audio_in: 657.25
+    duration_s: 3.17
+    style: c
+    characters: [thirumangai-alvar:A2, vedupari-groom:A]
+    location: vayalali
+    lighting: night-fullmoon (torchlight)
+    camera: "CU two-shot, 85mm, eye level, static (EXACTLY the whisper frame of S05-050)"
+    action: "Start: Neelan, the sword lowering at his side, bends toward the groom and turns his head so his right ear comes to the groom's lips, his face turning three-quarter to camera. End: the groom's face at his ear; Neelan's eyes open, waiting."
+    composition: "The S05-050 frame: Neelan left of centre, the other face at frame right at his right ear; where the robber's hood was, now the Lord's face."
+    emotion: "The body surrenders before the mind knows."
+    colour: "torch gold, moon silver"
+    gen: video
+    status: draft
+
+  - id: S05-220
+    beat: "The Lord gives him the Thirumantra"
+    narration: "భగవంతుడు, అష్టాక్షర మహామంత్రమైన తిరుమంత్రాన్ని, అతని చెవిలో ఉపదేశించాడు."
+    narration_ids: [N05-024]
+    audio_in: 660.42
+    duration_s: 6.93
+    style: c
+    characters: [vedupari-groom:A, thirumangai-alvar:A2]
+    location: vayalali
+    lighting: night-fullmoon, the first divine gold
+    camera: "ECU, 100mm, eye level, very slow push-in"
+    action: "Start: the groom's lips at Neelan's right ear, Neelan's eye at the edge of frame. The groom speaks softly into the ear (no text, no audible words: the world goes silent). Tiny points of gold light begin to drift into the blue around them. End: lips still at the ear, Neelan's eye wide, the gold thickening."
+    composition: "Lips and ear fill the frame; Neelan's eye at frame-left edge. Sound design: silence. The still centre of the film."
+    emotion: "Everything stops."
+    colour: "silver-blue beginning to fill with soft gold light shapes"
+    gen: video
+    status: draft
+
+  - id: S05-230
+    beat: "The sword falls from his hand (no narration)"
+    narration: null
+    narration_ids: []
+    breath_s: 3.0
+    duration_s: 3.0
+    style: c
+    characters: ["thirumangai-alvar:A2 (hand)"]
+    location: vayalali
+    lighting: night-fullmoon, divine gold
+    camera: "CU insert, 50mm, low angle, static"
+    action: "Start: Neelan's right hand at his side, loosely holding the sword. The fingers open; the sword slips free and falls flat on the pale dust of the track. End: the open hand hangs still above the sword."
+    composition: "Hand top centre, the sword falling to the bottom of frame. HANDS: the grip opens (sword grip, robber's grasp, open hand; anjali comes in Act IV)."
+    emotion: "Release."
+    colour: "moon-silver steel, gold motes"
+    gen: video
+    status: draft
+
+  # ---------------------------------------------------------------- Realisation and reveal
+  - id: S05-240
+    beat: "In that instant the meaning of the mantra shines in his mind"
+    narration: "ఆ క్షణంలోనే, మంత్రార్థం అంతా అతని మనసులో ప్రకాశించింది."
+    narration_ids: [N05-025]
+    audio_in: 667.35
+    duration_s: 5.73
+    style: c
+    characters: [thirumangai-alvar:A2]
+    location: vayalali
+    lighting: night-fullmoon, divine gold
+    camera: "CU, 85mm, eye level, slow push-in"
+    action: "Start: Neelan's face, eyes wide and unseeing, as soft gold light shapes bloom and fill the blue around his head like opening petals. His eyes fill with tears; at the end he slowly lifts his gaze upward. End: eyes raised, gold light falling on his face from above."
+    composition: "Centred and frontal; the gold shapes are soft, hand-painted (never lens flares); the push-in ends tight on his eyes."
+    emotion: "Illumination: knowing floods in."
+    colour: "blue filling with gold; his dark skin glowing warm"
+    gen: video
+    status: draft
+
+  - id: S05-250
+    beat: "He understood who stood before him: the Lord and Lakshmi on Garuda, in flight"
+    narration: "ఎదురుగా ఉన్నది ఎవరో, అతనికి అర్థమైంది."
+    narration_ids: [N05-026]
+    audio_in: 673.08
+    breath_s: 4.0   # the vision held after the line
+    duration_s: 7.45
+    style: c
+    characters: [perumal, thayar:A, garuda]
+    location: vayalali
+    lighting: night-fullmoon, divine reveal
+    camera: "Slow post TILT UP and pull-out from the track to the sky (tall painted plate); ends low-angle, frontal, symmetrical"
+    action: "Start: the bare moonlit track where the bridegroom stood: only his footprints in the pale dust, with gold light falling on them. The view tilts up and draws back into the sky: there, in flight before the full moon, Garuda with great crimson-and-gold wings spread bears the Lord in His own four-armed form seated on his shoulders, Lakshmi beside Him, in saffron-gold light. End: the whole vision, still and radiant."
+    composition: "Perfect symmetry at the end: the Lord dead centre, the full moon behind Him like a halo, Garuda's wings spanning the frame; framed whole, nothing cut awkwardly; slightly low. FEET: from His footprints up to Him."
+    emotion: "Awe: revelation."
+    colour: "saffron gold on indigo; rain-cloud blue, crimson wings, gold"
+    needs: "the in-flight seating of the Lord and Lakshmi on Garuda (garuda gita open question 2; the director chose 'in flight', the exact pose is unconfirmed)"
+    gen: still
+    status: draft
+
+  - id: S05-260
+    beat: "The relatives revealed as nityasuris (no narration)"
+    narration: null
+    narration_ids: []
+    breath_s: 4.0
+    duration_s: 4.0
+    style: c
+    characters: ["vedupari-party:R (the aunt and the elder)"]
+    location: vayalali
+    lighting: night-fullmoon, divine reveal (in the sky)
+    camera: "MS, 50mm, slightly low, static"
+    action: "Start: the aunt and the elder (the faces that handed over the jewels in S05-080) float in the gold air beside the vision, now radiant nityasuris in luminous silks whose loose ends drift in slow loops; she holds out a long garland of jasmine and tulasi, he lifts a white chamara. They turn their faces toward the Lord (off screen left). End: both gazing at the Lord with serene joy, the chamara moving gently."
+    composition: "Two figures, faces readable, at frame right looking screen left toward the vision's centre; indigo sky, gold light from frame left."
+    emotion: "Joy: fear becomes radiance; the disguise falls away."
+    colour: "luminous rust-orange, cream and gold on indigo"
+    gen: video
+    status: draft
+
+  - id: S05-270
+    beat: "He sinks to his knees beneath the vision (no narration)"
+    narration: null
+    narration_ids: []
+    breath_s: 5.0
+    duration_s: 5.0
+    style: c
+    characters: [thirumangai-alvar:A2, perumal, thayar:A, garuda, vedupari-party:R]
+    location: vayalali
+    lighting: night-fullmoon, divine reveal
+    camera: "WS, 24mm, low angle from behind him, static"
+    action: "Start: Neelan stands on the track, back to camera, small at the bottom of frame, the vision of the Lord and Lakshmi on Garuda with the radiant attendants filling the sky above him. He sinks slowly to his knees and bows his head. End: kneeling, head bowed, the vision above."
+    composition: "A strong vertical axis: the kneeling figure bottom centre, the vision top centre (symmetry for the divine), the fallen sword on the track beside him, the full moon behind the Lord. The image the film builds to: the man down from the saddle, on his knees."
+    emotion: "Surrender."
+    colour: "indigo night filled with saffron gold from above; his silhouette rimmed in gold"
+    gen: video
+    status: draft
+
+  - id: S05-280
+    beat: "The teal cloth falls loose (no narration)"
+    narration: null
+    narration_ids: []
+    breath_s: 3.5
+    duration_s: 3.5
+    style: c
+    characters: ["thirumangai-alvar:A2 (knee, cloth)"]
+    location: vayalali
+    lighting: night-fullmoon, divine reveal
+    camera: "CU insert, 50mm, ground level, static"
+    action: "Start: the peacock-teal cloth that bound his topknot slips loose and drifts down into frame. It settles softly on the pale dust beside the fallen sword. End: the teal cloth and the sword lie still together in the gold light."
+    composition: "Held on the cloth and the sword in the lower frame, his kneeling knee at the edge. TEAL: Kaliyan's teal is laid down here and returns only as the saint's border."
+    emotion: "The old self laid down."
+    colour: "peacock teal on pale moonlit dust, gold light, cold steel"
+    gen: video
+    status: draft
+
+  - id: S05-290
+    beat: "From that moment there was no Neelan"
+    narration: "ఆ క్షణం నుంచి, నీలుడు లేడు."
+    narration_ids: [N05-027]
+    audio_in: 676.53
+    duration_s: 3.04
+    style: c
+    characters: ["thirumangai-alvar:A2 (teal cloth gone from the topknot)"]
+    location: vayalali
+    lighting: night-fullmoon, divine reveal
+    camera: "CU, 85mm, slightly high, static (MATCH-CUT FRAME A)"
+    action: "Start: Neelan kneeling, face lifted to the vision above, his topknot no longer bound by the teal cloth; tears on his cheeks; gold light from above, a moon rim. He slowly closes his eyes. End: eyes closed, face lifted."
+    composition: "Face centred, frontal three-quarter, the topknot tilted to frame right; S05-300 repeats this framing exactly."
+    emotion: "The last moment of the old man."
+    colour: "gold key from above, moon-blue rim"
+    transition: "match cut to S05-300"
+    gen: video
+    status: draft
+
+  - id: S05-300
+    beat: "There was Thirumangai Alvar"
+    narration: "తిరుమంగై ఆళ్వార్ ఉన్నారు."
+    narration_ids: [N05-028]
+    audio_in: 679.57
+    breath_s: 3.0   # the rebirth held into the section pause
+    duration_s: 6.63
+    style: c
+    characters: [thirumangai-alvar:B]
+    location: vayalali
+    lighting: night-fullmoon, the divine gold fading
+    camera: "CU, 85mm, slightly high, static (MATCH-CUT FRAME B: identical to S05-290)"
+    action: "Start: in exactly the same framing, the same face, now Thirumangai Alvar: a plainly bound topknot, eyes gently closed, deep calm, a humble half-smile, a quiet inner glow, one tear on his cheek. He slowly opens his eyes, softened and peaceful. End: eyes open, calm, glowing."
+    composition: "Identical to S05-290; the gold now seems to come from within his face as much as from above; the moon rim stays. Holds through the section pause into §6's dawn."
+    emotion: "Rebirth: peace."
+    colour: "moon silver and a warm inner glow"
+    transition: "match cut from S05-290"
+    gen: video
+    status: draft

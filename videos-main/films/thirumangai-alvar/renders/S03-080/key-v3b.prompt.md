@@ -1,0 +1,3 @@
+Edit image 1, a hand-painted ink-and-watercolour animation frame (shot S03-080, the sanctum at Thirunaraiyur). Keep EVERYTHING exactly as it is: the Lord Nambi and Nachiyar in front (their faces, crowns, conch and discus, jewellery, garlands, clothing, marks and poses), the sanctum doorway and its frame, the raised lamp, the light, the colours, the framing and the painting style.
+
+Make ONE change, requested by the director ("remove the idols in the back"): remove every other figure or idol standing behind the Lord and Nachiyar (the smaller figures/forms in the back of the sanctum). Where they were, paint the plain dark back wall of the sanctum, softly lit by the lamps, with the same stone texture and shadows as the rest of the wall. Do not add anything new. No text.

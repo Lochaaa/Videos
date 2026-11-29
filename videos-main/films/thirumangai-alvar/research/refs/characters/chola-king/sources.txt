@@ -1,0 +1,28 @@
+# Sources for refs/characters/chola-king/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-pallava-king-mahendravarman-with-queens-adivaraha-7c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Mahendravarman_I.jpg
+  licence: CC BY-SA 4.0
+  author:  Chakravarthi.bharati
+  shows:   Pallava royal portrait panel, Adivaraha cave, Mamallapuram (7th c.): king Mahendravarman I with two queens, inscription above. King: short cylindrical crown with a small conical top, stretched ear lobes with heavy ear ornaments, bare torso, calf-length lower garment with a long pleated front fall and a knotted waist sash, barefoot. Queens: tall tiered coiffures, anklets, bare upper bodies (sculptural convention): costume reference only, never copy the women's undress.
+
+02-vaikunta-perumal-kanchi-pallava-history-panel-8c-1956.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Sculptures_on_the_panel_depicting_commemoration_scenes_of_outstanding_events_in_the_reign_of_the_Pallava_kings,_Tiru_Parameswara_Vinnagaram_temple_1956.jpg
+  licence: Public domain
+  author:  Photo Division, Government of India
+  shows:   Vaikunta Perumal temple (Parameswara Vinnagaram), Kanchipuram, built under Nandivarman II (8th c.), the temple Thirumangai Alvar sang. Cloister panels narrating Pallava dynastic history: crowned kings, courtiers, attendants. 1956 Government of India photo.
+
+03-vaikunta-perumal-kanchi-seated-crowned-figures-8c.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Vaikuntha_Perumal_Temple,_Kanchipuram,_dedicated_to_Vishnu,_Pallava_period,_8th_century_(12).jpg
+  licence: CC BY 2.0
+  author:  Richard Mortel from Riyadh, Saudi Arabia
+  shows:   Vaikunta Perumal temple cloister panel (8th c.): seated figures in tall crowns, presumably royal ancestors in the dynastic sequence (identification not checked). For crown shapes and seated royal posture.
+
+04-chola-gold-coin-rajaraja-i-seated-tiger-two-fish.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Chola_Kings._Rajaraja_I._985-1014_CE_Uncertain_Tamilnadu_mint_(AV)._Chola,_conqueror_of_the_Gangas_in_Tamil,_seated_tiger_with_two_fish.jpg
+  licence: CC BY-SA 3.0
+  author:  Classical Numismatic Group
+  shows:   Chola gold coin, Rajaraja I (985-1014 CE): the Chola seated tiger with two fish (Pandya emblem). Later than our period (11th c.) but the earliest clear Chola tiger emblem to base a banner on.

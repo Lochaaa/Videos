@@ -1,0 +1,5 @@
+{
+ "approved": "director 2026-11-18: 'yes' (restaged S02-020 frames key-v4 / key-end-v6; quote 18 credits)",
+ "credits": 18,
+ "jobs": {"S02-020": {"model": "seedance_2_0", "dur": 4, "start_media": "b373492e-ca7b-4366-82e8-145d3b1c1da5", "end_media": "4eeb3b16-0b92-4c66-abbb-07c4f86edbd7", "job": "dc483631-a656-47ad-be5c-43eaafa91b14", "prompt": "prompts/S02-020-motion-v4.md", "out": "renders/S02-020/S02-020-take-05-seedance-raw.mp4"}}
+}

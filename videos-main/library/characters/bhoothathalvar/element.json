@@ -1,0 +1,65 @@
+{
+  "character": "bhoothathalvar",
+  "note": "Higgsfield reference elements per style (current = use these). Embed as <<<element_id>>> in generate_image/generate_video prompts.",
+  "styles": {
+    "a": {
+      "element_id": "dbcbe4e6-f939-4f52-a6fb-d3a2da680242",
+      "name": "bhoothathalvar-a-v2",
+      "media_ids": [
+        "a0c461d9-357e-45fb-a0c2-8f71c3501ffe",
+        "e184aa3e-63d3-4b10-bb0f-46c3ee16c083"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "source_images": [
+        "sheet/style-a/bhoothathalvar-turnaround-marks12-codex.png (front crop)",
+        "sheet/style-a/bhoothathalvar-expressions-marks12-codex.png (face crop)"
+      ]
+    },
+    "b": {
+      "element_id": "098e8967-acf1-4de1-bd6f-99b7617a7959",
+      "name": "bhoothathalvar-b-v2",
+      "media_ids": [
+        "a637750b-d40e-48e1-85ac-4d225758526f",
+        "6dadc17a-47e4-4691-a4f3-7a03c9d94be0"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "source_images": [
+        "sheet/style-b/bhoothathalvar-turnaround-marks12c-codex.png (front crop)",
+        "sheet/style-b/bhoothathalvar-expressions-marks12c-codex.png (face crop)"
+      ]
+    },
+    "c": {
+      "element_id": "1554c645-a4fb-4262-8292-f809b10ea6b3",
+      "name": "bhoothathalvar-c-v1",
+      "media_ids": [
+        "6237fd45-0e1d-430c-b071-f71a110a3b65",
+        "f12bc6ef-166e-47f1-8fc2-aba3cd7ced17"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "film_style": true,
+      "source_images": [
+        "sheet/style-c/bhoothathalvar-element-front-c1.png (front crop of bhoothathalvar-turnaround-c1d-codex.png)",
+        "sheet/style-c/bhoothathalvar-element-face-c1.png (face crop of bhoothathalvar-expressions-c1-codex.png)"
+      ]
+    }
+  },
+  "history": [
+    {
+      "element_id": "1f7646fb-00a9-42b6-8644-96c45a3186ca",
+      "name": "bhoothathalvar-style-a",
+      "media_ids": [
+        "cf63d1d3-2f8c-42a6-af34-09b99a9af3ff",
+        "b6c20042-e534-4acc-b826-8e1c5114a9df"
+      ],
+      "source_images": [
+        "sheet/style-a/bhoothathalvar-element-front-v1.png",
+        "sheet/style-a/bhoothathalvar-element-face-v1.png"
+      ],
+      "created": "2026-11-17",
+      "superseded": "2026-11-17"
+    }
+  ]
+}

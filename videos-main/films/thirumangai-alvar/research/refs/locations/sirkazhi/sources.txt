@@ -1,0 +1,54 @@
+Kazheesirama_Vinnagaram1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Kazheesirama_Vinnagaram1.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/50/Kazheesirama_Vinnagaram1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Ssriram mt
+  use: NOW Thirukkazhicheerama Vinnagaram (Trivikrama/Thadalan temple), Sirkazhi. Avoid: later gopuram, paint; take the layout and street setting
+  note: Sirkazhi Temple
+
+Sattainathar_temple_14_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Sattainathar_temple_(14).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/e/ed/Sattainathar_temple_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Sirkazhi Sattainathar temple tank (Sambandar's town): tank-and-street town plan. Avoid: later gopurams, electric poles; no Shaiva markers in Vaishnava scenes
+  note: Sirkazhi Sattanathar Temple
+
+Thadalankoil_1_.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thadalankoil_(1).jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/5/58/Thadalankoil_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Thadalan Koil, Sirkazhi, exterior view. Avoid modern additions
+  note: Thadalan Kovil
+
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+sirkazhi-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thadalankoil_(10).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Thadalankoil_%2810%29.jpg/1920px-Thadalankoil_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: the Thadalan (Thrivikrama) temple gopuram, weathered and largely unpainted: granite base with doorway, plastered receding storeys with pavilion parapets, wagon-roof crown with finials. Good surface reference (worn lime, no enamel paint); later and taller than the Alvar's time
+  note: Thadalan Kovil
+
+sirkazhi-vimana-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thadalankoil_(7).jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Thadalankoil_%287%29.jpg/1920px-Thadalankoil_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: the Thadalan temple's vimana over its plastered enclosure: square tower, neck with figures, round cupola, one finial; a clear village-scale vimana silhouette (paint modern)
+  note: Thadalan Kovil
+
+sirkazhi-gopuram-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Sattainathar_temple_Sirkazhi_03.jpg
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sattainathar_temple_Sirkazhi_03.jpg/1920px-Sattainathar_temple_Sirkazhi_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: one of the two tall (7-storey) gopurams of the Shaiva Brahmapureeswarar / Sattainathar temple, grey and unpainted: form reference only; far taller than the Alvar's time; show no Shaiva markers in the film
+  note: Sattainathar temple Sirkazhi
+
+# --- 2026-11-22, location art department, batch temples-d: one file from this folder is now attached to a generator as an
+# --- ARCHITECTURE REFERENCE (location brief v3 permits one CC/PD photo per prompt; licence as recorded above):
+#   sirkazhi-vimana-1.jpg -> locations/captivity-temple/explorations/captivity-temple-night-v4 (village Vishnu vimana form, rules v4; captivity temple is unidentified)

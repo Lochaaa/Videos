@@ -1,0 +1,642 @@
+{
+ "S01-010": {
+  "cut_take": "renders/S01-010/S01-010-take-01-patched5-post-v4.mp4",
+  "source": "renders/S01-010/S01-010-take-01-patched5-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S01-010/S01-010-take-01-patched5-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S01-010/S01-010-take-01-patched5-up1080-topaz-raw.mp4",
+  "up_post": "renders/S01-010/S01-010-take-01-patched5-up1080-topaz-post-v4.mp4"
+ },
+ "S01-020": {
+  "cut_take": "renders/S01-020/S01-020-take-01-post-v4.mp4",
+  "source": "renders/S01-020/S01-020-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S01-020/S01-020-take-01-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S01-020/S01-020-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S01-020/S01-020-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S01-030": {
+  "cut_take": "renders/S01-030/S01-030-take-01-post-v4-night.mp4",
+  "source": "renders/S01-030/S01-030-take-01-seedance-raw.mp4",
+  "post_fix": "-night",
+  "base_post": "renders/S01-030/S01-030-take-01-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S01-030/S01-030-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S01-030/S01-030-take-01-up1080-topaz-post-v4-night.mp4"
+ },
+ "S01-040": {
+  "cut_take": "renders/S01-040/S01-040-take-01-patched-post-v4.mp4",
+  "source": "renders/S01-040/S01-040-take-01-patched-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S01-040/S01-040-take-01-patched-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S01-040/S01-040-take-01-patched-up1080-topaz-raw.mp4",
+  "up_post": "renders/S01-040/S01-040-take-01-patched-up1080-topaz-post-v4.mp4"
+ },
+ "S02-010": {
+  "cut_take": "renders/S02-010/S02-010-take-01-post-v4.mp4",
+  "source": "renders/S02-010/S02-010-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S02-010/S02-010-take-01-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S02-010/S02-010-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S02-010/S02-010-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S02-020": {
+  "cut_take": "renders/S02-020/S02-020-take-05-post-v4.mp4",
+  "source": "renders/S02-020/S02-020-take-05-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S02-020/S02-020-take-05-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S02-020/S02-020-take-05-up1080-topaz-raw.mp4",
+  "up_post": "renders/S02-020/S02-020-take-05-up1080-topaz-post-v4.mp4"
+ },
+ "S02-030": {
+  "cut_take": "renders/S02-030/S02-030-take-01-post-v4-night.mp4",
+  "source": "renders/S02-030/S02-030-take-01-seedance-raw.mp4",
+  "post_fix": "-night",
+  "base_post": "renders/S02-030/S02-030-take-01-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S02-030/S02-030-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S02-030/S02-030-take-01-up1080-topaz-post-v4-night.mp4"
+ },
+ "S02-040": {
+  "cut_take": "renders/S02-040/S02-040-take-02-post-v4-night.mp4",
+  "source": "renders/S02-040/S02-040-take-02-seedance-raw.mp4",
+  "post_fix": "-night",
+  "base_post": "renders/S02-040/S02-040-take-02-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S02-040/S02-040-take-02-up1080-topaz-raw.mp4",
+  "up_post": "renders/S02-040/S02-040-take-02-up1080-topaz-post-v4-night.mp4"
+ },
+ "S02-050": {
+  "cut_take": "renders/S02-050/S02-050-take-01-post-v4-coolskin.mp4",
+  "source": "renders/S02-050/S02-050-take-01-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S02-050/S02-050-take-01-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S02-050/S02-050-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S02-050/S02-050-take-01-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S02-060": {
+  "cut_take": "renders/S02-060/S02-060-take-02-post-v4-coolskin.mp4",
+  "source": "renders/S02-060/S02-060-take-02-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S02-060/S02-060-take-02-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S02-060/S02-060-take-02-up1080-topaz-raw.mp4",
+  "up_post": "renders/S02-060/S02-060-take-02-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S02-070": {
+  "cut_take": "renders/S02-070/S02-070-take-01-patched-post-v4-coolskin.mp4",
+  "source": "renders/S02-070/S02-070-take-01-patched-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S02-070/S02-070-take-01-patched-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S02-070/S02-070-take-01-patched-up1080-topaz-raw.mp4",
+  "up_post": "renders/S02-070/S02-070-take-01-patched-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S03-010": {
+  "cut_take": "renders/S03-010/S03-010-take-02-post-v4-night.mp4",
+  "source": "renders/S03-010/S03-010-take-02-seedance-raw.mp4",
+  "post_fix": "-night",
+  "base_post": "renders/S03-010/S03-010-take-02-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S03-010/S03-010-take-02-up1080-topaz-raw.mp4",
+  "up_post": "renders/S03-010/S03-010-take-02-up1080-topaz-post-v4-night.mp4"
+ },
+ "S03-020": {
+  "cut_take": "renders/S03-020/S03-020-take-04-armfix2-post-v4-coolskin.mp4",
+  "source": "renders/S03-020/S03-020-take-04-armfix2-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S03-020/S03-020-take-04-armfix2-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S03-020/S03-020-take-04-armfix2-up1080-topaz-raw.mp4",
+  "up_post": "renders/S03-020/S03-020-take-04-armfix2-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S03-030": {
+  "cut_take": "renders/S03-030/S03-030-take-04-dark-post-v4-coolskin.mp4",
+  "source": "renders/S03-030/S03-030-take-04-dark-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S03-030/S03-030-take-04-dark-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S03-030/S03-030-take-04-dark-up1080-topaz-raw.mp4",
+  "up_post": "renders/S03-030/S03-030-take-04-dark-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S03-040": {
+  "cut_take": "renders/S03-040/S03-040-take-01-patched2-post-v4-coolskin.mp4",
+  "source": "renders/S03-040/S03-040-take-01-patched2-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S03-040/S03-040-take-01-patched2-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S03-040/S03-040-take-01-patched2-up1080-topaz-raw.mp4",
+  "up_post": "renders/S03-040/S03-040-take-01-patched2-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S03-050": {
+  "cut_take": "renders/S03-050/S03-050-take-02-dark-post-v4-coolskin.mp4",
+  "source": "renders/S03-050/S03-050-take-02-dark-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S03-050/S03-050-take-02-dark-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S03-050/S03-050-take-02-dark-up1080-topaz-raw.mp4",
+  "up_post": "renders/S03-050/S03-050-take-02-dark-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S03-060": {
+  "cut_take": "renders/S03-060/S03-060-take-03-post-v4-coolskin.mp4",
+  "source": "renders/S03-060/S03-060-take-03-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S03-060/S03-060-take-03-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S03-060/S03-060-take-03-up1080-topaz-raw.mp4",
+  "up_post": "renders/S03-060/S03-060-take-03-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S04-010": {
+  "cut_take": "renders/S04-010/S04-010-take-01-post-v4-night.mp4",
+  "source": "renders/S04-010/S04-010-take-01-seedance-raw.mp4",
+  "post_fix": "-night",
+  "base_post": "renders/S04-010/S04-010-take-01-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S04-010/S04-010-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S04-010/S04-010-take-01-up1080-topaz-post-v4-night.mp4"
+ },
+ "S04-020": {
+  "cut_take": "renders/S04-020/S04-020-take-02-dark-post-v4-coolskin.mp4",
+  "source": "renders/S04-020/S04-020-take-02-dark-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S04-020/S04-020-take-02-dark-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S04-020/S04-020-take-02-dark-up1080-topaz-raw.mp4",
+  "up_post": "renders/S04-020/S04-020-take-02-dark-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S04-030": {
+  "cut_take": "renders/S04-030/S04-030-take-01-post-v4-coolskin.mp4",
+  "source": "renders/S04-030/S04-030-take-01-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S04-030/S04-030-take-01-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S04-030/S04-030-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S04-030/S04-030-take-01-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S04-040": {
+  "cut_take": "renders/S04-040/S04-040-take-02-post-v4-coolskin.mp4",
+  "source": "renders/S04-040/S04-040-take-02-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S04-040/S04-040-take-02-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S04-040/S04-040-take-02-up1080-topaz-raw.mp4",
+  "up_post": "renders/S04-040/S04-040-take-02-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S04-050": {
+  "cut_take": "renders/S04-050/S04-050-take-03-dark2-post-v4-coolskin.mp4",
+  "source": "renders/S04-050/S04-050-take-03-dark2-seedance-raw.mp4",
+  "post_fix": "-coolskin",
+  "base_post": "renders/S04-050/S04-050-take-03-dark2-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S04-050/S04-050-take-03-dark2-up1080-topaz-raw.mp4",
+  "up_post": "renders/S04-050/S04-050-take-03-dark2-up1080-topaz-post-v4-coolskin.mp4"
+ },
+ "S04-060": {
+  "cut_take": "renders/S04-060/S04-060-take-03-dark2-post-v4.mp4",
+  "source": "renders/S04-060/S04-060-take-03-dark2-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S04-060/S04-060-take-03-dark2-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S04-060/S04-060-take-03-dark2-up1080-topaz-raw.mp4",
+  "up_post": "renders/S04-060/S04-060-take-03-dark2-up1080-topaz-post-v4.mp4"
+ },
+ "S05-010": {
+  "cut_take": "renders/S05-010/S05-010-take-09-faint4-dark-post-v4.mp4",
+  "source": "renders/S05-010/S05-010-take-09-faint4-dark-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S05-010/S05-010-take-09-faint4-dark-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S05-010/S05-010-take-09-faint4-dark-up1080-topaz-raw.mp4",
+  "up_post": "renders/S05-010/S05-010-take-09-faint4-dark-up1080-topaz-post-v4.mp4"
+ },
+ "S05-015": {
+  "cut_take": "renders/S05-015/S05-015-take-07-outline-dark-post-v4.mp4",
+  "source": "renders/S05-015/S05-015-take-07-outline-dark-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S05-015/S05-015-take-07-outline-dark-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S05-015/S05-015-take-07-outline-dark-up1080-topaz-raw.mp4",
+  "up_post": "renders/S05-015/S05-015-take-07-outline-dark-up1080-topaz-post-v4.mp4"
+ },
+ "S05-022": {
+  "cut_take": "renders/S05-022/S05-022-take-01-patched-fit31-dark-post-v4.mp4",
+  "source": "renders/S05-022/S05-022-take-01-patched-fit31-dark-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S05-022/S05-022-take-01-patched-fit31-dark-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S05-022/S05-022-take-01-patched-fit31-dark-up1080-topaz-raw.mp4",
+  "up_post": "renders/S05-022/S05-022-take-01-patched-fit31-dark-up1080-topaz-post-v4.mp4"
+ },
+ "S05-024": {
+  "cut_take": "renders/S05-024/S05-024-take-01-fit31-namam-dark-post-v4.mp4",
+  "source": "renders/S05-024/S05-024-take-01-fit31-namam-dark-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S05-024/S05-024-take-01-fit31-namam-dark-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S05-024/S05-024-take-01-fit31-namam-dark-up1080-topaz-raw.mp4",
+  "up_post": "renders/S05-024/S05-024-take-01-fit31-namam-dark-up1080-topaz-post-v4.mp4"
+ },
+ "S05-026": {
+  "cut_take": "renders/S05-026/S05-026-take-01-fit31-dark-post-v4.mp4",
+  "source": "renders/S05-026/S05-026-take-01-fit31-dark-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S05-026/S05-026-take-01-fit31-dark-post-v4.mp4",
+  "grade": "storm-colour",
+  "grade_from": "measured",
+  "up_raw": "renders/S05-026/S05-026-take-01-fit31-dark-up1080-topaz-raw.mp4",
+  "up_post": "renders/S05-026/S05-026-take-01-fit31-dark-up1080-topaz-post-v4.mp4"
+ },
+ "S05-040": {
+  "cut_take": "renders/S05-040/S05-040-take-03-patched-post-v4.mp4",
+  "source": "renders/S05-040/S05-040-take-03-patched-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S05-040/S05-040-take-03-patched-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S05-040/S05-040-take-03-patched-up1080-topaz-raw.mp4",
+  "up_post": "renders/S05-040/S05-040-take-03-patched-up1080-topaz-post-v4.mp4"
+ },
+ "S05-050": {
+  "cut_take": "renders/S05-050/S05-050-take-01-post-v4.mp4",
+  "source": "renders/S05-050/S05-050-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S05-050/S05-050-take-01-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S05-050/S05-050-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S05-050/S05-050-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S05-060": {
+  "cut_take": "renders/S05-060/S05-060-take-03-post-v4.mp4",
+  "source": "renders/S05-060/S05-060-take-03-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S05-060/S05-060-take-03-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S05-060/S05-060-take-03-up1080-topaz-raw.mp4",
+  "up_post": "renders/S05-060/S05-060-take-03-up1080-topaz-post-v4.mp4"
+ },
+ "S06-010": {
+  "cut_take": "renders/S06-010/S06-010-take-01-post-v4.mp4",
+  "source": "renders/S06-010/S06-010-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S06-010/S06-010-take-01-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S06-010/S06-010-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S06-010/S06-010-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S06-020": {
+  "cut_take": "renders/S06-020/S06-020-take-01-post-v4.mp4",
+  "source": "renders/S06-020/S06-020-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S06-020/S06-020-take-01-post-v4.mp4",
+  "grade": "none",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S06-020/S06-020-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S06-020/S06-020-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S06-030": {
+  "cut_take": "renders/S06-030/S06-030-take-01-fit114-post-v4.mp4",
+  "source": "renders/S06-030/S06-030-take-01-fit114-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S06-030/S06-030-take-01-fit114-post-v4.mp4",
+  "grade": "none",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S06-030/S06-030-take-01-fit114-up1080-topaz-raw.mp4",
+  "up_post": "renders/S06-030/S06-030-take-01-fit114-up1080-topaz-post-v4.mp4"
+ },
+ "S06-040": {
+  "cut_take": "renders/S06-040/S06-040-take-01-post-v4.mp4",
+  "source": "renders/S06-040/S06-040-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S06-040/S06-040-take-01-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S06-040/S06-040-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S06-040/S06-040-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S06-050": {
+  "cut_take": "renders/S06-050/S06-050-take-01-post-v4.mp4",
+  "source": "renders/S06-050/S06-050-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S06-050/S06-050-take-01-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S06-050/S06-050-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S06-050/S06-050-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S06-060": {
+  "cut_take": "renders/S06-060/S06-060-take-01-post-v4.mp4",
+  "source": "renders/S06-060/S06-060-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S06-060/S06-060-take-01-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S06-060/S06-060-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S06-060/S06-060-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S06-070": {
+  "cut_take": "renders/S06-070/S06-070-take-01-post-v4.mp4",
+  "source": "renders/S06-070/S06-070-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S06-070/S06-070-take-01-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S06-070/S06-070-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S06-070/S06-070-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S06-080": {
+  "cut_take": "renders/S06-080/S06-080-take-01-post-v4.mp4",
+  "source": "renders/S06-080/S06-080-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S06-080/S06-080-take-01-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S06-080/S06-080-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S06-080/S06-080-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S07-010": {
+  "cut_take": "renders/S07-010/S07-010-take-01-fit170-post-v4.mp4",
+  "source": "renders/S07-010/S07-010-take-01-fit170-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S07-010/S07-010-take-01-fit170-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S07-010/S07-010-take-01-fit170-up1080-topaz-raw.mp4",
+  "up_post": "renders/S07-010/S07-010-take-01-fit170-up1080-topaz-post-v4.mp4"
+ },
+ "S07-020": {
+  "cut_take": "renders/S07-020/S07-020-take-01-fit106-post-v4.mp4",
+  "source": "renders/S07-020/S07-020-take-01-fit106-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S07-020/S07-020-take-01-fit106-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S07-020/S07-020-take-01-fit106-up1080-topaz-raw.mp4",
+  "up_post": "renders/S07-020/S07-020-take-01-fit106-up1080-topaz-post-v4.mp4"
+ },
+ "S07-030": {
+  "cut_take": "renders/S07-030/S07-030-take-01-fit141-post-v4.mp4",
+  "source": "renders/S07-030/S07-030-take-01-fit141-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S07-030/S07-030-take-01-fit141-post-v4.mp4",
+  "grade": "none",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S07-030/S07-030-take-01-fit141-up1080-topaz-raw.mp4",
+  "up_post": "renders/S07-030/S07-030-take-01-fit141-up1080-topaz-post-v4.mp4"
+ },
+ "S07-040": {
+  "cut_take": "renders/S07-040/S07-040-take-01-fit112-post-v4.mp4",
+  "source": "renders/S07-040/S07-040-take-01-fit112-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S07-040/S07-040-take-01-fit112-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S07-040/S07-040-take-01-fit112-up1080-topaz-raw.mp4",
+  "up_post": "renders/S07-040/S07-040-take-01-fit112-up1080-topaz-post-v4.mp4"
+ },
+ "S07-050": {
+  "cut_take": "renders/S07-050/S07-050-take-01-post-v4.mp4",
+  "source": "renders/S07-050/S07-050-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S07-050/S07-050-take-01-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S07-050/S07-050-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S07-050/S07-050-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S07-060": {
+  "cut_take": "renders/S07-060/S07-060-take-02-post-v4.mp4",
+  "source": "renders/S07-060/S07-060-take-02-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S07-060/S07-060-take-02-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S07-060/S07-060-take-02-up1080-topaz-raw.mp4",
+  "up_post": "renders/S07-060/S07-060-take-02-up1080-topaz-post-v4.mp4"
+ },
+ "S07-070": {
+  "cut_take": "renders/S07-070/S07-070-take-02-fit144-post-v4-dehalo.mp4",
+  "source": "renders/S07-070/S07-070-take-02-fit144-raw.mp4",
+  "post_fix": "-dehalo",
+  "base_post": "renders/S07-070/S07-070-take-02-fit144-post-v4.mp4",
+  "grade": "presence",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S07-070/S07-070-take-02-fit144-up1080-topaz-raw.mp4",
+  "up_post": "renders/S07-070/S07-070-take-02-fit144-up1080-topaz-post-v4-dehalo.mp4"
+ },
+ "S08-010": {
+  "cut_take": "renders/S08-010/S08-010-take-01-post-v4.mp4",
+  "source": "renders/S08-010/S08-010-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-010/S08-010-take-01-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-010/S08-010-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-010/S08-010-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S08-020": {
+  "cut_take": "renders/S08-020/S08-020-take-01-patched-post-v4.mp4",
+  "source": "renders/S08-020/S08-020-take-01-patched-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-020/S08-020-take-01-patched-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-020/S08-020-take-01-patched-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-020/S08-020-take-01-patched-up1080-topaz-post-v4.mp4"
+ },
+ "S08-030": {
+  "cut_take": "renders/S08-030/S08-030-take-01-patched2-post-v4.mp4",
+  "source": "renders/S08-030/S08-030-take-01-patched2-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-030/S08-030-take-01-patched2-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-030/S08-030-take-01-patched2-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-030/S08-030-take-01-patched2-up1080-topaz-post-v4.mp4"
+ },
+ "S08-040": {
+  "cut_take": "renders/S08-040/S08-040-take-01-post-v4.mp4",
+  "source": "renders/S08-040/S08-040-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-040/S08-040-take-01-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-040/S08-040-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-040/S08-040-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S08-050": {
+  "cut_take": "renders/S08-050/S08-050-take-01-fit103-post-v4.mp4",
+  "source": "renders/S08-050/S08-050-take-01-fit103-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-050/S08-050-take-01-fit103-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-050/S08-050-take-01-fit103-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-050/S08-050-take-01-fit103-up1080-topaz-post-v4.mp4"
+ },
+ "S08-060": {
+  "cut_take": "renders/S08-060/S08-060-take-02-patched-fit127-post-v4.mp4",
+  "source": "renders/S08-060/S08-060-take-02-patched-fit127-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-060/S08-060-take-02-patched-fit127-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-060/S08-060-take-02-patched-fit127-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-060/S08-060-take-02-patched-fit127-up1080-topaz-post-v4.mp4"
+ },
+ "S08-070": {
+  "cut_take": "renders/S08-070/S08-070-take-01-namam-post-v4.mp4",
+  "source": "renders/S08-070/S08-070-take-01-namam-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-070/S08-070-take-01-namam-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "measured",
+  "up_raw": "renders/S08-070/S08-070-take-01-namam-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-070/S08-070-take-01-namam-up1080-topaz-post-v4.mp4"
+ },
+ "S08-075": {
+  "cut_take": "renders/S08-075/S08-075-take-01-post-v4.mp4",
+  "source": "renders/S08-075/S08-075-take-01-seedance25-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-075/S08-075-take-01-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-075/S08-075-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-075/S08-075-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S08-080": {
+  "cut_take": "renders/S08-080/S08-080-take-01-fit126-namam-post-v4.mp4",
+  "source": "renders/S08-080/S08-080-take-01-fit126-namam-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-080/S08-080-take-01-fit126-namam-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "measured",
+  "up_raw": "renders/S08-080/S08-080-take-01-fit126-namam-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-080/S08-080-take-01-fit126-namam-up1080-topaz-post-v4.mp4"
+ },
+ "S08-090": {
+  "cut_take": "renders/S08-090/S08-090-take-03-fit99-post-v4.mp4",
+  "source": "renders/S08-090/S08-090-take-03-fit99-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-090/S08-090-take-03-fit99-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-090/S08-090-take-03-fit99-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-090/S08-090-take-03-fit99-up1080-topaz-post-v4.mp4"
+ },
+ "S08-100": {
+  "cut_take": "renders/S08-100/S08-100-take-01-patched-post-v4.mp4",
+  "source": "renders/S08-100/S08-100-take-01-patched-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-100/S08-100-take-01-patched-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-100/S08-100-take-01-patched-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-100/S08-100-take-01-patched-up1080-topaz-post-v4.mp4"
+ },
+ "S08-110": {
+  "cut_take": "renders/S08-110/S08-110-take-02-namam-post-v4.mp4",
+  "source": "renders/S08-110/S08-110-take-02-namam-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-110/S08-110-take-02-namam-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "measured",
+  "up_raw": "renders/S08-110/S08-110-take-02-namam-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-110/S08-110-take-02-namam-up1080-topaz-post-v4.mp4"
+ },
+ "S08-115": {
+  "cut_take": "renders/S08-115/S08-115-take-01-post-v4.mp4",
+  "source": "renders/S08-115/S08-115-take-01-seedance25-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-115/S08-115-take-01-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S08-115/S08-115-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-115/S08-115-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S08-120": {
+  "cut_take": "renders/S08-120/S08-120-take-03-namam2-post-v4.mp4",
+  "source": "renders/S08-120/S08-120-take-03-namam2-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S08-120/S08-120-take-03-namam2-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "measured",
+  "up_raw": "renders/S08-120/S08-120-take-03-namam2-up1080-topaz-raw.mp4",
+  "up_post": "renders/S08-120/S08-120-take-03-namam2-up1080-topaz-post-v4.mp4"
+ },
+ "S09-010": {
+  "cut_take": "renders/S09-010/S09-010-take-01-post-v4.mp4",
+  "source": "renders/S09-010/S09-010-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S09-010/S09-010-take-01-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S09-010/S09-010-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S09-010/S09-010-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S09-020": {
+  "cut_take": "renders/S09-020/S09-020-take-01-post-v4.mp4",
+  "source": "renders/S09-020/S09-020-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S09-020/S09-020-take-01-post-v4.mp4",
+  "grade": "darshan",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S09-020/S09-020-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S09-020/S09-020-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S09-030": {
+  "cut_take": "renders/S09-030/S09-030-take-01-post-v4.mp4",
+  "source": "renders/S09-030/S09-030-take-01-seedance-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S09-030/S09-030-take-01-post-v4.mp4",
+  "grade": "none",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S09-030/S09-030-take-01-up1080-topaz-raw.mp4",
+  "up_post": "renders/S09-030/S09-030-take-01-up1080-topaz-post-v4.mp4"
+ },
+ "S09-040": {
+  "cut_take": "renders/S09-040/S09-040-take-01-fit168-post-v4.mp4",
+  "source": "renders/S09-040/S09-040-take-01-fit168-raw.mp4",
+  "post_fix": "",
+  "base_post": "renders/S09-040/S09-040-take-01-fit168-post-v4.mp4",
+  "grade": "none",
+  "grade_from": "repost-v4-map",
+  "up_raw": "renders/S09-040/S09-040-take-01-fit168-up1080-topaz-raw.mp4",
+  "up_post": "renders/S09-040/S09-040-take-01-fit168-up1080-topaz-post-v4.mp4"
+ }
+}

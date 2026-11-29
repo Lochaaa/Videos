@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. Camera: EWS, 24mm, high angle, static (painted plate, slow post push-in toward the parasol) only, slow and steady; no other camera movement, no shake, no zoom pulsing.
+
+The whole Chola army drawn up in ranks across the dry field before its war camp: spearmen with tiger shields, archers, a line of cavalry, tiger banners on tall poles; at the centre, before the red-and-cream pavilion, the king himself stands small beneath his white parasol. Banners stir; nothing else moves.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. No morphing, no smooth floaty motion, no new people, no text or lettering.

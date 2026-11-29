@@ -1,0 +1,19 @@
+{
+ "character": "chola-army",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1",
+ "approved_by": "director, review app event 20261122-143030-9a56: \"accept\" (no note) on card q-20261121-214840-023 \"Armies: Chola vs Neelan's band\"",
+ "identity_refs": {
+  "c": [
+   "explorations/chola-army-explore-v1.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "lineup_turnaround": "sheet/style-c/chola-army-lineup-turnaround-c1-codex.png"
+  }
+ },
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152917-9d78 (\"Looks good\" on card q-20261122-150644-097, covering ministers, messengers and both armies)"
+}

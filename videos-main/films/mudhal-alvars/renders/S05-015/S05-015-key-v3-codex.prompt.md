@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-20): S05-015-key-v2-codex.png resized to 1280x720 and tone-matched to S05-015-key-v1-from-S05-010.png (per-channel mean/std). clean START (outline painted out), for the composite route: the model animates only the saints' light sway; the faint outline is composited back in post. Painting prompt: see S05-015-key-v2-codex.prompt.md.

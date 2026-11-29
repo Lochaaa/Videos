@@ -1,0 +1,11 @@
+TASK: Draw a new camera angle of the same tiny passage shown in image 2, in the flat storybook illustration style of image 1.
+
+LOCATION: The idaikazhi of the ashrama: a TINY, cramped entrance passage just inside the front door, leading to the inner rooms. It is barely the length of one person lying down (about 1.7 metres) and less than one metre wide, with a VERY LOW ceiling of bamboo rafters and palm thatch that a standing man's head almost brushes; the doors are so low that a man must stoop to pass through them: one person can lie in it, two can only sit knee to knee, and three can only stand pressed shoulder to shoulder, filling it completely. At one end is the low wooden front door to the outside (a plain heavy wooden door in a thick frame); at the other end, barely a body-length away, is a closed plain wooden door to the inner rooms. The long side walls are mud-plastered, reddish ochre, with a pale lime-washed band along the bottom; in one wall is a small arched niche (maadam) at shoulder height holding a small clay oil lamp. The floor is smooth beaten earth polished with cow-dung, dark and clean. The opposite long wall (behind the master camera) is plain: the same ochre mud plaster and lime-washed lower band, with no niche and no openings. Nothing else is in the passage.
+
+LIGHTING (dark-storm): night, almost pitch black, the niche lamp unlit; only thin slivers of cold blue lightning through the gaps around the front door faintly catch edges of the walls, door and floor.
+
+CAMERA: The MASTER view (niche wall facing camera, front door at the left edge, inner door at the right edge) but from a LOW camera at the eye level of a person sitting on the floor (about one metre high), looking slightly up so the low rafters loom overhead. Horizontal 16:9.
+
+REFERENCE IMAGES: Image 1 is a STYLE reference only (do not copy its subjects). Image 2 is the SET: keep exactly its materials, colours, wall finish, niche shape, doors, floor and rafters. Image 3 is a LAYOUT DIAGRAM of the passage (front door, inner door, niche wall; the space is tiny, about 1.7 m by 0.9 m with a very low ceiling); copy only the layout and proportions, not its flat style or the blue outlines.
+
+AVOID: a spacious room, a high ceiling, windows, people, figures, any text or lettering, photorealism, 3D render, anime.

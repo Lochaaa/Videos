@@ -1,0 +1,59 @@
+{
+  "source": "films/mudhal-alvars/audio/recordings/v1-take1.m4a",
+  "stem": "films/mudhal-alvars/audio/stems/v1-clean.wav",
+  "samples": 1064960,
+  "source_samples": 1064960,
+  "duration_s": 22.1867,
+  "lag_samples": 0,
+  "nr_latency_compensated_samples": 1197,
+  "filter_chain": "highpass=f=60.0:p=2,apad=pad_len=1197,asendcmd=c='0.45 afftdn sn start\\; 0.9 afftdn sn stop',afftdn=nr=6.0:nf=-50:tn=0,atrim=start_sample=1197,asetpts=PTS-STARTPTS,afade=t=in:st=0.37:d=0.03,afade=t=out:st=22.156667:d=0.03,volume=6.900dB",
+  "params": {
+    "highpass_hz": 60.0,
+    "nr_db": 6.0,
+    "noise_profile_s": [
+      0.45,
+      0.9
+    ],
+    "mute_head_s": 0.37,
+    "fade_in_s": 0.03,
+    "fade_out_s": 0.03,
+    "target_lufs": -16.0
+  },
+  "gain_db": 6.9,
+  "loudness_source": {
+    "I_lufs": -22.8,
+    "LRA_lu": 2.5,
+    "true_peak_dbtp": -8.7
+  },
+  "loudness_stem": {
+    "I_lufs": -16.0,
+    "LRA_lu": 2.5,
+    "true_peak_dbtp": -2.7
+  },
+  "sung_phrases_s": [
+    [
+      0.0,
+      0.37
+    ],
+    [
+      0.926,
+      3.33
+    ],
+    [
+      3.678,
+      6.358
+    ],
+    [
+      6.764,
+      9.827
+    ],
+    [
+      10.35,
+      16.437
+    ],
+    [
+      16.82,
+      19.926
+    ]
+  ]
+}

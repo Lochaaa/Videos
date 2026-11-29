@@ -1,0 +1,24 @@
+A_deserted_rural_Indian_mandapa_a_stone_structure_nestled_between_greenery_on_th.jpg
+  page: https://commons.wikimedia.org/wiki/File:A_deserted_rural_Indian_mandapa,_a_stone_structure,_nestled_between_greenery_on_the_banks_of_river_Kaveri.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/6/65/A_deserted_rural_Indian_mandapa%2C_a_stone_structure%2C_nestled_between_greenery_on_the_banks_of_river_Kaveri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Surabhi Vijayaraghavan
+  use: LANDSCAPE: a quiet Kaveri bank with a big shade tree and green banks; the small stone mandapa is later, use the river and trees
+  note: A deserted rural Indian mandapa, a stone structure, nestled between greenery, supported by a large tree, on the banks of the river Cauvery in Tamil Nadu
+
+Paddy_Fields_Thanjavur.jpg
+  page: https://commons.wikimedia.org/wiki/File:Paddy_Fields_Thanjavur.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/9/94/Paddy_Fields_Thanjavur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: Ricardo.martins
+  use: LANDSCAPE: flooded Kaveri-delta paddy at transplanting time, palms on the horizon (paint out modern clothing)
+  note: Paddy Fields in Thanjavur district of Tamil Nadu
+
+Kollidam_river_habitat_of_Black_bellied_tern_in_Thanjavur_dt_JEG6943.jpg
+  page: https://commons.wikimedia.org/wiki/File:Kollidam_river_habitat_of_Black_bellied_tern_in_Thanjavur_dt_JEG6943.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/d/d0/Kollidam_river_habitat_of_Black_bellied_tern_in_Thanjavur_dt_JEG6943.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: PJeganathan
+  use: LANDSCAPE: the Kollidam (Coleroon), the Kaveri's northern arm: wide pale sand bed with shallow channels, delta river in the dry season
+  note: Kollidam river habitat of Black bellied tern in Vazkai in Thanjavur dt
+

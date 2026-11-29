@@ -1,0 +1,50 @@
+{
+ "character": "thayar",
+ "status": "sheet_ok",
+ "approved": "2026-11-22",
+ "design_version": "v1a (base design a, lotus red; block A)",
+ "approved_by": "director, review app event 20261122-143030-5c3b (\"the first one approved.\" on card q-20261121-220222-051)",
+ "identity_refs": {
+  "c": [
+   "explorations/thayar-explore-v1a.png"
+  ]
+ },
+ "sheets": {
+  "c": {
+   "turnaround": "sheet/style-c/thayar-turnaround-c1b-codex.png",
+   "expressions": "sheet/style-c/thayar-expressions-c1-codex.png"
+  }
+ },
+ "note": "Approval covers block A (base) only; blocks B and C stay exploration.",
+ "sheets_note": "c1 turnaround superseded (side view put the lotus in her left hand); c1b is the sheet.",
+ "sheet_ok": "2026-11-22",
+ "sheet_ok_by": "director, review app event 20261122-152116-69f9 (\"Looks good\" on card q-20261122-151051-103)",
+ "looks": {
+  "B": {
+   "name": "Vanjulavalli Nachiyar",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, event 20261122-170917-9990",
+   "sheets": {
+    "c": {
+     "turnaround": "sheet/style-c/thayar-B-vanjulavalli-turnaround-c1-codex.png"
+    }
+   },
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, event 20261122-172412-376c on card q-20261122-171426-160"
+  },
+  "C": {
+   "name": "Ennai Petra Thayar",
+   "status": "sheet_ok",
+   "approved": "2026-11-22",
+   "approved_by": "director, event 20261122-170917-9990",
+   "sheets": {
+    "c": {
+     "views": "sheet/style-c/thayar-C-ennai-petra-views-c1-codex.png"
+    }
+   },
+   "sheet_ok": "2026-11-22",
+   "sheet_ok_by": "director, event 20261122-172412-376c on card q-20261122-171426-160"
+  }
+ }
+}

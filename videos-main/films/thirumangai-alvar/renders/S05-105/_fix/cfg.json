@@ -1,0 +1,13 @@
+{
+ "key": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/key-v1.png",
+ "out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/key-v1b.png",
+ "diff_out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/diff-vs-key-v1.png",
+ "fixes": [
+  {"name": "toe", "box_file": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/toe-box.txt", "edit": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/toe-crop-edit-v2.png", "mask_out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/toe-paste-mask-v2.png",
+   "polys": [[[30,8],[120,8],[200,10],[272,16],[280,40],[270,60],[242,72],[200,80],[196,110],[190,135],[172,165],[140,180],[60,182],[18,174],[8,150],[8,95],[14,80],[24,55]]],
+   "feather": 5, "border": 12},
+  {"name": "namam", "box_file": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/namam-box.txt", "edit": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/namam-crop-edit-v1.png", "mask_out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S05-105/_fix/namam-paste-mask-v1.png",
+   "polys": [[[140,108],[176,108],[181,125],[180,150],[174,175],[168,197],[120,197],[123,170],[127,145],[133,122]]],
+   "feather": 3, "border": 8}
+ ]
+}

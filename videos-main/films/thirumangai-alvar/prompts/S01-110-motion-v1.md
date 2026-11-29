@@ -1,0 +1,5 @@
+Hand-drawn 2D animated feature shot painted in ink and watercolour: brush-ink outlines that thicken and thin, flat transparent watercolour washes, hard-edged light and shadow shapes; paper grain and the painted paper edges of the frame stay exactly as painted. Camera: slow tilt up only, slow and steady; no other camera movement, no shake, no zoom pulsing.
+
+DISSOLVE from S01-100 (the baby's grip). It begins: a young hand tightens on the grip of a wooden practice sword. The camera tilts up his arm and chest. It ends: Neelan at sixteen, three-quarter facing screen right, the low sun behind his shoulder, a quick confident grin, eyes on an opponent off screen right.
+
+Minimal, deliberate, economical acting with held poses; motion is simple and readable, like hand-drawn animation. Kaliyan wears NO tiruman or white marks anywhere on his skin, and no sacred thread; none appear as he moves. He keeps exactly the same face, dark skin, hair, moustache, build and costume as in the first frame. Bodies stay lean and soft: no defined pectorals, six-pack abs or bodybuilder muscles ever appear. No morphing, no smooth floaty motion, no new people, no text or lettering.

@@ -1,0 +1,38 @@
+# Reference images: thiruninravur-bhaktavatsala
+# For designers to LOOK at only. Never paste these into an image generator; never publish them.
+# Downloaded 2026-11-21 by the research desk. Licence is per file; 'All rights reserved' / 'No licence stated' = internal viewing only.
+
+file: commons-bhakthavatsala-Raji.srinivas.jpg
+  shows: Thirunindravur Bhakthavatsala Perumal (small published picture; moolavar with consorts and utsavars).
+  source page: https://commons.wikimedia.org/wiki/File:Bhakthavatsala.JPG
+  image URL: https://upload.wikimedia.org/wikipedia/commons/4/4e/Bhakthavatsala.JPG
+  licence: CC BY-SA 3.0
+  author / credit: Raji.srinivas (Wikimedia Commons)
+
+file: dinamalar-utsavar-bhaktavatsala.jpg
+  shows: Utsavar with Sridevi and Bhudevi; moolavar dimly behind.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=131
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L9_131.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar Bhaktavatsala Perumal"
+
+file: dinamalar-utsavar-ennai-petra-thayar.jpg
+  shows: Ennai Petra Thayar (utsavar), seated, with silver elephants.
+  source page: https://temple.dinamalar.com/en/new_en.php?id=131
+  image URL: https://imgtemple.dinamalar.com/kovilimages/GalleryLarge/G_L3_131.jpg
+  licence: All rights reserved (Dinamalar). Internal look-only reference.
+  author / credit: Dinamalar, caption "Utsavar Ennaipetra Thayar"
+
+file: koyil-utsavar-with-consorts.jpg
+  shows: Utsavar Bhaktavatsala (Paththaravi) with consorts.
+  source page: https://koyil.org/index.php/thiruninravur/
+  image URL: https://koyil.org/wp-content/uploads/2021/02/image2-4.jpg
+  licence: No licence stated (koyil.org). Internal look-only reference.
+  author / credit: koyil.org temple page
+
+file: koyil-ennai-petra-thayar.jpg
+  shows: Ennai Petra Thayar in alankaram.
+  source page: https://koyil.org/index.php/thiruninravur/
+  image URL: https://koyil.org/wp-content/uploads/2021/02/image3-3.jpg
+  licence: No licence stated (koyil.org). Internal look-only reference.
+  author / credit: koyil.org temple page

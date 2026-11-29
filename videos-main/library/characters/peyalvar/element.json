@@ -1,0 +1,65 @@
+{
+  "character": "peyalvar",
+  "note": "Higgsfield reference elements per style (current = use these). Embed as <<<element_id>>> in generate_image/generate_video prompts.",
+  "styles": {
+    "a": {
+      "element_id": "0b723910-d4de-44be-8bbc-1d49ff1d5865",
+      "name": "peyalvar-a-v2",
+      "media_ids": [
+        "34fe2f67-6277-4f05-8ef7-636daf9c9d35",
+        "c8288b3f-876c-4637-bf99-13c2b66947f7"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "source_images": [
+        "sheet/style-a/peyalvar-turnaround-marks12-codex.png (front crop)",
+        "sheet/style-a/peyalvar-expressions-marks12-codex.png (face crop)"
+      ]
+    },
+    "b": {
+      "element_id": "1007c880-c0b9-4233-bd37-2ef43161ca0b",
+      "name": "peyalvar-b-v2",
+      "media_ids": [
+        "6886c6ae-bae9-45a9-9290-1d05c8db2c5a",
+        "20d990a5-0f9e-4786-9c59-2323099d1ac3"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "source_images": [
+        "sheet/style-b/peyalvar-turnaround-marks12c-codex.png (front crop)",
+        "sheet/style-b/peyalvar-expressions-marks12c-codex.png (face crop)"
+      ]
+    },
+    "c": {
+      "element_id": "63d2191b-c698-41a8-a394-c74c0d73cc7a",
+      "name": "peyalvar-c-v1",
+      "media_ids": [
+        "e85c86c0-67b5-4893-b517-5f402a229bad",
+        "8372024b-753c-40fd-928d-f90ab6f7e2c2"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "film_style": true,
+      "source_images": [
+        "sheet/style-c/peyalvar-element-front-c1.png (front crop of peyalvar-turnaround-c1-codex.png)",
+        "sheet/style-c/peyalvar-element-face-c1.png (face crop of peyalvar-expressions-c1-codex.png)"
+      ]
+    }
+  },
+  "history": [
+    {
+      "element_id": "003da922-6d01-45ae-8a68-a35c57531930",
+      "name": "peyalvar-style-a",
+      "media_ids": [
+        "f8d9c0c9-d89b-481d-9fca-c2cfc87eaa1a",
+        "19c58ea6-6bd3-48f9-ac0d-6b7535b37cb2"
+      ],
+      "source_images": [
+        "sheet/style-a/peyalvar-element-front-v1.png",
+        "sheet/style-a/peyalvar-element-face-v1.png"
+      ],
+      "created": "2026-11-17",
+      "superseded": "2026-11-17"
+    }
+  ]
+}

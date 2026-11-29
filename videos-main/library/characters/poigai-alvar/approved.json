@@ -1,0 +1,42 @@
+{
+ "character": "poigai-alvar",
+ "status": "locked",
+ "approved": "2026-11-17",
+ "design_version": "v8",
+ "identity_refs": {
+  "a": [
+   "sheet/style-a/poigai-alvar-closeup-ref-v8.png",
+   "sheet/style-a/poigai-alvar-identity-ref-v8.png"
+  ],
+  "b": [
+   "sheet/style-b/poigai-alvar-closeup-ref-v8.png",
+   "sheet/style-b/poigai-alvar-identity-ref-v8.png"
+  ],
+  "c": [
+   "sheet/style-c/poigai-alvar-turnaround-c1-codex.png",
+   "sheet/style-c/poigai-alvar-expressions-c1-codex.png"
+  ]
+ },
+ "higgsfield_elements": {
+  "a": "6ed2a2da-d98c-4149-b4ff-4973099cf52e",
+  "b": "ce067f95-0cef-4be9-8376-83c756c9e7d8",
+  "c": "304170e1-b092-44dd-8939-f853bc642257"
+ },
+ "final_sheets": {
+  "a": [
+   "sheet/style-a/poigai-alvar-turnaround-marks12-codex.png",
+   "sheet/style-a/poigai-alvar-expressions-marks12-codex.png"
+  ],
+  "b": [
+   "sheet/style-b/poigai-alvar-turnaround-marks12c-codex.png",
+   "sheet/style-b/poigai-alvar-expressions-marks12c-codex.png"
+  ],
+  "approved": "2026-11-17",
+  "known_issue": "Style B turnaround neck marks are small hollow U shapes (expressions are correct); correct per shot at keyframe stage.",
+  "c": [
+   "sheet/style-c/poigai-alvar-turnaround-c1-codex.png",
+   "sheet/style-c/poigai-alvar-expressions-c1-codex.png"
+  ],
+  "c_approved": "2026-11-17 (director; film style)"
+ }
+}

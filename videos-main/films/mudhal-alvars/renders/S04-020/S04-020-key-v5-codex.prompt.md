@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S04-020-key-v4 (director's face notes) tone-matched to S04-020-key-v3 (per-channel mean/std) so the darkness and colour stay as approved. Painting prompt: see S04-020-key-v4-codex.prompt.md.

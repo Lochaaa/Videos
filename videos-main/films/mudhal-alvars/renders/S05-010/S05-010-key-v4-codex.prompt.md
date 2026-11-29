@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-18): S05-010-key-v3 tone-matched to the approved S05-010-key-v2 (per-channel mean/std), because the Codex edit brightened it. Painting prompt: see prompts/S05-010-key-v3.md (edit of v2: director-approved critic retake).

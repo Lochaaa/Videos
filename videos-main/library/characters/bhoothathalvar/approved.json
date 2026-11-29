@@ -1,0 +1,46 @@
+{
+ "character": "bhoothathalvar",
+ "status": "locked",
+ "approved": "2026-11-17",
+ "design_version": "v8",
+ "identity_refs": {
+  "a": [
+   "sheet/style-a/bhoothathalvar-identity-ref-v8.png"
+  ],
+  "b": [
+   "sheet/style-b/bhoothathalvar-identity-ref-v8.png"
+  ],
+  "c": [
+   "sheet/style-c/bhoothathalvar-turnaround-c1d-codex.png",
+   "sheet/style-c/bhoothathalvar-expressions-c1-codex.png"
+  ]
+ },
+ "higgsfield_elements": {
+  "a": "dbcbe4e6-f939-4f52-a6fb-d3a2da680242",
+  "b": "098e8967-acf1-4de1-bd6f-99b7617a7959",
+  "c": "1554c645-a4fb-4262-8292-f809b10ea6b3"
+ },
+ "style_b_look": {
+  "approved": "2026-11-17",
+  "sheet": "sheet/style-b/bhoothathalvar-turnaround-v5-codex.png",
+  "note": "v5 look approved (painterly, fit build). Needs the v11 red-line fix (line starts 20% above the bottom, extends past the top only) via a targeted edit before references are rebuilt."
+ },
+ "final_sheets": {
+  "a": [
+   "sheet/style-a/bhoothathalvar-turnaround-marks12-codex.png",
+   "sheet/style-a/bhoothathalvar-expressions-marks12-codex.png"
+  ],
+  "b": [
+   "sheet/style-b/bhoothathalvar-turnaround-marks12c-codex.png",
+   "sheet/style-b/bhoothathalvar-expressions-marks12c-codex.png"
+  ],
+  "approved": "2026-11-17",
+  "known_issue": "Style B turnaround neck marks are small hollow U shapes (expressions are correct); correct per shot at keyframe stage.",
+  "c": [
+   "sheet/style-c/bhoothathalvar-turnaround-c1d-codex.png",
+   "sheet/style-c/bhoothathalvar-expressions-c1-codex.png"
+  ],
+  "c_approved": "2026-11-17 (director; film style)",
+  "c_note": "turnaround c1d supersedes c1 (too muscular), c1b (soft belly) and c1c (eyes open, sacred thread lost)."
+ }
+}

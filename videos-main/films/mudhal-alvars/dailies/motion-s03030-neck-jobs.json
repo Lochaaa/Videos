@@ -1,0 +1,5 @@
+{"approved": "director 2026-11-19 standing approval; note 20261119-113948-1be9; two takes, 36 credits",
+ "credits": 36,
+ "jobs": {"S03-030": {"model": "seedance_2_0", "dur": 4, "count": 2, "start_media": "c7444e21-d863-48a8-98c0-231b8cd19cdd", "end_media": "0985ee8e-f6a8-45d9-9c92-f8541027ef5a",
+   "jobs": ["2354da90-68a1-43f4-99b5-3a3af1aee5f4", "390f2b54-d820-4612-b403-b0d697153c66"], "prompt": "prompts/S03-030-motion-v4.md (adjusted before sending)",
+   "out": ["renders/S03-030/S03-030-take-03-seedance-raw.mp4", "renders/S03-030/S03-030-take-04-seedance-raw.mp4"]}}}

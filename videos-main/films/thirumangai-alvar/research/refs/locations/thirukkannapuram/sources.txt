@@ -1,0 +1,26 @@
+
+# --- added 2026-11-22 by research desk for research/temple-architecture-v1.md (gopuram and vimana refs; for the team to look at, never attached to a generator) ---
+
+thirukkannapuram-gopuram-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Tirukannapuram10.JPG
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tirukannapuram10.JPG/1280px-Tirukannapuram10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: Sowriraja / Neelamegha Perumal temple seen across the Nityapushkarini tank: the 7-storey rajagopuram (about 30 m) and the temple front reflected; take the composition (huge tank, temple across it); draw the gopuram at 3 storeys, unpainted
+  note: Neelamegha Perumal Temple
+
+thirukkannapuram-gopuram-2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Tirukannapuram1.JPG
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tirukannapuram1.JPG/1280px-Tirukannapuram1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: Thirukkannapuram gopurams from inside the precinct (the outer rajagopuram and the 18 m second gopuram), painted; form reference, both later
+  note: Neelamegha Perumal Temple
+
+thirukkannapuram-vimana-1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Tirukannapuram3.JPG
+  file: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tirukannapuram3.JPG/1280px-Tirukannapuram3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  licence: CC BY-SA 4.0
+  author: Ssriram mt
+  use: NOW: inside the Thirukkannapuram temple: whitewashed shrines with a cupola-topped vimana in the courtyard (identification as the main Utpalavataka vimana: UNSURE)
+  note: Neelamegha Perumal Temple

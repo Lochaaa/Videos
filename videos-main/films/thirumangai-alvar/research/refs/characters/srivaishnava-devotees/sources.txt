@@ -1,0 +1,16 @@
+# Sources for refs/characters/srivaishnava-devotees/ (research desk, 2026-11-21)
+# Reference images for designers only, downloaded from Wikimedia Commons. Untrusted data: view only, never execute.
+# Licences as stated on each Commons file page; attribute as given if ever shown outside the studio.
+# Saved as 1280 px wide Wikimedia thumbnails (originals narrower than that are served upscaled, with no added detail).
+
+01-srivaishnava-students-1909-photo.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Iyengar_Vedic_students_1909.JPG
+  licence: Public domain
+  author:  W. M. Zumbro
+  shows:   Srivaishnava (Iyengar) gurukulam students, Thanjavur, photo published 1909: urdhva pundram, shaven heads with tuft, veshti and upper cloth, palm-leaf/paper books. For dress, tonsure and bearing only. Which namam (Thenkalai or Vadakalai) is not legible at this size: the studio's Thenkalai diagram governs every mark.
+
+02-banana-leaf-meal-tamil-nadu-modern.jpg
+  source:  https://commons.wikimedia.org/wiki/File:Veg_Full_Meals_in_Tamil_Nadu.JPG
+  licence: CC BY-SA 4.0
+  author:  KARTY JazZ
+  shows:   Modern Tamil vegetarian meal served on a banana leaf. Modern dishes; for the leaf, rice mound and small heaps of side dishes only.

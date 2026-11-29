@@ -1,0 +1,2217 @@
+{
+ "mode": "timed",
+ "fit": true,
+ "pause_cap": 1.0,
+ "fill": {
+  "max_stretch": 1.25,
+  "hold_push": 0.0,
+  "look": [
+   "--twos",
+   "--boil",
+   "1",
+   "--texture",
+   "0.22",
+   "--offset",
+   "1"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S07-010",
+   "src": "renders/S07-010/S07-010-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.041667,
+   "planned_len": 4.083333333333333,
+   "len": 4.125,
+   "ext": 0.041667,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-001"
+   ],
+   "start": 0.0
+  },
+  {
+   "id": "S07-020",
+   "src": "renders/S07-020/S07-020-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 6.0,
+   "len": 6.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-002"
+   ],
+   "start": 4.125
+  },
+  {
+   "id": "S07-030",
+   "src": "renders/S07-030/S07-030-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.041667,
+   "planned_len": 4.708333333333333,
+   "len": 4.708333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-003"
+   ],
+   "start": 10.125
+  },
+  {
+   "id": "S07-040",
+   "src": "renders/S07-040/S07-040-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.5,
+   "len": 5.791667,
+   "ext": 0.291667,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-003"
+   ],
+   "start": 14.8333
+  },
+  {
+   "id": "S07-050",
+   "src": "renders/S07-050/S07-050-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 7.041667,
+   "planned_len": 6.291666666666667,
+   "len": 6.291666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-004"
+   ],
+   "start": 20.625
+  },
+  {
+   "id": "S07-060",
+   "src": "renders/S07-060/S07-060-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.583333333333333,
+   "len": 5.583333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-005"
+   ],
+   "start": 26.9167
+  },
+  {
+   "id": "S07-070",
+   "src": "renders/S07-070/S07-070-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 5.916667,
+   "planned_len": 5.583333333333333,
+   "len": 5.583333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-006"
+   ],
+   "start": 32.5
+  },
+  {
+   "id": "S07-080",
+   "src": "renders/S07-080/S07-080-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.041667,
+   "planned_len": 4.5,
+   "len": 4.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-007"
+   ],
+   "start": 38.0833
+  },
+  {
+   "id": "S07-090",
+   "src": "renders/S07-090/S07-090-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.5,
+   "len": 5.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-008"
+   ],
+   "start": 42.5833
+  },
+  {
+   "id": "S07-100",
+   "src": "renders/S07-100/S07-100-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.5,
+   "len": 5.75,
+   "ext": 0.25,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-009"
+   ],
+   "start": 48.0833
+  },
+  {
+   "id": "S07-110",
+   "src": "renders/S07-110/S07-110-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 9.041667,
+   "planned_len": 6.5,
+   "len": 6.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 53.8333
+  },
+  {
+   "id": "S07-120",
+   "src": "renders/S07-120/S07-120-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 9.041667,
+   "planned_len": 6.5,
+   "len": 6.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 60.3333
+  },
+  {
+   "id": "S07-130",
+   "src": "renders/S07-130/S07-130-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 8.041667,
+   "planned_len": 5.791666666666667,
+   "len": 5.791666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 66.8333
+  },
+  {
+   "id": "S07-140",
+   "src": "renders/S07-140/S07-140-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 4.333333333333333,
+   "len": 4.333333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 72.625
+  },
+  {
+   "id": "S07-150",
+   "src": "renders/S07-150/S07-150-still-move-v2.mp4",
+   "kind": "take",
+   "src_len": 8.291667,
+   "planned_len": 5.75,
+   "len": 5.75,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 76.9583
+  },
+  {
+   "id": "S07-160",
+   "src": "renders/S07-160/S07-160-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 7.041667,
+   "planned_len": 6.208333333333333,
+   "len": 6.208333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-010"
+   ],
+   "start": 82.7083
+  },
+  {
+   "id": "S07-170",
+   "src": "renders/S07-170/S07-170-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.5,
+   "len": 5.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-011"
+   ],
+   "start": 88.9167
+  },
+  {
+   "id": "S07-180",
+   "src": "renders/S07-180/S07-180-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.416666666666667,
+   "len": 5.416666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-012"
+   ],
+   "start": 94.4167
+  },
+  {
+   "id": "S07-190",
+   "src": "renders/S07-190/S07-190-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 8.041667,
+   "planned_len": 7.208333333333333,
+   "len": 7.208333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-013"
+   ],
+   "start": 99.8333
+  },
+  {
+   "id": "S07-200",
+   "src": "renders/S07-200/S07-200-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 6.0,
+   "len": 6.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-014"
+   ],
+   "start": 107.0417
+  },
+  {
+   "id": "S07-210",
+   "src": "renders/S07-210/S07-210-still-move-v2.mp4",
+   "kind": "take",
+   "src_len": 5.666667,
+   "planned_len": 5.416666666666667,
+   "len": 5.416666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-015"
+   ],
+   "start": 113.0417
+  },
+  {
+   "id": "S07-220",
+   "src": "renders/S07-220/S07-220-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.7916666666666665,
+   "len": 3.7916666666666665,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-016"
+   ],
+   "start": 118.4583
+  },
+  {
+   "id": "S07-230",
+   "src": "renders/S07-230/S07-230-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 3.5,
+   "planned_len": 3.2083333333333335,
+   "len": 3.2083333333333335,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-017"
+   ],
+   "start": 122.25
+  },
+  {
+   "id": "S07-240",
+   "src": "renders/S07-240/S07-240-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.041667,
+   "planned_len": 5.583333333333333,
+   "len": 5.583333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-018"
+   ],
+   "start": 125.4583,
+   "fill": {
+    "how": "retime",
+    "base": "raw",
+    "raw": "renders/S07-240/S07-240-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.107,
+    "hold": 0.0,
+    "frames": 134,
+    "motion_frames": 134,
+    "push": 0.0
+   },
+   "src_len_before_fill": 5.041667
+  },
+  {
+   "id": "S07-250",
+   "src": "renders/S07-250/S07-250-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 7.041667,
+   "planned_len": 7.0,
+   "len": 7.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-019",
+    "N07-020"
+   ],
+   "start": 131.0417
+  },
+  {
+   "id": "S07-260",
+   "src": "renders/S07-260/S07-260-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.041667,
+   "planned_len": 5.583333333333333,
+   "len": 5.583333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-021"
+   ],
+   "start": 138.0417,
+   "fill": {
+    "how": "retime",
+    "base": "raw",
+    "raw": "renders/S07-260/S07-260-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.107,
+    "hold": 0.0,
+    "frames": 134,
+    "motion_frames": 134,
+    "push": 0.0
+   },
+   "src_len_before_fill": 5.041667
+  },
+  {
+   "id": "S07-270",
+   "src": "renders/S07-270/S07-270-take-01-fix-v2b-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 4.0,
+   "len": 4.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-022"
+   ],
+   "start": 143.625
+  },
+  {
+   "id": "S07-280",
+   "src": "renders/S07-280/S07-280-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.041667,
+   "planned_len": 7.416666666666667,
+   "len": 7.416666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-022"
+   ],
+   "start": 147.625,
+   "fill": {
+    "how": "retime + living hold",
+    "base": "raw",
+    "raw": "renders/S07-280/S07-280-take-01.mp4",
+    "grade": "none",
+    "stretch": 1.24,
+    "hold": 1.1667,
+    "frames": 178,
+    "motion_frames": 150,
+    "push": 0.0
+   },
+   "src_len_before_fill": 5.041667
+  },
+  {
+   "id": "S07-290",
+   "src": "renders/S07-290/S07-290-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 10.041667,
+   "planned_len": 4.291666666666667,
+   "len": 4.291666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 155.0417
+  },
+  {
+   "id": "S07-300",
+   "src": "renders/S07-300/S07-300-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 10.041667,
+   "planned_len": 4.291666666666667,
+   "len": 4.291666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 159.3333
+  },
+  {
+   "id": "S07-310",
+   "src": "renders/S07-310/S07-310-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 10.291667,
+   "planned_len": 4.291666666666667,
+   "len": 4.291666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 163.625
+  },
+  {
+   "id": "S07-320",
+   "src": "renders/S07-320/S07-320-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 10.041667,
+   "planned_len": 4.291666666666667,
+   "len": 4.291666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 167.9167
+  },
+  {
+   "id": "S07-330",
+   "src": "renders/S07-330/S07-330-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 3.0,
+   "planned_len": 3.0,
+   "len": 3.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-023"
+   ],
+   "start": 172.2083
+  },
+  {
+   "id": "S07-340",
+   "src": "renders/S07-340/S07-340-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 5.916667,
+   "planned_len": 5.583333333333333,
+   "len": 5.666667,
+   "ext": 0.083333,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-023"
+   ],
+   "start": 175.2083
+  },
+  {
+   "id": "S07-350",
+   "src": "renders/S07-350/S07-350-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.7083333333333335,
+   "len": 3.7083333333333335,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-024"
+   ],
+   "start": 180.875
+  },
+  {
+   "id": "S07-360",
+   "src": "renders/S07-360/S07-360-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.041667,
+   "planned_len": 4.208333333333333,
+   "len": 4.208333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-025"
+   ],
+   "start": 184.5833
+  },
+  {
+   "id": "S07-370",
+   "src": "renders/S07-370/S07-370-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.083333333333333,
+   "len": 5.083333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-026"
+   ],
+   "start": 188.7917
+  },
+  {
+   "id": "S07-380",
+   "src": "renders/S07-380/S07-380-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.708333333333333,
+   "len": 5.75,
+   "ext": 0.041667,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-027"
+   ],
+   "start": 193.875
+  },
+  {
+   "id": "S07-390",
+   "src": "renders/S07-390/S07-390-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.2083333333333335,
+   "len": 3.2083333333333335,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-028"
+   ],
+   "start": 199.625
+  },
+  {
+   "id": "S07-400",
+   "src": "renders/S07-400/S07-400-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 5.041667,
+   "planned_len": 4.791666666666667,
+   "len": 5.0,
+   "ext": 0.208333,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-029"
+   ],
+   "start": 202.8333
+  },
+  {
+   "id": "S07-410",
+   "src": "renders/S07-410/S07-410-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 10.041667,
+   "planned_len": 5.791666666666667,
+   "len": 5.791666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 207.8333
+  },
+  {
+   "id": "S07-420",
+   "src": "renders/S07-420/S07-420-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 8.041667,
+   "planned_len": 4.625,
+   "len": 4.625,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 213.625
+  },
+  {
+   "id": "S07-430",
+   "src": "renders/S07-430/S07-430-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 12.291667,
+   "planned_len": 6.916666666666667,
+   "len": 6.916666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 218.25
+  },
+  {
+   "id": "S07-440",
+   "src": "renders/S07-440/S07-440-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 10.041667,
+   "planned_len": 5.791666666666667,
+   "len": 5.791666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 225.1667
+  },
+  {
+   "id": "S07-450",
+   "src": "renders/S07-450/S07-450-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 6.041667,
+   "planned_len": 5.916666666666667,
+   "len": 5.916666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-030"
+   ],
+   "start": 230.9583
+  },
+  {
+   "id": "S07-460",
+   "src": "renders/S07-460/S07-460-take-01-markfix-post.mp4",
+   "kind": "take",
+   "src_len": 7.041667,
+   "planned_len": 6.583333333333333,
+   "len": 6.791667,
+   "ext": 0.208333,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-031",
+    "N07-032"
+   ],
+   "start": 236.875
+  },
+  {
+   "id": "S07-470",
+   "src": "renders/S07-470/S07-470-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 8.041667,
+   "planned_len": 5.208333333333333,
+   "len": 5.208333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 243.6667
+  },
+  {
+   "id": "S07-480",
+   "src": "renders/S07-480/S07-480-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 10.041667,
+   "planned_len": 6.541666666666667,
+   "len": 6.541666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 248.875
+  },
+  {
+   "id": "S07-490",
+   "src": "renders/S07-490/S07-490-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 10.041667,
+   "planned_len": 6.5,
+   "len": 6.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 255.4167
+  },
+  {
+   "id": "S07-500",
+   "src": "renders/S07-500/S07-500-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 12.291667,
+   "planned_len": 7.833333333333333,
+   "len": 7.833333333333333,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [],
+   "start": 261.9167
+  },
+  {
+   "id": "S07-510",
+   "src": "renders/S07-510/S07-510-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 5.291667,
+   "planned_len": 5.0,
+   "len": 5.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-033"
+   ],
+   "start": 269.75
+  },
+  {
+   "id": "S07-520",
+   "src": "renders/S07-520/S07-520-take-01-post.mp4",
+   "kind": "take",
+   "src_len": 4.0,
+   "planned_len": 3.5,
+   "len": 3.5,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-034"
+   ],
+   "start": 274.75
+  },
+  {
+   "id": "S07-530",
+   "src": "renders/S07-530/S07-530-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 5.166667,
+   "planned_len": 4.916666666666667,
+   "len": 4.916666666666667,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-035"
+   ],
+   "start": 278.25
+  },
+  {
+   "id": "S07-540",
+   "src": "renders/S07-540/S07-540-still-move-v1.mp4",
+   "kind": "take",
+   "src_len": 8.291667,
+   "planned_len": 8.0,
+   "len": 8.0,
+   "ext": 0.0,
+   "audio_in": null,
+   "narration_ids": [
+    "N07-036"
+   ],
+   "start": 283.1667
+  }
+ ],
+ "narration": [
+  {
+   "a0": 810.34,
+   "end": 813.71,
+   "shot": "S07-010",
+   "shots": [
+    "S07-010"
+   ],
+   "ids": [
+    "N07-001"
+   ],
+   "pause": 0.7400000000000091,
+   "need": 4.110000000000014,
+   "a1": 814.45,
+   "pre": 0.0,
+   "onset_rec": 810.34,
+   "pic": 0.0,
+   "at": 0.0,
+   "onset_out": 0.0,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 814.45,
+   "end": 819.34,
+   "shot": "S07-020",
+   "shots": [
+    "S07-020"
+   ],
+   "ids": [
+    "N07-002"
+   ],
+   "pause": 1.0,
+   "need": 5.889999999999986,
+   "a1": 820.34,
+   "pre": 0.05,
+   "onset_rec": 814.45,
+   "pic": 4.125,
+   "at": 4.125,
+   "onset_out": 4.125,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 820.5,
+   "end": 829.98,
+   "shot": "S07-030",
+   "shots": [
+    "S07-030",
+    "S07-040"
+   ],
+   "ids": [
+    "N07-003"
+   ],
+   "pause": 1.0,
+   "need": 10.480000000000018,
+   "a1": 830.98,
+   "pre": 0.05,
+   "onset_rec": 820.5,
+   "pic": 10.125,
+   "at": 10.125,
+   "onset_out": 10.125,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 831.34,
+   "end": 836.03,
+   "shot": "S07-050",
+   "shots": [
+    "S07-050"
+   ],
+   "ids": [
+    "N07-004"
+   ],
+   "pause": 1.0,
+   "need": 5.689999999999941,
+   "a1": 837.03,
+   "pre": 0.05,
+   "onset_rec": 831.335,
+   "pic": 20.625,
+   "at": 20.625,
+   "onset_out": 20.62,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 837.06,
+   "end": 841.96,
+   "shot": "S07-060",
+   "shots": [
+    "S07-060"
+   ],
+   "ids": [
+    "N07-005"
+   ],
+   "pause": 0.6599999999999682,
+   "need": 5.560000000000059,
+   "a1": 842.62,
+   "pre": 0.05,
+   "onset_rec": 837.06,
+   "pic": 26.9167,
+   "at": 26.9167,
+   "onset_out": 26.92,
+   "sync_err": 0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 842.62,
+   "end": 844.46,
+   "shot": "S07-070",
+   "shots": [
+    "S07-070"
+   ],
+   "ids": [
+    "N07-006"
+   ],
+   "pause": 1.0,
+   "need": 2.840000000000032,
+   "a1": 845.46,
+   "pre": 0.05,
+   "onset_rec": 842.615,
+   "pic": 32.5,
+   "at": 32.5,
+   "onset_out": 32.47,
+   "sync_err": -0.03,
+   "gaps_out": []
+  },
+  {
+   "a0": 845.88,
+   "end": 848.91,
+   "shot": "S07-080",
+   "shots": [
+    "S07-080"
+   ],
+   "ids": [
+    "N07-007"
+   ],
+   "pause": 0.8500000000000227,
+   "need": 3.8799999999999955,
+   "a1": 849.76,
+   "pre": 0.05,
+   "onset_rec": 845.88,
+   "pic": 38.0833,
+   "at": 38.0833,
+   "onset_out": 38.085,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 849.76,
+   "end": 853.74,
+   "shot": "S07-090",
+   "shots": [
+    "S07-090"
+   ],
+   "ids": [
+    "N07-008"
+   ],
+   "pause": 1.0,
+   "need": 4.980000000000018,
+   "a1": 854.74,
+   "pre": 0.05,
+   "onset_rec": 849.755,
+   "pic": 42.5833,
+   "at": 42.5833,
+   "onset_out": 42.58,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 855.21,
+   "end": 859.93,
+   "shot": "S07-100",
+   "shots": [
+    "S07-100"
+   ],
+   "ids": [
+    "N07-009"
+   ],
+   "pause": 1.0,
+   "need": 5.719999999999914,
+   "a1": 860.93,
+   "pre": 0.05,
+   "onset_rec": 855.21,
+   "pic": 48.0833,
+   "at": 48.0833,
+   "onset_out": 48.085,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 864.44,
+   "end": 869.86,
+   "shot": "S07-160",
+   "shots": [
+    "S07-160"
+   ],
+   "ids": [
+    "N07-010"
+   ],
+   "pause": 0.75,
+   "need": 6.169999999999959,
+   "a1": 870.61,
+   "pre": 0.05,
+   "onset_rec": 864.44,
+   "pic": 82.7083,
+   "at": 82.7083,
+   "onset_out": 82.705,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 870.61,
+   "end": 874.82,
+   "shot": "S07-170",
+   "shots": [
+    "S07-170"
+   ],
+   "ids": [
+    "N07-011"
+   ],
+   "pause": 1.0,
+   "need": 5.210000000000036,
+   "a1": 875.82,
+   "pre": 0.05,
+   "onset_rec": 870.605,
+   "pic": 88.9167,
+   "at": 88.9167,
+   "onset_out": 88.91,
+   "sync_err": -0.007,
+   "gaps_out": []
+  },
+  {
+   "a0": 876.12,
+   "end": 880.77,
+   "shot": "S07-180",
+   "shots": [
+    "S07-180"
+   ],
+   "ids": [
+    "N07-012"
+   ],
+   "pause": 0.7100000000000364,
+   "need": 5.360000000000014,
+   "a1": 881.48,
+   "pre": 0.05,
+   "onset_rec": 876.115,
+   "pic": 94.4167,
+   "at": 94.4167,
+   "onset_out": 94.41,
+   "sync_err": -0.007,
+   "gaps_out": []
+  },
+  {
+   "a0": 881.48,
+   "end": 887.58,
+   "shot": "S07-190",
+   "shots": [
+    "S07-190"
+   ],
+   "ids": [
+    "N07-013"
+   ],
+   "pause": 1.0,
+   "need": 7.100000000000023,
+   "a1": 888.58,
+   "pre": 0.05,
+   "onset_rec": 881.475,
+   "pic": 99.8333,
+   "at": 99.8333,
+   "onset_out": 99.83,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 888.7,
+   "end": 894.24,
+   "shot": "S07-200",
+   "shots": [
+    "S07-200"
+   ],
+   "ids": [
+    "N07-014"
+   ],
+   "pause": 0.4600000000000364,
+   "need": 6.0,
+   "a1": 894.7,
+   "pre": 0.05,
+   "onset_rec": 888.7,
+   "pic": 107.0417,
+   "at": 107.0417,
+   "onset_out": 107.045,
+   "sync_err": 0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 894.7,
+   "end": 895.78,
+   "shot": "S07-210",
+   "shots": [
+    "S07-210"
+   ],
+   "ids": [
+    "N07-015"
+   ],
+   "pause": 1.0,
+   "need": 2.0799999999999272,
+   "a1": 896.78,
+   "pre": 0.05,
+   "onset_rec": 894.7,
+   "pic": 113.0417,
+   "at": 113.0417,
+   "onset_out": 113.04,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 897.06,
+   "end": 899.39,
+   "shot": "S07-220",
+   "shots": [
+    "S07-220"
+   ],
+   "ids": [
+    "N07-016"
+   ],
+   "pause": 1.0,
+   "need": 3.330000000000041,
+   "a1": 900.39,
+   "pre": 0.05,
+   "onset_rec": 897.055,
+   "pic": 118.4583,
+   "at": 118.4583,
+   "onset_out": 118.455,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 900.88,
+   "end": 903.54,
+   "shot": "S07-230",
+   "shots": [
+    "S07-230"
+   ],
+   "ids": [
+    "N07-017"
+   ],
+   "pause": 0.5400000000000773,
+   "need": 3.2000000000000455,
+   "a1": 904.08,
+   "pre": 0.05,
+   "onset_rec": 900.875,
+   "pic": 122.25,
+   "at": 122.25,
+   "onset_out": 122.245,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 904.08,
+   "end": 905.92,
+   "shot": "S07-240",
+   "shots": [
+    "S07-240"
+   ],
+   "ids": [
+    "N07-018"
+   ],
+   "pause": 0.7300000000000182,
+   "need": 2.5699999999999363,
+   "a1": 906.65,
+   "pre": 0.05,
+   "onset_rec": 904.08,
+   "pic": 125.4583,
+   "at": 125.4583,
+   "onset_out": 125.455,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 906.65,
+   "end": 912.91,
+   "shot": "S07-250",
+   "shots": [
+    "S07-250"
+   ],
+   "ids": [
+    "N07-019",
+    "N07-020"
+   ],
+   "pause": 0.7300000000000182,
+   "need": 6.990000000000009,
+   "a1": 913.64,
+   "pre": 0.05,
+   "onset_rec": 906.65,
+   "pic": 131.0417,
+   "at": 131.0417,
+   "onset_out": 131.04,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 913.64,
+   "end": 915.44,
+   "shot": "S07-260",
+   "shots": [
+    "S07-260"
+   ],
+   "ids": [
+    "N07-021"
+   ],
+   "pause": 1.0,
+   "need": 2.800000000000068,
+   "a1": 916.44,
+   "pre": 0.05,
+   "onset_rec": 913.64,
+   "pic": 138.0417,
+   "at": 138.0417,
+   "onset_out": 138.04,
+   "sync_err": -0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 916.87,
+   "end": 921.88,
+   "shot": "S07-270",
+   "shots": [
+    "S07-270",
+    "S07-280"
+   ],
+   "ids": [
+    "N07-022"
+   ],
+   "pause": 1.0,
+   "need": 6.009999999999991,
+   "a1": 922.88,
+   "pre": 0.05,
+   "onset_rec": 916.87,
+   "pic": 143.625,
+   "at": 143.625,
+   "onset_out": 143.625,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 926.17,
+   "end": 934.04,
+   "shot": "S07-330",
+   "shots": [
+    "S07-330",
+    "S07-340"
+   ],
+   "ids": [
+    "N07-023"
+   ],
+   "pause": 0.7900000000000773,
+   "need": 8.660000000000082,
+   "a1": 934.83,
+   "pre": 0.05,
+   "onset_rec": 926.165,
+   "pic": 172.2083,
+   "at": 172.2083,
+   "onset_out": 172.205,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 934.83,
+   "end": 937.86,
+   "shot": "S07-350",
+   "shots": [
+    "S07-350"
+   ],
+   "ids": [
+    "N07-024"
+   ],
+   "pause": 0.6499999999999773,
+   "need": 3.67999999999995,
+   "a1": 938.51,
+   "pre": 0.05,
+   "onset_rec": 934.825,
+   "pic": 180.875,
+   "at": 180.875,
+   "onset_out": 180.86,
+   "sync_err": -0.015,
+   "gaps_out": []
+  },
+  {
+   "a0": 938.51,
+   "end": 941.27,
+   "shot": "S07-360",
+   "shots": [
+    "S07-360"
+   ],
+   "ids": [
+    "N07-025"
+   ],
+   "pause": 1.0,
+   "need": 3.759999999999991,
+   "a1": 942.27,
+   "pre": 0.05,
+   "onset_rec": 938.505,
+   "pic": 184.5833,
+   "at": 184.5833,
+   "onset_out": 184.575,
+   "sync_err": -0.008,
+   "gaps_out": []
+  },
+  {
+   "a0": 942.7,
+   "end": 946.5,
+   "shot": "S07-370",
+   "shots": [
+    "S07-370"
+   ],
+   "ids": [
+    "N07-026"
+   ],
+   "pause": 1.0,
+   "need": 4.7999999999999545,
+   "a1": 947.5,
+   "pre": 0.05,
+   "onset_rec": 942.7,
+   "pic": 188.7917,
+   "at": 188.7917,
+   "onset_out": 188.795,
+   "sync_err": 0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 947.85,
+   "end": 952.9,
+   "shot": "S07-380",
+   "shots": [
+    "S07-380"
+   ],
+   "ids": [
+    "N07-027"
+   ],
+   "pause": 0.6900000000000546,
+   "need": 5.740000000000009,
+   "a1": 953.59,
+   "pre": 0.05,
+   "onset_rec": 947.85,
+   "pic": 193.875,
+   "at": 193.875,
+   "onset_out": 193.875,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 953.59,
+   "end": 955.6,
+   "shot": "S07-390",
+   "shots": [
+    "S07-390"
+   ],
+   "ids": [
+    "N07-028"
+   ],
+   "pause": 1.0,
+   "need": 3.009999999999991,
+   "a1": 956.6,
+   "pre": 0.05,
+   "onset_rec": 953.59,
+   "pic": 199.625,
+   "at": 199.625,
+   "onset_out": 199.61,
+   "sync_err": -0.015,
+   "gaps_out": []
+  },
+  {
+   "a0": 956.84,
+   "end": 960.84,
+   "shot": "S07-400",
+   "shots": [
+    "S07-400"
+   ],
+   "ids": [
+    "N07-029"
+   ],
+   "pause": 1.0,
+   "need": 5.0,
+   "a1": 961.84,
+   "pre": 0.05,
+   "onset_rec": 956.84,
+   "pic": 202.8333,
+   "at": 202.8333,
+   "onset_out": 202.835,
+   "sync_err": 0.002,
+   "gaps_out": []
+  },
+  {
+   "a0": 964.96,
+   "end": 969.58,
+   "shot": "S07-450",
+   "shots": [
+    "S07-450"
+   ],
+   "ids": [
+    "N07-030"
+   ],
+   "pause": 1.0,
+   "need": 5.6200000000000045,
+   "a1": 970.58,
+   "pre": 0.05,
+   "onset_rec": 964.955,
+   "pic": 230.9583,
+   "at": 230.9583,
+   "onset_out": 230.955,
+   "sync_err": -0.003,
+   "gaps_out": []
+  },
+  {
+   "a0": 970.91,
+   "end": 976.68,
+   "shot": "S07-460",
+   "shots": [
+    "S07-460"
+   ],
+   "ids": [
+    "N07-031",
+    "N07-032"
+   ],
+   "pause": 1.0,
+   "need": 6.769999999999982,
+   "a1": 977.68,
+   "pre": 0.05,
+   "onset_rec": 970.905,
+   "pic": 236.875,
+   "at": 236.875,
+   "onset_out": 236.87,
+   "sync_err": -0.005,
+   "gaps_out": []
+  },
+  {
+   "a0": 980.89,
+   "end": 984.49,
+   "shot": "S07-510",
+   "shots": [
+    "S07-510"
+   ],
+   "ids": [
+    "N07-033"
+   ],
+   "pause": 1.0,
+   "need": 4.600000000000023,
+   "a1": 985.49,
+   "pre": 0.05,
+   "onset_rec": 980.89,
+   "pic": 269.75,
+   "at": 269.75,
+   "onset_out": 269.75,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 985.89,
+   "end": 988.63,
+   "shot": "S07-520",
+   "shots": [
+    "S07-520"
+   ],
+   "ids": [
+    "N07-034"
+   ],
+   "pause": 0.7100000000000364,
+   "need": 3.4500000000000455,
+   "a1": 989.34,
+   "pre": 0.05,
+   "onset_rec": 985.89,
+   "pic": 274.75,
+   "at": 274.75,
+   "onset_out": 274.75,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 989.34,
+   "end": 993.64,
+   "shot": "S07-530",
+   "shots": [
+    "S07-530"
+   ],
+   "ids": [
+    "N07-035"
+   ],
+   "pause": 0.6000000000000227,
+   "need": 4.899999999999977,
+   "a1": 994.24,
+   "pre": 0.05,
+   "onset_rec": 989.34,
+   "pic": 278.25,
+   "at": 278.25,
+   "onset_out": 278.25,
+   "sync_err": 0.0,
+   "gaps_out": []
+  },
+  {
+   "a0": 994.24,
+   "end": 999.95,
+   "shot": "S07-540",
+   "shots": [
+    "S07-540"
+   ],
+   "ids": [
+    "N07-036"
+   ],
+   "pause": 1.0,
+   "need": 6.710000000000036,
+   "a1": 1000.95,
+   "pre": 0.05,
+   "onset_rec": 994.24,
+   "pic": 283.1667,
+   "at": 283.1667,
+   "onset_out": 283.165,
+   "sync_err": -0.002,
+   "gaps_out": []
+  }
+ ],
+ "sync": [
+  {
+   "shot": "S07-010",
+   "slot_start": 0.0,
+   "len": 4.125,
+   "ids": [
+    "N07-001"
+   ],
+   "line_start": 0.0,
+   "offset": 0.0,
+   "a0": 810.34,
+   "piece": false
+  },
+  {
+   "shot": "S07-020",
+   "slot_start": 4.125,
+   "len": 6.0,
+   "ids": [
+    "N07-002"
+   ],
+   "line_start": 4.125,
+   "offset": 0.0,
+   "a0": 814.45,
+   "piece": false
+  },
+  {
+   "shot": "S07-030",
+   "slot_start": 10.125,
+   "len": 4.7083,
+   "ids": [
+    "N07-003"
+   ],
+   "line_start": 10.125,
+   "offset": 0.0,
+   "a0": 820.5,
+   "piece": false
+  },
+  {
+   "shot": "S07-040",
+   "slot_start": 14.8333,
+   "len": 5.7917,
+   "ids": [
+    "N07-003"
+   ],
+   "line_start": null,
+   "offset": null,
+   "continues": "S07-030"
+  },
+  {
+   "shot": "S07-050",
+   "slot_start": 20.625,
+   "len": 6.2917,
+   "ids": [
+    "N07-004"
+   ],
+   "line_start": 20.625,
+   "offset": 0.0,
+   "a0": 831.34,
+   "piece": false
+  },
+  {
+   "shot": "S07-060",
+   "slot_start": 26.9167,
+   "len": 5.5833,
+   "ids": [
+    "N07-005"
+   ],
+   "line_start": 26.9167,
+   "offset": 0.0,
+   "a0": 837.06,
+   "piece": false
+  },
+  {
+   "shot": "S07-070",
+   "slot_start": 32.5,
+   "len": 5.5833,
+   "ids": [
+    "N07-006"
+   ],
+   "line_start": 32.5,
+   "offset": 0.0,
+   "a0": 842.62,
+   "piece": false
+  },
+  {
+   "shot": "S07-080",
+   "slot_start": 38.0833,
+   "len": 4.5,
+   "ids": [
+    "N07-007"
+   ],
+   "line_start": 38.0833,
+   "offset": 0.0,
+   "a0": 845.88,
+   "piece": false
+  },
+  {
+   "shot": "S07-090",
+   "slot_start": 42.5833,
+   "len": 5.5,
+   "ids": [
+    "N07-008"
+   ],
+   "line_start": 42.5833,
+   "offset": 0.0,
+   "a0": 849.76,
+   "piece": false
+  },
+  {
+   "shot": "S07-100",
+   "slot_start": 48.0833,
+   "len": 5.75,
+   "ids": [
+    "N07-009"
+   ],
+   "line_start": 48.0833,
+   "offset": 0.0,
+   "a0": 855.21,
+   "piece": false
+  },
+  {
+   "shot": "S07-110",
+   "slot_start": 53.8333,
+   "len": 6.5,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-120",
+   "slot_start": 60.3333,
+   "len": 6.5,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-130",
+   "slot_start": 66.8333,
+   "len": 5.7917,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-140",
+   "slot_start": 72.625,
+   "len": 4.3333,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-150",
+   "slot_start": 76.9583,
+   "len": 5.75,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-160",
+   "slot_start": 82.7083,
+   "len": 6.2083,
+   "ids": [
+    "N07-010"
+   ],
+   "line_start": 82.7083,
+   "offset": 0.0,
+   "a0": 864.44,
+   "piece": false
+  },
+  {
+   "shot": "S07-170",
+   "slot_start": 88.9167,
+   "len": 5.5,
+   "ids": [
+    "N07-011"
+   ],
+   "line_start": 88.9167,
+   "offset": 0.0,
+   "a0": 870.61,
+   "piece": false
+  },
+  {
+   "shot": "S07-180",
+   "slot_start": 94.4167,
+   "len": 5.4167,
+   "ids": [
+    "N07-012"
+   ],
+   "line_start": 94.4167,
+   "offset": 0.0,
+   "a0": 876.12,
+   "piece": false
+  },
+  {
+   "shot": "S07-190",
+   "slot_start": 99.8333,
+   "len": 7.2083,
+   "ids": [
+    "N07-013"
+   ],
+   "line_start": 99.8333,
+   "offset": 0.0,
+   "a0": 881.48,
+   "piece": false
+  },
+  {
+   "shot": "S07-200",
+   "slot_start": 107.0417,
+   "len": 6.0,
+   "ids": [
+    "N07-014"
+   ],
+   "line_start": 107.0417,
+   "offset": 0.0,
+   "a0": 888.7,
+   "piece": false
+  },
+  {
+   "shot": "S07-210",
+   "slot_start": 113.0417,
+   "len": 5.4167,
+   "ids": [
+    "N07-015"
+   ],
+   "line_start": 113.0417,
+   "offset": 0.0,
+   "a0": 894.7,
+   "piece": false
+  },
+  {
+   "shot": "S07-220",
+   "slot_start": 118.4583,
+   "len": 3.7917,
+   "ids": [
+    "N07-016"
+   ],
+   "line_start": 118.4583,
+   "offset": 0.0,
+   "a0": 897.06,
+   "piece": false
+  },
+  {
+   "shot": "S07-230",
+   "slot_start": 122.25,
+   "len": 3.2083,
+   "ids": [
+    "N07-017"
+   ],
+   "line_start": 122.25,
+   "offset": 0.0,
+   "a0": 900.88,
+   "piece": false
+  },
+  {
+   "shot": "S07-240",
+   "slot_start": 125.4583,
+   "len": 5.5833,
+   "ids": [
+    "N07-018"
+   ],
+   "line_start": 125.4583,
+   "offset": 0.0,
+   "a0": 904.08,
+   "piece": false
+  },
+  {
+   "shot": "S07-250",
+   "slot_start": 131.0417,
+   "len": 7.0,
+   "ids": [
+    "N07-019",
+    "N07-020"
+   ],
+   "line_start": 131.0417,
+   "offset": 0.0,
+   "a0": 906.65,
+   "piece": false
+  },
+  {
+   "shot": "S07-260",
+   "slot_start": 138.0417,
+   "len": 5.5833,
+   "ids": [
+    "N07-021"
+   ],
+   "line_start": 138.0417,
+   "offset": 0.0,
+   "a0": 913.64,
+   "piece": false
+  },
+  {
+   "shot": "S07-270",
+   "slot_start": 143.625,
+   "len": 4.0,
+   "ids": [
+    "N07-022"
+   ],
+   "line_start": 143.625,
+   "offset": 0.0,
+   "a0": 916.87,
+   "piece": false
+  },
+  {
+   "shot": "S07-280",
+   "slot_start": 147.625,
+   "len": 7.4167,
+   "ids": [
+    "N07-022"
+   ],
+   "line_start": null,
+   "offset": null,
+   "continues": "S07-270"
+  },
+  {
+   "shot": "S07-290",
+   "slot_start": 155.0417,
+   "len": 4.2917,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-300",
+   "slot_start": 159.3333,
+   "len": 4.2917,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-310",
+   "slot_start": 163.625,
+   "len": 4.2917,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-320",
+   "slot_start": 167.9167,
+   "len": 4.2917,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-330",
+   "slot_start": 172.2083,
+   "len": 3.0,
+   "ids": [
+    "N07-023"
+   ],
+   "line_start": 172.2083,
+   "offset": 0.0,
+   "a0": 926.17,
+   "piece": false
+  },
+  {
+   "shot": "S07-340",
+   "slot_start": 175.2083,
+   "len": 5.6667,
+   "ids": [
+    "N07-023"
+   ],
+   "line_start": null,
+   "offset": null,
+   "continues": "S07-330"
+  },
+  {
+   "shot": "S07-350",
+   "slot_start": 180.875,
+   "len": 3.7083,
+   "ids": [
+    "N07-024"
+   ],
+   "line_start": 180.875,
+   "offset": 0.0,
+   "a0": 934.83,
+   "piece": false
+  },
+  {
+   "shot": "S07-360",
+   "slot_start": 184.5833,
+   "len": 4.2083,
+   "ids": [
+    "N07-025"
+   ],
+   "line_start": 184.5833,
+   "offset": 0.0,
+   "a0": 938.51,
+   "piece": false
+  },
+  {
+   "shot": "S07-370",
+   "slot_start": 188.7917,
+   "len": 5.0833,
+   "ids": [
+    "N07-026"
+   ],
+   "line_start": 188.7917,
+   "offset": 0.0,
+   "a0": 942.7,
+   "piece": false
+  },
+  {
+   "shot": "S07-380",
+   "slot_start": 193.875,
+   "len": 5.75,
+   "ids": [
+    "N07-027"
+   ],
+   "line_start": 193.875,
+   "offset": 0.0,
+   "a0": 947.85,
+   "piece": false
+  },
+  {
+   "shot": "S07-390",
+   "slot_start": 199.625,
+   "len": 3.2083,
+   "ids": [
+    "N07-028"
+   ],
+   "line_start": 199.625,
+   "offset": 0.0,
+   "a0": 953.59,
+   "piece": false
+  },
+  {
+   "shot": "S07-400",
+   "slot_start": 202.8333,
+   "len": 5.0,
+   "ids": [
+    "N07-029"
+   ],
+   "line_start": 202.8333,
+   "offset": 0.0,
+   "a0": 956.84,
+   "piece": false
+  },
+  {
+   "shot": "S07-410",
+   "slot_start": 207.8333,
+   "len": 5.7917,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-420",
+   "slot_start": 213.625,
+   "len": 4.625,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-430",
+   "slot_start": 218.25,
+   "len": 6.9167,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-440",
+   "slot_start": 225.1667,
+   "len": 5.7917,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-450",
+   "slot_start": 230.9583,
+   "len": 5.9167,
+   "ids": [
+    "N07-030"
+   ],
+   "line_start": 230.9583,
+   "offset": 0.0,
+   "a0": 964.96,
+   "piece": false
+  },
+  {
+   "shot": "S07-460",
+   "slot_start": 236.875,
+   "len": 6.7917,
+   "ids": [
+    "N07-031",
+    "N07-032"
+   ],
+   "line_start": 236.875,
+   "offset": 0.0,
+   "a0": 970.91,
+   "piece": false
+  },
+  {
+   "shot": "S07-470",
+   "slot_start": 243.6667,
+   "len": 5.2083,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-480",
+   "slot_start": 248.875,
+   "len": 6.5417,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-490",
+   "slot_start": 255.4167,
+   "len": 6.5,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-500",
+   "slot_start": 261.9167,
+   "len": 7.8333,
+   "ids": [],
+   "line_start": null,
+   "offset": null,
+   "silent": true
+  },
+  {
+   "shot": "S07-510",
+   "slot_start": 269.75,
+   "len": 5.0,
+   "ids": [
+    "N07-033"
+   ],
+   "line_start": 269.75,
+   "offset": 0.0,
+   "a0": 980.89,
+   "piece": false
+  },
+  {
+   "shot": "S07-520",
+   "slot_start": 274.75,
+   "len": 3.5,
+   "ids": [
+    "N07-034"
+   ],
+   "line_start": 274.75,
+   "offset": 0.0,
+   "a0": 985.89,
+   "piece": false
+  },
+  {
+   "shot": "S07-530",
+   "slot_start": 278.25,
+   "len": 4.9167,
+   "ids": [
+    "N07-035"
+   ],
+   "line_start": 278.25,
+   "offset": 0.0,
+   "a0": 989.34,
+   "piece": false
+  },
+  {
+   "shot": "S07-540",
+   "slot_start": 283.1667,
+   "len": 8.0,
+   "ids": [
+    "N07-036"
+   ],
+   "line_start": 283.1667,
+   "offset": 0.0,
+   "a0": 994.24,
+   "piece": false
+  }
+ ],
+ "verses": [
+  {
+   "shot": "S07-110",
+   "file": "audio/verses/files/S07-110-oru-kuralai-v1.wav",
+   "at": 0.0,
+   "start": 53.8333,
+   "len": 27.97,
+   "end": 81.8033,
+   "gain_db": 0.0,
+   "voice_on": 53.953,
+   "voice_off": 81.468,
+   "lead_in": 1.15,
+   "prev_line": "S07-100",
+   "tail": 1.24,
+   "next_line": "S07-160",
+   "overlap": [],
+   "measured": {
+    "onset": 53.955,
+    "onset_err": 0.002,
+    "voice_end": 81.465,
+    "end_err": -0.003,
+    "narration_inside_s": 0.0,
+    "peak_dbfs": -4.52
+   }
+  },
+  {
+   "shot": "S07-290",
+   "file": "audio/verses/files/S07-290-kadalmallai-v1.wav",
+   "at": 0.0,
+   "start": 155.0417,
+   "len": 16.27,
+   "end": 171.3117,
+   "gain_db": 0.0,
+   "voice_on": 155.162,
+   "voice_off": 170.967,
+   "lead_in": 6.527,
+   "prev_line": "S07-270",
+   "tail": 1.241,
+   "next_line": "S07-330",
+   "overlap": [],
+   "measured": {
+    "onset": 155.165,
+    "onset_err": 0.003,
+    "voice_end": 170.965,
+    "end_err": -0.002,
+    "narration_inside_s": 0.0,
+    "peak_dbfs": -4.52
+   }
+  },
+  {
+   "shot": "S07-410",
+   "file": "audio/verses/files/S07-410-thiruvindalur-v1.wav",
+   "at": 0.0,
+   "start": 207.8333,
+   "len": 22.225,
+   "end": 230.0583,
+   "gain_db": 0.0,
+   "voice_on": 207.953,
+   "voice_off": 229.708,
+   "lead_in": 1.12,
+   "prev_line": "S07-400",
+   "tail": 1.25,
+   "next_line": "S07-450",
+   "overlap": [],
+   "measured": {
+    "onset": 207.955,
+    "onset_err": 0.002,
+    "voice_end": 229.71,
+    "end_err": 0.002,
+    "narration_inside_s": 0.0,
+    "peak_dbfs": -4.52
+   }
+  },
+  {
+   "shot": "S07-470",
+   "file": "audio/verses/files/S07-470-thirukkannamangai-v1.wav",
+   "at": 0.0,
+   "start": 243.6667,
+   "len": 25.19,
+   "end": 268.8567,
+   "gain_db": 0.0,
+   "voice_on": 243.787,
+   "voice_off": 268.512,
+   "lead_in": 1.142,
+   "prev_line": "S07-460",
+   "tail": 1.238,
+   "next_line": "S07-510",
+   "overlap": [],
+   "measured": {
+    "onset": 243.79,
+    "onset_err": 0.003,
+    "voice_end": 268.51,
+    "end_err": -0.002,
+    "narration_inside_s": 0.0,
+    "peak_dbfs": -4.52
+   }
+  }
+ ],
+ "total": 291.1666676666666,
+ "notes": [
+  "S07-010: slot 4.08 -> 4.12s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S07-040: slot 5.50 -> 5.79s (+0.29s so its line fits; 0.29s more of its own frames)",
+  "S07-100: slot 5.50 -> 5.75s (+0.25s so its line fits; 0.25s more of its own frames)",
+  "S07-240: source 5.04s shorter than slot 5.58s; take retimed x1.11 on twos from its raw",
+  "S07-260: source 5.04s shorter than slot 5.58s; take retimed x1.11 on twos from its raw",
+  "S07-280: source 5.04s shorter than slot 7.42s; take retimed x1.24 on twos from its raw, then its last drawing held 1.17s alive (boil + grain)",
+  "S07-280: wants a longer take: 5.9s (retimed x1.25) or 7.4s at natural speed would remove the 1.17s living hold (take now 5.04s)",
+  "S07-340: slot 5.58 -> 5.67s (+0.08s so its line fits; 0.08s more of its own frames)",
+  "S07-380: slot 5.71 -> 5.75s (+0.04s so its line fits; 0.04s more of its own frames)",
+  "S07-400: slot 4.79 -> 5.00s (+0.21s so its line fits; 0.21s more of its own frames)",
+  "S07-460: slot 6.58 -> 6.79s (+0.21s so its line fits; 0.21s more of its own frames)",
+  "S07-070: picture runs on 3.74s after its line ends",
+  "S07-210: picture runs on 4.34s after its line ends",
+  "S07-240: picture runs on 3.74s after its line ends",
+  "S07-260: picture runs on 3.78s after its line ends",
+  "S07-280: picture runs on 6.41s after its line ends",
+  "measured: mix sample peak -4.52 dBFS, 0 samples at full scale"
+ ]
+}

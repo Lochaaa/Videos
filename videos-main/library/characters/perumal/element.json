@@ -1,0 +1,62 @@
+{
+  "character": "perumal",
+  "note": "Higgsfield reference elements per style (current = use these). Embed as <<<element_id>>> in generate_image/generate_video prompts.",
+  "styles": {
+    "a": {
+      "element_id": "203bc7ff-4cf1-4049-8739-f6d6c07e5a9f",
+      "name": "perumal-style-a",
+      "media_ids": [
+        "c079a5e6-6f70-4d5d-935f-30759414c903",
+        "fca60755-557f-465c-8e43-64d99aa727ee"
+      ],
+      "source_images": [
+        "sheet/style-a/perumal-element-front-v1.png",
+        "sheet/style-a/perumal-element-face-v1.png"
+      ],
+      "created": "2026-11-17"
+    },
+    "b": {
+      "element_id": "1b4f36c0-2e4c-429c-a091-b9663907dc9c",
+      "name": "perumal-b-v2",
+      "media_ids": [
+        "795c9661-036f-41e2-a569-bce89a1f9db0",
+        "55463f72-5c08-4a70-8d82-881f6c96375d"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "source_images": [
+        "sheet/style-b/perumal-identity-ref-v4-codex.png (front crop)",
+        "sheet/style-b/perumal-expressions-v2-codex.png (face crop)"
+      ]
+    },
+    "c": {
+      "element_id": "22bb1fa8-5ab3-4468-a9ef-037b8746f86b",
+      "name": "perumal-c-v1",
+      "media_ids": [
+        "2aac4530-2a97-4715-9aee-54781bd59934",
+        "009e3233-56fe-40d5-8651-ef410a036062"
+      ],
+      "created": "2026-11-17",
+      "status": "current",
+      "film_style": true,
+      "source_images": [
+        "sheet/style-c/perumal-element-front-c1.png (front crop of perumal-turnaround-c1-codex.png)",
+        "sheet/style-c/perumal-element-face-c1.png (face crop of perumal-expressions-c1-codex.png)"
+      ]
+    }
+  },
+  "history": [
+    {
+      "element_id": "f9fb9912-bee7-46d0-954b-504946d20593",
+      "name": "perumal-style-b",
+      "media_ids": [
+        "795c9661-036f-41e2-a569-bce89a1f9db0"
+      ],
+      "source_images": [
+        "sheet/style-b/perumal-element-front-v1.png"
+      ],
+      "created": "2026-11-17",
+      "superseded": "2026-11-17"
+    }
+  ]
+}

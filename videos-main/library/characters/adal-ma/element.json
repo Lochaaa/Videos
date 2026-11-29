@@ -1,0 +1,21 @@
+{
+ "character": "adal-ma",
+ "note": "Higgsfield reference elements per style (current = use these). Embed as <<<element_id>>> in generate_image/generate_video prompts.",
+ "styles": {
+  "c": {
+   "element_id": "5171b52f-8359-433a-939a-61ee70a1d32b",
+   "name": "adal-ma-c-v1",
+   "media_ids": [
+    "6342f736-9571-4084-b487-8edc80b7669f",
+    "bbee3fb0-8ad8-4a26-a895-9c0e9be00e25"
+   ],
+   "created": "2026-11-22",
+   "status": "current",
+   "film_style": true,
+   "source_images": [
+    "sheet/style-c/adal-ma-element-side-c2.png (left-side crop of adal-ma-turnaround-c2-codex.png)",
+    "sheet/style-c/adal-ma-element-threequarter-c2.png (three-quarter crop of adal-ma-turnaround-c2-codex.png)"
+   ]
+  }
+ }
+}

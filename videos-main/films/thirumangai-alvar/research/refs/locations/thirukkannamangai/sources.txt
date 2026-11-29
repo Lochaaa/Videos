@@ -1,0 +1,35 @@
+Thirukannamangai1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirukannamangai1.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/e/ea/Thirukannamangai1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW the Darshana Pushkarini, the very large tank before the Thirukkannamangai temple: broad still water, low banks, palms and the temple far across. Take the scale of the water and the reflections; IGNORE the small modern buildings on the far bank
+  note: Bhaktavatsala Perumal temple, Tirukannamangai
+
+Thirukannamangai4.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirukannamangai4.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/c/c0/Thirukannamangai4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW Bhaktavatsala Perumal temple seen across its tank, palms reflected: the delta temple-fronted-by-tank composition. IGNORE the painted stucco gopuram and the red-white striped walls (later); the 8th c. shrine would be a low brick vimana
+  note: Bhaktavatsala Perumal temple, Tirukannamangai
+
+Thirukannamangai2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thirukannamangai2.JPG
+  file: https://upload.wikimedia.org/wikipedia/commons/5/51/Thirukannamangai2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Ssriram mt
+  use: NOW / AVOID-EXAMPLE closer view of the temple entrance across the tank: the present gopuram and painted entrance pavilion are later; take the stepped tank edge and the axis from water to door
+  note: Bhaktavatsala Perumal temple, Tirukannamangai
+
+Natural_Beehive_and_Honeycombs.jpg
+  page: https://commons.wikimedia.org/wiki/File:Natural_Beehive_and_Honeycombs.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/9/92/Natural_Beehive_and_Honeycombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: GFDL 1.2 http://www.gnu.org/licenses/old-licenses/fdl-1.2.html
+  author: Muhammad Mahdi Karim Facebook      The making of this document was supported by Wikimedia CH. (Submit your project!) For all the files concerned, please see the category Supported by Wikimedia CH.   العربية ∙ বাংলা ∙ čeština ∙ Deutsch ∙ English ∙ Esperanto ∙ español ∙ français ∙ galego ∙ हिन्दी ∙ magyar ∙ italiano ∙ 日本語 ∙ македонски ∙ Nederlands ∙ português do Brasil ∙ rumantsch ∙ русский ∙ sicilianu ∙ slovenščina ∙ தமிழ் ∙ українська ∙ 中文 ∙ +/−
+  use: PROP giant honey-bee (Apis dorsata) hive hanging from a branch, India: the shape and texture of the honeycomb that tradition says the devas inhabit at Thirukkannamangai (visual and sound cue)
+  note: A Natural Beehive of Apis dorsata, The Giant Honey Bee. The bottom right part of the hive shows a few unoccupied honeycombs. Pictured in Bangalore, India
+
+# --- 2026-11-22, location art department, batch temples-d: one file from this folder is now attached to a generator as an
+# --- ARCHITECTURE REFERENCE (location brief v3 permits one CC/PD photo per prompt; licence as recorded above):
+#   Thirukannamangai4.jpg -> locations/thirukkannamangai/explorations/thirukkannamangai-morning-v4 (rules v4)

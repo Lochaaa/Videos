@@ -1,0 +1,40 @@
+{
+ "character": "peyalvar",
+ "status": "locked",
+ "approved": "2026-11-17",
+ "design_version": "v8",
+ "identity_refs": {
+  "a": [
+   "sheet/style-a/peyalvar-identity-ref-v8.png"
+  ],
+  "b": [
+   "sheet/style-b/peyalvar-identity-ref-v8.png"
+  ],
+  "c": [
+   "sheet/style-c/peyalvar-turnaround-c1-codex.png",
+   "sheet/style-c/peyalvar-expressions-c1-codex.png"
+  ]
+ },
+ "higgsfield_elements": {
+  "a": "0b723910-d4de-44be-8bbc-1d49ff1d5865",
+  "b": "1007c880-c0b9-4233-bd37-2ef43161ca0b",
+  "c": "63d2191b-c698-41a8-a394-c74c0d73cc7a"
+ },
+ "final_sheets": {
+  "a": [
+   "sheet/style-a/peyalvar-turnaround-marks12-codex.png",
+   "sheet/style-a/peyalvar-expressions-marks12-codex.png"
+  ],
+  "b": [
+   "sheet/style-b/peyalvar-turnaround-marks12c-codex.png",
+   "sheet/style-b/peyalvar-expressions-marks12c-codex.png"
+  ],
+  "approved": "2026-11-17",
+  "known_issue": "Style B turnaround neck marks are small hollow U shapes (expressions are correct); correct per shot at keyframe stage.",
+  "c": [
+   "sheet/style-c/peyalvar-turnaround-c1-codex.png",
+   "sheet/style-c/peyalvar-expressions-c1-codex.png"
+  ],
+  "c_approved": "2026-11-17 (director; film style)"
+ }
+}

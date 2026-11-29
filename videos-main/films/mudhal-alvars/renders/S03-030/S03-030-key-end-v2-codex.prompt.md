@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-19): S03-030-key-end-v1-codex tone-matched to the approved S03-030-key-v6-codex (per-channel mean/std; Codex edits brighten). Painting prompt: see S03-030-key-end-v1-codex.prompt.md.

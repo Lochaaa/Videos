@@ -1,0 +1,24 @@
+{
+ "approved": "director 2026-11-19 standing approval (<=100 credits, balance >= 200); note 20261120-064957-7e24 (fainter silhouette first, then unease, no recoil); director 'continue' 2026-11-20; two takes, 36 credits",
+ "credits": 36,
+ "jobs": {
+  "S05-010": {
+   "model": "seedance_2_0",
+   "dur": 4,
+   "count": 2,
+   "start_media": "c8981489-30c2-4e62-bd4c-2815ed0fabc9",
+   "start": "renders/S05-010/S05-010-key-v4-codex.png",
+   "end_media": "51d719b9-627c-42d4-8ee9-f5d83abfa9fb",
+   "end": "renders/S05-010/S05-010-key-end-v6-codex.png",
+   "jobs": [
+    "372600a1-5833-4eb3-acdd-baf9895dec9e",
+    "847a62fb-a32d-4523-a87a-53fa8bfe8d49"
+   ],
+   "prompt": "prompts/S05-010-motion-v7.md (sent verbatim)",
+   "out": [
+    "renders/S05-010/S05-010-take-09-seedance-raw.mp4",
+    "renders/S05-010/S05-010-take-10-seedance-raw.mp4"
+   ]
+  }
+ }
+}

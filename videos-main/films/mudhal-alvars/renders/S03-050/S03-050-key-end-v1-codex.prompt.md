@@ -1,0 +1,1 @@
+COPY (2026-11-17): the director-approved keyframe S03-050-key-v2 showed the END state of the action, so it is used as the END frame; the start is painted by edit. Painting prompt: see S03-050-key-v2-codex.prompt.md / prompts/.

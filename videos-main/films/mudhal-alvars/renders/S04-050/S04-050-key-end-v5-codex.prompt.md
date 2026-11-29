@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-18): S04-050-key-end-v4 tone-matched to the previously approved end S04-050-key-end-v3 (per-channel mean/std). Painting prompt: see prompts/S04-050-key-end-v4.md (end frame at the start's wide framing; director note: the shot 'transformed').

@@ -1,0 +1,46 @@
+{
+ "shot": "S05-030",
+ "start": "2ff27bcd-4732-4e07-bc9f-04898fa5e854",
+ "end": "01735739-3bd7-4af3-a416-81530c21b9ab",
+ "prompt": "prompts/S05-030-motion-v1.md",
+ "jobs": {
+  "kling3_0": {
+   "job_id": "ed112ca5-96f6-499f-b901-60786fc44439",
+   "settings": "pro, 5s, sound off",
+   "credits": 8.75
+  },
+  "minimax_h3": {
+   "job_id": "70d065d7-9e11-4ee3-8ba3-80d35924f491",
+   "settings": "2K, 5s",
+   "credits": 10
+  },
+  "seedance_2_0": {
+   "job_id": "973d0063-da7a-4105-8145-172d303ab6dd",
+   "settings": "720p std, 5s, no audio",
+   "credits": 22.5
+  }
+ },
+ "style_tests": {
+  "stylec_seedance": {
+   "job_id": "bc7a2f34-c4f4-4f19-809f-f184778bcbb8",
+   "start": "4cef1853-ded2-4992-a45e-be30b13e62ad",
+   "end": "d2feec1d-eff4-4f0a-a92b-80a2a9a88682",
+   "start_file": "renders/style-c/style-c1-presence-start-codex.png",
+   "end_file": "renders/style-c/style-c1-presence-end-codex.png",
+   "prompt": "prompts/S05-030-motion-stylec-v1.md",
+   "settings": "720p std, 5s, no audio",
+   "credits": 22.5
+  },
+  "stylec_seedance_v2": {
+   "job_id": "5d50d2b8-a343-4bb2-b14b-f130935d3e81",
+   "start": "1074f532-f069-4153-ae12-50c51088a5dc",
+   "end": "2ef30b5b-d22a-4218-990d-1a8591e7a5da",
+   "start_file": "renders/style-c/style-c1-presence-start-v2-codex.png",
+   "end_file": "renders/style-c/style-c1-presence-end-v2-codex.png",
+   "prompt": "prompts/S05-030-motion-stylec-v2.md",
+   "settings": "720p std, 5s, no audio",
+   "credits": 22.5,
+   "why": "v1 light started inside Bhoothathalvar chest mark; v2 high angle + light in empty air"
+  }
+ }
+}

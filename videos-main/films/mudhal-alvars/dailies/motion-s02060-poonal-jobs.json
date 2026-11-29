@@ -1,0 +1,7 @@
+{
+ "approved": "director 2026-11-18: 'You have my approval. Go and fix and ready the cut as soon as possible.' (end frame key-end-v4; two takes, 36 credits)",
+ "credits": 36,
+ "jobs": {"S02-060": {"model": "seedance_2_0", "dur": 4, "count": 2, "start_media": "ede5ffac-23ca-44da-b8f8-b43e50d59634", "end_media": "068ea7c3-9132-4119-82bc-d9261783db29",
+   "jobs": ["111847da-0c05-4bc1-9ad4-f22d30f935b5", "92729297-3e6a-4ef9-b259-331b443b87aa"], "prompt": "prompts/S02-060-motion-v3.md",
+   "out": ["renders/S02-060/S02-060-take-02-seedance-raw.mp4", "renders/S02-060/S02-060-take-03-seedance-raw.mp4"]}}
+}

@@ -1,0 +1,10 @@
+{
+ "key": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/key-v1.png",
+ "box_file": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/_footfix/box.txt",
+ "edit": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/_footfix/crop-edit-v1.png",
+ "out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/key-v1b.png",
+ "mask_out": "/Users/srikanthsamudrala/Documents/Projects/video-ai/films/thirumangai-alvar/renders/S07-270/_footfix/paste-mask-v1.png",
+ "polys": [[[140,262],[150,232],[200,203],[262,178],[292,148],[345,160],[392,190],[432,214],[458,250],[462,300],[425,314],[300,316],[200,310],[148,294]]],
+ "feather": 5,
+ "border": 12
+}

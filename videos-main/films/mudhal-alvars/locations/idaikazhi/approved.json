@@ -1,0 +1,60 @@
+{
+  "location": "idaikazhi",
+  "status": "locked",
+  "approved": "2026-11-17",
+  "set_plates": {
+    "dark-storm": {
+      "a": "explorations/idaikazhi-master-dark-v2-stylea-codex.png",
+      "b": "explorations/idaikazhi-master-dark-v2-styleb-codex.png",
+      "c": "sheet/style-c/idaikazhi-master-dark-c1b-codex.png"
+    },
+    "dark-storm-readable": {
+      "c": "sheet/style-c/idaikazhi-master-dark-c1-codex.png"
+    },
+    "one-lamp": {
+      "c": "sheet/style-c/idaikazhi-master-one-lamp-c1-codex.png"
+    },
+    "two-lamps": {
+      "c": "sheet/style-c/idaikazhi-master-two-lamps-c1-codex.png"
+    },
+    "presence": {
+      "c": "sheet/style-c/idaikazhi-master-presence-c1-codex.png"
+    },
+    "darshan": {
+      "c": "sheet/style-c/idaikazhi-master-darshan-c1-codex.png"
+    },
+    "angle-frontdoor-dark": {
+      "c": "sheet/style-c/idaikazhi-frontdoor-dark-c1-codex.png"
+    },
+    "angle-innerdoor-dark": {
+      "c": "sheet/style-c/idaikazhi-innerdoor-dark-c1-codex.png"
+    },
+    "angle-reverse-dark": {
+      "c": "sheet/style-c/idaikazhi-reverse-dark-c1-codex.png"
+    },
+    "angle-seated-dark": {
+      "c": "sheet/style-c/idaikazhi-seated-dark-c1-codex.png"
+    },
+    "angle-topdown-dark": {
+      "c": "sheet/style-c/idaikazhi-topdown-dark-c1-codex.png"
+    },
+    "size-reference": {
+      "c": "sheet/style-c/idaikazhi-scale-circle-c1-codex.png"
+    }
+  },
+  "size_reference": {
+    "a": "../../renders/style-tests/scale-test-idaikazhi-circle-v2-stylea-codex.png",
+    "b": "../../renders/style-tests/scale-test-idaikazhi-circle-v2-styleb-codex.png"
+  },
+  "layout": "floorplan-ref.png",
+  "lighting_states_pending": [],
+  "higgsfield_elements": {
+    "a": null,
+    "b": null,
+    "c": null
+  },
+  "style_c_approved": "2026-11-17 (director: all Style C plates approved; dark-storm = near-black c1b for moments before anything happens, c1 indigo where the room must read)",
+  "director_notes": [
+    "2026-11-17: in shots with the Alvars before the presence, the ROOM must be very dark (near-black like the c1b plate); the Alvars stay readable in cold blue light from the front door."
+  ]
+}

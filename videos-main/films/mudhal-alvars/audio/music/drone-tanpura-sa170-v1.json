@@ -1,0 +1,10 @@
+{
+ "sa_hz": 170.0,
+ "first_string": "Pa",
+ "first_hz": 127.5,
+ "kharaj_hz": 85.0,
+ "cycle_s": 5.2,
+ "seconds": 70.0,
+ "seed": 7,
+ "peak_dbfs": -6
+}

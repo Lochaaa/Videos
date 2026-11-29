@@ -1,0 +1,9 @@
+STYLE: Stylised 2D animated feature frame painted in ink and watercolour. Characters are drawn in an elegant Indian folk-illustration manner: graceful elongated figures, almond eyes, simplified readable faces, confident brush-ink contour lines that thicken and thin, filled with a few flat transparent watercolour washes, one crisp hard-edged shadow shape and one hard-edged light shape per form; decorative pattern only on textile borders. Light is drawn as solid graphic shapes of warm gold and cold blue that sit on top of the forms. The world behind them is wet-in-wet watercolour and gouache that blooms, granulates, splatters and runs off the edges of the frame onto visible paper, in mood colours that follow the emotion of the moment (deep indigo and violet for darkness and storm, saffron and gold where divine light falls). Visible paper grain, dry-brush marks and a touch of halftone in the deepest shadows. Limited palette, strong value contrast, hand-made and imperfect. Bodies are lean and softly modelled, never muscular or bodybuilder-like. No airbrushed gradients, no waxy or glossy skin, no bloom haze, no photo detail; not 3D, not anime.
+
+SCENE: TASK: A CLOSE-UP of the Alvar's bronze FACE from image 1, horizontal 16:9: the face centred, the tall striped headcloth above, the namam clear, the vel blade at the right edge, warm lamp light from below, the dark sanctum behind. Keep the bronzes, their faces, dressing, garlands, colours and the painted Style C technique of image 1 EXACTLY; only re-frame as described.
+
+COMPOSITION: Horizontal 16:9 film frame. No text.
+
+REFERENCE IMAGES: Image 1 is the DIRECTOR-APPROVED painting of the Thiruvali-Thirunagari bronze images (restyled from his photo): the source for everything in the frame. Image 2 is the STYLE ANCHOR: technique only.
+
+AVOID: changing the faces, dressing or colours of the bronzes; adding people; any text, watermark or signature; photorealism; 3D render; anime

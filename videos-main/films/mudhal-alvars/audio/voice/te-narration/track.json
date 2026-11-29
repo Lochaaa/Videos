@@ -1,0 +1,117 @@
+{
+ "clips": [
+  {
+   "id": "c-20261121-142356-3898",
+   "file": "20261121-142356-3898",
+   "in": 0.02,
+   "out": 38.22,
+   "name": "Paravastu Swami Text to Speech Nov 21 2026.mp3",
+   "source": "upload"
+  },
+  {
+   "id": "c-20261121-143155-b97f",
+   "file": "20261121-143155-b97f",
+   "in": 0.0,
+   "out": 31.18,
+   "name": "Paravastu Swami Text to Speech Nov 21 2026 _1_.mp3",
+   "source": "upload"
+  },
+  {
+   "id": "c-20261121-143643-709a",
+   "file": "20261121-143643-709a",
+   "in": 0.0,
+   "out": 31.46,
+   "name": "Paravastu Swami Text to Speech Nov 21 2026 _2_.mp3",
+   "source": "upload"
+  },
+  {
+   "id": "c-20261121-144017-05a9",
+   "file": "20261121-144017-05a9",
+   "in": 0.0,
+   "out": 38.26,
+   "name": "Paravastu Swami Text to Speech Nov 21 2026 _3_.mp3",
+   "source": "upload"
+  },
+  {
+   "id": "c-20261121-150706-a0ab",
+   "file": "20261121-150706-a0ab",
+   "in": 0.04,
+   "out": 3.82,
+   "name": "Paravastu Swami Text to Speech Nov 21 2026 (4).mp3",
+   "source": "upload"
+  },
+  {
+   "id": "c-20261121-152557-409f",
+   "file": "20261121-152557-409f",
+   "in": 0.06,
+   "out": 27.22,
+   "name": "Paravastu Swami Text to Speech Nov 21 2026 (6).mp3",
+   "source": "upload"
+  }
+ ],
+ "placement": {
+  "L01": {
+   "clip": "c-20261121-142356-3898",
+   "in": 0.0,
+   "out": 38.348,
+   "nudge": 0.5,
+   "gain_db": 0.0
+  },
+  "L05": {
+   "clip": "c-20261121-143155-b97f",
+   "in": 0.0,
+   "out": 31.242,
+   "nudge": -2.9,
+   "gain_db": 0.0
+  },
+  "L12": {
+   "clip": "c-20261121-143643-709a",
+   "in": 0.0,
+   "out": 25.18,
+   "nudge": -20.7,
+   "gain_db": 0.0
+  },
+  "L15": {
+   "clip": "c-20261121-144017-05a9",
+   "in": 0.0,
+   "out": 14.72,
+   "nudge": -8.615,
+   "gain_db": 0.0
+  },
+  "L02": {
+   "clip": "c-20261121-144017-05a9",
+   "in": 16.4,
+   "out": 20.57,
+   "nudge": 131.0,
+   "gain_db": 0.0
+  },
+  "L03": {
+   "clip": "c-20261121-144017-05a9",
+   "in": 22.34,
+   "out": 30.87,
+   "nudge": 152.0,
+   "gain_db": 0.0
+  },
+  "L16": {
+   "clip": "c-20261121-152557-409f",
+   "in": 0.0,
+   "out": 27.324,
+   "nudge": -10.393,
+   "gain_db": 0.0
+  },
+  "L04": {
+   "clip": "c-20261121-150706-a0ab",
+   "in": 0.0,
+   "out": 4.049,
+   "nudge": 62.6,
+   "gain_db": 0.0
+  },
+  "L11": {
+   "clip": "c-20261121-143643-709a",
+   "in": 25.18,
+   "out": 31.556,
+   "nudge": 20.58,
+   "gain_db": 0.0
+  }
+ }
+}

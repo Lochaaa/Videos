@@ -1,0 +1,16 @@
+Inside_Mudumalai_National_Park.jpg
+  page: https://commons.wikimedia.org/wiki/File:Inside_Mudumalai_National_Park.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/3/34/Inside_Mudumalai_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Somdeep0401*
+  use: LANDSCAPE dry deciduous jungle of the Tamil-Kerala-Karnataka border; check for modern road surface before use
+  note: Forest road inside Mudumalai National Park
+
+Nelliyampathy_forests-Karashoori_area.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nelliyampathy_forests-Karashoori_area.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/1/1b/Nelliyampathy_forests-Karashoori_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Shino jacob koottanad
+  use: LANDSCAPE dense Western Ghats forest slope for darker stretches of the highway
+  note: Nelliyampathy forests,Karashoori area
+

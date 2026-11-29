@@ -1,0 +1,1 @@
+POST GRADE, no generation (2026-11-17): S07-010-key-v2-codex.png with a luminance-only gamma 1.52 (hue and saturation kept; mean luma 92 -> 60) for the director's light ramp (the light builds gradually to Perumal). Regraded once the same day before review (the first per-channel grade over-saturated the reds). Painting prompt: see the source's .prompt.md.

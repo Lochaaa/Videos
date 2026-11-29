@@ -1,0 +1,40 @@
+A_farmer_and_his_cows.jpg
+  page: https://commons.wikimedia.org/wiki/File:A_farmer_and_his_cows.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/d/d2/A_farmer_and_his_cows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  author: Jayaseerlourdhuraj
+  use: LANDSCAPE/PROP Tamil farmer ploughing a flooded paddy with a pair of bullocks and a wooden plough, coconut palms and green fields beyond: the delta in planting season; AVOID the pylons, power lines, painted horns and modern shirt
+  note: This media file was uploaded as a part of the TamilWiki Media Contest.
+
+Ambasamudram_Alvarkurichi.jpg
+  page: https://commons.wikimedia.org/wiki/File:Ambasamudram_Alvarkurichi.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/3/3e/Ambasamudram_Alvarkurichi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Lokesh Ramachandra
+  use: LANDSCAPE palmyra palms at dawn over fields: palmyra silhouettes are the signature skyline of Tamil plains country
+  note: Dawn at Palmyra
+
+Paddy_Fields_Thanjavur.jpg
+  page: https://commons.wikimedia.org/wiki/File:Paddy_Fields_Thanjavur.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/9/94/Paddy_Fields_Thanjavur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  author: Ricardo.martins
+  use: LANDSCAPE Kaveri-delta paddy (Thanjavur district): flat green fields to the horizon, bunds and tree lines; the Vayalali / Thiruvali country (remove any power lines or pump houses)
+  note: Paddy Fields in Thanjavur district of Tamil Nadu
+
+Paddy_field_full_of_spider_web_IMG_5005.jpg
+  page: https://commons.wikimedia.org/wiki/File:Paddy_field_full_of_spider_web_IMG_5005.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/8/89/Paddy_field_full_of_spider_web_IMG_5005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: PJeganathan
+  use: LANDSCAPE early-morning delta paddy (Thanjavur district) with dew and spider webs: low mist light cue for a dawn or dusk ambush road
+  note: Paddy field full of spider webs in Thanjavur district
+
+Palymyra_in_Tamil_Nadu.jpg
+  page: https://commons.wikimedia.org/wiki/File:Palymyra_in_Tamil_Nadu.jpg
+  file: https://upload.wikimedia.org/wikipedia/commons/3/39/Palymyra_in_Tamil_Nadu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  author: Lokeswaran Kaliyappan
+  use: PLANT palmyra (Borassus flabellifer), the state tree: crown and fan-leaf detail for roadside and field-edge palms (also the source of palm-leaf manuscripts)
+  note: The Asian palmyra palm (Borassus flabellifer), commonly known as the palmyra tree, is a large, sturdy fan palm native to South and Southeast Asia. It is the official state tree of Tamil Nadu and the n
+
