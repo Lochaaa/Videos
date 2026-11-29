@@ -30,6 +30,9 @@ for s in yaml.safe_load((FILM / "shots.yaml").read_text())["shots"]:
         continue
     t = t.replace("\n\nCHARACTER (", f"\n\nCAST RULES: {RULES}\n\nCHARACTER (", 1)
     t = re.sub(r"(\n\nAVOID: [^\n]*)", lambda m: m.group(1).rstrip(". ") + AVOID_ADD + ".", t, count=1)
+    if "bhima" in ids:   # director notes 2026-11-29: Bhima well built; the generic lean-body AVOID would fight his gita
+        t = t.replace("defined pectorals, six-pack abs or bodybuilder physiques",
+                      "exaggerated bodybuilder physiques, bulging veins or shredded six-pack abs (Bhima is powerfully built with clearly shaped chest, shoulder and arm muscles; the other brothers stay lean)")
     p.write_text(t)
     n += 1
 print(f"cast rules added to {n} prompts")
