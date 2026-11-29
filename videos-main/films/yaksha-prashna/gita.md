@@ -1,8 +1,8 @@
 # Yaksha Prashna: Film Gita (draft)
 
-Working title: **The Yaksha's Questions (Yaksha Prashna)** **[FLAG: confirm the title; the brief said "Yaksha Paksha"]**
+Title: **Yaksha Prashna** (director 2026-11-29).
 
-Status: **pre-production, Phase 1 (research and story)** (director brief 2026-11-29). An independent new film: it
+Status: **pre-production: storyboard draft v1** (2026-11-29). Story approved for breakdown with the director's decisions below. An independent new film: it
 uses no production files from `mudhal-alvars` or `thirumangai-alvar`. Nothing here is approved; only the director
 approves or locks.
 
@@ -17,6 +17,16 @@ before his own mother's sons. The Yaksha is revealed as Dharma, his father, who 
 Source: Mahabharata, Vana Parva, Araneya Parva (see `research/source-notes.md`).
 Story: `script.md` (DRAFT v1).
 
+## Director decisions (2026-11-29, answers to the story draft v1)
+
+1. Style: **Style C v1** (ok).
+2. Runtime: option **(b)**: cut the friends and gain/happiness questions and the third boon.
+3. The four brothers **die** at the lake ("dead"); shown peaceful and unhurt, brought back to life by Dharma.
+4. The voice, crane, Yaksha, deer and Dharma Deva are **one being**; **no Yama iconography** (ok).
+5. Characters live in the **shared library** (`library/characters/`), linked with `tools/cast.py` (ok).
+6. The conduct-not-birth question: **soften** (now: "what makes a person truly noble: birth, learning or conduct?").
+7. Title: **Yaksha Prashna**.
+
 ## Director brief (2026-11-29, summary)
 
 - About 8–10 minutes; ten sequences (the forest, the deer and the search for water, the lake, the voice, the falls,
@@ -27,14 +37,14 @@ Story: `script.md` (DRAFT v1).
 - Work phase by phase; the story waits for the director's approval before the production breakdown.
 - No approvals, no locks, no paid generation, no changes to existing films.
 
-## Style (proposal, not decided)
+## Style (director 2026-11-29: Style C)
 
-**Proposed: Style C v1** (`style/style-c.md`, ink and watercolour), the studio's established mythology look: crisp
+**Style C v1** (`style/style-c.md`, ink and watercolour), the studio's established mythology look: crisp
 inked figures, flat watercolour washes, mood-coloured painterly worlds. It already matches the brief (2D,
-painterly backgrounds, cinematic graphic light, no photo detail). **[FLAG: director's choice]** The alternative is a
+painterly backgrounds, cinematic graphic light, no photo detail). The alternative was a
 cleaner cel-shaded cartoon look (clean dark-brown outlines, flat cel fills, warm earthy palette; the reference
 image of the Yaksha Prashna production skill). Using it would need a new `style/style-d-*.md`, so it is not proposed
-unless the director asks.
+unless the director asks. (Not chosen.)
 
 Mood palette per scene (colour script draft):
 
@@ -51,7 +61,7 @@ Mood palette per scene (colour script draft):
 | 9 Revelation | the lake turns to lamp-gold, warm white | divine joy |
 | 10 Return | rose-gold dawn, fresh green | resolve, peace |
 
-## Cast (proposed ids; no designs yet)
+## Cast (shared library characters, `cast.yaml`; all `exploration`, no designs approved)
 
 | id | who | notes |
 |---|---|---|
@@ -62,17 +72,15 @@ Mood palette per scene (colour script draft):
 | sahadeva | the fifth, twin; Madri's son | thoughtful, observant; distinct face and hair from Nakula |
 | yaksha | the lake's guardian: the voice, the crane, the towering Yaksha | three forms of one being |
 | dharma-deva | Dharma revealed; Yudhishthira's father | serene, luminous, human-scale; no Yama iconography (proposal) |
-| brahmin | the Brahmin who lost his arani | brief role; scenes 2 and 10 |
+| arani-brahmin | the Brahmin who lost his arani | brief role; scenes 2 and 10 |
 | dharma-deer | the deer (Dharma in disguise) | natural, beautiful, a faint gold light in the eye (proposal) |
 | baka-crane | the white crane on the lake | a natural bird; the Yaksha's voice comes through it |
 
-**[FLAG: where the characters live]** Studio convention puts every character in the shared library
-(`library/characters/<id>/`, linked into the film with `tools/cast.py`). The brief says to keep all new material in
-the film folder. The Pandavas and Dharma are new to the studio and could be reused in later Mahabharata films, so the
-proposal is to make them library characters (new folders only; no existing character is touched). The alternative is
-to keep them inside `films/yaksha-prashna/` as film-only characters. Nothing is created until the director chooses.
+Cast rules: `characters/_cast-rules.md` -> `library/characters/_rules/pandava-cast-rules.md` (draft v1). Exploration prompts
+(not run): `library/characters/<id>/explorations/<id>-explore-v1.prompt.md`; the five brothers' line-up:
+`characters/_lineups/pandavas-lineup-explore-v1.prompt.md`.
 
-## Locations (proposed ids)
+## Locations (`locations/<id>/gita.md`, all exploration v1)
 
 | id | what | states |
 |---|---|---|
@@ -89,7 +97,8 @@ Yaksha's tree is on the far shore at right.
 ## Respect rules
 
 - A sacred epic, told with reverence. No slapstick, no caricature, no comic relief.
-- The four brothers are never shown hurt: **no wounds, no blood, no distress**. They lie as if peacefully asleep.
+- The four brothers die (director 2026-11-29) but are never shown hurt: **no wounds, no blood, no grey skin, no
+  distress**. They lie peacefully, eyes closed, exactly themselves.
 - The Yaksha is awe-inspiring, never grotesque or a horror monster.
 - Dharma Deva is dignified and luminous: human proportions, calm face, controlled golden light.
 - Yudhishthira never shows contempt; even under threat he answers with folded hands.
@@ -98,21 +107,19 @@ Yaksha's tree is on the far shore at right.
 - Draupadi does not appear in the episode (she stays at the hermitage); if shown at all, only in Scene 1, at a
   distance. **[FLAG]**
 
-## Proposed project structure (Phase 7; created only after the story is approved)
+## Project files
 
 ```
 films/yaksha-prashna/
-  gita.md                  this file
-  research/source-notes.md story facts, Q&A table, open flags  (DONE, v1)
-  script.md                beat sheet and script                 (DRAFT v1)
-  cast.yaml                library characters + rules file       (after the cast decision)
-  characters/<id>          symlinks to library/characters/<id>   (after the cast decision)
-  characters/_lineups/     the five brothers side by side
-  locations/_location-rules.md  Dvaitavana setting rules
-  locations/<id>/gita.md   canonical blocks + lighting states; enchanted-lake also gets a floor plan
-  scripts/narration-ta.json, narration-en.json  timed lines (tools/script_lines.py format)
-  shots.yaml               every shot, all `status: draft`
-  prompts/                 keyframe and motion prompts (built with tools/build_prompt.py)
-  storyboard/              storyboard review pages
-  dailies/                 review pages; inbox.jsonl is written only by the app and tools/review_inbox.py
+  gita.md                       this file
+  research/source-notes.md      story facts, Q&A table, flags
+  script.md                     v2 screenplay (generated from the storyboard data; v1 draft: script-draft-v1.md)
+  cast.yaml, characters/        10 library characters (symlinks) + _cast-rules.md + _lineups/
+  locations/                    _location-rules.md + 5 location gitas
+  shots.yaml                    98 shots, 9:49.5, all status: draft
+  scripts/                      narration-ta.json / narration-en.json (+ -read.txt), script-v1-ta.md / script-v1-en.md
+  prompts/                      <shot>-key-sb1.md: 98 storyboard keyframe prompts (built, not sent)
+  storyboard/                   build_storyboard_v1.py (source of shots and lines), add_cast_rules_sb1.py,
+                                build_docs_v1.py, keyframe-jobs-sb1.txt (not run)
+  dailies/                      storyboard-v1.md (review page), review-queue.json
 ```

@@ -1,0 +1,113 @@
+== Scene 1 ==
+N01-001  (narrator)  Twelve years of exile in the forest. A kingdom lost at a game of dice.
+N01-002  (narrator)  And now, those years were nearly over.
+N01-003  (narrator)  The five sons of Pandu.
+N01-004  (narrator)  Yudhishthira, the eldest, who never strayed from dharma.
+N01-005  (narrator)  Bhima, the strongest of all.
+N01-006  (narrator)  Arjuna, the peerless archer.
+N01-007  (narrator)  And the twins, Nakula and Sahadeva.
+
+== Scene 2 ==
+N02-001  (arani-brahmin)  My arani! The sticks that kindle my sacred fire!
+N02-002  (arani-brahmin)  A deer caught them in its antlers and ran into the forest.
+N02-003  (arani-brahmin)  Without them, my fire will die.
+N02-004  (narrator)  The sacred fire was his life's duty. The Pandavas took up their bows at once.
+N02-005  (narrator)  They chased it deep into the forest.
+N02-006  (narrator)  The greatest archers in the world could not strike it.
+N02-007  (narrator)  And then, it was gone.
+N02-008  (narrator)  Weary, hungry and burning with thirst, the five sons of Pandu sat down beneath a banyan tree.
+N02-009  (bhima)  All our strength, all our weapons... and we could not catch one deer.
+N02-010  (yudhishthira)  It is thirst that speaks, brother. Nakula, climb. See if there is water nearby.
+
+== Scene 3 ==
+N03-001  (nakula)  Water! I see cranes, and green water plants. A lake, not far from here!
+N03-002  (yudhishthira)  Go. Drink, and bring water back for us all.
+N03-003  (narrator)  Before him lay a lake, clear as the sky, still as a held breath.
+
+== Scene 4 ==
+N04-001  (yaksha)  Do not be rash, child. This lake is mine.
+N04-002  (yaksha)  Answer my questions first. Then drink, and take the water.
+N04-003  (narrator)  But his thirst was stronger than his caution.
+N04-004  (narrator)  He drank, and fell dead upon the bank.
+
+== Scene 5 ==
+N05-001  (yudhishthira)  Nakula has not returned. Sahadeva, go after your brother.
+N05-002  (yaksha)  Do not be rash, child. Answer my questions first.
+N05-003  (narrator)  Sahadeva drank, to find the strength to carry his brother home. And he too fell.
+N05-004  (yaksha)  Do not be rash.
+N05-005  (narrator)  Arjuna loosed his arrows at the voice, aiming by sound alone.
+N05-006  (yaksha)  Your arrows cannot touch me. Answer my questions, then drink.
+N05-007  (narrator)  In anger and in thirst, he drank.
+N05-008  (bhima)  Whoever has done this, show yourself, and fight me!
+N05-009  (yaksha)  Answer my questions first.
+N05-010  (bhima)  First the water. Then I will find you.
+N05-011  (narrator)  And the strongest of the Pandavas fell like a great tree.
+N05-012  (narrator)  Nakula. Sahadeva. Arjuna. Bhima.
+N05-013  (narrator)  One by one they had come, and one by one they lay dead beside the silent water.
+
+== Scene 6 ==
+N06-001  (narrator)  Yudhishthira waited alone. Then he followed the path to the water.
+N06-002  (yudhishthira)  Bhima... Arjuna... my brothers. Who could have done this to you?
+N06-003  (narrator)  Then, through his grief, Yudhishthira began to look.
+N06-004  (yudhishthira)  No wound from any weapon. No footprint but ours.
+N06-005  (yudhishthira)  Their faces have not changed colour. This is not poison. Some great being has done this.
+N06-006  (yaksha)  I am only a crane, living on small fish. I sent your brothers to death.
+N06-007  (yaksha)  Answer my questions, or you will be the fifth.
+N06-008  (yudhishthira)  No bird could fell these four. Who are you?
+N06-009  (yaksha)  I am a Yaksha. Your brothers would not listen. Will you?
+N06-010  (yudhishthira)  I do not covet what is yours. Ask, and I will answer as best I can.
+
+== Scene 7 ==
+N07-001  (yaksha)  What makes the sun rise? And what makes it set?
+N07-002  (yudhishthira)  Brahman makes the sun rise. Dharma makes it set. And it stands upon Truth.
+N07-003  (yaksha)  What is heavier than the earth? What is higher than the sky?
+N07-004  (yudhishthira)  Mother is heavier than the earth; father, higher than the sky.
+N07-005  (yaksha)  What is swifter than the wind? What outnumbers the grass?
+N07-006  (yudhishthira)  The mind is swifter than the wind. Our thoughts outnumber the grass.
+N07-007  (yaksha)  What sleeps with open eyes? What does not move once born? What has no heart? What grows by its own force?
+N07-008  (yudhishthira)  Fish. Egg. Stone. River.
+N07-009  (yaksha)  What enemy can no one conquer? What disease has no cure?
+N07-010  (yudhishthira)  Anger is the enemy none can conquer; greed, the disease none can cure.
+N07-011  (yaksha)  What makes a person truly noble: birth, learning, or conduct?
+N07-012  (yudhishthira)  Neither birth nor learning. Conduct alone. Learning without good conduct is not enough.
+N07-013  (narrator)  Question after question rang across the water, and Yudhishthira answered every one without fear.
+
+== Scene 8 ==
+N08-001  (yaksha)  What is the greatest wonder in the world?
+N08-002  (yudhishthira)  Every day, living beings go to the house of death.
+N08-003  (yudhishthira)  And yet those who remain live as though they will never die. What could be a greater wonder?
+N08-004  (yaksha)  What is the path?
+N08-005  (yudhishthira)  Argument settles nothing. The scriptures speak in many voices. No single sage is accepted by all.
+N08-006  (yudhishthira)  Dharma's truth lies hidden in a cave. The path is the one the great have walked.
+N08-007  (yaksha)  What is the news?
+N08-008  (yudhishthira)  This world is a great pan. The sun is its fire; the days and nights its fuel; the months and seasons the ladle.
+N08-009  (yudhishthira)  And Time is the cook, cooking all beings within it. That is the news.
+N08-010  (yaksha)  And who is truly a man? Who holds every wealth?
+N08-011  (yudhishthira)  One whose good deeds echo on earth and in heaven is a man.
+N08-012  (yudhishthira)  And one to whom joy and sorrow, past and future are the same, holds every wealth.
+N08-013  (yaksha)  You have answered well. So I grant you this: one of your brothers may live. Choose.
+N08-014  (yudhishthira)  Let Nakula live.
+N08-015  (yaksha)  Nakula? Not Bhima, whose strength has no equal? Not Arjuna, on whom all your hopes rest?
+N08-016  (yudhishthira)  Dharma destroys the one who destroys it, and protects the one who protects it.
+N08-017  (yudhishthira)  My father had two wives, Kunti and Madri. I, Kunti's son, am alive.
+N08-018  (yudhishthira)  Let Madri's son live too, so that both my mothers keep a son.
+N08-019  (yudhishthira)  As Kunti is to me, so is Madri. Compassion is the highest dharma.
+
+== Scene 9 ==
+N09-001  (dharma-deva)  My son. You placed fairness above strength and gain.
+N09-002  (dharma-deva)  So not one, but all your brothers shall live.
+N09-003  (dharma-deva)  I am Dharma, your father. I came to test you.
+N09-004  (dharma-deva)  The deer that took the arani was I.
+N09-005  (dharma-deva)  Ask for boons.
+N09-006  (yudhishthira)  Let the Brahmin's arani be returned, so that his sacred fire never fails.
+N09-007  (dharma-deva)  It is returned.
+N09-008  (yudhishthira)  In the thirteenth year, our year in hiding, let no one recognise us.
+N09-009  (dharma-deva)  Even in your own forms, no one will know you.
+N09-010  (narrator)  And Dharma vanished into the lake's light.
+
+== Scene 10 ==
+N10-001  (narrator)  And so the five sons of Pandu rose again, their thirst quenched, their strength restored.
+N10-002  (narrator)  The Brahmin's sacred fire burned once more.
+N10-003  (narrator)  Strength fell at the lake. Skill fell. Haste fell.
+N10-004  (narrator)  Only the one who stopped, listened, and answered with a fair heart could bring them all back.
+N10-005  (narrator)  Dharma protects the one who protects it.

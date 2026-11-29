@@ -1,0 +1,660 @@
+[
+ {
+  "id": "N01-001",
+  "speaker": "narrator",
+  "text": "Twelve years of exile in the forest. A kingdom lost at a game of dice.",
+  "est_s": 5.6,
+  "shot": "S01-010"
+ },
+ {
+  "id": "N01-002",
+  "speaker": "narrator",
+  "text": "And now, those years were nearly over.",
+  "est_s": 2.6,
+  "shot": "S01-020"
+ },
+ {
+  "id": "N01-003",
+  "speaker": "narrator",
+  "text": "The five sons of Pandu.",
+  "est_s": 1.9,
+  "shot": "S01-030"
+ },
+ {
+  "id": "N01-004",
+  "speaker": "narrator",
+  "text": "Yudhishthira, the eldest, who never strayed from dharma.",
+  "est_s": 3.3,
+  "shot": "S01-040"
+ },
+ {
+  "id": "N01-005",
+  "speaker": "narrator",
+  "text": "Bhima, the strongest of all.",
+  "est_s": 1.9,
+  "shot": "S01-050"
+ },
+ {
+  "id": "N01-006",
+  "speaker": "narrator",
+  "text": "Arjuna, the peerless archer.",
+  "est_s": 1.5,
+  "shot": "S01-060"
+ },
+ {
+  "id": "N01-007",
+  "speaker": "narrator",
+  "text": "And the twins, Nakula and Sahadeva.",
+  "est_s": 2.6,
+  "shot": "S01-070"
+ },
+ {
+  "id": "N02-001",
+  "speaker": "arani-brahmin",
+  "text": "My arani! The sticks that kindle my sacred fire!",
+  "est_s": 3.3,
+  "shot": "S02-010"
+ },
+ {
+  "id": "N02-002",
+  "speaker": "arani-brahmin",
+  "text": "A deer caught them in its antlers and ran into the forest.",
+  "est_s": 4.4,
+  "shot": "S02-020"
+ },
+ {
+  "id": "N02-003",
+  "speaker": "arani-brahmin",
+  "text": "Without them, my fire will die.",
+  "est_s": 2.2,
+  "shot": "S02-030"
+ },
+ {
+  "id": "N02-004",
+  "speaker": "narrator",
+  "text": "The sacred fire was his life's duty. The Pandavas took up their bows at once.",
+  "est_s": 5.6,
+  "shot": "S02-040"
+ },
+ {
+  "id": "N02-005",
+  "speaker": "narrator",
+  "text": "They chased it deep into the forest.",
+  "est_s": 2.6,
+  "shot": "S02-050"
+ },
+ {
+  "id": "N02-006",
+  "speaker": "narrator",
+  "text": "The greatest archers in the world could not strike it.",
+  "est_s": 3.7,
+  "shot": "S02-060"
+ },
+ {
+  "id": "N02-007",
+  "speaker": "narrator",
+  "text": "And then, it was gone.",
+  "est_s": 1.9,
+  "shot": "S02-070"
+ },
+ {
+  "id": "N02-008",
+  "speaker": "narrator",
+  "text": "Weary, hungry and burning with thirst, the five sons of Pandu sat down beneath a banyan tree.",
+  "est_s": 6.3,
+  "shot": "S02-080"
+ },
+ {
+  "id": "N02-009",
+  "speaker": "bhima",
+  "text": "All our strength, all our weapons... and we could not catch one deer.",
+  "est_s": 4.8,
+  "shot": "S02-090"
+ },
+ {
+  "id": "N02-010",
+  "speaker": "yudhishthira",
+  "text": "It is thirst that speaks, brother. Nakula, climb. See if there is water nearby.",
+  "est_s": 5.2,
+  "shot": "S02-100"
+ },
+ {
+  "id": "N03-001",
+  "speaker": "nakula",
+  "text": "Water! I see cranes, and green water plants. A lake, not far from here!",
+  "est_s": 5.2,
+  "shot": "S03-020"
+ },
+ {
+  "id": "N03-002",
+  "speaker": "yudhishthira",
+  "text": "Go. Drink, and bring water back for us all.",
+  "est_s": 3.3,
+  "shot": "S03-030"
+ },
+ {
+  "id": "N03-003",
+  "speaker": "narrator",
+  "text": "Before him lay a lake, clear as the sky, still as a held breath.",
+  "est_s": 5.2,
+  "shot": "S03-050"
+ },
+ {
+  "id": "N04-001",
+  "speaker": "yaksha",
+  "text": "Do not be rash, child. This lake is mine.",
+  "est_s": 3.3,
+  "shot": "S04-020"
+ },
+ {
+  "id": "N04-002",
+  "speaker": "yaksha",
+  "text": "Answer my questions first. Then drink, and take the water.",
+  "est_s": 3.7,
+  "shot": "S04-030"
+ },
+ {
+  "id": "N04-003",
+  "speaker": "narrator",
+  "text": "But his thirst was stronger than his caution.",
+  "est_s": 3.0,
+  "shot": "S04-040"
+ },
+ {
+  "id": "N04-004",
+  "speaker": "narrator",
+  "text": "He drank, and fell dead upon the bank.",
+  "est_s": 3.0,
+  "shot": "S04-050"
+ },
+ {
+  "id": "N05-001",
+  "speaker": "yudhishthira",
+  "text": "Nakula has not returned. Sahadeva, go after your brother.",
+  "est_s": 3.7,
+  "shot": "S05-010"
+ },
+ {
+  "id": "N05-002",
+  "speaker": "yaksha",
+  "text": "Do not be rash, child. Answer my questions first.",
+  "est_s": 3.3,
+  "shot": "S05-030"
+ },
+ {
+  "id": "N05-003",
+  "speaker": "narrator",
+  "text": "Sahadeva drank, to find the strength to carry his brother home. And he too fell.",
+  "est_s": 5.9,
+  "shot": "S05-040"
+ },
+ {
+  "id": "N05-004",
+  "speaker": "yaksha",
+  "text": "Do not be rash.",
+  "est_s": 1.5,
+  "shot": "S05-060"
+ },
+ {
+  "id": "N05-005",
+  "speaker": "narrator",
+  "text": "Arjuna loosed his arrows at the voice, aiming by sound alone.",
+  "est_s": 4.1,
+  "shot": "S05-070"
+ },
+ {
+  "id": "N05-006",
+  "speaker": "yaksha",
+  "text": "Your arrows cannot touch me. Answer my questions, then drink.",
+  "est_s": 3.7,
+  "shot": "S05-080"
+ },
+ {
+  "id": "N05-007",
+  "speaker": "narrator",
+  "text": "In anger and in thirst, he drank.",
+  "est_s": 2.6,
+  "shot": "S05-090"
+ },
+ {
+  "id": "N05-008",
+  "speaker": "bhima",
+  "text": "Whoever has done this, show yourself, and fight me!",
+  "est_s": 3.3,
+  "shot": "S05-110"
+ },
+ {
+  "id": "N05-009",
+  "speaker": "yaksha",
+  "text": "Answer my questions first.",
+  "est_s": 1.5,
+  "shot": "S05-120"
+ },
+ {
+  "id": "N05-010",
+  "speaker": "bhima",
+  "text": "First the water. Then I will find you.",
+  "est_s": 3.0,
+  "shot": "S05-120"
+ },
+ {
+  "id": "N05-011",
+  "speaker": "narrator",
+  "text": "And the strongest of the Pandavas fell like a great tree.",
+  "est_s": 4.1,
+  "shot": "S05-130"
+ },
+ {
+  "id": "N05-012",
+  "speaker": "narrator",
+  "text": "Nakula. Sahadeva. Arjuna. Bhima.",
+  "est_s": 1.9,
+  "shot": "S05-140"
+ },
+ {
+  "id": "N05-013",
+  "speaker": "narrator",
+  "text": "One by one they had come, and one by one they lay dead beside the silent water.",
+  "est_s": 6.3,
+  "shot": "S05-140"
+ },
+ {
+  "id": "N06-001",
+  "speaker": "narrator",
+  "text": "Yudhishthira waited alone. Then he followed the path to the water.",
+  "est_s": 4.4,
+  "shot": "S06-020"
+ },
+ {
+  "id": "N06-002",
+  "speaker": "yudhishthira",
+  "text": "Bhima... Arjuna... my brothers. Who could have done this to you?",
+  "est_s": 4.1,
+  "shot": "S06-040"
+ },
+ {
+  "id": "N06-003",
+  "speaker": "narrator",
+  "text": "Then, through his grief, Yudhishthira began to look.",
+  "est_s": 3.3,
+  "shot": "S06-050"
+ },
+ {
+  "id": "N06-004",
+  "speaker": "yudhishthira",
+  "text": "No wound from any weapon. No footprint but ours.",
+  "est_s": 3.3,
+  "shot": "S06-060"
+ },
+ {
+  "id": "N06-005",
+  "speaker": "yudhishthira",
+  "text": "Their faces have not changed colour. This is not poison. Some great being has done this.",
+  "est_s": 5.9,
+  "shot": "S06-070"
+ },
+ {
+  "id": "N06-006",
+  "speaker": "yaksha",
+  "text": "I am only a crane, living on small fish. I sent your brothers to death.",
+  "est_s": 5.6,
+  "shot": "S06-080"
+ },
+ {
+  "id": "N06-007",
+  "speaker": "yaksha",
+  "text": "Answer my questions, or you will be the fifth.",
+  "est_s": 3.3,
+  "shot": "S06-090"
+ },
+ {
+  "id": "N06-008",
+  "speaker": "yudhishthira",
+  "text": "No bird could fell these four. Who are you?",
+  "est_s": 3.3,
+  "shot": "S06-100"
+ },
+ {
+  "id": "N06-009",
+  "speaker": "yaksha",
+  "text": "I am a Yaksha. Your brothers would not listen. Will you?",
+  "est_s": 4.1,
+  "shot": "S06-120"
+ },
+ {
+  "id": "N06-010",
+  "speaker": "yudhishthira",
+  "text": "I do not covet what is yours. Ask, and I will answer as best I can.",
+  "est_s": 5.9,
+  "shot": "S06-130"
+ },
+ {
+  "id": "N07-001",
+  "speaker": "yaksha",
+  "text": "What makes the sun rise? And what makes it set?",
+  "est_s": 3.7,
+  "shot": "S07-010"
+ },
+ {
+  "id": "N07-002",
+  "speaker": "yudhishthira",
+  "text": "Brahman makes the sun rise. Dharma makes it set. And it stands upon Truth.",
+  "est_s": 5.2,
+  "shot": "S07-020"
+ },
+ {
+  "id": "N07-003",
+  "speaker": "yaksha",
+  "text": "What is heavier than the earth? What is higher than the sky?",
+  "est_s": 4.4,
+  "shot": "S07-030"
+ },
+ {
+  "id": "N07-004",
+  "speaker": "yudhishthira",
+  "text": "Mother is heavier than the earth; father, higher than the sky.",
+  "est_s": 4.1,
+  "shot": "S07-040"
+ },
+ {
+  "id": "N07-005",
+  "speaker": "yaksha",
+  "text": "What is swifter than the wind? What outnumbers the grass?",
+  "est_s": 3.7,
+  "shot": "S07-050"
+ },
+ {
+  "id": "N07-006",
+  "speaker": "yudhishthira",
+  "text": "The mind is swifter than the wind. Our thoughts outnumber the grass.",
+  "est_s": 4.4,
+  "shot": "S07-050"
+ },
+ {
+  "id": "N07-007",
+  "speaker": "yaksha",
+  "text": "What sleeps with open eyes? What does not move once born? What has no heart? What grows by its own force?",
+  "est_s": 7.8,
+  "shot": "S07-060"
+ },
+ {
+  "id": "N07-008",
+  "speaker": "yudhishthira",
+  "text": "Fish. Egg. Stone. River.",
+  "est_s": 1.5,
+  "shot": "S07-060"
+ },
+ {
+  "id": "N07-009",
+  "speaker": "yaksha",
+  "text": "What enemy can no one conquer? What disease has no cure?",
+  "est_s": 4.1,
+  "shot": "S07-070"
+ },
+ {
+  "id": "N07-010",
+  "speaker": "yudhishthira",
+  "text": "Anger is the enemy none can conquer; greed, the disease none can cure.",
+  "est_s": 4.8,
+  "shot": "S07-080"
+ },
+ {
+  "id": "N07-011",
+  "speaker": "yaksha",
+  "text": "What makes a person truly noble: birth, learning, or conduct?",
+  "est_s": 3.7,
+  "shot": "S07-090"
+ },
+ {
+  "id": "N07-012",
+  "speaker": "yudhishthira",
+  "text": "Neither birth nor learning. Conduct alone. Learning without good conduct is not enough.",
+  "est_s": 4.8,
+  "shot": "S07-100"
+ },
+ {
+  "id": "N07-013",
+  "speaker": "narrator",
+  "text": "Question after question rang across the water, and Yudhishthira answered every one without fear.",
+  "est_s": 5.6,
+  "shot": "S07-110"
+ },
+ {
+  "id": "N08-001",
+  "speaker": "yaksha",
+  "text": "What is the greatest wonder in the world?",
+  "est_s": 3.0,
+  "shot": "S08-010"
+ },
+ {
+  "id": "N08-002",
+  "speaker": "yudhishthira",
+  "text": "Every day, living beings go to the house of death.",
+  "est_s": 3.7,
+  "shot": "S08-030"
+ },
+ {
+  "id": "N08-003",
+  "speaker": "yudhishthira",
+  "text": "And yet those who remain live as though they will never die. What could be a greater wonder?",
+  "est_s": 6.7,
+  "shot": "S08-030"
+ },
+ {
+  "id": "N08-004",
+  "speaker": "yaksha",
+  "text": "What is the path?",
+  "est_s": 1.5,
+  "shot": "S08-040"
+ },
+ {
+  "id": "N08-005",
+  "speaker": "yudhishthira",
+  "text": "Argument settles nothing. The scriptures speak in many voices. No single sage is accepted by all.",
+  "est_s": 5.9,
+  "shot": "S08-050"
+ },
+ {
+  "id": "N08-006",
+  "speaker": "yudhishthira",
+  "text": "Dharma's truth lies hidden in a cave. The path is the one the great have walked.",
+  "est_s": 5.9,
+  "shot": "S08-050"
+ },
+ {
+  "id": "N08-007",
+  "speaker": "yaksha",
+  "text": "What is the news?",
+  "est_s": 1.5,
+  "shot": "S08-060"
+ },
+ {
+  "id": "N08-008",
+  "speaker": "yudhishthira",
+  "text": "This world is a great pan. The sun is its fire; the days and nights its fuel; the months and seasons the ladle.",
+  "est_s": 8.5,
+  "shot": "S08-070"
+ },
+ {
+  "id": "N08-009",
+  "speaker": "yudhishthira",
+  "text": "And Time is the cook, cooking all beings within it. That is the news.",
+  "est_s": 5.2,
+  "shot": "S08-070"
+ },
+ {
+  "id": "N08-010",
+  "speaker": "yaksha",
+  "text": "And who is truly a man? Who holds every wealth?",
+  "est_s": 3.7,
+  "shot": "S08-080"
+ },
+ {
+  "id": "N08-011",
+  "speaker": "yudhishthira",
+  "text": "One whose good deeds echo on earth and in heaven is a man.",
+  "est_s": 4.8,
+  "shot": "S08-090"
+ },
+ {
+  "id": "N08-012",
+  "speaker": "yudhishthira",
+  "text": "And one to whom joy and sorrow, past and future are the same, holds every wealth.",
+  "est_s": 5.9,
+  "shot": "S08-090"
+ },
+ {
+  "id": "N08-013",
+  "speaker": "yaksha",
+  "text": "You have answered well. So I grant you this: one of your brothers may live. Choose.",
+  "est_s": 5.9,
+  "shot": "S08-110"
+ },
+ {
+  "id": "N08-014",
+  "speaker": "yudhishthira",
+  "text": "Let Nakula live.",
+  "est_s": 1.1,
+  "shot": "S08-130"
+ },
+ {
+  "id": "N08-015",
+  "speaker": "yaksha",
+  "text": "Nakula? Not Bhima, whose strength has no equal? Not Arjuna, on whom all your hopes rest?",
+  "est_s": 5.9,
+  "shot": "S08-140"
+ },
+ {
+  "id": "N08-016",
+  "speaker": "yudhishthira",
+  "text": "Dharma destroys the one who destroys it, and protects the one who protects it.",
+  "est_s": 5.2,
+  "shot": "S08-150"
+ },
+ {
+  "id": "N08-017",
+  "speaker": "yudhishthira",
+  "text": "My father had two wives, Kunti and Madri. I, Kunti's son, am alive.",
+  "est_s": 4.8,
+  "shot": "S08-160"
+ },
+ {
+  "id": "N08-018",
+  "speaker": "yudhishthira",
+  "text": "Let Madri's son live too, so that both my mothers keep a son.",
+  "est_s": 4.8,
+  "shot": "S08-160"
+ },
+ {
+  "id": "N08-019",
+  "speaker": "yudhishthira",
+  "text": "As Kunti is to me, so is Madri. Compassion is the highest dharma.",
+  "est_s": 4.8,
+  "shot": "S08-170"
+ },
+ {
+  "id": "N09-001",
+  "speaker": "dharma-deva",
+  "text": "My son. You placed fairness above strength and gain.",
+  "est_s": 3.3,
+  "shot": "S09-020"
+ },
+ {
+  "id": "N09-002",
+  "speaker": "dharma-deva",
+  "text": "So not one, but all your brothers shall live.",
+  "est_s": 3.3,
+  "shot": "S09-030"
+ },
+ {
+  "id": "N09-003",
+  "speaker": "dharma-deva",
+  "text": "I am Dharma, your father. I came to test you.",
+  "est_s": 3.7,
+  "shot": "S09-040"
+ },
+ {
+  "id": "N09-004",
+  "speaker": "dharma-deva",
+  "text": "The deer that took the arani was I.",
+  "est_s": 3.0,
+  "shot": "S09-050"
+ },
+ {
+  "id": "N09-005",
+  "speaker": "dharma-deva",
+  "text": "Ask for boons.",
+  "est_s": 1.1,
+  "shot": "S09-060"
+ },
+ {
+  "id": "N09-006",
+  "speaker": "yudhishthira",
+  "text": "Let the Brahmin's arani be returned, so that his sacred fire never fails.",
+  "est_s": 4.8,
+  "shot": "S09-070"
+ },
+ {
+  "id": "N09-007",
+  "speaker": "dharma-deva",
+  "text": "It is returned.",
+  "est_s": 1.1,
+  "shot": "S09-080"
+ },
+ {
+  "id": "N09-008",
+  "speaker": "yudhishthira",
+  "text": "In the thirteenth year, our year in hiding, let no one recognise us.",
+  "est_s": 4.8,
+  "shot": "S09-090"
+ },
+ {
+  "id": "N09-009",
+  "speaker": "dharma-deva",
+  "text": "Even in your own forms, no one will know you.",
+  "est_s": 3.7,
+  "shot": "S09-100"
+ },
+ {
+  "id": "N09-010",
+  "speaker": "narrator",
+  "text": "And Dharma vanished into the lake's light.",
+  "est_s": 2.6,
+  "shot": "S09-110"
+ },
+ {
+  "id": "N10-001",
+  "speaker": "narrator",
+  "text": "And so the five sons of Pandu rose again, their thirst quenched, their strength restored.",
+  "est_s": 5.6,
+  "shot": "S10-010"
+ },
+ {
+  "id": "N10-002",
+  "speaker": "narrator",
+  "text": "The Brahmin's sacred fire burned once more.",
+  "est_s": 2.6,
+  "shot": "S10-030"
+ },
+ {
+  "id": "N10-003",
+  "speaker": "narrator",
+  "text": "Strength fell at the lake. Skill fell. Haste fell.",
+  "est_s": 3.3,
+  "shot": "S10-040"
+ },
+ {
+  "id": "N10-004",
+  "speaker": "narrator",
+  "text": "Only the one who stopped, listened, and answered with a fair heart could bring them all back.",
+  "est_s": 6.3,
+  "shot": "S10-050"
+ },
+ {
+  "id": "N10-005",
+  "speaker": "narrator",
+  "text": "Dharma protects the one who protects it.",
+  "est_s": 2.6,
+  "shot": "S10-060"
+ }
+]

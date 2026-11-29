@@ -11,6 +11,48 @@
    },
    "media": [],
    "since": "2026-11-29T05:04:41",
+   "state": "closed",
+   "closed": "2026-11-29T05:22:28",
+   "closed_note": "Director answered in chat 2026-11-29 (1 ok, 2 ok, 3 dead, 4 ok, 5 ok, 6 soften, 7 Yaksha Prashna); applied in script.md v2."
+  },
+  {
+   "id": "q-20261129-052228-001",
+   "kind": "script",
+   "title": "Yaksha Prashna: storyboard v1 (98 shots, 9:49.5) + Tamil/English narration v1",
+   "look_for": "dailies/storyboard-v1.md (every shot: camera, action, expression, lighting, prompts, narration, SFX, music); scripts/script-v1-ta.md (Tamil wording and timing); runtime 9:49.5 is above the 9:30 aim: cut more lines or accept.",
+   "target": {
+    "type": "script",
+    "file": "script.md"
+   },
+   "media": [],
+   "since": "2026-11-29T05:22:28",
+   "state": "closed",
+   "closed": "2026-11-29T05:24:00",
+   "closed_note": "Superseded: runtime changed to 9:59.5 after timing every shot to the longer of the Tamil and English reads."
+  },
+  {
+   "id": "q-20261129-052228-002",
+   "kind": "decision",
+   "title": "Yaksha Prashna: 10 new characters ready for free Codex exploration (not run)",
+   "look_for": "Character gitas in library/characters/<id>/gita.md (yudhishthira, bhima, arjuna, nakula, sahadeva, yaksha, dharma-deva, arani-brahmin, dharma-deer, baka-crane) and their explore-v1 prompts. Say go to run the explorations (free).",
+   "target": {
+    "type": "general"
+   },
+   "media": [],
+   "since": "2026-11-29T05:22:28",
+   "state": "open"
+  },
+  {
+   "id": "q-20261129-052400-003",
+   "kind": "script",
+   "title": "Yaksha Prashna: storyboard v1 (98 shots, 9:59.5) + Tamil/English narration v1",
+   "look_for": "dailies/storyboard-v1.md (every shot: camera, action, expression, lighting, prompts, narration, SFX, music); scripts/script-v1-ta.md (Tamil wording and timing; both languages fit every shot at natural speed).",
+   "target": {
+    "type": "script",
+    "file": "script.md"
+   },
+   "media": [],
+   "since": "2026-11-29T05:24:00",
    "state": "open"
   }
  ]

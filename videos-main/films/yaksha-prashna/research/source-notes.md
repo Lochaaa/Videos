@@ -1,6 +1,6 @@
 # Yaksha Prashna: source notes
 
-Status: **research v1** (writer and showrunner, 2026-11-29; for the director's review, not approved).
+Status: **research v1** (2026-11-29). Director decisions of 2026-11-29 recorded under each flag below; the quotation check is still open.
 Purpose: the story facts the script must keep, the philosophical questions and answers, and every point where
 the sources differ or we are unsure. Items marked **[FLAG]** need the director's decision or a check against a
 printed text.
@@ -125,10 +125,10 @@ the film** (see `script.md`).
 
 ## Uncertainties for the director **[FLAG]**
 
-1. **Dead or unconscious.** The text says the four fell **dead** (lifeless) and are brought back to life. The brief
+1. **Dead or unconscious.** *Decided (director 2026-11-29): dead; shown peaceful and unhurt.* The text says the four fell **dead** (lifeless) and are brought back to life. The brief
    says "unconscious". Proposal: show them **lying still, peaceful, unhurt** (no wounds, no distress), and have the
    narration say they fell **"still as death"** / "lifeless", so the text stays true and the image stays gentle.
-2. **Yaksha and Dharma.** In the text the Yaksha *is* Dharma in disguise, not a separate being. The brief lists
+2. **Yaksha and Dharma.** *Decided: one being; no Yama iconography.* In the text the Yaksha *is* Dharma in disguise, not a separate being. The brief lists
    "Yaksha" and "Dharma Deva" as two characters; we design them as **two forms of one being** (the crane voice, the
    Yaksha, Dharma). Dharma is also linked with **Yama** (Tamil: Yama Dharma Rajan). Proposal: **no Yama
    iconography** (no buffalo, no noose), so he reads as Dharma, the father, not death. Director's call.
@@ -140,8 +140,10 @@ the film** (see `script.md`).
    **cupped hands**, which reads instantly, and Nakula carries his quiver.
 6. **The question count and wording** differ between recensions; the film uses paraphrase and never quotes a
    number.
-7. **Question 12 (conduct, not birth)** is in the text and is a strong dharma point, but it touches caste. Keep,
+7. **Question 12 (conduct, not birth)** *Decided: soften. Used as "what makes a person truly noble: birth, learning or conduct?" (N07-011/012).* is in the text and is a strong dharma point, but it touches caste. Keep,
    soften or omit: director's call. The draft leaves it out.
-8. **Third boon.** Some tellings say Yudhishthira asked for the third boon; others that Dharma offered it. The
+8. **Third boon.** *Decided: cut for runtime (option b).* Some tellings say Yudhishthira asked for the third boon; others that Dharma offered it. The
    draft follows the common telling: Dharma offers, Yudhishthira asks for victory over greed, anger and folly.
 9. **Vidura.** Some tellings mention that Vidura is also a part (amsa) of Dharma. Not used.
+10. **ānṛśaṃsya** is rendered as **"compassion"** (Tamil கருணை) in N08-019, for the audience; literally "non-cruelty". Director's call.
+11. **"House of death"** is rendered in Tamil as **எமனுலகம்** (Yama's world), as in the text; spoken only, never shown.

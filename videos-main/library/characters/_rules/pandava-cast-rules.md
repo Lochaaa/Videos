@@ -1,0 +1,21 @@
+# Cast Rules: Pandavas in exile (Yaksha Prashna)
+
+Status: **draft v1** (2026-11-29, for the director; not approved). Written for `films/yaksha-prashna/`; reusable by any
+later Mahabharata film. Independent of the Alvar cast rules: no tiruman and no Srivaishnava marks apply here.
+
+Director decisions (2026-11-29): Style C; the four brothers truly die at the lake and are brought back to life (shown
+without any injury); the Yaksha, the crane's voice and Dharma Deva are one being; no Yama iconography; characters live
+in the shared library.
+
+## Canonical rules block (paste verbatim)
+
+> These rules apply to the five Pandava brothers in their forest exile, in the age of the Mahabharata, long ago. They are princes living as forest dwellers: no crowns, no royal jewellery, no armour. Each wears a knee-to-calf length dhoti of coarse undyed handloom cotton in warm cream-beige, tied in the South Indian way with the pleats at the front, a waist sash in his own signature colour, and an angavastram (shoulder cloth) in his signature colour; bare chest and bare feet. Ornaments are few and identical in every shot: small plain brass ear studs and one plain dark wooden-bead strand at the throat, nothing else. Foreheads carry NO sectarian mark of any kind (no namam, no tripundra, no vertical or horizontal lines); only Yudhishthira wears a single small round sandal-paste dot between the brows. Hair is long and kept as each character's gita says; it never changes between shots. Each brother is clearly told apart by build, face, hair and signature colour even in a silhouette: Yudhishthira tall and upright (saffron), Bhima the largest and broadest (maroon), Arjuna lean and athletic with his great bow (indigo), Nakula tall and graceful with long wavy hair (leaf green), Sahadeva the youngest and smallest with short curls (sky blue). Bodies are lean and softly modelled with no defined pectorals or abdominal muscles; Bhima is massive and heavy-boned, never a bodybuilder. When a brother lies dead at the lake he lies peacefully on his side or back on the grass, eyes closed, face calm and unchanged in colour, limbs relaxed, costume neat, with no wound, no blood, no foam, no grey or blue skin and no distress: he looks exactly like himself, utterly still.
+
+## Notes for the art department
+
+- The bows: Arjuna's is the great bow (taller than he is, dark wood, gold-tipped horns). The others carry a plain short
+  bow and a small bamboo quiver only in scenes 1–2 (the chase); at the lake only Arjuna has his bow.
+- Water: they drink from cupped hands (source notes, flag 5).
+- Group shots: never more than five brothers; count them in every keyframe (the continuity-checker checks).
+- Screen order in group shots (left to right) unless the shot says otherwise: Sahadeva, Arjuna, Yudhishthira, Bhima,
+  Nakula.
