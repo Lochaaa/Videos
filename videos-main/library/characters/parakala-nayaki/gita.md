@@ -1,11 +1,15 @@
 # Parakala Nayaki: Character Gita
 
 Status: **exploration v1** (drafted 2026-11-29 by the character department for Siriya Thirumadal; not yet seen by the
-director). Looks: A the maiden, MADAL the resolve. Lock states: exploration -> sheet_ok -> locked (director only).
+director). Looks: A the maiden, MADAL the resolve.
+
+Director decisions:
+- 2026-11-29 (terminal, "1 yes" on film gita open question 1): she is a young woman of her own, not the Alvar in nayaki
+  bhava. The design itself is still exploration (not approved). Lock states: exploration -> sheet_ok -> locked (director only).
 
 Brief (showrunner 2026-11-29): the heroine of Siriya Thirumadal, the feminine voice in which Thirumangai Alvar sings. She
 plays ball with her friends, sees Kannan dance the kudakkoothu and loses her heart; ignored, she resolves to ride the
-madal. Designed as her own person (film gita, open question 1), clearly not Kumudavalli Nachiyar and not the Alvar in a
+madal. Designed as her own person (director 2026-11-29), clearly not Kumudavalli Nachiyar and not the Alvar in a
 woman's dress. Her colour echoes the Alvar's peacock teal, because she is his voice.
 
 ## Tradition (research, not yet accepted by the director)

@@ -38,6 +38,11 @@ Prop: `props/madal-horse.md` (the palmyra-stem horse and the painted picture).
 Cast rules: `characters/_cast-rules.md` -> thirumangai-cast-rules (for the Alvar). The women's mark rule of 2026-11-22
 applies: Srivaishnava women wear Kumudavalli's mark; other folk women a small red kumkum dot.
 
+## Director decisions (2026-11-29)
+
+- Parakala Nayaki is designed as a young woman of her own, not the Alvar shown in nayaki bhava (director, terminal,
+  answering open question 1: "1 yes"). The saint (thirumangai-alvar look B) stays the singer who frames the film.
+
 ## Respect rules
 
 - Devotional subject. Parakala Nayaki's longing is bridal mysticism (nayaki bhava): shown with dignity, tenderness and
@@ -50,7 +55,8 @@ applies: Srivaishnava women wear Kumudavalli's mark; other folk women a small re
 
 ## Open questions for the director
 
-1. **Parakala Nayaki:** a young woman of her own (recommended), or the Alvar himself shown in nayaki bhava?
+1. **RESOLVED 2026-11-29 (director, terminal: "1 yes"): Parakala Nayaki is a young woman of her own**, never the Alvar
+   in a woman's dress. ~~A young woman of her own, or the Alvar himself shown in nayaki bhava?~~
 2. **Kannan's chest:** the Srivatsa mark only (recommended, keeps the cowherd form simple), or also Thayar on His chest as
    on the locked Perumal?
 3. **Yashoda and the Ayarpadi folk:** a small red kumkum dot (recommended: they are folk, not Srivaishnava devotees), or
