@@ -1,0 +1,16 @@
+# Characters this film uses from the studio library (library/characters/). Managed by tools/cast.py;
+# films/<slug>/characters/<id> are symlinks into the library, so edits there are shared with every film.
+characters:
+- ayarpadi-folk
+- bala-kannan
+- kanchi-varadaraja
+- kudakkoothu-kannan
+- madal-townsfolk
+- parakala-nayaki
+- parakala-thozhis
+- perumal
+- ranganatha
+- thirumangai-alvar
+- thirunaraiyur-nambi
+- yashoda
+rules: thirumangai-cast-rules
