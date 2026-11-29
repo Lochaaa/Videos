@@ -1,12 +1,12 @@
 # Dharma Deva: Character Gita
 
-Status: **exploration** (new shared character, 2026-11-29; not approved). Lock states: exploration -> sheet_ok -> locked (director only).
+Status: **exploration v2** (new shared character, 2026-11-29; not approved). v2: the sandal-paste dot removed (director 2026-11-29). Voice: the Yaksha's voice, warmer (director 2026-11-29). Lock states: exploration -> sheet_ok -> locked (director only).
 First film: `films/yaksha-prashna/`. The same being as `yaksha`, revealed (director decision 2026-11-29). No Yama
 iconography.
 
 ## Canonical description block (paste verbatim)
 
-> Dharma Deva, the god of righteousness and Yudhishthira's divine father, revealed: a serene, dignified, luminous man of human size and proportions, mature and ageless, standing perfectly upright and still. His face is a nobler, older echo of Yudhishthira's: the same long oval face and calm half-lidded almond eyes, a short, neat silver-white beard and moustache, and a gentle, knowing smile. Warm golden-brown skin. Silver-white hair in a high topknot crowned by a small, simple gold diadem with a single lotus-bud finial. A single small round sandal-paste dot between the brows. He wears a white silk dhoti with a broad gold border and a white silk angavastram edged in gold over the left shoulder, a long garland of white jasmine and pink lotus, a slim gold armlet on each upper arm and small gold ear ornaments. His right hand is raised, palm forward, in the gesture of blessing (abhaya); his left hand is lowered and open, palm outward, giving. Behind his head a plain, thin, hard-edged disc of gold light. He glows softly from within with controlled warm gold; the light never hides his face. Signature colours: white and gold.
+> Dharma Deva, the god of righteousness and Yudhishthira's divine father, revealed: a serene, dignified, luminous man of human size and proportions, mature and ageless, standing perfectly upright and still. His face is a nobler, older echo of Yudhishthira's: the same long oval face and calm half-lidded almond eyes, a short, neat silver-white beard and moustache, and a gentle, knowing smile. Warm golden-brown skin. Silver-white hair in a high topknot crowned by a small, simple gold diadem with a single lotus-bud finial. Bare forehead, no mark. He wears a white silk dhoti with a broad gold border and a white silk angavastram edged in gold over the left shoulder, a long garland of white jasmine and pink lotus, a slim gold armlet on each upper arm and small gold ear ornaments. His right hand is raised, palm forward, in the gesture of blessing (abhaya); his left hand is lowered and open, palm outward, giving. Behind his head a plain, thin, hard-edged disc of gold light. He glows softly from within with controlled warm gold; the light never hides his face. Signature colours: white and gold.
 
 ## Story role
 

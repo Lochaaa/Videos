@@ -77,8 +77,8 @@ Mood palette per scene (colour script draft):
 | baka-crane | the white crane on the lake | a natural bird; the Yaksha's voice comes through it |
 
 Cast rules: `characters/_cast-rules.md` -> `library/characters/_rules/pandava-cast-rules.md` (draft v1). Exploration prompts
-(not run): `library/characters/<id>/explorations/<id>-explore-v1.prompt.md`; the five brothers' line-up:
-`characters/_lineups/pandavas-lineup-explore-v1.prompt.md`.
+(not run): `library/characters/<id>/explorations/<id>-explore-v*.prompt.md` (latest version; v2 for the brothers and Dharma Deva, without the forehead dot); the five brothers' line-up:
+`characters/_lineups/pandavas-lineup-explore-v2.prompt.md`.
 
 ## Locations (`locations/<id>/gita.md`, all exploration v1)
 
@@ -104,8 +104,9 @@ Yaksha's tree is on the far shore at right.
 - Yudhishthira never shows contempt; even under threat he answers with folded hands.
 - Questions and answers are paraphrases of the text and are presented as such; no invented "scripture".
 - No modern objects, no anachronisms; pre-modern forest life only (bark, cotton, wood, clay, brass).
-- Draupadi does not appear in the episode (she stays at the hermitage); if shown at all, only in Scene 1, at a
-  distance. **[FLAG]**
+- Draupadi does not appear in the film (director 2026-11-29: "no"); she stays at the hermitage, off-screen.
+- No forehead marks on the Pandavas or Dharma Deva, not even a dot (director 2026-11-29).
+- Voices: Dharma Deva speaks with the Yaksha's voice, warmer (director 2026-11-29).
 
 ## Project files
 

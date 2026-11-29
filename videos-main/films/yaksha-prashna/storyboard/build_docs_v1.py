@@ -60,7 +60,7 @@ def main():
         "The source of every line and shot is `storyboard/build_storyboard_v1.py`; the lines live in `scripts/narration-ta.json` and "
         "`scripts/narration-en.json` (same ids), the shots in `shots.yaml`.",
         "Speaker ids: `narrator`, `yudhishthira`, `bhima`, `nakula`, `arani-brahmin`, `yaksha` (the voice, the crane and the Yaksha are "
-        "one voice), `dharma-deva` (proposed: the same voice, warmer). Sources and open flags: `research/source-notes.md`. Respect rules: `gita.md`.",
+        "one voice), `dharma-deva` (the Yaksha's voice, warmer: director 2026-11-29). Sources and open flags: `research/source-notes.md`. Respect rules: `gita.md`.",
         "", "## Logline", "",
         "Thirsty and lost in the forest of exile, four mighty Pandava brothers drink from a forbidden lake and fall dead. Only the eldest, "
         "Yudhishthira, stops to listen. A mysterious being asks him the questions of life and death, then offers a choice that tests "

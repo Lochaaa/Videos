@@ -2,7 +2,7 @@
 
 Status: **v2: the director's decisions of 2026-11-29 applied; for review, not approved.** The story draft v1 is kept as `script-draft-v1.md`. Changes from v1, all on the director's answers of 2026-11-29: Style C; option (b), so the friends and gain/happiness questions and the third boon are cut; the four brothers **die** (narration: "fell dead", "lay dead"; image: peaceful, unhurt); the Yaksha, the crane's voice, the deer and Dharma Deva are one being, with no Yama imagery; characters in the shared library; the conduct question **softened** ("what makes a person truly noble: birth, learning or conduct?", no caste word); title **Yaksha Prashna**.
 Running time: **9:59.5** (98 shots), timed so that both the **Tamil** and the **English** reads fit at natural speed (hard rule 11). The source of every line and shot is `storyboard/build_storyboard_v1.py`; the lines live in `scripts/narration-ta.json` and `scripts/narration-en.json` (same ids), the shots in `shots.yaml`.
-Speaker ids: `narrator`, `yudhishthira`, `bhima`, `nakula`, `arani-brahmin`, `yaksha` (the voice, the crane and the Yaksha are one voice), `dharma-deva` (proposed: the same voice, warmer). Sources and open flags: `research/source-notes.md`. Respect rules: `gita.md`.
+Speaker ids: `narrator`, `yudhishthira`, `bhima`, `nakula`, `arani-brahmin`, `yaksha` (the voice, the crane and the Yaksha are one voice), `dharma-deva` (the Yaksha's voice, warmer: director 2026-11-29). Sources and open flags: `research/source-notes.md`. Respect rules: `gita.md`.
 
 ## Logline
 
