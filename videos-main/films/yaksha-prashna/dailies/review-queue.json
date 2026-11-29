@@ -1,0 +1,17 @@
+{
+ "items": [
+  {
+   "id": "q-20261129-050441-000",
+   "kind": "script",
+   "title": "Yaksha Prashna: story draft v1 (research + script), approve before the production breakdown",
+   "look_for": "research/source-notes.md (story facts, Q&A, flags) and script.md DRAFT v1 (10 scenes, about 9:30). Decide: style (Style C proposed), 'still as death' wording, Yaksha/Dharma forms (no Yama iconography), library vs film-only characters, runtime option (b).",
+   "target": {
+    "type": "script",
+    "file": "script.md"
+   },
+   "media": [],
+   "since": "2026-11-29T05:04:41",
+   "state": "open"
+  }
+ ]
+}
