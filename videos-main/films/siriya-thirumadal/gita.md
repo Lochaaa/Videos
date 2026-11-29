@@ -45,6 +45,8 @@ applies: Srivaishnava women wear Kumudavalli's mark; other folk women a small re
 - Kannan wears the Srivatsa mark only on His chest; no Thayar figure (director, terminal, "2 only srivatsa mark").
 - Yashoda and the Ayarpadi women wear Kumudavalli Nachiyar's forehead mark (director, terminal, "3 kumudavalli mark").
   The madal townsfolk keep the folk kumkum dot (not part of the question).
+- The Ayarpadi men wear the twelve Thenkalai tiruman (cast rules), a tulasi mala, no sacred thread (director, terminal,
+  "yes" to open question 6).
 - Both madal looks are explored: MADAL (erukkam garland, no ash or bones) and MADAL2 (with soft ash on the arms and a
   sparse bone-bead string); the director chooses (director, terminal, "4 lets try both looks").
 - She **resolves** to ride the madal; she is never shown riding it (director, terminal, "5 she resolves to"). The madal
@@ -71,5 +73,5 @@ applies: Srivaishnava women wear Kumudavalli's mark; other folk women a small re
 4. **RESOLVED 2026-11-29: explore both (MADAL and MADAL2).** ~~The madal look:~~ erukkam garland, loosened hair and the painted picture of Kannan (recommended), or also the old
    convention's ash and bone garland?
 5. **RESOLVED 2026-11-29: she resolves to; never shown riding.** ~~Does she ride~~ the madal on screen, or only resolve to (the text needs checking)?
-6. **Ayarpadi men** (cowherd elder, boy): bare forehead as drafted, or the Thenkalai tiruman, now that the Ayarpadi women
+6. **RESOLVED 2026-11-29: yes, the tiruman.** ~~Ayarpadi men~~ (cowherd elder, boy): bare forehead as drafted, or the Thenkalai tiruman, now that the Ayarpadi women
    wear the Srivaishnava women's mark?

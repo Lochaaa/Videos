@@ -1,11 +1,12 @@
 # Ayarpadi folk (cowherd crowd types): Character Gita
 
-Status: **exploration v2** (v2 2026-11-29: the cowherd woman wears Kumudavalli's mark, director decision). Was **exploration v1** (drafted 2026-11-29 by the character department for Siriya Thirumadal; not yet seen by the
+Status: **exploration v3** (v3 2026-11-29: the men wear the Thenkalai tiruman, director decision; v2: the cowherd woman wears Kumudavalli's mark). Was **exploration v1** (drafted 2026-11-29 by the character department for Siriya Thirumadal; not yet seen by the
 director). Types A, B, C; crowds are built from them (vary age, build, cloth tone). Lock states: exploration -> sheet_ok -> locked.
 
 Brief (showrunner 2026-11-29): the cowherd village of Kannan's childhood, seen around Yashoda's house and watching the pot
 dance. Director 2026-11-29 (terminal, "3 kumudavalli mark"): the Ayarpadi women wear Kumudavalli Nachiyar's forehead mark.
-The men (B, C) keep a bare forehead for now: whether they wear the tiruman is open (film gita, open question 6).
+Director 2026-11-29 (terminal, "yes" to open question 6): the Ayarpadi men (B, C) wear the twelve Thenkalai tiruman
+as placed in the cast rules, a tulasi mala, and no sacred thread.
 
 ## Canonical description block A: the cowherd woman (paste verbatim)
 
@@ -13,11 +14,11 @@ The men (B, C) keep a bare forehead for now: whether they wear the tiruman is op
 
 ## Canonical description block B: the cowherd elder (paste verbatim)
 
-> The cowherd elder: a Tamil cowherd man of about sixty, lean, weathered and wiry, with a slight stoop and a herdsman's long stride (never muscular). A long, lined, sun-darkened face, narrowed, twinkling eyes, a big nose and a broad toothy smile under a thick white moustache; short white stubble. Very dark brown skin. Grey-white hair under a loosely wound off-white cotton head-cloth. No forehead mark. Plain silver ear studs and one copper bangle. A short off-white cotton veshti tied to the knee, and a rough dark-grey wool blanket (kambali) folded over one shoulder. Barefoot. A long, smooth bamboo herding staff taller than he is. Signature colours: off-white and charcoal grey.
+> The cowherd elder: a Tamil cowherd man of about sixty, lean, weathered and wiry, with a slight stoop and a herdsman's long stride (never muscular). A long, lined, sun-darkened face, narrowed, twinkling eyes, a big nose and a broad toothy smile under a thick white moustache; short white stubble. Very dark brown skin. Grey-white hair under a loosely wound off-white cotton head-cloth worn above the hairline, leaving the forehead clear. He wears the twelve tiruman exactly as placed in the cast rules (squared Thenkalai U with a short stem on the forehead). No sacred thread. A mala of small light-brown tulasi-wood beads. Plain silver ear studs and one copper bangle. A short off-white cotton veshti tied to the knee, and a rough dark-grey wool blanket (kambali) folded over one shoulder. Barefoot. A long, smooth bamboo herding staff taller than he is. Signature colours: off-white and charcoal grey.
 
 ## Canonical description block C: the cowherd boy (paste verbatim)
 
-> The cowherd boy: a Tamil cowherd boy of about ten, thin and long-legged, all elbows and knees, restless and delighted. A round face, big eager eyes, a small nose and a gap-toothed grin. Dark brown skin. Short, rough black hair with a red thread tied around his head. No forehead mark. A single black thread with a small silver charm at his neck. A short ochre-red cotton loincloth-veshti tied to mid-thigh. Barefoot. A coiled rope for the calves over one shoulder and a small reed pipe in his hand. Signature colour: ochre red.
+> The cowherd boy: a Tamil cowherd boy of about ten, thin and long-legged, all elbows and knees, restless and delighted. A round face, big eager eyes, a small nose and a gap-toothed grin. Dark brown skin. Short, rough black hair with a red thread tied around his head above the hairline. He wears the twelve tiruman exactly as placed in the cast rules (squared Thenkalai U with a short stem on the forehead), small to fit his small body. No sacred thread. A mala of small light-brown tulasi-wood beads. A short ochre-red cotton loincloth-veshti tied to mid-thigh. Barefoot. A coiled rope for the calves over one shoulder and a small reed pipe in his hand. Signature colour: ochre red.
 
 ## Design notes
 
@@ -26,4 +27,4 @@ The men (B, C) keep a bare forehead for now: whether they wear the tiruman is op
 
 ## Never
 
-- Comic rustics or caricatures; the kumkum dot on the women; tiruman on the men until question 6 is answered; modern clothes, steel vessels, footwear
+- Comic rustics or caricatures; the kumkum dot on the women; men without the tiruman; a sacred thread on the men; modern clothes, steel vessels, footwear
