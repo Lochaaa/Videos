@@ -1,6 +1,6 @@
 # The Deer: Character Gita
 
-Status: **exploration** (new shared character, 2026-11-29; not approved). Lock states: exploration -> sheet_ok -> locked (director only).
+Status: **design approved: `explorations/dharma-deer-explore-v1-codex.png`** (director 2026-11-30 22:06, review app: "nice"). Next: model sheet. Lock states: exploration -> sheet_ok -> locked (director only).
 First film: `films/yaksha-prashna/` (scene 2). Dharma in disguise; revealed only in the dialogue of Scene 9.
 
 ## Canonical description block (paste verbatim)

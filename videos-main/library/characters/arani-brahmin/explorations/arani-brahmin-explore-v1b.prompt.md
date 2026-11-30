@@ -1,0 +1,9 @@
+STYLE: Stylised 2D animated feature frame painted in ink and watercolour. Characters are drawn in an elegant Indian folk-illustration manner: graceful elongated figures, almond eyes, simplified readable faces, confident brush-ink contour lines that thicken and thin, filled with a few flat transparent watercolour washes, one crisp hard-edged shadow shape and one hard-edged light shape per form; decorative pattern only on textile borders. Light is drawn as solid graphic shapes of warm gold and cold blue that sit on top of the forms. The world behind them is wet-in-wet watercolour and gouache that blooms, granulates, splatters and runs off the edges of the frame onto visible paper, in mood colours that follow the emotion of the moment (deep indigo and violet for darkness and storm, saffron and gold where divine light falls). Visible paper grain, dry-brush marks and a touch of halftone in the deepest shadows. Limited palette, strong value contrast, hand-made and imperfect. Bodies are lean and softly modelled, never muscular or bodybuilder-like. No airbrushed gradients, no waxy or glossy skin, no bloom haze, no photo detail; not 3D, not anime.
+
+SCENE: EDIT of an APPROVED character design (the Brahmin of the arani, film Yaksha Prashna). Reproduce Image 2: the same views, pose, costume, colours, arani, ink line and paper. Make ONE change: make him less of a caricature. Give him natural, dignified human proportions and a gentle, realistic, respectful face (no exaggerated nose, ears, belly or limbs, no comic expression), the same age and character. Change nothing else.
+
+COMPOSITION: Horizontal 16:9, identical framing to Image 2.
+
+REFERENCE IMAGES: Image 1 is the STYLE ANCHOR: match only its technique. Image 2 is the director's APPROVED design to keep, except for the one change.
+
+AVOID: any text, letters or watermark; caricature or comic exaggeration; photorealism; 3D render; any change to costume, colours or layout

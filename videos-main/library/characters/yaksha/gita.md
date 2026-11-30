@@ -1,6 +1,6 @@
 # The Yaksha: Character Gita
 
-Status: **exploration** (new shared character, 2026-11-29; not approved). Lock states: exploration -> sheet_ok -> locked (director only).
+Status: **design approved: `explorations/yaksha-explore-v1-codex.png`** (director 2026-11-30 22:08, review app: "the yaksha is a scary creature. its huge and powerful and scary."). In the shots he must feel frightening: huge, powerful, menacing, until the revelation. Next: model sheet. Lock states: exploration -> sheet_ok -> locked (director only).
 First film: `films/yaksha-prashna/`. Director decision 2026-11-29: the voice, the crane (`baka-crane`), the Yaksha and
 Dharma Deva (`dharma-deva`) are **one being**; the deer (`dharma-deer`) is also Dharma. No Yama iconography.
 

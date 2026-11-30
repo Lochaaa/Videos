@@ -1,6 +1,6 @@
 # The Brahmin of the Arani: Character Gita
 
-Status: **exploration** (new shared character, 2026-11-29; not approved). Lock states: exploration -> sheet_ok -> locked (director only).
+Status: **design approved: `explorations/arani-brahmin-explore-v1-codex.png`, made less of a caricature (fix: `explorations/arani-brahmin-explore-v1b-codex.png`, to check)** (director 2026-11-30 22:06, review app: "nice. make him less of a caricature"). Next: model sheet. Lock states: exploration -> sheet_ok -> locked (director only).
 First film: `films/yaksha-prashna/` (scenes 2 and 10).
 
 ## Canonical description block (paste verbatim)
