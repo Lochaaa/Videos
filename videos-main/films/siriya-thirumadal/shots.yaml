@@ -8,12 +8,12 @@ script: script.md (DRAFT v1)
 colour_script:
   S01: lamp-gold and deep indigo; one warm pool of light in a dark mandapam
   S02: harsh noon ochre and dust-red street, palmyra green-brown; bleached sky
-  S03: indigo dissolving to rose-pink dawn; the first wash of her colour (rose and leaf green)
+  S03: indigo dissolving to rose-pink dawn; the first wash of her colour (parrot green and peacock teal)
   S04: four lamp colours on deep violet (white for dharma, gold for artha, rose for kama, pale blue for moksha)
   S05: festival saffron, marigold and torch-orange at dusk; Perumal's rain-cloud blue and gold cutting through
   S06: temple-mural earth red, yellow ochre, lamp-black and malachite green; washes bloom as each mural wakes
   S07: river teal and wet-stone grey, gopuram ochre; travelling morning light
-  S08: pre-dawn violet to first sunlight on the street; palmyra brown; her rose sari the one strong colour
+  S08: pre-dawn violet to first sunlight on the street; palmyra brown; her parrot-green sari the one strong colour
   S09: returns to S01 lamp-gold; Perumal's blue-gold glow
 notes:
 - 'All shots draft. New characters (parakala-nayaki, nayaki-mother, nayaki-thozhis, madal-youth, street-folk, child-krishna,
@@ -154,7 +154,7 @@ shots:
     rose, and a woman''s silhouette forms in the wash.'
   composition: Alvar at left third; the forming silhouette in the right two-thirds, soft and huge.
   emotion: The singer becoming the beloved.
-  colour: indigo blooming into rose and leaf green
+  colour: indigo blooming into dawn rose, then her parrot green and teal
   gen: video
   status: draft
   notes:
@@ -172,7 +172,7 @@ shots:
   action: 'Start: she stands in profile, looking down. End: she lifts her eyes to the lens, quiet and certain.'
   composition: Her face at right third, the courtyard soft and pale behind.
   emotion: Defiance born of love; no anger.
-  colour: rose sari, leaf-green border, dawn pink
+  colour: parrot-green sari, peacock-teal border, dawn pink
   gen: video
   status: draft
 # ---------------------------------------------------------------- S04 The four goals
@@ -206,7 +206,7 @@ shots:
   action: 'She looks up at the blue lamp; its light is cold on her face; she shakes her head slightly.'
   composition: Her face low in frame, the blue lamp out of focus top right.
   emotion: Gentle refusal of an empty heaven.
-  colour: cold pale blue on her face, rose sari in shadow
+  colour: cold pale blue on her face, parrot-green sari in shadow
   gen: video
   status: draft
 - id: S04-030
@@ -271,10 +271,10 @@ shots:
   location: temple-car-street
   lighting: torchlight
   camera: 'CU insert (bangles sliding off a thin wrist into the dust), then rack to MS: the mother behind her, calling, out of focus'
-  action: 'Two glass bangles slide off her wrist and fall; the mother''s mouth opens in a call; Nayaki stays still, gazing after the procession.'
+  action: 'Two white conch-shell bangles (valai) slide off her wrist and fall; the mother''s mouth opens in a call; Nayaki stays still, gazing after the procession.'
   composition: Wrist in foreground right, mother deep left.
   emotion: The world falling away.
-  colour: green glass bangles, dust, torchlight
+  colour: white conch-shell bangles, dust, torchlight
   gen: video
   status: draft
 - id: S05-040
@@ -290,7 +290,7 @@ shots:
   action: 'She sits by the window lattice; a banana-leaf meal untouched beside her; the moon''s light-shape moves across the floor (time passing).'
   composition: She at left by the lattice; the meal low right.
   emotion: Ache, longing, viraha.
-  colour: cold moon blue, rose sari muted
+  colour: cold moon blue, parrot-green sari muted
   gen: video
   status: draft
 # ---------------------------------------------------------------- S06 His deeds (murals)
@@ -403,7 +403,7 @@ shots:
   action: 'The murals fall quiet behind her; she lowers her hand; a tear, then a small proud lift of the chin.'
   composition: Her face at right third, the stilled murals soft behind.
   emotion: Wounded love, teasing reproach.
-  colour: earth reds dimming, her rose sari
+  colour: earth reds dimming, her parrot-green sari
   gen: video
   status: draft
 # ---------------------------------------------------------------- S07 The shrines
@@ -417,7 +417,7 @@ shots:
   location: 'divya desams named in the verse (TBD, research pending: open question 4)'
   lighting: travelling morning light
   camera: aerial-style glide, 24mm, three linked dissolves (river bank, gopuram, temple tank)
-  action: 'The wash flows from one shrine to the next: a river bank with steps, a towering gopuram, a temple tank with lotus; a small rose-coloured thread of her colour runs through each.'
+  action: 'The wash flows from one shrine to the next: a river bank with steps, a towering gopuram, a temple tank with lotus; a small parrot-green thread of her colour runs through each.'
   composition: Each dissolve centred on one landmark.
   emotion: Pursuit, devotion as a map.
   colour: river teal, wet stone grey, gopuram ochre
@@ -436,7 +436,7 @@ shots:
   action: 'She stands before the dark sanctum door, palms joined; a soft blue-gold glow breathes inside.'
   composition: Her back centre, doorway beyond.
   emotion: Certainty, a playful challenge.
-  colour: lamp gold, blue-gold glow, rose sari
+  colour: lamp gold, blue-gold glow, parrot-green sari
   gen: still
   status: draft
 # ---------------------------------------------------------------- S08 The vow
@@ -450,10 +450,10 @@ shots:
   location: nayaki-house (backyard, pre-dawn)
   lighting: violet pre-dawn
   camera: WS, 35mm, locked
-  action: 'She lifts an armful of serrated palmyra stems from a pile; her bangles gone, her wrists bare.'
+  action: 'She lifts an armful of serrated palmyra stems from a pile; her conch-shell bangles gone, her wrists bare.'
   composition: She at left, palms against the violet sky at right.
   emotion: Resolve.
-  colour: violet, palmyra brown, rose sari
+  colour: violet, palmyra brown, parrot-green sari
   gen: video
   status: draft
   notes:
@@ -488,7 +488,7 @@ shots:
     open one by one; faces appear; nobody yet moves.'
   composition: Mirror of S02-010, but she owns the centre; long morning shadows reach toward us.
   emotion: Defiant, luminous, unafraid.
-  colour: first sun gold on ochre street; her rose the one strong colour
+  colour: first sun gold on ochre street; her parrot green the one strong colour
   gen: video
   status: draft
 - id: S08-040
@@ -504,7 +504,7 @@ shots:
   action: 'She waits, eyes on the far end of the street; a breeze lifts her pallu. She does not step onto the madal.'
   composition: Face centre-right, street soft behind.
   emotion: The whole poem held in one look.
-  colour: sunrise gold, rose
+  colour: sunrise gold, parrot green
   gen: video
   status: draft
 # ---------------------------------------------------------------- S09 Coda

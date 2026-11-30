@@ -30,13 +30,13 @@ convention. Standard commentary: Periyavachan Pillai.
 |---|---|---|---|
 | thirumangai-alvar (look B) | the Alvar as singer, framing prologue and coda | yes | sheet_ok |
 | perumal | the Lord, seen in procession and in the closing darshan | yes | locked |
-| parakala-nayaki | the Alvar's bridal persona: a young Tamil woman in love | **new** | to explore |
-| nayaki-mother | her mother, worried, trying to hold her back | **new** | to explore |
-| nayaki-thozhis | two or three friends (at least 3 distinct designs) | **new** | to explore |
-| madal-youth | a Sangam-era young man riding the madal (S02 only) | **new** | to explore |
-| street-folk | townsfolk watching the madal (3+ distinct designs) | **new** | to explore |
-| child-krishna | the butter thief, dark-blue child | **new** | to explore |
-| yashoda | Krishna's mother, with the rope and mortar | **new** | to explore |
+| parakala-nayaki | the Alvar's bridal persona: a young Tamil woman in love (parrot green, peacock teal) | **new** | exploration v1 gita |
+| nayaki-mother | her mother, worried, trying to hold her back | **new** | exploration v1 gita |
+| nayaki-thozhis | two or three friends (at least 3 distinct designs) | **new** | exploration v1 gita |
+| madal-youth | a Sangam-era young man riding the madal (S02 only) | **new** | exploration v1 gita |
+| street-folk | townsfolk watching the madal (3+ distinct designs) | **new** | exploration v1 gita |
+| child-krishna | the butter thief, dark-blue child | **new** | exploration v1 gita |
+| yashoda | Krishna's mother, with the rope and mortar | **new** | exploration v1 gita |
 
 Murals, not live designs (proposal): Kaliya, Putana, Sakata, Vamana-Trivikrama and Narasimha appear as **painted temple-wall
 murals that come alive in Style C washes** (S06). That keeps the scene reverent, avoids designing five more deities, and keeps
