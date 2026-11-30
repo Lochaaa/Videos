@@ -306,6 +306,66 @@
    ],
    "since": "2026-11-30T21:49:27",
    "state": "open"
+  },
+  {
+   "id": "q-20261130-221308-021",
+   "kind": "look",
+   "title": "New design: yudhishthira-explore-v5c-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "yudhishthira"
+   },
+   "media": [
+    "characters/yudhishthira/explorations/yudhishthira-explore-v5c-codex.png"
+   ],
+   "since": "2026-11-30T22:13:08",
+   "state": "open"
+  },
+  {
+   "id": "q-20261130-221308-022",
+   "kind": "look",
+   "title": "New design: arjuna-explore-v4-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "arjuna"
+   },
+   "media": [
+    "characters/arjuna/explorations/arjuna-explore-v4-codex.png"
+   ],
+   "since": "2026-11-30T22:13:08",
+   "state": "open"
+  },
+  {
+   "id": "q-20261130-221308-023",
+   "kind": "look",
+   "title": "New design: nakula-explore-v3b-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "nakula"
+   },
+   "media": [
+    "characters/nakula/explorations/nakula-explore-v3b-codex.png"
+   ],
+   "since": "2026-11-30T22:13:08",
+   "state": "open"
+  },
+  {
+   "id": "q-20261130-221308-024",
+   "kind": "look",
+   "title": "New design: sahadeva-explore-v3b-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "sahadeva"
+   },
+   "media": [
+    "characters/sahadeva/explorations/sahadeva-explore-v3b-codex.png"
+   ],
+   "since": "2026-11-30T22:13:08",
+   "state": "open"
   }
  ]
 }
