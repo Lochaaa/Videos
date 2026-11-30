@@ -30,9 +30,9 @@ for s in yaml.safe_load((FILM / "shots.yaml").read_text())["shots"]:
         continue
     t = t.replace("\n\nCHARACTER (", f"\n\nCAST RULES: {RULES}\n\nCHARACTER (", 1)
     t = re.sub(r"(\n\nAVOID: [^\n]*)", lambda m: m.group(1).rstrip(". ") + AVOID_ADD + ".", t, count=1)
-    if ids & {"bhima", "arjuna", "yudhishthira"}:   # director notes 2026-11-29/30: warrior builds; the generic lean-body AVOID would fight their gitas
+    if ids & {"bhima", "arjuna", "yudhishthira", "nakula"}:   # director notes 2026-11-29/30: warrior builds; the generic lean-body AVOID would fight their gitas
         t = t.replace("defined pectorals, six-pack abs or bodybuilder physiques",
-                      "exaggerated bodybuilder physiques, bulging veins or shredded six-pack abs (Bhima powerfully built; Arjuna and Yudhishthira fit, lightly toned warriors; Nakula and Sahadeva lean)")
+                      "exaggerated bodybuilder physiques, bulging veins or shredded six-pack abs (Bhima powerfully built; Arjuna, Yudhishthira and Nakula fit, lightly toned warriors; Sahadeva lean)")
     p.write_text(t)
     n += 1
 print(f"cast rules added to {n} prompts")
