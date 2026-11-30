@@ -2,8 +2,8 @@
 # Keep the director's computer and the studio in sync, automatically (director 2026-11-29).
 #
 # Usage (from anywhere; leave it running in its own terminal window):
-#   tools/studio_sync.sh <film> [minutes=5]        loop forever
-#   tools/studio_sync.sh <film> --once             one round, then exit
+#   tools/studio_sync.sh <film> [minutes=5]        loop forever: notes pushed within ~10 s; pull + Codex jobs every <minutes>
+#   tools/studio_sync.sh <film> --once             one round of everything, then exit
 #
 # Each round:
 #   1. git pull (fast-forward, keeps local work) to get Claude's newest prompts and job lists.
@@ -41,45 +41,57 @@ sys.exit(0 if any(sys.argv[2] in (i.get("media") or []) for i in q["items"]) els
 EOF
 }
 
-round_() {
-  # 1. pull
-  if ! git -C "$GITROOT" pull --ff-only --quiet 2>/tmp/studio_sync_pull.err; then
-    git -C "$GITROOT" stash --quiet && git -C "$GITROOT" pull --ff-only --quiet && git -C "$GITROOT" stash pop --quiet \
-      || { log "git pull failed:"; cat /tmp/studio_sync_pull.err; }
+LOCK="$GITROOT/.git/studio_sync.lock"
+lock()   { for _ in $(seq 120); do mkdir "$LOCK" 2>/dev/null && return 0; sleep 0.5; done; rm -rf "$LOCK"; mkdir "$LOCK"; }
+unlock() { rmdir "$LOCK" 2>/dev/null || true; }
+
+pull_() {
+  lock
+  if ! git -C "$GITROOT" pull --rebase --autostash --quiet 2>/tmp/studio_sync_pull.err; then
+    log "git pull failed:"; cat /tmp/studio_sync_pull.err; git -C "$GITROOT" rebase --abort 2>/dev/null
   fi
-  # 2. run the active Codex list
-  if [[ -s "$QUEUE" ]]; then
-    log "running $(grep -c . "$QUEUE") job(s) from dailies/codex-queue.txt (existing images are skipped)"
-    tools/run_jobs.sh "$QUEUE" 2 | grep -v '^SKIP' || true
-  fi
-  # 3. new images -> "To review"
-  if [[ -s "$QUEUE" ]]; then
-    while read -r -a job; do
-      [[ ${#job[@]} -ge 2 ]] || continue
-      out="${job[1]}"; [[ -s "$out" ]] || continue
-      case "$out" in
-        library/characters/*/explorations/*)
-          cid="$(echo "$out" | cut -d/ -f3)"; media="characters/$cid/explorations/$(basename "$out")"; target="character:$cid" ;;
-        films/"$FILM"/*)
-          media="${out#films/$FILM/}"; target="general" ;;
-        *) continue ;;
-      esac
-      asked "$media" && continue
-      python3 tools/review_inbox.py ask "$FILM" --kind look --title "New design: $(basename "$out" .png)" \
-        --target "$target" --media "$media" --look "Approve, or leave a note on what to change." >/dev/null \
-        && log "to review: $media"
-    done < "$QUEUE"
-  fi
-  # 4. push the director's record
+  unlock
+}
+
+jobs_() {
+  # run the active Codex list (free; skips existing images), then put each new image into "To review"
+  [[ -s "$QUEUE" ]] || return 0
+  log "running $(grep -c . "$QUEUE") job(s) from dailies/codex-queue.txt (existing images are skipped)"
+  tools/run_jobs.sh "$QUEUE" 2 | grep -v '^SKIP' || true
+  while read -r -a job; do
+    [[ ${#job[@]} -ge 2 ]] || continue
+    out="${job[1]}"; [[ -s "$out" ]] || continue
+    case "$out" in
+      library/characters/*/explorations/*)
+        cid="$(echo "$out" | cut -d/ -f3)"; media="characters/$cid/explorations/$(basename "$out")"; target="character:$cid" ;;
+      films/"$FILM"/*)
+        media="${out#films/$FILM/}"; target="general" ;;
+      *) continue ;;
+    esac
+    asked "$media" && continue
+    python3 tools/review_inbox.py ask "$FILM" --kind look --title "New design: $(basename "$out" .png)" \
+      --target "$target" --media "$media" --look "Approve, or leave a note on what to change." >/dev/null \
+      && log "to review: $media"
+  done < "$QUEUE"
+}
+
+push_() {
+  # the director's record: notes, approvals, review items and new line-ups; pushed as soon as they change
+  lock
   for f in "$FD/dailies/inbox.jsonl" "$FD/dailies/inbox-status.json" "$FD/dailies/review-queue.json" "$FD/characters/_lineups"; do
     [[ -e "$f" ]] && git -C "$GITROOT" add "$f"
   done
   if ! git -C "$GITROOT" diff --cached --quiet; then
-    git -C "$GITROOT" commit --quiet -m "$FILM: director's review notes and new line-ups (studio_sync)" \
-      && { git -C "$GITROOT" push --quiet && log "pushed notes to GitHub" || log "git push failed (check your GitHub login)"; }
+    git -C "$GITROOT" commit --quiet -m "$FILM: director's review notes and new line-ups (studio_sync)"
+    git -C "$GITROOT" pull --rebase --autostash --quiet 2>/dev/null || git -C "$GITROOT" rebase --abort 2>/dev/null
+    git -C "$GITROOT" push --quiet && log "pushed notes to GitHub" || log "git push failed (check your GitHub login)"
   fi
+  unlock
 }
 
-if [[ "$ARG" == "--once" ]]; then round_; exit 0; fi
-log "studio_sync for $FILM: every $ARG min. Leave this window open; Ctrl-C to stop."
-while true; do round_; sleep $((ARG * 60)); done
+if [[ "$ARG" == "--once" ]]; then pull_; jobs_; push_; exit 0; fi
+log "studio_sync for $FILM: notes pushed within ~10 s; pull + Codex jobs every $ARG min. Leave running; Ctrl-C to stop."
+( while true; do pull_; jobs_; sleep $((ARG * 60)); done ) &
+SLOW=$!
+trap 'kill $SLOW 2>/dev/null; unlock; exit 0' INT TERM
+while true; do push_; sleep 10; done
