@@ -55,6 +55,7 @@ violence stylised.
 
 ## Director decisions (2026-11-30, chat)
 
+- **This branch's version is the film** (director 2026-11-30, chat: "keep todays version"). The earlier, separate Siriya Thirumadal draft on branch `claude/clever-pascal-76fp9r` (2026-11-29: parakala-nayaki looks A/MADAL/MADAL2, bala-kannan, kudakkoothu-kannan, ayarpadi-folk, parakala-thozhis, madal-townsfolk, its own yashoda) is NOT used and must not be merged: it shares the ids `parakala-nayaki` and `yashoda` with different designs. Its 2026-11-29 decision "she is a young woman of her own" is superseded by "she resembles the Alvar".
 - Parakala Nayaki RESEMBLES THE ALVAR: his face, skin, eyes and curly hair made feminine (open question 1, settled as a separate figure who is visibly his own soul).
 - Nayaki's friends wear the Sri Vaishnava mark; her mother keeps the turmeric thread; child Krishna wears the small Thenkalai namam.
 
