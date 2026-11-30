@@ -1,6 +1,6 @@
 # Arjuna: Character Gita
 
-Status: **exploration v3** (2026-11-30; not approved). v3 (director note 2026-11-30 21:55, review app: "more handsome. he is said to resemble krishna in beauty. make him slighly dark skinned like krishna"). Earlier: v2 (2026-11-30). v2 (director note 2026-11-30 19:26, review app: "make him very handsome and have the build of a warrior. not too much like a body builder"): very handsome, a fit, broad-shouldered archer-warrior's build, lightly toned, never a bodybuilder. Lock states: exploration -> sheet_ok -> locked (director only).
+Status: **design approved: `explorations/arjuna-explore-v3-codex.png`** (director 2026-11-30 22:00, review app: "nice"). The 21:55 note (Krishna-like beauty, slightly dark skin) came first and is written into the description below; `arjuna-explore-v4` draws it as an alternative to compare, not a replacement, unless the director prefers it. Earlier: exploration v3 (2026-11-30). v3 (director note 2026-11-30 21:55, review app: "more handsome. he is said to resemble krishna in beauty. make him slighly dark skinned like krishna"). Earlier: v2 (2026-11-30). v2 (director note 2026-11-30 19:26, review app: "make him very handsome and have the build of a warrior. not too much like a body builder"): very handsome, a fit, broad-shouldered archer-warrior's build, lightly toned, never a bodybuilder. Lock states: exploration -> sheet_ok -> locked (director only).
 First film: `films/yaksha-prashna/`. Cast rules: `library/characters/_rules/pandava-cast-rules.md`.
 
 ## Canonical description block (paste verbatim)
