@@ -10,7 +10,7 @@ First film: `films/yaksha-prashna/`. Cast rules: `library/characters/_rules/pand
 ## Story role
 
 The first to find the lake and the first to fall; the one Yudhishthira chooses. Grace, eagerness, thirst. He must be
-instantly told apart from his twin Sahadeva: Nakula is taller and slimmer, long wavy hair, a longer face, green.
+instantly told apart from his twin Sahadeva (fraternal twins: a slight family likeness, never identical faces): Nakula is taller and slimmer, long wavy hair, a longer face, green.
 
 ## Expressions
 
