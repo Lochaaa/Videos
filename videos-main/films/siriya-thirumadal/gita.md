@@ -30,7 +30,7 @@ convention. Standard commentary: Periyavachan Pillai.
 |---|---|---|---|
 | thirumangai-alvar (look B) | the Alvar as singer, framing prologue and coda | yes | sheet_ok |
 | perumal | the Lord, seen in procession and in the closing darshan | yes | locked |
-| parakala-nayaki | the Alvar's bridal persona: a young Tamil woman in love (parrot green, peacock teal) | **new** | exploration v1 gita |
+| parakala-nayaki | the Alvar's bridal persona: a beautiful young Tamil woman in love who resembles the Alvar (parrot green, peacock teal) | **new** | exploration v3 gita |
 | nayaki-mother | her mother, worried, trying to hold her back | **new** | exploration v1 gita |
 | nayaki-thozhis | two or three friends (at least 3 distinct designs) | **new** | exploration v1 gita |
 | madal-youth | a Sangam-era young man riding the madal (S02 only) | **new** | exploration v1 gita |
@@ -57,6 +57,7 @@ violence stylised.
 
 - **This branch's version is the film** (director 2026-11-30, chat: "keep todays version"). The earlier, separate Siriya Thirumadal draft on branch `claude/clever-pascal-76fp9r` (2026-11-29: parakala-nayaki looks A/MADAL/MADAL2, bala-kannan, kudakkoothu-kannan, ayarpadi-folk, parakala-thozhis, madal-townsfolk, its own yashoda) is NOT used and must not be merged: it shares the ids `parakala-nayaki` and `yashoda` with different designs. Its 2026-11-29 decision "she is a young woman of her own" is superseded by "she resembles the Alvar".
 - Parakala Nayaki RESEMBLES THE ALVAR: his face, skin, eyes and curly hair made feminine (open question 1, settled as a separate figure who is visibly his own soul).
+- Parakala Nayaki is BEAUTIFUL AND FEMININE while resembling him (director 2026-11-30, chat: "she should resemble thirumangai alwar but be beautiful and feminine"): gita v3.
 - Nayaki's friends wear the Sri Vaishnava mark; her mother keeps the turmeric thread; child Krishna wears the small Thenkalai namam.
 
 ## Open questions for the director
