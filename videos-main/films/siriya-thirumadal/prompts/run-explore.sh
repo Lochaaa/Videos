@@ -7,7 +7,13 @@
 set -uo pipefail
 cd "$(dirname "$0")/../../.."
 STYLE_REF=films/mudhal-alvars/renders/style-c/style-c-c2-scene-codex.png
-[[ -f $STYLE_REF ]] || { echo "missing $STYLE_REF (copy the shared media first)"; exit 1; }
+if [[ ! -f $STYLE_REF ]]; then
+  # Fresh clone without the shared media: use Adal Ma's approved Style C sheet (in git). It is a horse, so it
+  # carries the technique (ink line, washes, paper) without a human face to copy.
+  STYLE_REF=library/characters/adal-ma/sheet/style-c/adal-ma-element-threequarter-c2.png
+  echo "style anchor not found; using $STYLE_REF"
+fi
+command -v codex >/dev/null || { echo "Codex CLI not found: npm i -g @openai/codex, then codex login"; exit 1; }
 P=films/siriya-thirumadal/prompts
 ALVAR_FACE=library/characters/thirumangai-alvar/sheet/style-c/thirumangai-alvar-B-expressions-c1-codex.png
 run() { # prompt-name character-id [version] [extra refs...]
