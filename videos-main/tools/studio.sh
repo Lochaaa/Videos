@@ -30,7 +30,21 @@ case "${1:-start}" in
     exit 0 ;;
 esac
 
-python3 -c "import yaml" 2>/dev/null || { echo "Python packages missing. Run once:"; echo "  python3 -m venv ~/.venvs/video-ai && ~/.venvs/video-ai/bin/pip install -r $ROOT/requirements.txt"; exit 1; }
+# The tools need Python 3.11+ (macOS ships 3.9). Point at a new enough interpreter when the venv is missing or old.
+if ! python3 -c 'import sys, yaml; sys.exit(sys.version_info < (3, 11))' 2>/dev/null; then
+  NEWPY=""
+  for c in python3.13 python3.12 python3.11 /opt/homebrew/bin/python3.1[1-3] /usr/local/bin/python3.1[1-3]; do
+    command -v "$c" >/dev/null 2>&1 && "$c" -c 'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null && { NEWPY="$(command -v "$c")"; break; }
+  done
+  echo "The studio tools need Python 3.11 or newer with the packages in requirements.txt (found: $(python3 --version 2>&1))."
+  if [[ -n "$NEWPY" ]]; then
+    echo "Run once:"
+    echo "  rm -rf ~/.venvs/video-ai && $NEWPY -m venv ~/.venvs/video-ai && ~/.venvs/video-ai/bin/pip install -r $ROOT/requirements.txt"
+  else
+    echo "Install Python 3.12 first (Mac: brew install python@3.12, or the installer from python.org; Ubuntu: sudo apt install python3-full), then run tools/studio.sh again."
+  fi
+  exit 1
+fi
 
 if up; then
   echo "review app: already running"
