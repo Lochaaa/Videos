@@ -233,6 +233,35 @@
    ],
    "since": "2026-11-30T19:33:19",
    "state": "open"
+  },
+  {
+   "id": "q-20261130-213918-016",
+   "kind": "look",
+   "title": "New design: nakula-explore-v3-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "nakula"
+   },
+   "media": [
+    "characters/nakula/explorations/nakula-explore-v3-codex.png"
+   ],
+   "since": "2026-11-30T21:39:18",
+   "state": "open"
+  },
+  {
+   "id": "q-20261130-213918-017",
+   "kind": "look",
+   "title": "New design: pandavas-lineup-explore-v8-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "general"
+   },
+   "media": [
+    "characters/_lineups/pandavas-lineup-explore-v8-codex.png"
+   ],
+   "since": "2026-11-30T21:39:18",
+   "state": "open"
   }
  ]
 }
