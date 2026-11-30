@@ -1,0 +1,17 @@
+{
+ "items": [
+  {
+   "id": "q-20261130-164737-000",
+   "kind": "look",
+   "title": "Parakala Nayaki v3: beautiful and feminine, resembling the Alvar",
+   "look_for": "Gita v3 (your note 2026-11-30). Kept from the Alvar: his very dark skin, almond eyes, small straight nose, curly hair, the high bun where his topknot sits, teal, and his glow of devotion. Softened: oval face with a tapering chin, large luminous eyes, arched brows, full soft lips, rounded shoulders, long neck, slim waist; about 22. Check: does she read at once as his sister, AND as beautiful and feminine (not the Alvar in a saree)? Modest, never glamorous? Image: once rendered, it appears in the Characters tab as explorations/parakala-nayaki-explore-v3.png (render with tools/codex-image.sh, prompt films/siriya-thirumadal/prompts/parakala-nayaki-explore-v3.md).",
+   "target": {
+    "type": "character",
+    "id": "parakala-nayaki"
+   },
+   "media": [],
+   "since": "2026-11-30T16:47:37",
+   "state": "open"
+  }
+ ]
+}
