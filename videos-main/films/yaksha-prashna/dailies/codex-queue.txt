@@ -9,3 +9,5 @@ library/characters/arani-brahmin/explorations/arani-brahmin-explore-v1b.prompt.m
 library/characters/dharma-deer/explorations/dharma-deer-explore-v1.prompt.md library/characters/dharma-deer/explorations/dharma-deer-explore-v1-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png
 library/characters/baka-crane/explorations/baka-crane-explore-v1.prompt.md library/characters/baka-crane/explorations/baka-crane-explore-v1-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png
 films/yaksha-prashna/characters/_lineups/pandavas-lineup-explore-v9.prompt.md films/yaksha-prashna/characters/_lineups/pandavas-lineup-explore-v9-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png
+library/characters/yaksha/explorations/yaksha-explore-v2.prompt.md library/characters/yaksha/explorations/yaksha-explore-v2-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png
+library/characters/draupadi/explorations/draupadi-explore-v1.prompt.md library/characters/draupadi/explorations/draupadi-explore-v1-codex.png library/characters/farmer/sheet/style-c/farmer-turnaround-c1b-codex.png
