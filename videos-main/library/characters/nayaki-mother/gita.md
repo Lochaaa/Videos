@@ -19,6 +19,6 @@ Status: **exploration v1** (drafted by the showrunner 2026-11-30 for `siriya-thi
 
 - A comic, shrill or villainous mother; a white saree (widow); heavy bridal jewellery.
 
-## Open questions for the director
+## Director decisions
 
-1. The turmeric thread at her neck marks her as married. Keep it, or show nothing at the neck (house note: a thali design needs the director's guidance)?
+- 2026-11-30 (chat): keep the yellow turmeric thread (manjal kayiru) at her neck.

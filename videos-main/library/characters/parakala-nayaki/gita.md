@@ -1,6 +1,6 @@
 # Parakala Nayaki: Character Gita
 
-Status: **exploration v1** (drafted by the showrunner 2026-11-30 for `siriya-thirumadal`; not approved). Lock states: exploration -> sheet_ok -> locked (director only).
+Status: **exploration v2** (2026-11-30: director note "the nayaki should resemble alvar"; face, skin, hair and age rewritten from Thirumangai Alvar's block B; not approved). Earlier: v1 drafted the same day. Lock states: exploration -> sheet_ok -> locked (director only).
 
 ## Tradition
 
@@ -9,13 +9,13 @@ Status: **exploration v1** (drafted by the showrunner 2026-11-30 for `siriya-thi
 
 ## Canonical description block (paste verbatim)
 
-> Parakala Nayaki: a young Tamil woman of about twenty, a devotee wholly in love with the Lord, tall and slender with long arms and a light, restless, upright bearing, as if always about to step forward. A long oval face with high cheekbones, very large dark almond-shaped eyes lightly lined with kajal, strong straight brows, a straight nose and a full, expressive mouth; her gaze is intense, yearning and fearless, never coy. Deep warm brown skin, a shade darker than Kumudavalli Nachiyar's (she is the singer Neelan's own soul). Long, thick black hair gathered into a full round bun (kondai) worn high and tilted onto the RIGHT side of her head (our right), ringed with white jasmine, a few loose strands at her temples. On her forehead a single thin, vertical red-orange srichurnam line between her brows and, just below it, a very small, short horizontal line of white thiruman (white clay); no other marks. Simple jewellery: small gold ear studs, a tiny gold nose stud on her left nostril, one thin gold chain, and on each wrist a stack of thin white conch-shell bangles (valai) that sit loosely on her slender wrists. A parrot-green cotton saree with a deep peacock-teal border edged by one thin gold line, worn in the OLD TAMIL DRAPE (not the modern style): pleated at the front of the waist, one end passed between the legs and tucked at the back (kachai), the pallu brought up over her left shoulder and wrapped once around her waist, the hem falling just above the ankles; with a short, elbow-length peacock-teal blouse. Barefoot, with thin silver anklets. Fully and modestly dressed. Signature colours: parrot green and peacock teal.
+> Parakala Nayaki: Thirumangai Alvar's own soul as a young Tamil woman of about twenty-five, a devotee wholly in love with the Lord; she clearly RESEMBLES THE ALVAR, like his own sister, his face made feminine: tall, with his upright carriage and squared shoulders, but slender and graceful, with long arms and a restless bearing, as if always about to step forward. His face softened: a strong, gently squared jaw on an oval base, his almond-shaped eyes under his strong dark brows (lightly lined with kajal), his small straight nose and his firm mouth, softened into a full, expressive one; no moustache or facial hair. Her gaze is intense, yearning and fearless, never coy, and her face carries his quiet inner glow of devotion. His very dark, deep brown skin (Neelan, the dark one), exactly his tone. His long, thick, curly black hair, gathered into a full round bun (kondai) worn high and tilted onto the RIGHT side of her head (our right), exactly where his topknot sits, ringed with white jasmine, with loose curls falling at her ears and nape as his do. On her forehead a single thin, vertical red-orange srichurnam line between her brows and, just below it, a very small, short horizontal line of white thiruman (white clay); no other marks. Simple jewellery: small gold ear studs, a tiny gold nose stud on her left nostril, one thin gold chain, and on each wrist a stack of thin white conch-shell bangles (valai) that sit loosely on her slender wrists. A parrot-green cotton saree with a deep peacock-teal border edged by one thin gold line, worn in the OLD TAMIL DRAPE (not the modern style): pleated at the front of the waist, one end passed between the legs and tucked at the back (kachai), the pallu brought up over her left shoulder and wrapped once around her waist, the hem falling just above the ankles; with a short, elbow-length peacock-teal blouse. Barefoot, with thin silver anklets. Fully and modestly dressed. Signature colours: parrot green and peacock teal.
 
 ## Design notes
 
-- The tilted bun on the right echoes Thirumangai Alvar's topknot (director 2026-11-21: tilted onto our right), and the peacock-teal border echoes his own teal: she reads as his soul without copying his face.
+- Director 2026-11-30: she RESEMBLES THE ALVAR. Same face structure, eyes, brows, nose, skin tone and curly hair as his block B, made feminine, with no moustache. Her bun sits where his topknot does, and her teal border echoes his teal. Exploration prompts attach his Style C B expressions sheet as a face reference (`thirumangai-alvar/sheet/style-c/thirumangai-alvar-B-expressions-c1-codex.png`): face only, never his moustache, marks, body or costume.
 - Colours avoid every taken palette: Poigai's lotus pink, Bhoothathalvar's saffron and maroon, Peyalvar's crimson, Perumal's blue, gold and yellow, Kumudavalli's lilac and violet.
-- Silhouette test (solid black): tall, thin column; the high side bun; long arms; the pallu over the left shoulder. Distinct from Kumudavalli's long plait.
+- Silhouette test (solid black): tall column with squared shoulders; the high side bun; long arms; the pallu over the left shoulder. Distinct from Kumudavalli's long plait. Side by side with Kumudavalli she must still read as a different woman: darker, taller, curly hair, a stronger jaw.
 - Conch-shell bangles, not glass (glass bangles are on the house list of modern items). They are her story prop: in S05-030 they slip from her wrist.
 - Scale: about the Alvar's height to the eyebrows; taller than her friends and her mother.
 - Expressions for the sheet: wonder (seeing Him), yearning, sleepless ache, loving reproach (teasing smile), wounded pride, quiet defiance (the vow).
@@ -31,7 +31,7 @@ Status: **exploration v1** (drafted by the showrunner 2026-11-30 for `siriya-thi
 - Riding the madal on screen (the film never shows it).
 - Shaiva marks; horizontal stripes; a bindi in place of the Sri Vaishnava mark.
 
-## Open questions for the director
+## Director decisions
 
-1. Is she a separate young woman (as drafted) or should she share the Alvar's face more closely? (film gita question 1)
-2. Forehead mark: as drafted, Kumudavalli's Sri Vaishnava mark (house rule for Sri Vaishnava women, 2026-11-22).
+- 2026-11-30 (chat): "the nayaki should resemble alvar" -> block rewritten (v2).
+- Forehead mark: Kumudavalli's Sri Vaishnava mark (house rule for Sri Vaishnava women, 2026-11-22).

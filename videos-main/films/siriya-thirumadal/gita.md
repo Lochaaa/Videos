@@ -53,10 +53,14 @@ violence stylised.
 - The madal-riding youth of S02 is the Sangam custom shown plainly; the painted cloth he holds shows a stylised face, never a real person.
 - Exact Tamil verse lines are quoted only from a printed edition checked by the director; none are quoted in this draft.
 
+## Director decisions (2026-11-30, chat)
+
+- Parakala Nayaki RESEMBLES THE ALVAR: his face, skin, eyes and curly hair made feminine (open question 1, settled as a separate figure who is visibly his own soul).
+- Nayaki's friends wear the Sri Vaishnava mark; her mother keeps the turmeric thread; child Krishna wears the small Thenkalai namam.
+
 ## Open questions for the director
 
-1. **How Parakala Nayaki appears.** (a) A separate young woman, framed as the Alvar's song (proposed); (b) the Alvar himself
-   throughout, with the nayaki only as voice; (c) a dissolve between the two at key beats.
+1. ~~How Parakala Nayaki appears.~~ **SETTLED 2026-11-30: she resembles the Alvar** (see decisions above).
 2. **Language.** Draft narration is English; a Telugu version follows the house pipeline (`scripts/narration-te*.json`).
 3. **Verse recitation.** Should a few kannis be recited in Tamil (with subtitles) as in Mudhal Alvars? If so, which ones.
 4. **Shrines named in S07.** Which divya desams to show must come from the verse itself (research pending).
