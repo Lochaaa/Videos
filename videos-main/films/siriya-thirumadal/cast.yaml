@@ -1,0 +1,6 @@
+# Characters this film uses from the studio library (library/characters/). Managed by tools/cast.py;
+# films/<slug>/characters/<id> are symlinks into the library, so edits there are shared with every film.
+characters:
+- perumal
+- thirumangai-alvar
+rules: thirumangai-cast-rules

@@ -1,0 +1,63 @@
+# Siriya Thirumadal: Film Gita (draft)
+
+Working title: **The Palmyra Horse**
+
+Status: **draft v1** (showrunner, 2026-11-30). Nothing here is approved; every decision below is a proposal for the director.
+
+## Premise
+
+Siriya Thirumadal ("the shorter madal") is one of Thirumangai Alvar's six works in the Naalayira Divya Prabandham (Iyarpa,
+the third thousand). It is a single long poem in kalivenba, about 77 kannis by the traditional count (editions differ).
+
+In Tamil akam poetry a man rejected by the woman he loves could "ride the madal": he built a horse of palmyra stems, sat on it
+in the open street holding a painted image of her, and shamed her in public until she agreed to marry him. The Tolkappiyam
+says a woman may never do this. Thirumangai Alvar sings as **Parakala Nayaki**, a young woman in love with the Lord, and turns
+the custom around: *she* will ride the madal and shame the Lord in every street unless He comes to her.
+
+The poem moves through five movements, and so does the film:
+1. The four goals of life (dharma, artha, kama, moksha): she sets moksha aside and chooses union with the Lord.
+2. How she saw Him and lost her heart, past her friends, her mother and her own modesty.
+3. His deeds, told with loving mockery: butter thief, bound by Yashoda, dancer on Kaliya, slayer of Putana and Sakata, Vamana-Trivikrama, Narasimha.
+4. The shrines where her beloved lives.
+5. The vow to ride the madal. It ends as a threat; she is never shown riding.
+
+Theological reading (Sri Vaishnava): the soul (jivatma) as the bride, so desperate for the Lord that it will drop every
+convention. Standard commentary: Periyavachan Pillai.
+
+## Cast
+
+| id | who | in library? | status |
+|---|---|---|---|
+| thirumangai-alvar (look B) | the Alvar as singer, framing prologue and coda | yes | sheet_ok |
+| perumal | the Lord, seen in procession and in the closing darshan | yes | locked |
+| parakala-nayaki | the Alvar's bridal persona: a young Tamil woman in love | **new** | to explore |
+| nayaki-mother | her mother, worried, trying to hold her back | **new** | to explore |
+| nayaki-thozhis | two or three friends (at least 3 distinct designs) | **new** | to explore |
+| madal-youth | a Sangam-era young man riding the madal (S02 only) | **new** | to explore |
+| street-folk | townsfolk watching the madal (3+ distinct designs) | **new** | to explore |
+| child-krishna | the butter thief, dark-blue child | **new** | to explore |
+| yashoda | Krishna's mother, with the rope and mortar | **new** | to explore |
+
+Murals, not live designs (proposal): Kaliya, Putana, Sakata, Vamana-Trivikrama and Narasimha appear as **painted temple-wall
+murals that come alive in Style C washes** (S06). That keeps the scene reverent, avoids designing five more deities, and keeps
+violence stylised.
+
+## Respect rules
+
+- Devotional subject. Treat the Alvar, the Lord and Parakala Nayaki with reverence: no slapstick, no caricature.
+- Parakala Nayaki's longing is devotional (nayaki bhava), never sensual: modest dress, sari with pallu, no lingering on the body.
+- The "mockery" of the Lord's deeds is the loving teasing of the poem: warm, never comic or disrespectful.
+- Putana, Sakata, Kaliya and Narasimha are stylised mural images: a glow, a still pose, never gore.
+- Only Thenkalai Vaishnava markers (see `library/characters/_rules/thirumangai-cast-rules.md`). Women's forehead mark as
+  decided for Kumudavalli in `films/thirumangai-alvar/gita.md` (2026-11-22).
+- The madal-riding youth of S02 is the Sangam custom shown plainly; the painted cloth he holds shows a stylised face, never a real person.
+- Exact Tamil verse lines are quoted only from a printed edition checked by the director; none are quoted in this draft.
+
+## Open questions for the director
+
+1. **How Parakala Nayaki appears.** (a) A separate young woman, framed as the Alvar's song (proposed); (b) the Alvar himself
+   throughout, with the nayaki only as voice; (c) a dissolve between the two at key beats.
+2. **Language.** Draft narration is English; a Telugu version follows the house pipeline (`scripts/narration-te*.json`).
+3. **Verse recitation.** Should a few kannis be recited in Tamil (with subtitles) as in Mudhal Alvars? If so, which ones.
+4. **Shrines named in S07.** Which divya desams to show must come from the verse itself (research pending).
+5. **Length.** Draft runs about 2:30 (31 shots). Keep, trim to 2:00, or extend toward 4:00 with recited kannis?
