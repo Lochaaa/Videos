@@ -1,6 +1,6 @@
 # Bhima: Character Gita
 
-Status: **exploration v2** (2026-11-29; not approved). v2 (director notes 2026-11-29 06:50 and 06:51, review app: "make him more well built and handsome", "make him more handsome and well built body too"): a handsome, heroic face; a powerful, well-built body. This overrides the studio lean-body guard for Bhima only; still no exaggerated bodybuilder look. Lock states: exploration -> sheet_ok -> locked (director only).
+Status: **design approved: `explorations/bhima-explore-v3-codex.png`** (director 2026-11-30 21:58, review app: "nice"). Next: model sheet. Earlier: v2 (2026-11-29; not approved). v2 (director notes 2026-11-29 06:50 and 06:51, review app: "make him more well built and handsome", "make him more handsome and well built body too"): a handsome, heroic face; a powerful, well-built body. This overrides the studio lean-body guard for Bhima only; still no exaggerated bodybuilder look. Lock states: exploration -> sheet_ok -> locked (director only).
 First film: `films/yaksha-prashna/`. Cast rules: `library/characters/_rules/pandava-cast-rules.md`.
 
 ## Canonical description block (paste verbatim)
