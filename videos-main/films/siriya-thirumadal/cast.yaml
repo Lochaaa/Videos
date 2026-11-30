@@ -1,0 +1,13 @@
+# Characters this film uses from the studio library (library/characters/). Managed by tools/cast.py;
+# films/<slug>/characters/<id> are symlinks into the library, so edits there are shared with every film.
+characters:
+- child-krishna
+- madal-youth
+- nayaki-mother
+- nayaki-thozhis
+- parakala-nayaki
+- perumal
+- street-folk
+- thirumangai-alvar
+- yashoda
+rules: thirumangai-cast-rules

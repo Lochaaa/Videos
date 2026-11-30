@@ -1,0 +1,544 @@
+film: siriya-thirumadal
+styles:
+  c: style/style-c.md
+fps: 24
+aspect: '16:9'
+status: 'storyboard draft v1 (2026-11-30): text shot list for the director; script is DRAFT v1; no keyframes yet'
+script: script.md (DRAFT v1)
+colour_script:
+  S01: lamp-gold and deep indigo; one warm pool of light in a dark mandapam
+  S02: harsh noon ochre and dust-red street, palmyra green-brown; bleached sky
+  S03: indigo dissolving to rose-pink dawn; the first wash of her colour (parrot green and peacock teal)
+  S04: four lamp colours on deep violet (white for dharma, gold for artha, rose for kama, pale blue for moksha)
+  S05: festival saffron, marigold and torch-orange at dusk; Perumal's rain-cloud blue and gold cutting through
+  S06: temple-mural earth red, yellow ochre, lamp-black and malachite green; washes bloom as each mural wakes
+  S07: river teal and wet-stone grey, gopuram ochre; travelling morning light
+  S08: pre-dawn violet to first sunlight on the street; palmyra brown; her parrot-green sari the one strong colour
+  S09: returns to S01 lamp-gold; Perumal's blue-gold glow
+notes:
+- 'All shots draft. New characters (parakala-nayaki, nayaki-mother, nayaki-thozhis, madal-youth, street-folk, child-krishna,
+  yashoda) must be explored and locked before keyframes (storyboard skill precondition).'
+- 'Durations are estimates from the draft narration at about 2.3 words/s plus breaths; re-time once the voice is recorded.'
+shots:
+# ---------------------------------------------------------------- S01 Prologue
+- id: S01-010
+  beat: 'Prologue: a single lamp in the dark; the Alvar begins to sing'
+  narration: Thirumangai Alvar, last of the twelve,
+  narration_ids: [N01-001]
+  duration_s: 4.0
+  style: c
+  characters: []
+  location: mandapam (night)
+  lighting: one oil lamp, deep indigo dark
+  camera: ECU, 85mm, eye level, very slow push-in (post move on a still)
+  action: 'Still: a brass oil lamp flame breathes; its light catches the edge of a palm-leaf manuscript bundle beside it.'
+  composition: Flame at left third, the manuscript bundle low right, darkness everywhere else.
+  emotion: Hush before a song.
+  colour: lamp-gold on deep indigo
+  gen: still
+  status: draft
+- id: S01-020
+  beat: The Alvar sings, eyes closed
+  narration: once sang a poem that broke a rule older than memory.
+  narration_ids: [N01-001]
+  duration_s: 4.5
+  style: c
+  characters: [thirumangai-alvar:B]
+  location: mandapam (night)
+  lighting: lamp from below-left
+  camera: MS, 50mm, eye level, locked
+  action: 'Start: the Alvar seated cross-legged, hands in anjali, vel resting on his shoulder, eyes closed. End: his lips part
+    in song; the lamp flame leans toward him.'
+  composition: Alvar at right third, lamp foreground left, a carved pillar soft behind.
+  emotion: Calm, grace, the glow of devotion.
+  colour: lamp-gold, his white and saffron, indigo dark
+  gen: video
+  status: draft
+# ---------------------------------------------------------------- S02 The madal custom
+- id: S02-010
+  beat: 'Wide: an old Tamil street at noon'
+  narration: In old Tamil country, a man refused by the one he loved had one last road.
+  narration_ids: [N02-001]
+  duration_s: 5.0
+  style: c
+  characters: []
+  location: sangam-street (noon)
+  lighting: harsh noon sun, short shadows
+  camera: EWS, 24mm, slightly high angle, slow crane down
+  action: 'A long earthen street of tiled-roof houses with thinnai verandas, palmyra palms at the far end, dust hanging in light.'
+  composition: Street runs into the frame centre; palms frame the vanishing point.
+  emotion: An ordinary day about to be broken.
+  colour: ochre, dust-red, bleached sky, palmyra green-brown
+  gen: video
+  status: draft
+- id: S02-020
+  beat: Hands binding palmyra stems into a horse
+  narration: He built a horse of palmyra stems, its thorns cutting him,
+  narration_ids: [N02-002]
+  duration_s: 4.5
+  style: c
+  characters: [madal-youth]
+  location: sangam-street (edge of town)
+  lighting: noon
+  camera: CU insert, 50mm, top-down, locked
+  action: 'His hands lash the serrated palmyra stems with fibre rope; a thin red scratch on his wrist (one line, no blood
+    drops beyond a hint).'
+  composition: Hands and stems fill the frame diagonally.
+  emotion: Desperate resolve.
+  colour: palmyra brown-green, rope tan, skin, one thin red line
+  gen: video
+  status: draft
+- id: S02-030
+  beat: The youth rides the madal down the street, holding the painted cloth
+  narration: and rode it through the open street, holding her painted image, until the whole town knew.
+  narration_ids: [N02-003]
+  duration_s: 6.0
+  style: c
+  characters: [madal-youth, street-folk]
+  location: sangam-street (noon)
+  lighting: noon
+  camera: WS, 35mm, eye level, slow truck left with him
+  action: 'Start: he sits astride the stem-horse, which friends drag forward on its runners; he holds up a painted cloth
+    with a stylised woman''s face. End: doors open along the street, heads turn on the verandas.'
+  composition: Youth on the left-centre moving right to left; three distinct watchers on thinnais at right.
+  emotion: Public, raw, a little absurd and very serious.
+  colour: ochre street, white cloth, his faded red veshti
+  gen: video
+  status: draft
+- id: S02-040
+  beat: Behind a half-shut door, the woman hides her face
+  narration: Shamed before everyone, she would have to say yes.
+  narration_ids: [N02-004]
+  duration_s: 4.0
+  style: c
+  characters: [street-folk]
+  location: sangam-street (house doorway)
+  lighting: dark interior, bright slit of street
+  camera: MCU, 50mm, from inside the house, locked
+  action: 'A young woman (one of the street-folk designs) behind the door, pallu drawn over her face; the madal passes
+    as a moving silhouette in the bright gap.'
+  composition: Dark door edge splits the frame; she is in shadow at left, the street a hot strip at right.
+  emotion: Shame and the pull of a yes.
+  colour: deep umber interior, bright ochre slit
+  gen: video
+  status: draft
+- id: S02-050
+  beat: 'The rule: a palm-leaf with the grammar of love'
+  narration: 'But the grammar of love said one thing clearly: a woman may never ride the madal.'
+  narration_ids: [N02-005]
+  duration_s: 5.5
+  style: c
+  characters: []
+  location: insert (palm-leaf manuscript)
+  lighting: lamp
+  camera: ECU insert, 85mm, slow slide along the leaf
+  action: 'Incised letters on a palm leaf fill with soot as a cloth wipes over them (the traditional way to read a leaf).
+    No legible quotation: letters stay as texture.'
+  composition: The leaf crosses the frame left to right; letters glint.
+  emotion: Law, settled and old.
+  colour: palm-leaf straw, soot black, lamp-gold
+  gen: still
+  status: draft
+# ---------------------------------------------------------------- S03 The turn
+- id: S03-010
+  beat: The Alvar's song rises
+  narration: 'Thirumangai Alvar sang as a woman: Parakala Nayaki, in love with the Lord.'
+  narration_ids: [N03-001]
+  duration_s: 5.5
+  style: c
+  characters: [thirumangai-alvar:B]
+  location: mandapam (pre-dawn)
+  lighting: lamp fading into first rose light
+  camera: MCU, 85mm, eye level, slow push-in
+  action: 'The Alvar sings, eyes closed, tears of love on his cheek; behind him the watercolour wash turns from indigo to
+    rose, and a woman''s silhouette forms in the wash.'
+  composition: Alvar at left third; the forming silhouette in the right two-thirds, soft and huge.
+  emotion: The singer becoming the beloved.
+  colour: indigo blooming into dawn rose, then her parrot green and teal
+  gen: video
+  status: draft
+  notes:
+  - 'Depends on open question 1 in gita.md (how Parakala Nayaki appears). This is option (c): a dissolve.'
+- id: S03-020
+  beat: Parakala Nayaki turns to camera
+  narration: 'And she said: I will ride it.'
+  narration_ids: [N03-002]
+  duration_s: 4.0
+  style: c
+  characters: [parakala-nayaki]
+  location: open courtyard (dawn)
+  lighting: first rose dawn, rim light
+  camera: CU, 85mm, eye level, locked
+  action: 'Start: she stands in profile, looking down. End: she lifts her eyes to the lens, quiet and certain.'
+  composition: Her face at right third, the courtyard soft and pale behind.
+  emotion: Defiance born of love; no anger.
+  colour: parrot-green sari, peacock-teal border, dawn pink
+  gen: video
+  status: draft
+# ---------------------------------------------------------------- S04 The four goals
+- id: S04-010
+  beat: Four lamps on four steps
+  narration: They say life has four aims. Dharma. Wealth. Love. And release.
+  narration_ids: [N04-001]
+  duration_s: 6.0
+  style: c
+  characters: [parakala-nayaki]
+  location: dream-space (four stone steps)
+  lighting: four lamps, each its own colour, on deep violet
+  camera: WS, 35mm, slightly low, slow push-in
+  action: 'Each lamp kindles on its word: white (dharma), gold (artha), rose (kama), pale blue (moksha) on the highest
+    step. She stands at the foot of the steps.'
+  composition: Steps rising left to right, she small at lower left.
+  emotion: Weighing a whole life.
+  colour: deep violet with four lamp colours
+  gen: video
+  status: draft
+- id: S04-020
+  beat: She looks up at the highest lamp
+  narration: Release, they say, is the highest. A release where I would not see Him?
+  narration_ids: [N04-002]
+  duration_s: 5.0
+  style: c
+  characters: [parakala-nayaki]
+  location: dream-space
+  lighting: pale blue from above
+  camera: MCU, 50mm, low angle on her, locked
+  action: 'She looks up at the blue lamp; its light is cold on her face; she shakes her head slightly.'
+  composition: Her face low in frame, the blue lamp out of focus top right.
+  emotion: Gentle refusal of an empty heaven.
+  colour: cold pale blue on her face, parrot-green sari in shadow
+  gen: video
+  status: draft
+- id: S04-030
+  beat: She turns away and holds her own small lamp
+  narration: Let it go. I choose Him.
+  narration_ids: [N04-003]
+  duration_s: 4.0
+  style: c
+  characters: [parakala-nayaki]
+  location: dream-space
+  lighting: a small rain-cloud-blue and gold flame in her cupped hands
+  camera: CU, 85mm, eye level, slow push-in to the flame
+  action: 'She cups her hands; a small flame appears there, dark blue at its heart and gold at its edge (the Lord''s colours).'
+  composition: Hands and flame centre, her face soft above.
+  emotion: Choice, warmth, certainty.
+  colour: blue-gold flame on violet dark
+  gen: video
+  status: draft
+# ---------------------------------------------------------------- S05 Seeing Him
+- id: S05-010
+  beat: Dusk festival street with friends
+  narration: I went out with my friends, only to watch the festival.
+  narration_ids: [N05-001]
+  duration_s: 5.0
+  style: c
+  characters: [parakala-nayaki, nayaki-thozhis]
+  location: temple-car-street (dusk festival)
+  lighting: dusk, torches, marigold strings
+  camera: WS, 35mm, eye level, slow truck right
+  action: 'She walks arm in arm with three distinct friends through a crowd; torches being lit; drums at the edge of frame.'
+  composition: Group at left-centre; gopuram silhouette far right.
+  emotion: Light-hearted, before the fall.
+  colour: saffron, marigold, torch orange, dusk violet sky
+  gen: video
+  status: draft
+- id: S05-020
+  beat: The procession passes; Perumal on His vahana
+  narration: And He passed by, dark as a rain cloud, eyes like lotuses.
+  narration_ids: [N05-002]
+  duration_s: 6.0
+  style: c
+  characters: [perumal]
+  location: temple-car-street (dusk festival)
+  lighting: torches; His own golden prabha
+  camera: MS, 50mm, low angle, slow lateral move matching the procession
+  action: 'The Lord in the procession, carried high, garlanded; His blue-gold glow cuts the orange torchlight. His eyes seem
+    to meet the lens for one beat.'
+  composition: Perumal fills the upper two-thirds; torch flames and garlands frame the bottom.
+  emotion: Overwhelming beauty, a gaze that pierces.
+  colour: rain-cloud blue and gold against torch orange
+  gen: still
+  status: draft
+  notes:
+  - 'Per house rules, deities in procession appear as the utsava image with alankaram unless the director decides otherwise.'
+- id: S05-030
+  beat: Her bangles slip; her mother calls; she does not hear
+  narration: My bangles slipped from my wrists. My mother called me. I did not hear.
+  narration_ids: [N05-003]
+  duration_s: 6.0
+  style: c
+  characters: [parakala-nayaki, nayaki-mother]
+  location: temple-car-street
+  lighting: torchlight
+  camera: 'CU insert (bangles sliding off a thin wrist into the dust), then rack to MS: the mother behind her, calling, out of focus'
+  action: 'Two white conch-shell bangles (valai) slide off her wrist and fall; the mother''s mouth opens in a call; Nayaki stays still, gazing after the procession.'
+  composition: Wrist in foreground right, mother deep left.
+  emotion: The world falling away.
+  colour: white conch-shell bangles, dust, torchlight
+  gen: video
+  status: draft
+- id: S05-040
+  beat: Sleepless at night by an untouched meal
+  narration: Since that day I do not sleep, I do not eat. And He has not come back.
+  narration_ids: [N05-004]
+  duration_s: 6.0
+  style: c
+  characters: [parakala-nayaki]
+  location: nayaki-house (night)
+  lighting: moonlight through a window lattice
+  camera: MS, 35mm, eye level, locked, slow light change
+  action: 'She sits by the window lattice; a banana-leaf meal untouched beside her; the moon''s light-shape moves across the floor (time passing).'
+  composition: She at left by the lattice; the meal low right.
+  emotion: Ache, longing, viraha.
+  colour: cold moon blue, parrot-green sari muted
+  gen: video
+  status: draft
+# ---------------------------------------------------------------- S06 His deeds (murals)
+- id: S06-010
+  beat: A temple corridor of murals; she walks past them
+  narration: Who is He, this one who stole my heart? I know Him.
+  narration_ids: [N06-001]
+  duration_s: 5.0
+  style: c
+  characters: [parakala-nayaki]
+  location: mural-corridor
+  lighting: shafts of morning light between pillars
+  camera: WS, 24mm, slow dolly forward along the corridor
+  action: 'She walks along a pillared corridor; the walls carry faded murals of Krishna and the avatars; she touches one with a fingertip.'
+  composition: Long one-point perspective; she centre-left.
+  emotion: Recognition, a fond half-smile.
+  colour: mural earth red, ochre, lamp-black, malachite
+  gen: video
+  status: draft
+- id: S06-020
+  beat: 'Butter thief and the mortar (mural wakes)'
+  narration: The little thief who ate the butter, and was tied to a mortar by his mother.
+  narration_ids: [N06-002]
+  duration_s: 6.0
+  style: c
+  characters: [child-krishna, yashoda]
+  location: mural-corridor (mural comes alive)
+  lighting: mural light; washes bloom outward
+  camera: MS, 50mm, locked
+  action: 'The mural''s washes bloom into motion: child Krishna, butter on his fingers, grins; Yashoda ties a rope round his waist to a stone mortar. He looks at us, unrepentant.'
+  composition: Yashoda left, Krishna centre-right by the mortar; the mural border still visible at frame edges.
+  emotion: Loving mockery, tenderness.
+  colour: butter white, Krishna's blue, Yashoda's turmeric sari
+  gen: video
+  status: draft
+- id: S06-030
+  beat: 'Kaliya: the dance on the hoods (mural)'
+  narration: The one who danced on the serpent's hoods,
+  narration_ids: [N06-003]
+  duration_s: 4.0
+  style: c
+  characters: [child-krishna]
+  location: mural-corridor (mural)
+  lighting: mural light, river teal wash
+  camera: MS, 50mm, slight low angle, locked
+  action: 'Mural image: Krishna dances on the spread hoods of the serpent Kaliya in the Yamuna; ripples bloom in teal wash.'
+  composition: Krishna high centre on the hoods; ripples fill the bottom.
+  emotion: Joyful mastery.
+  colour: teal river, serpent dark green, Krishna blue
+  gen: video
+  status: draft
+- id: S06-040
+  beat: 'Putana and Sakata (mural pair)'
+  narration: who drank the demoness's life, who kicked the cart to pieces.
+  narration_ids: [N06-004]
+  duration_s: 5.0
+  style: c
+  characters: []
+  location: mural-corridor (mural)
+  lighting: mural light
+  camera: slow lateral pan across two mural panels
+  action: 'Two stylised mural panels: a shadowy figure fading into ash-grey wash (Putana, no body shown, no gore); a small foot and a cart breaking into flying painted fragments (Sakata).'
+  composition: Two panels side by side; pan left to right.
+  emotion: The child as protector; stylised, never violent.
+  colour: ash grey fading, ochre cart fragments
+  gen: video
+  status: draft
+- id: S06-050
+  beat: 'Vamana grows into Trivikrama (mural)'
+  narration: He begged three steps of land, and took the worlds.
+  narration_ids: [N06-005]
+  duration_s: 5.0
+  style: c
+  characters: []
+  location: mural-corridor (mural)
+  lighting: gold light spreading
+  camera: tilt up from the small Vamana to the giant foot raised against the sky
+  action: 'Mural: small Vamana with umbrella and water pot; the wash rises into Trivikrama''s vast form, one foot lifted across a starry sky.'
+  composition: Vertical move; ends on the raised foot at frame top.
+  emotion: Awe.
+  colour: gold, starry indigo
+  gen: video
+  status: draft
+- id: S06-060
+  beat: 'Narasimha bursts from the pillar (mural)'
+  narration: He burst from a pillar for a child who called Him.
+  narration_ids: [N06-006]
+  duration_s: 4.0
+  style: c
+  characters: []
+  location: mural-corridor (mural)
+  lighting: a burst of hard gold light
+  camera: CU on the mural pillar, quick push-in (post), one small camera kick
+  action: 'Mural: the pillar cracks into gold light; the lion-faced Lord emerges, arms out in protection; a small boy (Prahlada) with palms joined below. No violence shown.'
+  composition: Pillar centre, light rays; the boy small at lower left.
+  emotion: Fierce protection, love for the devotee.
+  colour: hard gold, flame orange, deep red
+  gen: video
+  status: draft
+- id: S06-070
+  beat: She steps back from the murals, hurt
+  narration: He saves everyone who calls. Everyone but me.
+  narration_ids: [N06-007]
+  duration_s: 4.5
+  style: c
+  characters: [parakala-nayaki]
+  location: mural-corridor
+  lighting: morning shafts; the murals fade back to still
+  camera: MCU, 85mm, eye level, locked
+  action: 'The murals fall quiet behind her; she lowers her hand; a tear, then a small proud lift of the chin.'
+  composition: Her face at right third, the stilled murals soft behind.
+  emotion: Wounded love, teasing reproach.
+  colour: earth reds dimming, her parrot-green sari
+  gen: video
+  status: draft
+# ---------------------------------------------------------------- S07 The shrines
+- id: S07-010
+  beat: Travelling montage over rivers and gopurams
+  narration: I know where He lives. In shrine after shrine, by river after river.
+  narration_ids: [N07-001]
+  duration_s: 6.5
+  style: c
+  characters: []
+  location: 'divya desams named in the verse (TBD, research pending: open question 4)'
+  lighting: travelling morning light
+  camera: aerial-style glide, 24mm, three linked dissolves (river bank, gopuram, temple tank)
+  action: 'The wash flows from one shrine to the next: a river bank with steps, a towering gopuram, a temple tank with lotus; a small parrot-green thread of her colour runs through each.'
+  composition: Each dissolve centred on one landmark.
+  emotion: Pursuit, devotion as a map.
+  colour: river teal, wet stone grey, gopuram ochre
+  gen: video
+  status: draft
+- id: S07-020
+  beat: She stands before a sanctum doorway, palms joined
+  narration: He cannot hide from me.
+  narration_ids: [N07-002]
+  duration_s: 3.5
+  style: c
+  characters: [parakala-nayaki]
+  location: sanctum doorway (any approved temple interior)
+  lighting: lamp glow from the sanctum
+  camera: MS from behind her, 50mm, locked
+  action: 'She stands before the dark sanctum door, palms joined; a soft blue-gold glow breathes inside.'
+  composition: Her back centre, doorway beyond.
+  emotion: Certainty, a playful challenge.
+  colour: lamp gold, blue-gold glow, parrot-green sari
+  gen: still
+  status: draft
+# ---------------------------------------------------------------- S08 The vow
+- id: S08-010
+  beat: Pre-dawn; she gathers palmyra stems
+  narration: So I will bind the palmyra stems.
+  narration_ids: [N08-001]
+  duration_s: 4.0
+  style: c
+  characters: [parakala-nayaki]
+  location: nayaki-house (backyard, pre-dawn)
+  lighting: violet pre-dawn
+  camera: WS, 35mm, locked
+  action: 'She lifts an armful of serrated palmyra stems from a pile; her conch-shell bangles gone, her wrists bare.'
+  composition: She at left, palms against the violet sky at right.
+  emotion: Resolve.
+  colour: violet, palmyra brown, parrot-green sari
+  gen: video
+  status: draft
+  notes:
+  - 'Echoes S02-020 (the youth binding stems): same insert framing for the next shot.'
+- id: S08-020
+  beat: She paints His face on cloth
+  narration: I will paint His face on cloth.
+  narration_ids: [N08-001]
+  duration_s: 4.0
+  style: c
+  characters: [parakala-nayaki]
+  location: nayaki-house (lamp)
+  lighting: a single lamp
+  camera: CU insert, 50mm, over her shoulder, locked
+  action: 'Her brush lays a dark-blue wash; lotus eyes and a namam take shape on white cloth (stylised, reverent).'
+  composition: Cloth fills the lower frame; her hand enters from the right.
+  emotion: Tender, intent.
+  colour: indigo-blue pigment on white cloth, lamp gold
+  gen: video
+  status: draft
+- id: S08-030
+  beat: The finished madal and the painted cloth at the mouth of the street
+  narration: And I will ride through every street, and tell every house what He has done to me,
+  narration_ids: [N08-002]
+  duration_s: 7.0
+  style: c
+  characters: [parakala-nayaki, street-folk]
+  location: sangam-street (first light; same street as S02)
+  lighting: first sunlight raking down the street
+  camera: EWS, 24mm, low angle from the street's far end, slow push-in
+  action: 'Start: she stands at the street''s mouth beside the bound palmyra horse, the painted cloth raised. End: shutters
+    open one by one; faces appear; nobody yet moves.'
+  composition: Mirror of S02-010, but she owns the centre; long morning shadows reach toward us.
+  emotion: Defiant, luminous, unafraid.
+  colour: first sun gold on ochre street; her parrot green the one strong colour
+  gen: video
+  status: draft
+- id: S08-040
+  beat: Her face, holding the threat
+  narration: until He comes.
+  narration_ids: [N08-003]
+  duration_s: 3.5
+  style: c
+  characters: [parakala-nayaki]
+  location: sangam-street
+  lighting: sunrise on her face
+  camera: CU, 85mm, eye level, very slow push-in
+  action: 'She waits, eyes on the far end of the street; a breeze lifts her pallu. She does not step onto the madal.'
+  composition: Face centre-right, street soft behind.
+  emotion: The whole poem held in one look.
+  colour: sunrise gold, parrot green
+  gen: video
+  status: draft
+# ---------------------------------------------------------------- S09 Coda
+- id: S09-010
+  beat: Back to the Alvar; his song ends; the lamp flares blue-gold
+  narration: The poem ends there, on the threshold. The madal is never ridden.
+  narration_ids: [N09-001]
+  duration_s: 5.0
+  style: c
+  characters: [thirumangai-alvar:B]
+  location: mandapam (dawn)
+  lighting: lamp plus first daylight
+  camera: MS, 50mm, eye level, locked (mirror of S01-020)
+  action: 'The Alvar falls silent, eyes still closed, a smile; the lamp flame turns blue at its heart and gold at its edge.'
+  composition: As S01-020.
+  emotion: Fulfilment.
+  colour: lamp-gold, dawn, the blue-gold flame
+  gen: video
+  status: draft
+- id: S09-020
+  beat: Perumal's gentle gaze (the answer)
+  narration: He came.
+  narration_ids: [N09-001]
+  duration_s: 4.0
+  style: c
+  characters: [perumal]
+  location: sanctum (lamp-lit)
+  lighting: lamp-lit sanctum, His golden prabha
+  camera: CU on the Lord's face, 85mm, very slow push-in (post move on a still)
+  action: 'Still: the Lord''s compassionate face and gentle smile; the lamp breathes. Fade to black.'
+  composition: His face centred, crown top of frame.
+  emotion: Grace answering longing.
+  colour: rain-cloud blue, gold, lamp light
+  gen: still
+  status: draft
+  notes:
+  - 'Optional: cut with "He came." if the director keeps the poem''s open ending (script.md note).'

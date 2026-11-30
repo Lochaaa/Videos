@@ -1,0 +1,273 @@
+<title>Siriya Thirumadal Storyboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and devotional
+   IDEA a director's storyboard sheet laid on a lamp-lit temple floor
+   PICTURE the colour-script strip: every shot as a bar of its scene palette, true to duration
+   COLOUR fixed night world: indigo ground, ivory ink, lamp-gold accent
+   TYPE Marcellus display + Source Sans 3 text
+   LAYOUT title and figures over the full-width strip; scenes as bands of 16:9 cards, 3 up on laptop, 1 on phone */
+:root{color-scheme:dark;--bg:#14122b;--panel:#1d1a3a;--ink:#f3ecdc;--dim:#b9b0c9;--gold:#f2b542;--rule:#3a3560}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+h1{font:400 clamp(34px,5vw,52px)/1.05 Marcellus,serif;letter-spacing:-.02em;margin:0}
+.sub{color:var(--dim);margin:.5em 0 0;max-width:60ch}
+.figs{display:grid;grid-template-columns:repeat(3,auto);gap:4px 28px}
+.figs b{font:400 32px/1 Marcellus,serif;color:var(--gold);white-space:nowrap}
+.figs span{color:var(--dim);font-size:14px}
+.strip{display:flex;height:84px;margin-top:28px;border-radius:4px;overflow:hidden;gap:2px}
+.strip a{display:block;height:100%}
+.strip a:hover{outline:2px solid var(--ink);outline-offset:-2px}
+.ticks{display:flex;justify-content:space-between;color:var(--dim);font-size:13px;margin-top:6px}
+.scene{margin-top:44px}
+.scene header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;border-bottom:1px solid var(--rule);padding-bottom:10px}
+.sw{width:16px;height:16px;border-radius:50%;flex:none}
+.scene h2{font:400 26px/1.1 Marcellus,serif;margin:0 8px 0 4px}
+.scene header p{margin:0;color:var(--dim);font-size:14px;flex:1 1 280px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin-top:18px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px;scroll-margin-top:16px}
+.card:target{border-color:var(--gold)}
+.frame svg{display:block;width:100%;aspect-ratio:16/9;border-radius:3px}
+.sz{font:600 9px "Source Sans 3",sans-serif;fill:#fff;opacity:.85}
+.meta{display:flex;justify-content:space-between;margin-top:10px;font-size:14px}
+.meta b{color:var(--gold);letter-spacing:.02em}
+.meta span{color:var(--dim);white-space:nowrap}
+.vo{font:400 18px/1.35 Marcellus,serif;margin:8px 0 4px}
+.beat{margin:0 0 8px;color:var(--dim);font-size:14px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0;font-size:14px}
+dt{color:var(--gold);font-weight:600}
+dd{margin:0}
+.note{margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--rule);font-size:13px;color:var(--dim)}
+.foot{color:var(--dim);font-size:14px;border-top:1px solid var(--rule);margin-top:48px;padding-top:16px}
+</style>
+<div class="band"><div class="wrap">
+<div class="top"><div><h1>Siriya Thirumadal<br>The Palmyra Horse</h1>
+<p class="sub">Storyboard draft v1 for Thirumangai Alvar's poem, in Style C (ink and watercolour), 16:9 at 24 fps. Thumbnails show palette and shot size only, not keyframes.</p></div>
+<div class="figs"><b>31</b><b>2:32</b><b>9</b><span>shots</span><span>running time</span><span>scenes</span></div></div>
+<div class="strip" aria-label="Colour script, one bar per shot"><a href="#S01-010" style="width:2.632%;background:linear-gradient(#1b1840,#3a2a52 70%,#f2b542)" title="S01-010 0:00"></a><a href="#S01-020" style="width:2.961%;background:linear-gradient(#1b1840,#3a2a52 70%,#f2b542)" title="S01-020 0:04"></a><a href="#S02-010" style="width:3.289%;background:linear-gradient(#e9d7a8,#c9853f 70%,#8a3b22)" title="S02-010 0:08"></a><a href="#S02-020" style="width:2.961%;background:linear-gradient(#e9d7a8,#c9853f 70%,#8a3b22)" title="S02-020 0:13"></a><a href="#S02-030" style="width:3.947%;background:linear-gradient(#e9d7a8,#c9853f 70%,#8a3b22)" title="S02-030 0:18"></a><a href="#S02-040" style="width:2.632%;background:linear-gradient(#e9d7a8,#c9853f 70%,#8a3b22)" title="S02-040 0:24"></a><a href="#S02-050" style="width:3.618%;background:linear-gradient(#e9d7a8,#c9853f 70%,#8a3b22)" title="S02-050 0:28"></a><a href="#S03-010" style="width:3.618%;background:linear-gradient(#2b2456,#d9809a 70%,#5fa24a)" title="S03-010 0:33"></a><a href="#S03-020" style="width:2.632%;background:linear-gradient(#2b2456,#d9809a 70%,#5fa24a)" title="S03-020 0:39"></a><a href="#S04-010" style="width:3.947%;background:linear-gradient(#251a45,#7d5fb0 70%,#f0c7d3)" title="S04-010 0:43"></a><a href="#S04-020" style="width:3.289%;background:linear-gradient(#251a45,#7d5fb0 70%,#f0c7d3)" title="S04-020 0:49"></a><a href="#S04-030" style="width:2.632%;background:linear-gradient(#251a45,#7d5fb0 70%,#f0c7d3)" title="S04-030 0:54"></a><a href="#S05-010" style="width:3.289%;background:linear-gradient(#3c2350,#e8782c 70%,#2c4f9e)" title="S05-010 0:58"></a><a href="#S05-020" style="width:3.947%;background:linear-gradient(#3c2350,#e8782c 70%,#2c4f9e)" title="S05-020 1:03"></a><a href="#S05-030" style="width:3.947%;background:linear-gradient(#3c2350,#e8782c 70%,#2c4f9e)" title="S05-030 1:09"></a><a href="#S05-040" style="width:3.947%;background:linear-gradient(#3c2350,#e8782c 70%,#2c4f9e)" title="S05-040 1:15"></a><a href="#S06-010" style="width:3.289%;background:linear-gradient(#6e2a1e,#c99a3b 70%,#3f8f6e)" title="S06-010 1:21"></a><a href="#S06-020" style="width:3.947%;background:linear-gradient(#6e2a1e,#c99a3b 70%,#3f8f6e)" title="S06-020 1:26"></a><a href="#S06-030" style="width:2.632%;background:linear-gradient(#6e2a1e,#c99a3b 70%,#3f8f6e)" title="S06-030 1:32"></a><a href="#S06-040" style="width:3.289%;background:linear-gradient(#6e2a1e,#c99a3b 70%,#3f8f6e)" title="S06-040 1:36"></a><a href="#S06-050" style="width:3.289%;background:linear-gradient(#6e2a1e,#c99a3b 70%,#3f8f6e)" title="S06-050 1:41"></a><a href="#S06-060" style="width:2.632%;background:linear-gradient(#6e2a1e,#c99a3b 70%,#3f8f6e)" title="S06-060 1:46"></a><a href="#S06-070" style="width:2.961%;background:linear-gradient(#6e2a1e,#c99a3b 70%,#3f8f6e)" title="S06-070 1:50"></a><a href="#S07-010" style="width:4.276%;background:linear-gradient(#2f7f86,#8f9799 70%,#d39a4b)" title="S07-010 1:54"></a><a href="#S07-020" style="width:2.303%;background:linear-gradient(#2f7f86,#8f9799 70%,#d39a4b)" title="S07-020 2:01"></a><a href="#S08-010" style="width:2.632%;background:linear-gradient(#43376e,#c98a4f 70%,#6fae3e)" title="S08-010 2:04"></a><a href="#S08-020" style="width:2.632%;background:linear-gradient(#43376e,#c98a4f 70%,#6fae3e)" title="S08-020 2:08"></a><a href="#S08-030" style="width:4.605%;background:linear-gradient(#43376e,#c98a4f 70%,#6fae3e)" title="S08-030 2:12"></a><a href="#S08-040" style="width:2.303%;background:linear-gradient(#43376e,#c98a4f 70%,#6fae3e)" title="S08-040 2:19"></a><a href="#S09-010" style="width:3.289%;background:linear-gradient(#1b1840,#2c4f9e 70%,#f2b542)" title="S09-010 2:23"></a><a href="#S09-020" style="width:2.632%;background:linear-gradient(#1b1840,#2c4f9e 70%,#f2b542)" title="S09-020 2:28"></a></div>
+<div class="ticks"><span>0:00</span><span>Prologue → madal → turn → four goals → seeing Him → deeds → shrines → vow → coda</span><span>2:32</span></div>
+<section class="scene"><header><span class="sw" style="background:#1b1840"></span><span class="sw" style="background:#3a2a52"></span><span class="sw" style="background:#f2b542"></span><h2>S01 · Prologue</h2><p>lamp-gold and deep indigo; one warm pool of light in a dark mandapam</p></header><div class="grid"><article class="card" id="S01-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="ECU framing"><defs><linearGradient id="gS01010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1840"/><stop offset="1" stop-color="#3a2a52"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS01010)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#3a2a52" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#f2b542" opacity=".85"/><rect x="70" y="52" width="20" height="26" fill="#0d0b1c" opacity=".55"/><path d="M66 52 L80 38 L94 52Z" fill="#0d0b1c" opacity=".55"/><text x="6" y="84" class="sz">ECU</text><text x="154" y="84" class="sz" text-anchor="end">still</text></svg></div>
+<div class="meta"><b>S01-010</b><span>0:00 · 4s</span></div>
+<p class="vo">“Thirumangai Alvar, last of the twelve,”</p>
+<p class="beat">Prologue: a single lamp in the dark; the Alvar begins to sing</p>
+<dl><dt>Camera</dt><dd>ECU, 85mm, eye level, very slow push-in (post move on a still)</dd><dt>Action</dt><dd>Still: a brass oil lamp flame breathes; its light catches the edge of a palm-leaf manuscript bundle beside it.</dd>
+<dt>Cast</dt><dd>no characters</dd><dt>Light</dt><dd>one oil lamp, deep indigo dark</dd><dt>Feel</dt><dd>Hush before a song.</dd></dl>
+</article><article class="card" id="S01-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MS framing"><defs><linearGradient id="gS01020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1840"/><stop offset="1" stop-color="#3a2a52"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS01020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#3a2a52" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#f2b542" opacity=".85"/><path d="M67.2 90 L69.0 67.0 Q80.0 58.6 91.0 67.0 L92.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="57.8" r="6.0" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MS</text></svg></div>
+<div class="meta"><b>S01-020</b><span>0:04 · 4.5s</span></div>
+<p class="vo">“once sang a poem that broke a rule older than memory.”</p>
+<p class="beat">The Alvar sings, eyes closed</p>
+<dl><dt>Camera</dt><dd>MS, 50mm, eye level, locked</dd><dt>Action</dt><dd>Start: the Alvar seated cross-legged, hands in anjali, vel resting on his shoulder, eyes closed. End: his lips part in song; the lamp flame leans toward him.</dd>
+<dt>Cast</dt><dd>thirumangai-alvar:B</dd><dt>Light</dt><dd>lamp from below-left</dd><dt>Feel</dt><dd>Calm, grace, the glow of devotion.</dd></dl>
+</article></div></section><section class="scene"><header><span class="sw" style="background:#e9d7a8"></span><span class="sw" style="background:#c9853f"></span><span class="sw" style="background:#8a3b22"></span><h2>S02 · The madal custom</h2><p>harsh noon ochre and dust-red street, palmyra green-brown; bleached sky</p></header><div class="grid"><article class="card" id="S02-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="EWS framing"><defs><linearGradient id="gS02010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d7a8"/><stop offset="1" stop-color="#c9853f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS02010)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#c9853f" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#8a3b22" opacity=".85"/><rect x="70" y="36" width="20" height="26" fill="#0d0b1c" opacity=".55"/><path d="M66 36 L80 22 L94 36Z" fill="#0d0b1c" opacity=".55"/><text x="6" y="84" class="sz">EWS</text></svg></div>
+<div class="meta"><b>S02-010</b><span>0:08 · 5s</span></div>
+<p class="vo">“In old Tamil country, a man refused by the one he loved had one last road.”</p>
+<p class="beat">Wide: an old Tamil street at noon</p>
+<dl><dt>Camera</dt><dd>EWS, 24mm, slightly high angle, slow crane down</dd><dt>Action</dt><dd>A long earthen street of tiled-roof houses with thinnai verandas, palmyra palms at the far end, dust hanging in light.</dd>
+<dt>Cast</dt><dd>no characters</dd><dt>Light</dt><dd>harsh noon sun, short shadows</dd><dt>Feel</dt><dd>An ordinary day about to be broken.</dd></dl>
+</article><article class="card" id="S02-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="CU framing"><defs><linearGradient id="gS02020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d7a8"/><stop offset="1" stop-color="#c9853f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS02020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c9853f" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#8a3b22" opacity=".85"/><path d="M53.0 90 L56.6 41.4 Q80.0 23.4 103.4 41.4 L107.0 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="21.9" r="12.6" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">CU</text></svg></div>
+<div class="meta"><b>S02-020</b><span>0:13 · 4.5s</span></div>
+<p class="vo">“He built a horse of palmyra stems, its thorns cutting him,”</p>
+<p class="beat">Hands binding palmyra stems into a horse</p>
+<dl><dt>Camera</dt><dd>CU insert, 50mm, top-down, locked</dd><dt>Action</dt><dd>His hands lash the serrated palmyra stems with fibre rope; a thin red scratch on his wrist (one line, no blood drops beyond a hint).</dd>
+<dt>Cast</dt><dd>madal-youth</dd><dt>Light</dt><dd>noon</dd><dt>Feel</dt><dd>Desperate resolve.</dd></dl>
+</article><article class="card" id="S02-030">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="WS framing"><defs><linearGradient id="gS02030" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d7a8"/><stop offset="1" stop-color="#c9853f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS02030)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#c9853f" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#8a3b22" opacity=".85"/><path d="M66.6 66 L67.4 54.7 Q72.9 50.5 78.3 54.7 L79.2 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="72.9" cy="50.1" r="2.9" fill="#0d0b1c" opacity=".82"/><path d="M80.8 66 L81.7 54.7 Q87.1 50.5 92.6 54.7 L93.4 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="87.1" cy="50.1" r="2.9" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">WS</text></svg></div>
+<div class="meta"><b>S02-030</b><span>0:18 · 6s</span></div>
+<p class="vo">“and rode it through the open street, holding her painted image, until the whole town knew.”</p>
+<p class="beat">The youth rides the madal down the street, holding the painted cloth</p>
+<dl><dt>Camera</dt><dd>WS, 35mm, eye level, slow truck left with him</dd><dt>Action</dt><dd>Start: he sits astride the stem-horse, which friends drag forward on its runners; he holds up a painted cloth with a stylised woman&#x27;s face. End: doors open along the street, heads turn on the verandas.</dd>
+<dt>Cast</dt><dd>madal-youth, street-folk</dd><dt>Light</dt><dd>noon</dd><dt>Feel</dt><dd>Public, raw, a little absurd and very serious.</dd></dl>
+</article><article class="card" id="S02-040">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MCU framing"><defs><linearGradient id="gS02040" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d7a8"/><stop offset="1" stop-color="#c9853f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS02040)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c9853f" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#8a3b22" opacity=".85"/><path d="M61.2 90 L63.8 56.2 Q80.0 43.8 96.2 56.2 L98.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="42.7" r="8.8" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MCU</text></svg></div>
+<div class="meta"><b>S02-040</b><span>0:24 · 4s</span></div>
+<p class="vo">“Shamed before everyone, she would have to say yes.”</p>
+<p class="beat">Behind a half-shut door, the woman hides her face</p>
+<dl><dt>Camera</dt><dd>MCU, 50mm, from inside the house, locked</dd><dt>Action</dt><dd>A young woman (one of the street-folk designs) behind the door, pallu drawn over her face; the madal passes as a moving silhouette in the bright gap.</dd>
+<dt>Cast</dt><dd>street-folk</dd><dt>Light</dt><dd>dark interior, bright slit of street</dd><dt>Feel</dt><dd>Shame and the pull of a yes.</dd></dl>
+</article><article class="card" id="S02-050">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="ECU framing"><defs><linearGradient id="gS02050" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d7a8"/><stop offset="1" stop-color="#c9853f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS02050)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c9853f" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#8a3b22" opacity=".85"/><rect x="70" y="52" width="20" height="26" fill="#0d0b1c" opacity=".55"/><path d="M66 52 L80 38 L94 52Z" fill="#0d0b1c" opacity=".55"/><text x="6" y="84" class="sz">ECU</text><text x="154" y="84" class="sz" text-anchor="end">still</text></svg></div>
+<div class="meta"><b>S02-050</b><span>0:28 · 5.5s</span></div>
+<p class="vo">“But the grammar of love said one thing clearly: a woman may never ride the madal.”</p>
+<p class="beat">The rule: a palm-leaf with the grammar of love</p>
+<dl><dt>Camera</dt><dd>ECU insert, 85mm, slow slide along the leaf</dd><dt>Action</dt><dd>Incised letters on a palm leaf fill with soot as a cloth wipes over them (the traditional way to read a leaf). No legible quotation: letters stay as texture.</dd>
+<dt>Cast</dt><dd>no characters</dd><dt>Light</dt><dd>lamp</dd><dt>Feel</dt><dd>Law, settled and old.</dd></dl>
+</article></div></section><section class="scene"><header><span class="sw" style="background:#2b2456"></span><span class="sw" style="background:#d9809a"></span><span class="sw" style="background:#5fa24a"></span><h2>S03 · The turn</h2><p>indigo dissolving to rose-pink dawn; the first wash of her colour (parrot green and peacock teal)</p></header><div class="grid"><article class="card" id="S03-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MCU framing"><defs><linearGradient id="gS03010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2456"/><stop offset="1" stop-color="#d9809a"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS03010)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#d9809a" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#5fa24a" opacity=".85"/><path d="M61.2 90 L63.8 56.2 Q80.0 43.8 96.2 56.2 L98.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="42.7" r="8.8" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MCU</text></svg></div>
+<div class="meta"><b>S03-010</b><span>0:33 · 5.5s</span></div>
+<p class="vo">“Thirumangai Alvar sang as a woman: Parakala Nayaki, in love with the Lord.”</p>
+<p class="beat">The Alvar&#x27;s song rises</p>
+<dl><dt>Camera</dt><dd>MCU, 85mm, eye level, slow push-in</dd><dt>Action</dt><dd>The Alvar sings, eyes closed, tears of love on his cheek; behind him the watercolour wash turns from indigo to rose, and a woman&#x27;s silhouette forms in the wash.</dd>
+<dt>Cast</dt><dd>thirumangai-alvar:B</dd><dt>Light</dt><dd>lamp fading into first rose light</dd><dt>Feel</dt><dd>The singer becoming the beloved.</dd></dl><p class="note">Depends on open question 1 in gita.md (how Parakala Nayaki appears). This is option (c): a dissolve.</p>
+</article><article class="card" id="S03-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="CU framing"><defs><linearGradient id="gS03020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2456"/><stop offset="1" stop-color="#d9809a"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS03020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#d9809a" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#5fa24a" opacity=".85"/><path d="M53.0 90 L56.6 41.4 Q80.0 23.4 103.4 41.4 L107.0 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="21.9" r="12.6" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">CU</text></svg></div>
+<div class="meta"><b>S03-020</b><span>0:39 · 4s</span></div>
+<p class="vo">“And she said: I will ride it.”</p>
+<p class="beat">Parakala Nayaki turns to camera</p>
+<dl><dt>Camera</dt><dd>CU, 85mm, eye level, locked</dd><dt>Action</dt><dd>Start: she stands in profile, looking down. End: she lifts her eyes to the lens, quiet and certain.</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>first rose dawn, rim light</dd><dt>Feel</dt><dd>Defiance born of love; no anger.</dd></dl>
+</article></div></section><section class="scene"><header><span class="sw" style="background:#251a45"></span><span class="sw" style="background:#7d5fb0"></span><span class="sw" style="background:#f0c7d3"></span><h2>S04 · The four goals</h2><p>four lamp colours on deep violet (white for dharma, gold for artha, rose for kama, pale blue for moksha)</p></header><div class="grid"><article class="card" id="S04-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="WS framing"><defs><linearGradient id="gS04010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#251a45"/><stop offset="1" stop-color="#7d5fb0"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS04010)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#7d5fb0" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#f0c7d3" opacity=".85"/><path d="M73.7 66 L74.5 54.7 Q80.0 50.5 85.5 54.7 L86.3 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="50.1" r="2.9" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">WS</text></svg></div>
+<div class="meta"><b>S04-010</b><span>0:43 · 6s</span></div>
+<p class="vo">“They say life has four aims. Dharma. Wealth. Love. And release.”</p>
+<p class="beat">Four lamps on four steps</p>
+<dl><dt>Camera</dt><dd>WS, 35mm, slightly low, slow push-in</dd><dt>Action</dt><dd>Each lamp kindles on its word: white (dharma), gold (artha), rose (kama), pale blue (moksha) on the highest step. She stands at the foot of the steps.</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>four lamps, each its own colour, on deep violet</dd><dt>Feel</dt><dd>Weighing a whole life.</dd></dl>
+</article><article class="card" id="S04-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MCU framing"><defs><linearGradient id="gS04020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#251a45"/><stop offset="1" stop-color="#7d5fb0"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS04020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#7d5fb0" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#f0c7d3" opacity=".85"/><path d="M61.2 90 L63.8 56.2 Q80.0 43.8 96.2 56.2 L98.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="42.7" r="8.8" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MCU</text></svg></div>
+<div class="meta"><b>S04-020</b><span>0:49 · 5s</span></div>
+<p class="vo">“Release, they say, is the highest. A release where I would not see Him?”</p>
+<p class="beat">She looks up at the highest lamp</p>
+<dl><dt>Camera</dt><dd>MCU, 50mm, low angle on her, locked</dd><dt>Action</dt><dd>She looks up at the blue lamp; its light is cold on her face; she shakes her head slightly.</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>pale blue from above</dd><dt>Feel</dt><dd>Gentle refusal of an empty heaven.</dd></dl>
+</article><article class="card" id="S04-030">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="CU framing"><defs><linearGradient id="gS04030" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#251a45"/><stop offset="1" stop-color="#7d5fb0"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS04030)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#7d5fb0" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#f0c7d3" opacity=".85"/><path d="M53.0 90 L56.6 41.4 Q80.0 23.4 103.4 41.4 L107.0 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="21.9" r="12.6" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">CU</text></svg></div>
+<div class="meta"><b>S04-030</b><span>0:54 · 4s</span></div>
+<p class="vo">“Let it go. I choose Him.”</p>
+<p class="beat">She turns away and holds her own small lamp</p>
+<dl><dt>Camera</dt><dd>CU, 85mm, eye level, slow push-in to the flame</dd><dt>Action</dt><dd>She cups her hands; a small flame appears there, dark blue at its heart and gold at its edge (the Lord&#x27;s colours).</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>a small rain-cloud-blue and gold flame in her cupped hands</dd><dt>Feel</dt><dd>Choice, warmth, certainty.</dd></dl>
+</article></div></section><section class="scene"><header><span class="sw" style="background:#3c2350"></span><span class="sw" style="background:#e8782c"></span><span class="sw" style="background:#2c4f9e"></span><h2>S05 · Seeing Him</h2><p>festival saffron, marigold and torch-orange at dusk; Perumal&#x27;s rain-cloud blue and gold cutting through</p></header><div class="grid"><article class="card" id="S05-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="WS framing"><defs><linearGradient id="gS05010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c2350"/><stop offset="1" stop-color="#e8782c"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS05010)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#e8782c" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#2c4f9e" opacity=".85"/><path d="M66.6 66 L67.4 54.7 Q72.9 50.5 78.3 54.7 L79.2 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="72.9" cy="50.1" r="2.9" fill="#0d0b1c" opacity=".82"/><path d="M80.8 66 L81.7 54.7 Q87.1 50.5 92.6 54.7 L93.4 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="87.1" cy="50.1" r="2.9" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">WS</text></svg></div>
+<div class="meta"><b>S05-010</b><span>0:58 · 5s</span></div>
+<p class="vo">“I went out with my friends, only to watch the festival.”</p>
+<p class="beat">Dusk festival street with friends</p>
+<dl><dt>Camera</dt><dd>WS, 35mm, eye level, slow truck right</dd><dt>Action</dt><dd>She walks arm in arm with three distinct friends through a crowd; torches being lit; drums at the edge of frame.</dd>
+<dt>Cast</dt><dd>parakala-nayaki, nayaki-thozhis</dd><dt>Light</dt><dd>dusk, torches, marigold strings</dd><dt>Feel</dt><dd>Light-hearted, before the fall.</dd></dl>
+</article><article class="card" id="S05-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MS framing"><defs><linearGradient id="gS05020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c2350"/><stop offset="1" stop-color="#e8782c"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS05020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#e8782c" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#2c4f9e" opacity=".85"/><path d="M67.2 90 L69.0 67.0 Q80.0 58.6 91.0 67.0 L92.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="57.8" r="6.0" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MS</text><text x="154" y="84" class="sz" text-anchor="end">still</text></svg></div>
+<div class="meta"><b>S05-020</b><span>1:03 · 6s</span></div>
+<p class="vo">“And He passed by, dark as a rain cloud, eyes like lotuses.”</p>
+<p class="beat">The procession passes; Perumal on His vahana</p>
+<dl><dt>Camera</dt><dd>MS, 50mm, low angle, slow lateral move matching the procession</dd><dt>Action</dt><dd>The Lord in the procession, carried high, garlanded; His blue-gold glow cuts the orange torchlight. His eyes seem to meet the lens for one beat.</dd>
+<dt>Cast</dt><dd>perumal</dd><dt>Light</dt><dd>torches; His own golden prabha</dd><dt>Feel</dt><dd>Overwhelming beauty, a gaze that pierces.</dd></dl><p class="note">Per house rules, deities in procession appear as the utsava image with alankaram unless the director decides otherwise.</p>
+</article><article class="card" id="S05-030">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="CU framing"><defs><linearGradient id="gS05030" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c2350"/><stop offset="1" stop-color="#e8782c"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS05030)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#e8782c" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#2c4f9e" opacity=".85"/><path d="M36.0 90 L39.6 41.4 Q63.0 23.4 86.4 41.4 L90.0 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="63.0" cy="21.9" r="12.6" fill="#0d0b1c" opacity=".82"/><path d="M70.0 90 L73.6 41.4 Q97.0 23.4 120.4 41.4 L124.0 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="97.0" cy="21.9" r="12.6" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">CU</text></svg></div>
+<div class="meta"><b>S05-030</b><span>1:09 · 6s</span></div>
+<p class="vo">“My bangles slipped from my wrists. My mother called me. I did not hear.”</p>
+<p class="beat">Her bangles slip; her mother calls; she does not hear</p>
+<dl><dt>Camera</dt><dd>CU insert (bangles sliding off a thin wrist into the dust), then rack to MS: the mother behind her, calling, out of focus</dd><dt>Action</dt><dd>Two white conch-shell bangles (valai) slide off her wrist and fall; the mother&#x27;s mouth opens in a call; Nayaki stays still, gazing after the procession.</dd>
+<dt>Cast</dt><dd>parakala-nayaki, nayaki-mother</dd><dt>Light</dt><dd>torchlight</dd><dt>Feel</dt><dd>The world falling away.</dd></dl>
+</article><article class="card" id="S05-040">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MS framing"><defs><linearGradient id="gS05040" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c2350"/><stop offset="1" stop-color="#e8782c"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS05040)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#e8782c" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#2c4f9e" opacity=".85"/><path d="M67.2 90 L69.0 67.0 Q80.0 58.6 91.0 67.0 L92.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="57.8" r="6.0" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MS</text></svg></div>
+<div class="meta"><b>S05-040</b><span>1:15 · 6s</span></div>
+<p class="vo">“Since that day I do not sleep, I do not eat. And He has not come back.”</p>
+<p class="beat">Sleepless at night by an untouched meal</p>
+<dl><dt>Camera</dt><dd>MS, 35mm, eye level, locked, slow light change</dd><dt>Action</dt><dd>She sits by the window lattice; a banana-leaf meal untouched beside her; the moon&#x27;s light-shape moves across the floor (time passing).</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>moonlight through a window lattice</dd><dt>Feel</dt><dd>Ache, longing, viraha.</dd></dl>
+</article></div></section><section class="scene"><header><span class="sw" style="background:#6e2a1e"></span><span class="sw" style="background:#c99a3b"></span><span class="sw" style="background:#3f8f6e"></span><h2>S06 · His deeds</h2><p>temple-mural earth red, yellow ochre, lamp-black and malachite green; washes bloom as each mural wakes</p></header><div class="grid"><article class="card" id="S06-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="WS framing"><defs><linearGradient id="gS06010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e2a1e"/><stop offset="1" stop-color="#c99a3b"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS06010)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#c99a3b" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#3f8f6e" opacity=".85"/><path d="M73.7 66 L74.5 54.7 Q80.0 50.5 85.5 54.7 L86.3 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="50.1" r="2.9" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">WS</text></svg></div>
+<div class="meta"><b>S06-010</b><span>1:21 · 5s</span></div>
+<p class="vo">“Who is He, this one who stole my heart? I know Him.”</p>
+<p class="beat">A temple corridor of murals; she walks past them</p>
+<dl><dt>Camera</dt><dd>WS, 24mm, slow dolly forward along the corridor</dd><dt>Action</dt><dd>She walks along a pillared corridor; the walls carry faded murals of Krishna and the avatars; she touches one with a fingertip.</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>shafts of morning light between pillars</dd><dt>Feel</dt><dd>Recognition, a fond half-smile.</dd></dl>
+</article><article class="card" id="S06-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MS framing"><defs><linearGradient id="gS06020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e2a1e"/><stop offset="1" stop-color="#c99a3b"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS06020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c99a3b" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#3f8f6e" opacity=".85"/><path d="M52.8 90 L54.5 67.0 Q65.5 58.6 76.6 67.0 L78.3 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="65.5" cy="57.8" r="6.0" fill="#0d0b1c" opacity=".82"/><path d="M81.7 90 L83.4 67.0 Q94.5 58.6 105.5 67.0 L107.2 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="94.5" cy="57.8" r="6.0" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MS</text></svg></div>
+<div class="meta"><b>S06-020</b><span>1:26 · 6s</span></div>
+<p class="vo">“The little thief who ate the butter, and was tied to a mortar by his mother.”</p>
+<p class="beat">Butter thief and the mortar (mural wakes)</p>
+<dl><dt>Camera</dt><dd>MS, 50mm, locked</dd><dt>Action</dt><dd>The mural&#x27;s washes bloom into motion: child Krishna, butter on his fingers, grins; Yashoda ties a rope round his waist to a stone mortar. He looks at us, unrepentant.</dd>
+<dt>Cast</dt><dd>child-krishna, yashoda</dd><dt>Light</dt><dd>mural light; washes bloom outward</dd><dt>Feel</dt><dd>Loving mockery, tenderness.</dd></dl>
+</article><article class="card" id="S06-030">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MS framing"><defs><linearGradient id="gS06030" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e2a1e"/><stop offset="1" stop-color="#c99a3b"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS06030)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c99a3b" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#3f8f6e" opacity=".85"/><path d="M67.2 90 L69.0 67.0 Q80.0 58.6 91.0 67.0 L92.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="57.8" r="6.0" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MS</text></svg></div>
+<div class="meta"><b>S06-030</b><span>1:32 · 4s</span></div>
+<p class="vo">“The one who danced on the serpent&#x27;s hoods,”</p>
+<p class="beat">Kaliya: the dance on the hoods (mural)</p>
+<dl><dt>Camera</dt><dd>MS, 50mm, slight low angle, locked</dd><dt>Action</dt><dd>Mural image: Krishna dances on the spread hoods of the serpent Kaliya in the Yamuna; ripples bloom in teal wash.</dd>
+<dt>Cast</dt><dd>child-krishna</dd><dt>Light</dt><dd>mural light, river teal wash</dd><dt>Feel</dt><dd>Joyful mastery.</dd></dl>
+</article><article class="card" id="S06-040">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="WS framing"><defs><linearGradient id="gS06040" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e2a1e"/><stop offset="1" stop-color="#c99a3b"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS06040)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#c99a3b" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#3f8f6e" opacity=".85"/><rect x="70" y="36" width="20" height="26" fill="#0d0b1c" opacity=".55"/><path d="M66 36 L80 22 L94 36Z" fill="#0d0b1c" opacity=".55"/><text x="6" y="84" class="sz">WS</text></svg></div>
+<div class="meta"><b>S06-040</b><span>1:36 · 5s</span></div>
+<p class="vo">“who drank the demoness&#x27;s life, who kicked the cart to pieces.”</p>
+<p class="beat">Putana and Sakata (mural pair)</p>
+<dl><dt>Camera</dt><dd>slow lateral pan across two mural panels</dd><dt>Action</dt><dd>Two stylised mural panels: a shadowy figure fading into ash-grey wash (Putana, no body shown, no gore); a small foot and a cart breaking into flying painted fragments (Sakata).</dd>
+<dt>Cast</dt><dd>no characters</dd><dt>Light</dt><dd>mural light</dd><dt>Feel</dt><dd>The child as protector; stylised, never violent.</dd></dl>
+</article><article class="card" id="S06-050">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="WS framing"><defs><linearGradient id="gS06050" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e2a1e"/><stop offset="1" stop-color="#c99a3b"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS06050)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#c99a3b" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#3f8f6e" opacity=".85"/><rect x="70" y="36" width="20" height="26" fill="#0d0b1c" opacity=".55"/><path d="M66 36 L80 22 L94 36Z" fill="#0d0b1c" opacity=".55"/><text x="6" y="84" class="sz">WS</text></svg></div>
+<div class="meta"><b>S06-050</b><span>1:41 · 5s</span></div>
+<p class="vo">“He begged three steps of land, and took the worlds.”</p>
+<p class="beat">Vamana grows into Trivikrama (mural)</p>
+<dl><dt>Camera</dt><dd>tilt up from the small Vamana to the giant foot raised against the sky</dd><dt>Action</dt><dd>Mural: small Vamana with umbrella and water pot; the wash rises into Trivikrama&#x27;s vast form, one foot lifted across a starry sky.</dd>
+<dt>Cast</dt><dd>no characters</dd><dt>Light</dt><dd>gold light spreading</dd><dt>Feel</dt><dd>Awe.</dd></dl>
+</article><article class="card" id="S06-060">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="CU framing"><defs><linearGradient id="gS06060" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e2a1e"/><stop offset="1" stop-color="#c99a3b"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS06060)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c99a3b" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#3f8f6e" opacity=".85"/><rect x="70" y="52" width="20" height="26" fill="#0d0b1c" opacity=".55"/><path d="M66 52 L80 38 L94 52Z" fill="#0d0b1c" opacity=".55"/><text x="6" y="84" class="sz">CU</text></svg></div>
+<div class="meta"><b>S06-060</b><span>1:46 · 4s</span></div>
+<p class="vo">“He burst from a pillar for a child who called Him.”</p>
+<p class="beat">Narasimha bursts from the pillar (mural)</p>
+<dl><dt>Camera</dt><dd>CU on the mural pillar, quick push-in (post), one small camera kick</dd><dt>Action</dt><dd>Mural: the pillar cracks into gold light; the lion-faced Lord emerges, arms out in protection; a small boy (Prahlada) with palms joined below. No violence shown.</dd>
+<dt>Cast</dt><dd>no characters</dd><dt>Light</dt><dd>a burst of hard gold light</dd><dt>Feel</dt><dd>Fierce protection, love for the devotee.</dd></dl>
+</article><article class="card" id="S06-070">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MCU framing"><defs><linearGradient id="gS06070" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e2a1e"/><stop offset="1" stop-color="#c99a3b"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS06070)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c99a3b" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#3f8f6e" opacity=".85"/><path d="M61.2 90 L63.8 56.2 Q80.0 43.8 96.2 56.2 L98.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="42.7" r="8.8" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MCU</text></svg></div>
+<div class="meta"><b>S06-070</b><span>1:50 · 4.5s</span></div>
+<p class="vo">“He saves everyone who calls. Everyone but me.”</p>
+<p class="beat">She steps back from the murals, hurt</p>
+<dl><dt>Camera</dt><dd>MCU, 85mm, eye level, locked</dd><dt>Action</dt><dd>The murals fall quiet behind her; she lowers her hand; a tear, then a small proud lift of the chin.</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>morning shafts; the murals fade back to still</dd><dt>Feel</dt><dd>Wounded love, teasing reproach.</dd></dl>
+</article></div></section><section class="scene"><header><span class="sw" style="background:#2f7f86"></span><span class="sw" style="background:#8f9799"></span><span class="sw" style="background:#d39a4b"></span><h2>S07 · The shrines</h2><p>river teal and wet-stone grey, gopuram ochre; travelling morning light</p></header><div class="grid"><article class="card" id="S07-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="WS framing"><defs><linearGradient id="gS07010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7f86"/><stop offset="1" stop-color="#8f9799"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS07010)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#8f9799" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#d39a4b" opacity=".85"/><rect x="70" y="36" width="20" height="26" fill="#0d0b1c" opacity=".55"/><path d="M66 36 L80 22 L94 36Z" fill="#0d0b1c" opacity=".55"/><text x="6" y="84" class="sz">WS</text></svg></div>
+<div class="meta"><b>S07-010</b><span>1:54 · 6.5s</span></div>
+<p class="vo">“I know where He lives. In shrine after shrine, by river after river.”</p>
+<p class="beat">Travelling montage over rivers and gopurams</p>
+<dl><dt>Camera</dt><dd>aerial-style glide, 24mm, three linked dissolves (river bank, gopuram, temple tank)</dd><dt>Action</dt><dd>The wash flows from one shrine to the next: a river bank with steps, a towering gopuram, a temple tank with lotus; a small parrot-green thread of her colour runs through each.</dd>
+<dt>Cast</dt><dd>no characters</dd><dt>Light</dt><dd>travelling morning light</dd><dt>Feel</dt><dd>Pursuit, devotion as a map.</dd></dl>
+</article><article class="card" id="S07-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MS framing"><defs><linearGradient id="gS07020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7f86"/><stop offset="1" stop-color="#8f9799"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS07020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#8f9799" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#d39a4b" opacity=".85"/><path d="M67.2 90 L69.0 67.0 Q80.0 58.6 91.0 67.0 L92.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="57.8" r="6.0" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MS</text><text x="154" y="84" class="sz" text-anchor="end">still</text></svg></div>
+<div class="meta"><b>S07-020</b><span>2:01 · 3.5s</span></div>
+<p class="vo">“He cannot hide from me.”</p>
+<p class="beat">She stands before a sanctum doorway, palms joined</p>
+<dl><dt>Camera</dt><dd>MS from behind her, 50mm, locked</dd><dt>Action</dt><dd>She stands before the dark sanctum door, palms joined; a soft blue-gold glow breathes inside.</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>lamp glow from the sanctum</dd><dt>Feel</dt><dd>Certainty, a playful challenge.</dd></dl>
+</article></div></section><section class="scene"><header><span class="sw" style="background:#43376e"></span><span class="sw" style="background:#c98a4f"></span><span class="sw" style="background:#6fae3e"></span><h2>S08 · The vow</h2><p>pre-dawn violet to first sunlight on the street; palmyra brown; her parrot-green sari the one strong colour</p></header><div class="grid"><article class="card" id="S08-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="WS framing"><defs><linearGradient id="gS08010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43376e"/><stop offset="1" stop-color="#c98a4f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS08010)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#c98a4f" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#6fae3e" opacity=".85"/><path d="M73.7 66 L74.5 54.7 Q80.0 50.5 85.5 54.7 L86.3 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="50.1" r="2.9" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">WS</text></svg></div>
+<div class="meta"><b>S08-010</b><span>2:04 · 4s</span></div>
+<p class="vo">“So I will bind the palmyra stems.”</p>
+<p class="beat">Pre-dawn; she gathers palmyra stems</p>
+<dl><dt>Camera</dt><dd>WS, 35mm, locked</dd><dt>Action</dt><dd>She lifts an armful of serrated palmyra stems from a pile; her conch-shell bangles gone, her wrists bare.</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>violet pre-dawn</dd><dt>Feel</dt><dd>Resolve.</dd></dl><p class="note">Echoes S02-020 (the youth binding stems): same insert framing for the next shot.</p>
+</article><article class="card" id="S08-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="CU framing"><defs><linearGradient id="gS08020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43376e"/><stop offset="1" stop-color="#c98a4f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS08020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c98a4f" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#6fae3e" opacity=".85"/><path d="M53.0 90 L56.6 41.4 Q80.0 23.4 103.4 41.4 L107.0 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="21.9" r="12.6" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">CU</text></svg></div>
+<div class="meta"><b>S08-020</b><span>2:08 · 4s</span></div>
+<p class="vo">“I will paint His face on cloth.”</p>
+<p class="beat">She paints His face on cloth</p>
+<dl><dt>Camera</dt><dd>CU insert, 50mm, over her shoulder, locked</dd><dt>Action</dt><dd>Her brush lays a dark-blue wash; lotus eyes and a namam take shape on white cloth (stylised, reverent).</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>a single lamp</dd><dt>Feel</dt><dd>Tender, intent.</dd></dl>
+</article><article class="card" id="S08-030">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="EWS framing"><defs><linearGradient id="gS08030" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43376e"/><stop offset="1" stop-color="#c98a4f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS08030)"/><path d="M0 62 Q40 57 80 62 T160 62 V90 H0Z" fill="#c98a4f" opacity=".7"/><circle cx="122" cy="22" r="6" fill="#6fae3e" opacity=".85"/><path d="M73.0 66 L73.4 60.1 Q76.3 57.9 79.1 60.1 L79.6 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="76.3" cy="57.7" r="1.5" fill="#0d0b1c" opacity=".82"/><path d="M80.4 66 L80.9 60.1 Q83.7 57.9 86.6 60.1 L87.0 66Z" fill="#0d0b1c" opacity=".82"/><circle cx="83.7" cy="57.7" r="1.5" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">EWS</text></svg></div>
+<div class="meta"><b>S08-030</b><span>2:12 · 7s</span></div>
+<p class="vo">“And I will ride through every street, and tell every house what He has done to me,”</p>
+<p class="beat">The finished madal and the painted cloth at the mouth of the street</p>
+<dl><dt>Camera</dt><dd>EWS, 24mm, low angle from the street&#x27;s far end, slow push-in</dd><dt>Action</dt><dd>Start: she stands at the street&#x27;s mouth beside the bound palmyra horse, the painted cloth raised. End: shutters open one by one; faces appear; nobody yet moves.</dd>
+<dt>Cast</dt><dd>parakala-nayaki, street-folk</dd><dt>Light</dt><dd>first sunlight raking down the street</dd><dt>Feel</dt><dd>Defiant, luminous, unafraid.</dd></dl>
+</article><article class="card" id="S08-040">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="CU framing"><defs><linearGradient id="gS08040" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43376e"/><stop offset="1" stop-color="#c98a4f"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS08040)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#c98a4f" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#6fae3e" opacity=".85"/><path d="M53.0 90 L56.6 41.4 Q80.0 23.4 103.4 41.4 L107.0 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="21.9" r="12.6" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">CU</text></svg></div>
+<div class="meta"><b>S08-040</b><span>2:19 · 3.5s</span></div>
+<p class="vo">“until He comes.”</p>
+<p class="beat">Her face, holding the threat</p>
+<dl><dt>Camera</dt><dd>CU, 85mm, eye level, very slow push-in</dd><dt>Action</dt><dd>She waits, eyes on the far end of the street; a breeze lifts her pallu. She does not step onto the madal.</dd>
+<dt>Cast</dt><dd>parakala-nayaki</dd><dt>Light</dt><dd>sunrise on her face</dd><dt>Feel</dt><dd>The whole poem held in one look.</dd></dl>
+</article></div></section><section class="scene"><header><span class="sw" style="background:#1b1840"></span><span class="sw" style="background:#2c4f9e"></span><span class="sw" style="background:#f2b542"></span><h2>S09 · Coda</h2><p>returns to S01 lamp-gold; Perumal&#x27;s blue-gold glow</p></header><div class="grid"><article class="card" id="S09-010">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="MS framing"><defs><linearGradient id="gS09010" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1840"/><stop offset="1" stop-color="#2c4f9e"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS09010)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#2c4f9e" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#f2b542" opacity=".85"/><path d="M67.2 90 L69.0 67.0 Q80.0 58.6 91.0 67.0 L92.8 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="57.8" r="6.0" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">MS</text></svg></div>
+<div class="meta"><b>S09-010</b><span>2:23 · 5s</span></div>
+<p class="vo">“The poem ends there, on the threshold. The madal is never ridden.”</p>
+<p class="beat">Back to the Alvar; his song ends; the lamp flares blue-gold</p>
+<dl><dt>Camera</dt><dd>MS, 50mm, eye level, locked (mirror of S01-020)</dd><dt>Action</dt><dd>The Alvar falls silent, eyes still closed, a smile; the lamp flame turns blue at its heart and gold at its edge.</dd>
+<dt>Cast</dt><dd>thirumangai-alvar:B</dd><dt>Light</dt><dd>lamp plus first daylight</dd><dt>Feel</dt><dd>Fulfilment.</dd></dl>
+</article><article class="card" id="S09-020">
+<div class="frame"><svg viewBox="0 0 160 90" role="img" aria-label="CU framing"><defs><linearGradient id="gS09020" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1840"/><stop offset="1" stop-color="#2c4f9e"/></linearGradient></defs><rect width="160" height="90" fill="url(#gS09020)"/><path d="M0 78 Q40 73 80 78 T160 78 V90 H0Z" fill="#2c4f9e" opacity=".7"/><circle cx="122" cy="22" r="10" fill="#f2b542" opacity=".85"/><path d="M53.0 90 L56.6 41.4 Q80.0 23.4 103.4 41.4 L107.0 90Z" fill="#0d0b1c" opacity=".82"/><circle cx="80.0" cy="21.9" r="12.6" fill="#0d0b1c" opacity=".82"/><text x="6" y="84" class="sz">CU</text><text x="154" y="84" class="sz" text-anchor="end">still</text></svg></div>
+<div class="meta"><b>S09-020</b><span>2:28 · 4s</span></div>
+<p class="vo">“He came.”</p>
+<p class="beat">Perumal&#x27;s gentle gaze (the answer)</p>
+<dl><dt>Camera</dt><dd>CU on the Lord&#x27;s face, 85mm, very slow push-in (post move on a still)</dd><dt>Action</dt><dd>Still: the Lord&#x27;s compassionate face and gentle smile; the lamp breathes. Fade to black.</dd>
+<dt>Cast</dt><dd>perumal</dd><dt>Light</dt><dd>lamp-lit sanctum, His golden prabha</dd><dt>Feel</dt><dd>Grace answering longing.</dd></dl><p class="note">Optional: cut with &quot;He came.&quot; if the director keeps the poem&#x27;s open ending (script.md note).</p>
+</article></div></section>
+<p class="foot">All shots are draft. New characters (Parakala Nayaki, her mother and friends, the madal youth, street folk, child Krishna, Yashoda) need exploration and the director's lock before keyframes. Source: films/siriya-thirumadal/shots.yaml.</p>
+</div></div>
