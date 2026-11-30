@@ -34,7 +34,7 @@ Thirsty and lost in the forest of exile, four mighty Pandava brothers drink from
 > **narrator** `N01-001`: Twelve years of exile in the forest. A kingdom lost at a game of dice.  
 > பன்னிரண்டு ஆண்டுகள் வனவாசம். சூதாட்டத்தில் இழந்த ராஜ்ஜியம்.
 
-**S01-020** (5.0 s, dvaitavana-hermitage, morning). Start: the clearing from the edge of the trees; huts in a curve, the fire altar smoking at centre. End: closer on the fire altar and its thread of smoke.
+**S01-020** (5.0 s, dvaitavana-hermitage, morning). Start: the clearing from the edge of the trees; huts in a curve, the fire altar smoking at centre, Draupadi kneeling beside it, her long loose hair down her back. End: closer; she lays a stick on the fire and its thread of smoke rises.
 
 > **narrator** `N01-002`: And now, those years were nearly over.  
 > அந்த ஆண்டுகள் இப்போது முடியும் தருவாயில் இருந்தன.
@@ -505,7 +505,7 @@ Thirsty and lost in the forest of exile, four mighty Pandava brothers drink from
 
 **S10-020** (3 s, enchanted-lake (near bank), dawn). Start: the arani on the grass. End: Nakula lifts them gently.
 
-**S10-030** (4.0 s, dvaitavana-hermitage, day). Start: Nakula holds out the arani. End: the Brahmin, overjoyed, kindles the fire; a thread of smoke rises.
+**S10-030** (4.0 s, dvaitavana-hermitage, day). Start: Nakula holds out the arani; behind them Draupadi steps out of the hut door. End: the Brahmin, overjoyed, kindles the fire; a thread of smoke rises; Draupadi, relieved, smiles at Yudhishthira.
 
 > **narrator** `N10-002`: The Brahmin's sacred fire burned once more.  
 > அந்தணரின் வேள்வித் தீ மீண்டும் சுடர்விட்டது.

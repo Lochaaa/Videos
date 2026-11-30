@@ -28,23 +28,23 @@ Colour script and lighting ramp: `gita.md` (Style section). Lake layout: `locati
 | Sound effects | forest dawn: soft birdsong, distant peacock call, leaves |
 | Music | Opening: a lone bansuri over a low tanpura drone, slow and unhurried (raga Bhupali feel) |
 
-### S01-020: The hermitage clearing: thatched huts, the sacred fire smoking
+### S01-020: The hermitage clearing: Draupadi tends the sacred fire
 
 | field | |
 |---|---|
 | Shot / scene | S01-020 / S01 |
 | Duration | 5.0 s (plays at 0:09.0; the longer read (Tamil or English) needs 4.2 s) |
-| Characters | (none) |
+| Characters | draupadi (kneeling at the fire altar, feeding the sacred fire) |
 | Location | dvaitavana-hermitage |
 | Camera angle | WS, slightly high, 35mm |
 | Camera movement | slow push-in |
-| Action | Start: the clearing from the edge of the trees; huts in a curve, the fire altar smoking at centre. End: closer on the fire altar and its thread of smoke. |
-| Expression | - |
-| Lighting / colour | morning / warm earth, thatch gold, blue-grey smoke |
-| Composition | Fire altar at centre; huts behind; the forest path exits right. |
-| Emotion | Peace in exile. |
+| Action | Start: the clearing from the edge of the trees; huts in a curve, the fire altar smoking at centre, Draupadi kneeling beside it, her long loose hair down her back. End: closer; she lays a stick on the fire and its thread of smoke rises. |
+| Expression | Draupadi calm, composed, quietly strong |
+| Lighting / colour | morning / warm earth, thatch gold, blue-grey smoke; Draupadi's deep red |
+| Composition | Fire altar at centre with Draupadi at its left in three-quarter view; huts behind; the forest path exits right. |
+| Emotion | Peace in exile; the queen in the forest. |
 | Image prompt | `prompts/S01-020-key-sb1.md` |
-| Motion prompt | Very slow push-in; the smoke rises and curls; drying cloth stirs. |
+| Motion prompt | Very slow push-in; she feeds the fire; the smoke rises and curls; drying cloth stirs. |
 | Narration (Tamil) | [narrator] அந்த ஆண்டுகள் இப்போது முடியும் தருவாயில் இருந்தன. |
 | Narration (English) | [narrator] And now, those years were nearly over. |
 | Sound effects | crackle of the sacred fire, birds |
@@ -2092,20 +2092,20 @@ Colour script and lighting ramp: `gita.md` (Style section). Lake layout: `locati
 | Sound effects | - |
 | Music | theme |
 
-### S10-030: At the hermitage: the Brahmin receives the arani; the fire is kindled
+### S10-030: At the hermitage: the Brahmin receives the arani; Draupadi welcomes her husbands home
 
 | field | |
 |---|---|
 | Shot / scene | S10-030 / S10 |
 | Duration | 4.0 s (plays at 9:35.5; the longer read (Tamil or English) needs 3.3 s) |
-| Characters | arani-brahmin (receiving the arani, overjoyed), nakula (giving them), yudhishthira |
+| Characters | arani-brahmin (receiving the arani, overjoyed), nakula (giving them), yudhishthira, draupadi (at the hut door, welcoming them, smiling) |
 | Location | dvaitavana-hermitage |
 | Camera angle | MS, 50mm |
 | Camera movement | locked |
-| Action | Start: Nakula holds out the arani. End: the Brahmin, overjoyed, kindles the fire; a thread of smoke rises. |
-| Expression | Brahmin overjoyed |
-| Lighting / colour | day / warm earth, fire gold |
-| Composition | Brahmin centre; brothers around. |
+| Action | Start: Nakula holds out the arani; behind them Draupadi steps out of the hut door. End: the Brahmin, overjoyed, kindles the fire; a thread of smoke rises; Draupadi, relieved, smiles at Yudhishthira. |
+| Expression | Brahmin overjoyed; Draupadi relieved, warm, dignified |
+| Lighting / colour | day / warm earth, fire gold; Draupadi's deep red at the hut door |
+| Composition | Brahmin centre; brothers around; Draupadi at the hut door behind, framed between them. |
 | Emotion | Joy of a small duty done. |
 | Image prompt | `prompts/S10-030-key-sb1.md` |
 | Motion prompt | He takes the arani; a flame catches. |

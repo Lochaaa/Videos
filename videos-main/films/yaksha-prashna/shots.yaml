@@ -49,22 +49,23 @@ shots:
   status: draft
 - id: S01-020
   scene: S01
-  beat: 'The hermitage clearing: thatched huts, the sacred fire smoking'
+  beat: 'The hermitage clearing: Draupadi tends the sacred fire'
   duration_s: 5.0
   style: c
-  characters: []
+  characters:
+  - draupadi (kneeling at the fire altar, feeding the sacred fire)
   location: dvaitavana-hermitage
   lighting: morning
-  colour: warm earth, thatch gold, blue-grey smoke
+  colour: warm earth, thatch gold, blue-grey smoke; Draupadi's deep red
   camera: WS, slightly high, 35mm, slow push-in
   camera_angle: WS, slightly high
   camera_move: slow push-in
-  action: 'Start: the clearing from the edge of the trees; huts in a curve, the fire altar smoking at centre. End: closer
-    on the fire altar and its thread of smoke.'
-  expression: '-'
-  composition: Fire altar at centre; huts behind; the forest path exits right.
-  emotion: Peace in exile.
-  motion_prompt: Very slow push-in; the smoke rises and curls; drying cloth stirs.
+  action: 'Start: the clearing from the edge of the trees; huts in a curve, the fire altar smoking at centre, Draupadi kneeling
+    beside it, her long loose hair down her back. End: closer; she lays a stick on the fire and its thread of smoke rises.'
+  expression: Draupadi calm, composed, quietly strong
+  composition: Fire altar at centre with Draupadi at its left in three-quarter view; huts behind; the forest path exits right.
+  emotion: Peace in exile; the queen in the forest.
+  motion_prompt: Very slow push-in; she feeds the fire; the smoke rises and curls; drying cloth stirs.
   narration_ids:
   - N01-002
   narration: '[narrator] அந்த ஆண்டுகள் இப்போது முடியும் தருவாயில் இருந்தன.'
@@ -2743,22 +2744,24 @@ shots:
   status: draft
 - id: S10-030
   scene: S10
-  beat: 'At the hermitage: the Brahmin receives the arani; the fire is kindled'
+  beat: 'At the hermitage: the Brahmin receives the arani; Draupadi welcomes her husbands home'
   duration_s: 4.0
   style: c
   characters:
   - arani-brahmin (receiving the arani, overjoyed)
   - nakula (giving them)
   - yudhishthira
+  - draupadi (at the hut door, welcoming them, smiling)
   location: dvaitavana-hermitage
   lighting: day
-  colour: warm earth, fire gold
+  colour: warm earth, fire gold; Draupadi's deep red at the hut door
   camera: MS, 50mm, locked
   camera_angle: MS
   camera_move: locked
-  action: 'Start: Nakula holds out the arani. End: the Brahmin, overjoyed, kindles the fire; a thread of smoke rises.'
-  expression: Brahmin overjoyed
-  composition: Brahmin centre; brothers around.
+  action: 'Start: Nakula holds out the arani; behind them Draupadi steps out of the hut door. End: the Brahmin, overjoyed,
+    kindles the fire; a thread of smoke rises; Draupadi, relieved, smiles at Yudhishthira.'
+  expression: Brahmin overjoyed; Draupadi relieved, warm, dignified
+  composition: Brahmin centre; brothers around; Draupadi at the hut door behind, framed between them.
   emotion: Joy of a small duty done.
   motion_prompt: He takes the arani; a flame catches.
   narration_ids:

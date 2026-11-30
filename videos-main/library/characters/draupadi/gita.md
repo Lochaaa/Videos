@@ -1,8 +1,8 @@
 # Draupadi: Character Gita
 
 Status: **exploration** (new shared character, director 2026-11-30: "create draupadi"; not approved). Lock states: exploration -> sheet_ok -> locked (director only).
-First film: `films/yaksha-prashna/`. Where she appears in this film is not decided yet (the episode itself does not include
-her: she stays at the hermitage). Proposal: scene 1 (the morning at the hermitage) and scene 10 (the brothers' return).
+First film: `films/yaksha-prashna/`. In this film (director 2026-11-30: yes): the hermitage in Scene 1 (S01-020, tending the sacred fire) and Scene 10
+(S10-030, welcoming the brothers home). The episode itself does not include her.
 
 ## Canonical description block (paste verbatim)
 
@@ -17,5 +17,4 @@ Not in the Yaksha episode itself. If shown: at the hermitage in Scene 1 (the mor
 
 - Never tied or braided hair in the exile years; never a crown or heavy royal jewellery
 - No sensual or glamour styling; she is a revered figure (respect rules in the film gita)
-- **[FLAG for the director]** the red kumkum dot: the brothers and Dharma Deva have no forehead mark by your decision;
-  a married woman's kumkum is traditional for Draupadi. Keep it, or none?
+- The red kumkum dot stays (director 2026-11-30: "keep"); she is the only one in the cast with a forehead mark.
