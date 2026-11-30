@@ -204,6 +204,35 @@
    ],
    "since": "2026-11-30T19:25:55",
    "state": "open"
+  },
+  {
+   "id": "q-20261130-193319-014",
+   "kind": "look",
+   "title": "New design: arjuna-explore-v3-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "arjuna"
+   },
+   "media": [
+    "characters/arjuna/explorations/arjuna-explore-v3-codex.png"
+   ],
+   "since": "2026-11-30T19:33:19",
+   "state": "open"
+  },
+  {
+   "id": "q-20261130-193319-015",
+   "kind": "look",
+   "title": "New design: pandavas-lineup-explore-v7-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "general"
+   },
+   "media": [
+    "characters/_lineups/pandavas-lineup-explore-v7-codex.png"
+   ],
+   "since": "2026-11-30T19:33:19",
+   "state": "open"
   }
  ]
 }
