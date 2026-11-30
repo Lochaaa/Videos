@@ -262,6 +262,50 @@
    ],
    "since": "2026-11-30T21:39:18",
    "state": "open"
+  },
+  {
+   "id": "q-20261130-214927-018",
+   "kind": "look",
+   "title": "New design: yudhishthira-explore-v6-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "yudhishthira"
+   },
+   "media": [
+    "characters/yudhishthira/explorations/yudhishthira-explore-v6-codex.png"
+   ],
+   "since": "2026-11-30T21:49:27",
+   "state": "open"
+  },
+  {
+   "id": "q-20261130-214927-019",
+   "kind": "look",
+   "title": "New design: sahadeva-explore-v3-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "sahadeva"
+   },
+   "media": [
+    "characters/sahadeva/explorations/sahadeva-explore-v3-codex.png"
+   ],
+   "since": "2026-11-30T21:49:27",
+   "state": "open"
+  },
+  {
+   "id": "q-20261130-214927-020",
+   "kind": "look",
+   "title": "New design: pandavas-lineup-explore-v9-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "general"
+   },
+   "media": [
+    "characters/_lineups/pandavas-lineup-explore-v9-codex.png"
+   ],
+   "since": "2026-11-30T21:49:27",
+   "state": "open"
   }
  ]
 }
