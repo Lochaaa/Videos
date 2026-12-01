@@ -26,5 +26,10 @@ run nayaki-thozhis-b nayaki-thozhis v3 ${THOZHI_B:+"$THOZHI_B"} &
 run street-folk-b street-folk v2 &
 run street-folk-d street-folk v2 &
 wait
-run perumal-S perumal v2 library/characters/perumal/sheet/style-c/perumal-turnaround-c1-codex.png
+SHEET=library/characters/perumal/sheet/style-c/perumal-turnaround-c1-codex.png
+run perumal-S perumal v3 "$SHEET" &
+if [[ ! -e library/characters/perumal/explorations/perumal-S-face-v3.png ]]; then
+  if bash tools/codex-image.sh "$P/perumal-S-face-v3.md" library/characters/perumal/explorations/perumal-S-face-v3.png "$STYLE_REF" "$SHEET"; then echo "done perumal-S-face-v3"; else echo "FAILED perumal-S-face-v3"; fi &
+fi
+wait
 echo "finished; refresh the review app (Characters tab)"
