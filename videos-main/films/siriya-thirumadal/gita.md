@@ -29,7 +29,7 @@ convention. Standard commentary: Periyavachan Pillai.
 | id | who | in library? | status |
 |---|---|---|---|
 | thirumangai-alvar (look B) | the Alvar as singer, framing prologue and coda | yes | sheet_ok |
-| perumal | the Lord, seen in procession and in the closing darshan | yes | locked |
+| perumal | the Lord, seen in procession and in the closing darshan; this film uses look S (more handsome, sharp features; director 2026-12-01), the locked design stays for other films | yes | locked; look S exploration v1 |
 | parakala-nayaki | the Alvar's bridal persona: a beautiful young Tamil woman in love who resembles the Alvar (parrot green, peacock teal) | **new** | exploration v4 gita |
 | nayaki-mother | her mother, worried, trying to hold her back | **new** | exploration v1 gita |
 | nayaki-thozhis | two or three friends (at least 3 distinct designs) | **new** | exploration v1 gita |

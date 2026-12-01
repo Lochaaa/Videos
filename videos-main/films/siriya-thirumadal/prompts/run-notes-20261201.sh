@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Director notes of 2026-12-01 (review app): six new explorations with Codex (free).
-# Perumal's note is NOT here: his design is locked and shared with other films (waiting on the director).
+# Perumal: a Siriya-only look S (director 2026-12-01); the locked design is untouched.
 # Run from videos-main/:  bash films/siriya-thirumadal/prompts/run-notes-20261201.sh
 set -uo pipefail
 cd "$(dirname "$0")/../../.."
@@ -26,4 +26,5 @@ run nayaki-thozhis-b nayaki-thozhis v3 ${THOZHI_B:+"$THOZHI_B"} &
 run street-folk-b street-folk v2 &
 run street-folk-d street-folk v2 &
 wait
+run perumal-S perumal v1 library/characters/perumal/sheet/style-c/perumal-turnaround-c1-codex.png
 echo "finished; refresh the review app (Characters tab)"
