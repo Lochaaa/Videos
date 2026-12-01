@@ -1,6 +1,6 @@
 # Street Folk: Character Gita
 
-Status: **exploration v1** (drafted by the showrunner 2026-11-30 for `siriya-thirumadal`; not approved). Lock states: exploration -> sheet_ok -> locked (director only). Four distinct designs (A to D) for the town street in S02, S08 and the festival crowd in S05. Never duplicate one to make a crowd; mix with `farmer` and `srivaishnava-devotees` from the library if more are needed.
+Status: **exploration v2 for B and D** (2026-12-01: director note "make them look feminine. not muscular" applied to the two women; A, the old man, and C, the boy, stay v1; not approved). Lock states: exploration -> sheet_ok -> locked (director only). Four distinct designs (A to D) for the town street in S02, S08 and the festival crowd in S05. Never duplicate one to make a crowd; mix with `farmer` and `srivaishnava-devotees` from the library if more are needed.
 
 ## Canonical description block A: the old man on the veranda (paste verbatim)
 
@@ -8,7 +8,7 @@ Status: **exploration v1** (drafted by the showrunner 2026-11-30 for `siriya-thi
 
 ## Canonical description block B: the potter woman (paste verbatim)
 
-> The potter woman (street folk B): a sturdy Tamil woman of about thirty-five, broad-hipped and strong-armed, a clay water pot on her left hip, frank and watchful. A square face with strong cheekbones, level dark eyes and a firm mouth. Dark brown skin. Black hair in a big loose bun at the nape. A small round red dot (pottu) on her forehead. Heavy silver ear rings and silver bangles. A terracotta-orange cotton saree with a dark brown border, worn in the OLD TAMIL DRAPE (pleated at the front of the waist, one end tucked at the back, the pallu over her left shoulder and wrapped once around the waist, the hem just above the ankles), with an elbow-length brown blouse. Barefoot. Signature colours: terracotta and brown.
+> The potter woman (street folk B): a Tamil woman of about thirty-five, womanly and graceful, with a soft feminine figure, gently rounded hips and slender arms (never muscular, never broad-shouldered), a clay water pot balanced lightly on her left hip; frank, warm and watchful. A soft oval face with gentle cheekbones, level dark almond-shaped eyes, finely shaped brows and a soft mouth. Dark brown skin. Black hair in a big loose bun at the nape. A small round red dot (pottu) on her forehead. Silver ear rings and thin silver bangles. A terracotta-orange cotton saree with a dark brown border, worn in the OLD TAMIL DRAPE (pleated at the front of the waist, one end tucked at the back, the pallu over her left shoulder and wrapped once around the waist, the hem just above the ankles), with an elbow-length brown blouse. Barefoot. Fully and modestly dressed. Signature colours: terracotta and brown.
 
 ## Canonical description block C: the running boy (paste verbatim)
 
@@ -16,13 +16,18 @@ Status: **exploration v1** (drafted by the showrunner 2026-11-30 for `siriya-thi
 
 ## Canonical description block D: the young woman behind the door (paste verbatim)
 
-> The young woman behind the door (street folk D, the beloved of the madal youth): a Tamil woman of about nineteen, slight and still, shy and ashamed, her moss-green pallu drawn over her head and held across the lower half of her face so only her downcast eyes show. Large dark eyes lowered, fine brows. Light brown skin. Black hair in a plait under the pallu. A small round red dot (pottu) on her forehead. Small gold ear studs and thin gold bangles. A moss-green cotton saree with a narrow maroon-brown border, worn in the OLD TAMIL DRAPE (as above), with an elbow-length moss-green blouse. Barefoot. Signature colours: moss green and brown.
+> The young woman behind the door (street folk D, the beloved of the madal youth): a Tamil woman of about nineteen, slender, delicate and graceful, soft and feminine (never muscular), shy and ashamed, her moss-green pallu drawn over her head and held across the lower half of her face so only her downcast eyes show. Large, gentle dark eyes lowered, fine arched brows. Light brown skin. Black hair in a plait under the pallu. A small round red dot (pottu) on her forehead. Small gold ear studs and thin gold bangles on slender wrists. A moss-green cotton saree with a narrow maroon-brown border, worn in the OLD TAMIL DRAPE (as above), with an elbow-length moss-green blouse. Barefoot. Signature colours: moss green and brown.
 
 ## Design notes
 
-- Silhouettes: A seated, thin, with a staff; B wide with the pot on her hip; C small and running; D veiled column in a doorway.
+- Silhouettes: A seated, thin, with a staff; B soft and womanly with the pot on her hip; C small and running; D veiled column in a doorway.
 - D's moss green is duller and darker than Nayaki's parrot green, and she wears no shell bangles, so the two never read as the same woman (S02 and S08 share the same street).
 
 ## Never
 
+- Women drawn muscular, broad-shouldered or mannish.
 - Comic villagers or caricatures; modern items (spectacles, stitched shirts, footwear, steel vessels, plastic, glass bangles).
+
+## Director decisions
+
+- 2026-12-01 (review app note 20261201-100751-d449): "make them look feminine. not muscular" -> the women B and D rewritten (v2): soft feminine figures, slender arms; B no longer "sturdy, strong-armed" with a square face. The old man (A) and the boy (C) are male and unchanged.

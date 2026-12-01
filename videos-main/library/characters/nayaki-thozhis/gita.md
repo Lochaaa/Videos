@@ -1,6 +1,6 @@
 # Nayaki's Friends (Thozhis): Character Gita
 
-Status: **exploration v2** (2026-11-30: director answered "yes": the friends carry the Sri Vaishnava mark; not approved). Earlier: v1 with a red dot. Lock states: exploration -> sheet_ok -> locked (director only). Three distinct designs (A, B, C); never duplicate one to make a group.
+Status: **exploration v3 for B** (2026-12-01: director note "the one in violet saree is ok. make her less of a cartoon. maintain her features": B kept and refined; A and C stay v2; not approved). Earlier: v2 (Sri Vaishnava mark), v1 (red dot). Lock states: exploration -> sheet_ok -> locked (director only). Three distinct designs (A, B, C); never duplicate one to make a group.
 
 ## Tradition
 
@@ -12,7 +12,7 @@ Status: **exploration v2** (2026-11-30: director answered "yes": the friends car
 
 ## Canonical description block B: the round friend (paste verbatim)
 
-> The round friend (Nayaki's companion B): a Tamil girl of about eighteen, short and plump, round-shouldered and cheerful, often clutching the arm of the girl beside her. A round face with full cheeks, big round eyes, a small button nose and dimples. Light warm brown skin. Black hair in a short, thick single plait with a large marigold tucked behind her right ear. On her forehead a single thin, vertical red-orange srichurnam line between her brows and, just below it, a very small, short horizontal line of white thiruman (white clay); no other marks. Small gold jhimikki earrings and one thin gold chain. An aubergine-plum cotton saree with an ochre-yellow border, worn in the OLD TAMIL DRAPE (as above), with an elbow-length ochre blouse. Barefoot, with silver anklets. Signature colours: aubergine plum and ochre.
+> The round friend (Nayaki's companion B): a Tamil girl of about eighteen, petite and softly rounded, cheerful and affectionate, often clutching the arm of the girl beside her; drawn with natural, gracefully proportioned features in the same refined manner as the other adults of the film, never a cartoon or a chibi. A soft, round face with gently full cheeks, warm, lively almond-shaped eyes (not oversized or button-like), a small, refined nose, a sweet smile with soft dimples. Light warm brown skin. Black hair in a short, thick single plait with a large marigold tucked behind her right ear. On her forehead a single thin, vertical red-orange srichurnam line between her brows and, just below it, a very small, short horizontal line of white thiruman (white clay); no other marks. Small gold jhimikki earrings and one thin gold chain. An aubergine-plum (deep violet) cotton saree with an ochre-yellow border, worn in the OLD TAMIL DRAPE (as above), with an elbow-length ochre blouse. Barefoot, with silver anklets. Signature colours: aubergine plum and ochre.
 
 ## Canonical description block C: the quiet friend (paste verbatim)
 
@@ -29,4 +29,5 @@ Status: **exploration v2** (2026-11-30: director answered "yes": the friends car
 
 ## Director decisions
 
+- 2026-12-01 (review app note 20261201-100632-f37c): "the one in violet saree is ok. make her less of a cartoon. maintain her features" -> B (aubergine-violet saree) is the keeper; block B v3 keeps her features (round face, dimples, plait, marigold, colours) but drawn with natural proportions and almond eyes instead of big round button eyes. Her v2 image is the reference for her features.
 - 2026-11-30 (chat): friends carry the Sri Vaishnava mark (srichurnam line with the small white thiruman below), not the red dot.

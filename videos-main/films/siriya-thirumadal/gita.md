@@ -30,7 +30,7 @@ convention. Standard commentary: Periyavachan Pillai.
 |---|---|---|---|
 | thirumangai-alvar (look B) | the Alvar as singer, framing prologue and coda | yes | sheet_ok |
 | perumal | the Lord, seen in procession and in the closing darshan | yes | locked |
-| parakala-nayaki | the Alvar's bridal persona: a beautiful young Tamil woman in love who resembles the Alvar (parrot green, peacock teal) | **new** | exploration v3 gita |
+| parakala-nayaki | the Alvar's bridal persona: a beautiful young Tamil woman in love who resembles the Alvar (parrot green, peacock teal) | **new** | exploration v4 gita |
 | nayaki-mother | her mother, worried, trying to hold her back | **new** | exploration v1 gita |
 | nayaki-thozhis | two or three friends (at least 3 distinct designs) | **new** | exploration v1 gita |
 | madal-youth | a Sangam-era young man riding the madal (S02 only) | **new** | exploration v1 gita |
