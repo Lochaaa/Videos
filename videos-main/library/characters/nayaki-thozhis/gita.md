@@ -1,6 +1,6 @@
 # Nayaki's Friends (Thozhis): Character Gita
 
-Status: **exploration v3 for B** (2026-12-01: director note "the one in violet saree is ok. make her less of a cartoon. maintain her features": B kept and refined; A and C stay v2; not approved). Earlier: v2 (Sri Vaishnava mark), v1 (red dot). Lock states: exploration -> sheet_ok -> locked (director only). Three distinct designs (A, B, C); never duplicate one to make a group.
+Status: **exploration v3 for B and C** (2026-12-01 B, violet saree: less cartoon; 2026-12-02 C, checked saree: "dont change any other thing about her. just make her face look less of a cartoon"; A stays v2; not approved). Earlier: v2 (Sri Vaishnava mark), v1 (red dot). Lock states: exploration -> sheet_ok -> locked (director only). Three distinct designs (A, B, C); never duplicate one to make a group.
 
 ## Tradition
 
@@ -16,7 +16,7 @@ Status: **exploration v3 for B** (2026-12-01: director note "the one in violet s
 
 ## Canonical description block C: the quiet friend (paste verbatim)
 
-> The quiet friend (Nayaki's companion C): a Tamil girl of about twenty, small and slight, composed and watchful, the one who notices what Nayaki feels. A small heart-shaped face, narrow calm eyes under heavy lids, a fine nose and a closed, gentle mouth. Dark brown skin. Black hair in a neat low bun at the nape with a single white flower. On her forehead a single thin, vertical red-orange srichurnam line between her brows and, just below it, a very small, short horizontal line of white thiruman (white clay); no other marks. Tiny gold ear studs only. A handwoven cotton saree in an indigo-and-white small-check pattern with a plain indigo border, worn in the OLD TAMIL DRAPE (as above), with a plain indigo elbow-length blouse. Barefoot. Signature colours: indigo and white check.
+> The quiet friend (Nayaki's companion C): a Tamil girl of about twenty, small and slight, composed and watchful, the one who notices what Nayaki feels. A small heart-shaped face drawn with natural, refined, gracefully proportioned features in the same manner as the adult women of the film, never a cartoon: calm almond-shaped eyes under softly heavy lids (natural size, not tiny slits or oversized), a fine nose and a closed, gentle mouth. Dark brown skin. Black hair in a neat low bun at the nape with a single white flower. On her forehead a single thin, vertical red-orange srichurnam line between her brows and, just below it, a very small, short horizontal line of white thiruman (white clay); no other marks. Tiny gold ear studs only. A handwoven cotton saree in an indigo-and-white small-check pattern with a plain indigo border, worn in the OLD TAMIL DRAPE (as above), with a plain indigo elbow-length blouse. Barefoot. Signature colours: indigo and white check.
 
 ## Design notes
 
@@ -31,3 +31,4 @@ Status: **exploration v3 for B** (2026-12-01: director note "the one in violet s
 
 - 2026-12-01 (review app note 20261201-100632-f37c): "the one in violet saree is ok. make her less of a cartoon. maintain her features" -> B (aubergine-violet saree) is the keeper; block B v3 keeps her features (round face, dimples, plait, marigold, colours) but drawn with natural proportions and almond eyes instead of big round button eyes. Her v2 image is the reference for her features.
 - 2026-11-30 (chat): friends carry the Sri Vaishnava mark (srichurnam line with the small white thiruman below), not the red dot.
+- 2026-12-02 (review app note 20261202-131134-e18f): "i like the one in checked saree. dont change any other thing about her. just make her face look less of a cartoon" -> C (indigo-and-white check) is a keeper; block C v3 changes only the face sentence (natural proportions). Her v2 image is attached as the reference so nothing else changes.
