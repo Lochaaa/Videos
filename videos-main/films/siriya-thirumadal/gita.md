@@ -46,6 +46,7 @@ violence stylised.
 
 - Devotional subject. Treat the Alvar, the Lord and Parakala Nayaki with reverence: no slapstick, no caricature.
 - Parakala Nayaki's longing is devotional (nayaki bhava), never sensual: modest dress, sari with pallu, no lingering on the body.
+- Women wear no stitched blouse (director 2026-12-02: "earlier, there were no blouses. there were only chest bands"): a broad cloth chest band (kachu) fully covering the bust, the pallu drawn across it and wrapped over the midriff. Always fully and modestly covered; never a narrow band, cleavage or bare midriff.
 - The "mockery" of the Lord's deeds is the loving teasing of the poem: warm, never comic or disrespectful.
 - Putana, Sakata, Kaliya and Narasimha are stylised mural images: a glow, a still pose, never gore.
 - Only Thenkalai Vaishnava markers (see `library/characters/_rules/thirumangai-cast-rules.md`). Women's forehead mark as
