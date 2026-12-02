@@ -29,7 +29,7 @@ convention. Standard commentary: Periyavachan Pillai.
 | id | who | in library? | status |
 |---|---|---|---|
 | thirumangai-alvar (look B) | the Alvar as singer, framing prologue and coda | yes | sheet_ok |
-| perumal | the Lord, seen in procession and in the closing darshan; this film uses look S (more handsome, sharp features; director 2026-12-01), the locked design stays for other films | yes | locked; look S exploration v1 |
+| sundara-perumal | the Lord as the Beautiful One, seen in procession and in the closing darshan: a new design for this film (director 2026-12-02, "i dont like the existing one"); the locked `perumal` stays in the other films | **new** | exploration v1 gita |
 | parakala-nayaki | the Alvar's bridal persona: a beautiful young Tamil woman in love who resembles the Alvar (parrot green, peacock teal) | **new** | exploration v5 gita (v3 direction accepted 2026-12-02) |
 | nayaki-mother | her mother, worried, trying to hold her back | **new** | exploration v1 gita |
 | nayaki-thozhis | two or three friends (at least 3 distinct designs) | **new** | exploration v1 gita |
@@ -60,6 +60,8 @@ violence stylised.
 - Parakala Nayaki RESEMBLES THE ALVAR: his face, skin, eyes and curly hair made feminine (open question 1, settled as a separate figure who is visibly his own soul).
 - Parakala Nayaki is BEAUTIFUL AND FEMININE while resembling him (director 2026-11-30, chat: "she should resemble thirumangai alwar but be beautiful and feminine"): gita v3.
 - Nayaki's friends wear the Sri Vaishnava mark; her mother keeps the turmeric thread; child Krishna wears the small Thenkalai namam.
+
+- **New Perumal for this film** (director 2026-12-02): `sundara-perumal` replaces `perumal` (and its look S) in the cast and shots.
 
 ## Open questions for the director
 
