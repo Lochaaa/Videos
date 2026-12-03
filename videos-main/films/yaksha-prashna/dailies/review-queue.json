@@ -426,6 +426,21 @@
    ],
    "since": "2026-12-03T11:10:57",
    "state": "open"
+  },
+  {
+   "id": "q-20261203-111812-029",
+   "kind": "look",
+   "title": "New design: draupadi-explore-v1b-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "draupadi"
+   },
+   "media": [
+    "characters/draupadi/explorations/draupadi-explore-v1b-codex.png"
+   ],
+   "since": "2026-12-03T11:18:12",
+   "state": "open"
   }
  ]
 }
