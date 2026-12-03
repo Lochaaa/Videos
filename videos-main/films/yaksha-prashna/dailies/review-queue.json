@@ -366,6 +366,66 @@
    ],
    "since": "2026-11-30T22:13:08",
    "state": "open"
+  },
+  {
+   "id": "q-20261203-111057-025",
+   "kind": "look",
+   "title": "New design: dharma-deva-explore-v4-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "dharma-deva"
+   },
+   "media": [
+    "characters/dharma-deva/explorations/dharma-deva-explore-v4-codex.png"
+   ],
+   "since": "2026-12-03T11:10:57",
+   "state": "open"
+  },
+  {
+   "id": "q-20261203-111057-026",
+   "kind": "look",
+   "title": "New design: arani-brahmin-explore-v1b-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "arani-brahmin"
+   },
+   "media": [
+    "characters/arani-brahmin/explorations/arani-brahmin-explore-v1b-codex.png"
+   ],
+   "since": "2026-12-03T11:10:57",
+   "state": "open"
+  },
+  {
+   "id": "q-20261203-111057-027",
+   "kind": "look",
+   "title": "New design: yaksha-explore-v2-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "yaksha"
+   },
+   "media": [
+    "characters/yaksha/explorations/yaksha-explore-v2-codex.png"
+   ],
+   "since": "2026-12-03T11:10:57",
+   "state": "open"
+  },
+  {
+   "id": "q-20261203-111057-028",
+   "kind": "look",
+   "title": "New design: draupadi-explore-v1-codex",
+   "look_for": "Approve, or leave a note on what to change.",
+   "target": {
+    "type": "character",
+    "id": "draupadi"
+   },
+   "media": [
+    "characters/draupadi/explorations/draupadi-explore-v1-codex.png"
+   ],
+   "since": "2026-12-03T11:10:57",
+   "state": "open"
   }
  ]
 }
