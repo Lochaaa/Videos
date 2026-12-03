@@ -104,6 +104,7 @@ Yaksha's tree is on the far shore at right.
 - Yudhishthira never shows contempt; even under threat he answers with folded hands.
 - Questions and answers are paraphrases of the text and are presented as such; no invented "scripture".
 - No modern objects, no anachronisms; pre-modern forest life only (bark, cotton, wood, clay, brass).
+- Women's costume (director 2026-12-03): no stitched blouses, which were not made in that age. A woman wears a cloth chest-band (stanapatta) wrapped and tied at the back, fully covering the bust, with the sari or upper cloth draped over it. Dignified, never sensual.
 - Draupadi: created as a character on the director's request (2026-11-30, "create draupadi"; earlier, 2026-11-29, she was not to appear). She appears at the hermitage in S01-020 and S10-030 (director 2026-11-30: yes); her red kumkum dot stays ("keep"). Revered and dignified; her hair is always loose (her vow in exile).
 - No forehead marks on the Pandavas or Dharma Deva, not even a dot (director 2026-11-29).
 - Voices: Dharma Deva speaks with the Yaksha's voice, warmer (director 2026-11-29).
