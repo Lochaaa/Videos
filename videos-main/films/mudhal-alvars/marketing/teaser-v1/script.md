@@ -30,3 +30,7 @@ Perumal's form appears only in shots 10 and 11 (respect rule).
 `characters/_lineups/cast-lineup-v8-styleb-codex.png`; Style B sheets: Poigai `closeup-ref-v8`; Bhoothathalvar `element-face-v2`,
 `expressions-marks12c` (prayer); Peyalvar `element-face-v2`, `expressions-marks12c` (looking up); Perumal `identity-ref-v4`, `closeup-ref-v4`.
 No new character art was generated; the paintings were enlarged, cut out, relit and moved. The hall behind the figures was filled in by an AI tool.
+
+## Vertical version (1080x1920, for Reels and Shorts)
+Same script, sound and timing; every shot is reframed (`build/filmv.py`). Shots 5 and 12 place the three saints in a tall hall, and
+shot 10 ends on Perumal's full form. Captions sit clear of the app buttons at the bottom of the screen.
